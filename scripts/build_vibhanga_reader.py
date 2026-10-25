@@ -25,7 +25,9 @@ def render(text,original=False):
    u=urlsplit(c.attrGet('href') or '')
    if u.scheme or u.netloc or not u.path:continue
    p=((PALI if original else HINDI)/unquote(u.path)).resolve();assert p.is_file(),p
-   c.attrSet('href','documents/'+('pali' if p.parent==PALI.resolve() else 'hindi')+'/'+quote(fname(p)))
+   if not original and p.parent==HINDI.resolve() and p.name!='README.md':
+    c.attrSet('href',quote(unicodedata.normalize('NFC',p.stem))+'.html'+('#'+u.fragment if u.fragment else ''))
+   else:c.attrSet('href','documents/'+('pali' if p.parent==PALI.resolve() else 'hindi')+'/'+quote(fname(p)))
  return MD.renderer.render(tokens,MD.options,{}).replace('<table>','<div class="table-scroll" tabindex="0" role="region" aria-label="विश्लेषण की तालिका"><table>').replace('</table>','</table></div>')
 def page(title,body,subtitle):
  return f'''<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · विभंग</title><meta name="color-scheme" content="light dark"><script>try{{document.documentElement.dataset.theme=localStorage.getItem('vibhanga-theme')||'light'}}catch(e){{}}</script><link rel="stylesheet" href="style.css"><script src="reader.js" defer></script></head><body><nav aria-label="साझा ग्रंथालय" style="padding:10px 24px;background:#eaf4f1"><a href="../../index.html">अभिधम्म ग्रंथालय — सभी ग्रंथ</a></nav><a class="skip" href="#main">पाठ पर जाएँ</a><header class="topbar"><a class="brand" href="index.html">विभंग <span>हिंदी अध्ययन</span></a><details class="preferences"><summary>पढ़ने के विकल्प</summary><div class="preferences-panel"><button id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><button id="font-inc" aria-label="अक्षर बड़े करें">अ+</button><button id="theme-toggle" aria-pressed="false">रात का मोड</button></div></details></header><main id="main" tabindex="-1"><div class="page-heading"><h1>{html.escape(title)}</h1><p>{html.escape(subtitle)}</p></div>{body}</main><footer>मूलाधारित हिंदी · अनुवाद जारी · <a href="#main">ऊपर जाएँ</a></footer></body></html>'''
