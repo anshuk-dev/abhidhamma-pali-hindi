@@ -7,7 +7,7 @@
 | क्रम | ग्रंथ | हिंदी Markdown | स्थिति |
 | --- | --- | --- | --- |
 | 1 | धम्मसंगणी | [धम्मसंगणी](books/01-dhammasangani/3-Abhidhammapiṭaka/01-Dhammasaṅgaṇīpāḷi-Hindi/) | पूरा |
-| 2 | विभंग | [हिंदी Markdown](books/02-vibhanga/3-Abhidhammapiṭaka/02-Vibhaṅgapāḷi-Hindi/) | खन्धविभंग १–१४९; पाँचों स्कन्धों का अभिधम्म-विभाग पूरा; अगला प्रश्नोत्तर-विभाग |
+| 2 | विभंग | [हिंदी Markdown](books/02-vibhanga/3-Abhidhammapiṭaka/02-Vibhaṅgapāḷi-Hindi/) | पहला अध्याय खन्धविभंग पूरा, मूल १–१५३; अगला आयतनविभंग १५४; १/१८ अध्याय पूरे |
 | 3 | धातुकथा | अभी शेष | क्रम में शेष |
 | 4 | पुग्गलपञ्ञत्ति | अभी शेष | क्रम में शेष |
 | 5 | कथावत्थु | [कथावत्थु](books/05-kathavatthu/3-Abhidhammapiṭaka/05-Kathāvatthupāḷi-Hindi/) | पूरा |

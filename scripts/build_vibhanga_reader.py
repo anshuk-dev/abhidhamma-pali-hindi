@@ -44,10 +44,10 @@ def build_vibhanga(out):
   if done:
    body='<nav class="reading-nav"><a href="index.html">अध्याय-सूची</a><a href="'+quote(orig)+'">मूल पाली</a><a download href="documents/hindi/'+quote(fname(h))+'">हिंदी MD</a></nav>'
    body+='<form id="jump-form"><label for="jump-unit-input">मूल क्रमांक</label><input id="jump-unit-input" inputmode="numeric" required><button>खोलें</button><span id="jump-status" role="status"></span></form><article class="reading">'+render(t)+'</article>'
-   (target/slug).write_text(page(TITLES[i],body,'हिंदी उपलब्ध: मूल '+number(done[0])+'–'+number(done[-1])+'; आगे अनुवाद जारी'))
+   (target/slug).write_text(page(TITLES[i],body,'हिंदी उपलब्ध: मूल '+number(done[0])+'–'+number(done[-1])+('; अध्याय पूरा' if done==ids else '; आगे अनुवाद जारी')))
   obody='<nav class="reading-nav"><a href="index.html">अध्याय-सूची</a>'+('<a href="'+quote(slug)+'">उपलब्ध हिंदी</a>' if done else '')+'<a download href="documents/pali/'+quote(fname(p))+'">मूल MD</a></nav><article class="reading">'+render(root,True)+'</article>'
   (target/orig).write_text(page('मूल पाली — '+TITLES[i],obody,'पूरा स्थानीय मूल; हिंदी की उपलब्धता अलग है'))
-  link=quote(slug if done else orig);status='हिंदी '+number(done[0])+'–'+number(done[-1]) if done else 'अभी मूल पाली'
+  link=quote(slug if done else orig);status=('हिंदी '+number(done[0])+'–'+number(done[-1])+(' — अध्याय पूरा' if done==ids else '')) if done else 'अभी मूल पाली'
   rows.append(f'<li class="chapter-row"><a href="{link}"><span class="chapter-number">{number(i+1)}</span><span><strong>{TITLES[i]}</strong><small>{status}</small></span></a></li>')
   entries.append({'file':fname(p),'source_sha256':digest,'source_ids':ids,'hindi_ids':done,'complete':done==ids,'page':slug if done else orig})
  intro='<div class="introduction"><p>अठारह विभागों में अभिधम्म का विश्लेषण। सहज अनुवाद, अलग भावार्थ और आवश्यक अट्ठकथा-स्पष्टीकरण।</p><p>खन्धविभंग से अनुवाद शुरू है। पूरी पुस्तक अभी अनूदित नहीं है।</p><a id="resume-reading" hidden href="index.html">पिछला पठन खोलें</a></div>'

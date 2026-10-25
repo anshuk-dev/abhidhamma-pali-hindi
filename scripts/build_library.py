@@ -33,7 +33,10 @@ def generate(out):
  for i,(slug,title,desc,progress,stem) in enumerate(BOOKS,1):
   source=ROOT/'books'/slug;target=out/'books'/slug;ready=slug in COMPLETE
   if slug=='02-vibhanga' and vibhanga_units:
-   progress='खन्धविभंग: मूल १–'+str(vibhanga_units).translate(str.maketrans('0123456789','०१२३४५६७८९'))+' उपलब्ध; अनुवाद जारी'
+   chapters=json.loads((target/'catalog.json').read_text())
+   completed=sum(e['complete'] for e in chapters)
+   hi=lambda n:str(n).translate(str.maketrans('0123456789','०१२३४५६७८९'))
+   progress=hi(vibhanga_units)+' मूल अनुच्छेद उपलब्ध; '+hi(completed)+'/'+hi(len(chapters))+' अध्याय पूरे; अनुवाद जारी'
   if ready:
    static=source/'3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML' if slug=='07-patthana' else source/'dist'
    assert static.is_dir(),static
