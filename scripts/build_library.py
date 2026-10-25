@@ -2,6 +2,7 @@
 from pathlib import Path
 from urllib.parse import quote,unquote,urlsplit
 import argparse,hashlib,html,json,re,shutil,tempfile,os
+from build_vibhanga_reader import build_vibhanga
 ROOT=Path(__file__).resolve().parents[1]
 BOOKS=[
  ('01-dhammasangani','धम्मसंगणी','धर्म-वर्गीकरण और चित्त का विश्लेषण','मातिका और मूल १–१६१६ उपलब्ध','01-Dhammasaṅgaṇīpāḷi'),
@@ -27,21 +28,24 @@ def generate(out):
  out.mkdir(parents=True,exist_ok=True)
  # Keep old Dhammasangani deep links and downloads working.
  shutil.copytree(ROOT/'books/01-dhammasangani/dist',out,dirs_exist_ok=True)
+ vibhanga_units=build_vibhanga(out)
  entries=[]
  for i,(slug,title,desc,progress,stem) in enumerate(BOOKS,1):
   source=ROOT/'books'/slug;target=out/'books'/slug;ready=slug in COMPLETE
+  if slug=='02-vibhanga' and vibhanga_units:
+   progress='खन्धविभंग: मूल १–'+str(vibhanga_units).translate(str.maketrans('0123456789','०१२३४५६७८९'))+' उपलब्ध; अनुवाद जारी'
   if ready:
    static=source/'3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML' if slug=='07-patthana' else source/'dist'
    assert static.is_dir(),static
    shutil.copytree(static,target,dirs_exist_ok=True);backlinks(target,out)
   hindi=source/'3-Abhidhammapiṭaka'/(stem+'-Hindi')
   done=len([p for p in hindi.glob('*.md') if p.name!='README.md'])
-  entries.append({'slug':slug,'title':title,'description':desc,'progress':progress,'complete':ready,'hindi_files':done,'reader':f'books/{slug}/index.html' if ready else None})
+  entries.append({'slug':slug,'title':title,'description':desc,'progress':progress,'complete':ready,'hindi_files':done,'reader':f'books/{slug}/index.html' if ready or (slug=='02-vibhanga' and vibhanga_units) else None})
  rows=''
  for i,e in enumerate(entries,1):
   action=f'<a class="action" href="{e["reader"]}" aria-label="{e["title"]} पढ़ें">पढ़ें</a>' if e['reader'] else '<span class="queue">अनुवाद शेष</span>'
   rows+=f'<li class="book"><span class="number">{str(i).translate(str.maketrans("0123456789","०१२३४५६७८९"))}</span><div><h2>{e["title"]}</h2><p>{e["description"]}</p><span class="progress">{e["progress"]}</span></div>{action}</li>'
- body=f'''<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>अभिधम्म — हिंदी ग्रंथालय</title><meta name="description" content="अभिधम्म के सात मूल ग्रंथों का साझा निजी हिंदी अध्ययन ग्रंथालय।"><link rel="stylesheet" href="library.css"><script src="library.js" defer></script></head><body><a class="skip" href="#main">पुस्तक-सूची पर जाएँ</a><header><span class="brand">अभिधम्म हिंदी ग्रंथालय</span><span class="private">निजी अध्ययन संग्रह</span></header><main id="main"><div class="intro"><h1>सात ग्रंथ। एक ग्रंथालय।</h1><p>अभिधम्मपिटक को सहज, अर्थनिष्ठ हिंदी में पढ़ें। मूल अनुवाद के साथ अलग भावार्थ, आवश्यक पारिभाषिक स्पष्टीकरण और मूल पाली उपलब्ध हैं।</p><p class="status">धम्मसंगणी, कथावत्थु और पट्ठान के पूरे अनुवाद उपलब्ध हैं। अगला अनुवाद विभंग है।</p></div><label class="search" for="book-search">ग्रंथ खोजें<input id="book-search" type="search" placeholder="विभंग, धातुकथा, पट्ठान…" autocomplete="off"></label><p id="search-result" aria-live="polite">सात मूल ग्रंथ, पारम्परिक क्रम में</p><ol class="books">{rows}</ol><p id="empty" hidden>इस नाम का ग्रंथ नहीं मिला।</p><p class="help">अनुवाद का शेष क्रम: विभंग → धातुकथा → पुग्गलपञ्ञत्ति → यमक। मूल-पाठ की उपलब्धता और स्वतंत्र विशेषज्ञ अनुमोदन अलग स्थितियाँ हैं। वास्तविक अर्थ-संशय सम्बन्धित पाठ में दिए गए हैं।</p></main><footer>यह संग्रह स्वामी के अधिकृत खाते से खुलता है। हिंदी Markdown और मूल पाली प्रत्येक ग्रंथ के रीडर में मिलेंगे।</footer></body></html>'''
+ body=f'''<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>अभिधम्म — हिंदी ग्रंथालय</title><meta name="description" content="अभिधम्म के सात मूल ग्रंथों का साझा निजी हिंदी अध्ययन ग्रंथालय।"><link rel="stylesheet" href="library.css"><script src="library.js" defer></script></head><body><a class="skip" href="#main">पुस्तक-सूची पर जाएँ</a><header><span class="brand">अभिधम्म हिंदी ग्रंथालय</span><span class="private">निजी अध्ययन संग्रह</span></header><main id="main"><div class="intro"><h1>सात ग्रंथ। एक ग्रंथालय।</h1><p>अभिधम्मपिटक को सहज, अर्थनिष्ठ हिंदी में पढ़ें। मूल अनुवाद के साथ अलग भावार्थ, आवश्यक पारिभाषिक स्पष्टीकरण और मूल पाली उपलब्ध हैं।</p><p class="status">धम्मसंगणी, कथावत्थु और पट्ठान के पूरे अनुवाद उपलब्ध हैं। विभंग का अनुवाद शुरू है।</p></div><label class="search" for="book-search">ग्रंथ खोजें<input id="book-search" type="search" placeholder="विभंग, धातुकथा, पट्ठान…" autocomplete="off"></label><p id="search-result" aria-live="polite">सात मूल ग्रंथ, पारम्परिक क्रम में</p><ol class="books">{rows}</ol><p id="empty" hidden>इस नाम का ग्रंथ नहीं मिला।</p><p class="help">अनुवाद का शेष क्रम: विभंग → धातुकथा → पुग्गलपञ्ञत्ति → यमक। मूल-पाठ की उपलब्धता और स्वतंत्र विशेषज्ञ अनुमोदन अलग स्थितियाँ हैं। वास्तविक अर्थ-संशय सम्बन्धित पाठ में दिए गए हैं।</p></main><footer>यह संग्रह स्वामी के अधिकृत खाते से खुलता है। हिंदी Markdown और मूल पाली प्रत्येक ग्रंथ के रीडर में मिलेंगे।</footer></body></html>'''
  (out/'index.html').write_text(body);(out/'library.css').write_text(CSS);(out/'library.js').write_text(JS)
  (out/'library.json').write_text(json.dumps(entries,ensure_ascii=False,indent=2)+'\n')
  # All static href/src paths, including Pali and MD downloads, must resolve.
