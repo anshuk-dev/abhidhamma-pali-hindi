@@ -1,0 +1,409 @@
+# 7-1. Sappaccayaduka-kusalattikaṃ
+
+> **Abhidhammapiṭaka › Paṭṭhānapāḷi › 7-1. Sappaccayaduka-kusalattikaṃ**
+>
+> Layers in this file: mūla
+>
+> Source: [tipitaka.app](https://tipitaka.app) · Chaṭṭha Saṅgāyana Tipiṭaka · romanised from the Sinhala-script source
+
+---
+
+## Mūla (root text)
+
+<sub>source file: `2g38.txt` · 198 blocks</sub>
+
+#### 7-1. Sappaccayaduka-kusalattikaṃ
+
+##### 1-2. Kusalākusalapadaṃ
+
+##### 1-7. Paṭiccavārādi
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayo
+
+**1.** Sappaccayaṃ kusalaṃ dhammaṃ paṭicca sappaccayo kusalo dhammo uppajjati hetupaccayā. (1) (saṃkhittaṃ).
+
+**2.** Hetuyā ekaṃ, ārammaṇe ekaṃ, adhipatiyā ekaṃ…pe… avigate ekaṃ (saṃkhittaṃ). <sub>[T 5.173]</sub>
+
+###### Naadhipatipaccayo
+
+**3.** Sappaccayaṃ kusalaṃ dhammaṃ paṭicca sappaccayo kusalo dhammo uppajjati naadhipatipaccayā (saṃkhittaṃ). <sub>[V 4.419]</sub>
+
+**4.** Naadhipatiyā ekaṃ, napurejāte ekaṃ, napacchājāte ekaṃ, naāsevane ekaṃ, nakamme ekaṃ, navipāke ekaṃ, navippayutte ekaṃ (saṃkhittaṃ). <sub>[M 4.348]</sub>
+
+(sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisā vitthāretabbā.)
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayo
+
+**5.** Sappaccayo kusalo dhammo sappaccayassa kusalassa dhammassa hetupaccayena paccayo (saṃkhittaṃ).
+
+**6.** Hetuyā ekaṃ, ārammaṇe ekaṃ…pe… avigate ekaṃ (saṃkhittaṃ).
+
+**7.** Sappaccayaṃ akusalaṃ dhammaṃ paṭicca sappaccayo akusalo dhammo uppajjati hetupaccayā. (1) (saṃkhittaṃ.)
+
+**8.** Hetuyā ekaṃ, ārammaṇe ekaṃ…pe… avigate ekaṃ. (sahajātavārepi…pe… pañhāvārepi sabbattha ekaṃ).
+
+##### 3. Abyākatapadaṃ
+
+##### 1-7. Paṭiccavārādi
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayo
+
+**9.** Sappaccayaṃ abyākataṃ dhammaṃ paṭicca sappaccayo abyākato dhammo uppajjati hetupaccayā (saṃkhittaṃ). <sub>[T 5.174 V 4.420]</sub>
+
+**10.** Hetuyā ekaṃ, ārammaṇe ekaṃ…pe… avigate ekaṃ (saṃkhittaṃ).
+
+Nahetuyā ekaṃ, naārammaṇe ekaṃ, naadhipatiyā ekaṃ (sabbattha ekaṃ, saṃkhittaṃ).
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayādi
+
+**11.** Sappaccayo abyākato dhammo sappaccayassa abyākatassa dhammassa hetupaccayena paccayo. (1)
+
+Sappaccayo abyākato dhammo sappaccayassa abyākatassa dhammassa ārammaṇapaccayena paccayo. (1)
+
+Appaccayo abyākato dhammo sappaccayassa abyākatassa dhammassa ārammaṇapaccayena paccayo. (1) <sub>[M 4.349]</sub>
+
+Sappaccayo abyākato dhammo sappaccayassa abyākatassa dhammassa upanissayapaccayena paccayo. (1) <sub>[V 4.421]</sub>
+
+Appaccayo abyākato dhammo sappaccayassa abyākatassa dhammassa upanissayapaccayena paccayo – ārammaṇūpanissayo. (1) (saṃkhittaṃ.)
+
+Hetuyā ekaṃ, ārammaṇe dve, adhipatiyā dve, anantare ekaṃ…pe… nissaye ekaṃ, upanissaye dve, purejāte ekaṃ, pacchājāte ekaṃ, (sabbattha ekaṃ), avigate ekaṃ (saṃkhittaṃ).
+
+###### Paccanīyuddhāro
+
+**12.** Sappaccayo abyākato dhammo sappaccayassa abyākatassa dhammassa ārammaṇapaccayena paccayo… sahajātapaccayena paccayo… upanissayapaccayena paccayo. <sub>[T 5.175]</sub>
+
+Appaccayo abyākato dhammo sappaccayassa abyākatassa dhammassa ārammaṇapaccayena paccayo… upanissayapaccayena paccayo (saṃkhittaṃ).
+
+**13.** Nahetuyā dve, naārammaṇe ekaṃ (saṃkhittaṃ).
+
+Hetupaccayā naārammaṇe ekaṃ (saṃkhittaṃ).
+
+Nahetupaccayā ārammaṇe dve (saṃkhittaṃ).
+
+<p align="center"><em>Sappaccayadukakusalattikaṃ niṭṭhitaṃ.</em></p>
+
+##### 8-1. Saṅkhataduka-kusalattikaṃ
+
+**14.** Saṅkhataṃ kusalaṃ dhammaṃ paṭicca saṅkhato kusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ. Sappaccayasadisaṃ vitthāretabbaṃ).
+
+<p align="center"><em>Saṅkhatadukakusalattikaṃ niṭṭhitaṃ.</em></p>
+
+##### 9-1. Sanidassanaduka-kusalattikaṃ
+
+##### 1. Kusalapadaṃ
+
+##### 1-6. Paṭiccavārādi
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayo
+
+**15.** Anidassanaṃ kusalaṃ dhammaṃ paṭicca anidassano kusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ). <sub>[M 4.350 V 4.422]</sub>
+
+**16.** Hetuyā ekaṃ, ārammaṇe ekaṃ…pe… avigate ekaṃ. (sahajātavārepi…pe… pañhāvārepi sabbattha ekaṃ.) <sub>[T 5.176]</sub>
+
+##### 2. Akusalapadaṃ
+
+###### Hetupaccayo
+
+**17.** Anidassanaṃ akusalaṃ dhammaṃ paṭicca anidassano akusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ).
+
+**18.** Hetuyā ekaṃ, ārammaṇe ekaṃ…pe… avigate ekaṃ. (sahajātavārepi…pe… pañhāvārepi sabbattha ekaṃ.)
+
+##### 3. Abyākatapadaṃ
+
+###### Hetupaccayo
+
+**19.** Anidassanaṃ abyākataṃ dhammaṃ paṭicca anidassano abyākato dhammo uppajjati hetupaccayā (saṃkhittaṃ).
+
+**20.** Hetuyā tīṇi, ārammaṇe ekaṃ, adhipatiyā tīṇi…pe… avigate tīṇi (saṃkhittaṃ). <sub>[V 4.423]</sub>
+
+Nahetuyā tīṇi (sabbattha tīṇi), nakamme tīṇi, navipāke tīṇi, naāhāre tīṇi…pe… novigate tīṇi (saṃkhittaṃ).
+
+(sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisā vitthāretabbā.)
+
+##### 7. Pañhāvāro
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayādi
+
+**21.** Anidassano abyākato dhammo anidassanassa abyākatassa dhammassa hetupaccayena paccayo… tīṇi. <sub>[T 5.177]</sub>
+
+Sanidassano abyākato dhammo anidassanassa abyākatassa dhammassa ārammaṇapaccayena paccayo. (1) <sub>[M 4.351]</sub>
+
+Anidassano abyākato dhammo anidassanassa abyākatassa dhammassa ārammaṇapaccayena paccayo. (1)
+
+Sanidassano abyākato dhammo anidassanassa abyākatassa dhammassa adhipatipaccayena paccayo – ārammaṇādhipati. (1)
+
+Anidassano abyākato dhammo anidassanassa abyākatassa dhammassa adhipatipaccayena paccayo – ārammaṇādhipati, sahajātādhipati. Anidassano abyākato dhammo sanidassanassa abyākatassa ca anidassanassa abyākatassa ca dhammassa adhipatipaccayena paccayo – sahajātādhipati. (2)
+
+Sanidassano abyākato dhammo anidassanassa abyākatassa dhammassa upanissayapaccayena paccayo – pakatūpanissayo. (1) <sub>[V 4.424]</sub>
+
+Anidassano abyākato dhammo anidassanassa abyākatassa dhammassa upanissayapaccayena paccayo – ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo…pe…. (1) (saṃkhittaṃ.)
+
+**22.** Purejāte tīṇi, pacchājāte tīṇi, āsevane ekaṃ, kamme tīṇi, vipāke tīṇi, (sabbattha tīṇi) sampayutte ekaṃ, vippayutte tīṇi, atthiyā pañca, natthiyā ekaṃ…pe… avigate pañca. (saṃkhittaṃ.) <sub>[T 5.178]</sub>
+
+<p align="center"><em>Sanidassanadukakusalattikaṃ niṭṭhitaṃ.</em></p>
+
+<p align="center"><em>(appaccayampi asaṅkhatampi sanidassanampi na labbhati.)</em></p>
+
+##### 10-1. Sappaṭighaduka-kusalattikaṃ
+
+##### 1-2. Kusalākusalapadaṃ
+
+##### 1-7. Paṭiccavārādi
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayo
+
+**23.** Appaṭighaṃ kusalaṃ dhammaṃ paṭicca appaṭigho kusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ).
+
+**24.** Hetuyā ekaṃ, ārammaṇe ekaṃ…pe… vippayutte ekaṃ…pe… avigate ekaṃ (saṃkhittaṃ). <sub>[M 4.352 V 4.425]</sub>
+
+(sahajātavārepi…pe… pañhāvārepi sabbattha ekaṃ.)
+
+**25.** Appaṭighaṃ akusalaṃ dhammaṃ paṭicca appaṭigho akusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ).
+
+Hetuyā ekaṃ…pe… avigate ekaṃ (pañhāvārepi sabbattha ekaṃ.)
+
+##### 3. Abyākatapadaṃ
+
+##### 1-6. Paṭiccavārādi
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayo
+
+**26.** Sappaṭighaṃ abyākataṃ dhammaṃ paṭicca sappaṭigho abyākato dhammo uppajjati hetupaccayā. Sappaṭighaṃ abyākataṃ dhammaṃ paṭicca appaṭigho abyākato dhammo uppajjati hetupaccayā. Sappaṭighaṃ abyākataṃ dhammaṃ paṭicca sappaṭigho abyākato ca appaṭigho abyākato ca dhammā uppajjanti hetupaccayā… nava. <sub>[T 5.179]</sub>
+
+Appaṭighaṃ abyākataṃ dhammaṃ paṭicca appaṭigho abyākato dhammo uppajjati ārammaṇapaccayā (saṃkhittaṃ).
+
+**27.** Hetuyā nava, ārammaṇe ekaṃ, adhipatiyā nava…pe… aññamaññe cha, nissaye nava, upanissaye ekaṃ, purejāte āsevane ekaṃ, kamme nava, vipāke nava…pe… avigate nava (saṃkhittaṃ).
+
+###### Nahetupaccayo
+
+**28.** Sappaṭighaṃ abyākataṃ dhammaṃ paṭicca sappaṭigho abyākato dhammo uppajjati nahetupaccayā (saṃkhittaṃ). <sub>[V 4.426]</sub>
+
+**29.** Nahetuyā nava…pe… novigate nava (sabbattha nava, saṃkhittaṃ).
+
+##### 7. Pañhāvāro
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayo
+
+**30.** Appaṭigho abyākato dhammo appaṭighassa abyākatassa dhammassa hetupaccayena paccayo. (3) (saṃkhittaṃ.)
+
+**31.** Hetuyā tīṇi, ārammaṇe dve, adhipatiyā tīṇi, anantare ekaṃ, samanantare ekaṃ, sahajāte nava, aññamaññe cha, nissaye nava, upanissaye dve, purejāte tīṇi, pacchājāte tīṇi, āsevane ekaṃ, kamme tīṇi, vipāke tīṇi, āhāre tīṇi, indriye pañca, jhāne tīṇi, magge tīṇi, sampayutte ekaṃ, vippayutte cattāri, atthiyā nava, natthiyā ekaṃ, vigate ekaṃ, avigate nava. <sub>[M 4.353 T 5.180]</sub>
+
+###### Paccanīyuddhāro
+
+**32.** Sappaṭigho abyākato dhammo sappaṭighassa abyākatassa dhammassa sahajātapaccayena paccayo (saṃkhittaṃ).
+
+**33.** Nahetuyā nava, naārammaṇe nava (saṃkhittaṃ).
+
+Hetupaccayā naārammaṇe tīṇi (saṃkhittaṃ). <sub>[V 4.427]</sub>
+
+Nahetupaccayā ārammaṇe dve (saṃkhittaṃ).
+
+(yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center"><em>Sappaṭighadukakusalattikaṃ niṭṭhitaṃ.</em></p>
+
+##### 11-1. Rūpīduka-kusalattikaṃ
+
+##### 1-2. Kusalākusalapadaṃ
+
+##### 1-7. Paṭiccavārādi
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayo
+
+**34.** Arūpiṃ kusalaṃ dhammaṃ paṭicca arūpī kusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ).
+
+**35.** Hetuyā ekaṃ, ārammaṇe ekaṃ (saṃkhittaṃ. Sahajātavārepi…pe… pañhāvārepi sabbattha ekaṃ).
+
+**36.** Arūpiṃ akusalaṃ dhammaṃ paṭicca arūpī akusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ). <sub>[T 5.181]</sub>
+
+**37.** Hetuyā ekaṃ, ārammaṇe ekaṃ…pe… avigate ekaṃ (saṃkhittaṃ. Sahajātavārepi…pe… pañhāvārepi sabbattha ekaṃ).
+
+##### 3. Abyākatapadaṃ
+
+##### 1-7. Paṭiccavārādi
+
+###### Paccayacatukkaṃ
+
+###### Hetu-ārammaṇapaccayā
+
+**38.** Rūpiṃ abyākataṃ dhammaṃ paṭicca rūpī abyākato dhammo uppajjati hetupaccayā… tīṇi. <sub>[M 4.354 V 4.428]</sub>
+
+Arūpiṃ abyākataṃ dhammaṃ paṭicca arūpī abyākato dhammo uppajjati hetupaccayā… tīṇi.
+
+Rūpiṃ abyākatañca arūpiṃ abyākatañca dhammaṃ paṭicca rūpī abyākato dhammo uppajjati hetupaccayā… tīṇi.
+
+Rūpiṃ abyākataṃ dhammaṃ paṭicca arūpī abyākato dhammo uppajjati ārammaṇapaccayā (saṃkhittaṃ).
+
+**39.** Hetuyā nava, ārammaṇe tīṇi, adhipatiyā pañca, anantare tīṇi, samanantare tīṇi…pe… aññamaññe cha…pe… purejāte ekaṃ, āsevane ekaṃ, kamme nava, vipāke nava…pe… avigate nava (saṃkhittaṃ).
+
+**40.** Nahetuyā nava, naārammaṇe tīṇi, naadhipatiyā nava…pe… nakamme dve, navipāke pañca, naāhāre ekaṃ, naindriye ekaṃ, najhāne dve, namagge nava, nasampayutte tīṇi, navippayutte dve, nonatthiyā tīṇi, novigate tīṇi (saṃkhittaṃ, paccanīyaṃ). <sub>[T 5.182]</sub>
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayo
+
+**41.** Arūpī abyākato dhammo arūpissa abyākatassa dhammassa hetupaccayena paccayo (saṃkhittaṃ). <sub>[V 4.429]</sub>
+
+**42.** Hetuyā tīṇi, ārammaṇe dve, adhipatiyā tīṇi, anantare ekaṃ, samanantare ekaṃ, sahajāte satta, aññamaññe cha, nissaye satta, upanissaye dve, purejāte ekaṃ, pacchājāte ekaṃ, āsevane ekaṃ, kamme tīṇi, vipāke tīṇi, āhāre cattāri, indriye cha, jhāne tīṇi, magge tīṇi, sampayutte ekaṃ, vippayutte dve…pe… avigate satta (saṃkhittaṃ).
+
+Nahetuyā satta, naārammaṇe satta (saṃkhittaṃ).
+
+Hetupaccayā naārammaṇe tīṇi (saṃkhittaṃ). <sub>[M 4.355]</sub>
+
+Nahetupaccayā ārammaṇe dve (saṃkhittaṃ).
+
+(yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center"><em>Rūpīdukakusalattikaṃ niṭṭhitaṃ.</em></p>
+
+##### 11-1. Lokiyaduka-kusalattikaṃ
+
+##### 1. Kusalapadaṃ
+
+##### 1-7. Paṭiccavārādi
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayo
+
+**43.** Lokiyaṃ kusalaṃ dhammaṃ paṭicca lokiyo kusalo dhammo uppajjati hetupaccayā. (1) <sub>[T 5.183 V 4.430]</sub>
+
+Lokuttaraṃ kusalaṃ dhammaṃ paṭicca lokuttaro kusalo dhammo uppajjati hetupaccayā. (1)
+
+Lokiyaṃ kusalaṃ dhammaṃ paṭicca lokiyo kusalo dhammo uppajjati ārammaṇapaccayā. (1)
+
+Lokuttaraṃ kusalaṃ dhammaṃ paṭicca lokuttaro kusalo dhammo uppajjati ārammaṇapaccayā. (1) (saṃkhittaṃ.)
+
+**44.** Hetuyā dve, ārammaṇe dve, adhipatiyā dve…pe… kamme dve…pe… avigate dve (saṃkhittaṃ, anulomaṃ).
+
+**45.** Naadhipatiyā dve…pe… naāsevane ekaṃ…pe… navippayutte dve (saṃkhittaṃ).
+
+(sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisā vitthāretabbā.)
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayādi
+
+**46.** Lokiyo kusalo dhammo lokiyassa kusalassa dhammassa hetupaccayena paccayo. (1) <sub>[V 4.431]</sub>
+
+Lokuttaro kusalo dhammo lokuttarassa kusalassa dhammassa hetupaccayena paccayo. (1) <sub>[M 4.356]</sub>
+
+Lokiyo kusalo dhammo lokiyassa kusalassa dhammassa ārammaṇapaccayena paccayo. (1)
+
+Lokuttaro kusalo dhammo lokiyassa kusalassa dhammassa ārammaṇapaccayena paccayo. (1) <sub>[T 5.184]</sub>
+
+Lokiyo kusalo dhammo lokiyassa kusalassa dhammassa adhipatipaccayena paccayo – ārammaṇādhipati, sahajātādhipati. (1)
+
+Lokuttaro kusalo dhammo lokuttarassa kusalassa dhammassa adhipatipaccayena paccayo – sahajātādhipati. Lokuttaro kusalo dhammo lokiyassa kusalassa dhammassa adhipatipaccayena paccayo – ārammaṇādhipati. (2) (saṃkhittaṃ.)
+
+**47.** Hetuyā dve, ārammaṇe dve, adhipatiyā tīṇi, anantare dve, samanantare dve, sahajāte dve…pe… upanissaye cattāri, āsevane dve, kamme dve, āhāre dve…pe… avigate dve (saṃkhittaṃ.)
+
+##### 2. Akusalapadaṃ
+
+##### 1-7. Paṭiccavārādi
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayo
+
+**48.** Lokiyaṃ akusalaṃ dhammaṃ paṭicca lokiyo akusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ). <sub>[V 4.432]</sub>
+
+**49.** Hetuyā ekaṃ, ārammaṇe ekaṃ…pe… avigate ekaṃ (saṃkhittaṃ, sahajātavāropi…pe… pañhāvāropi sabbattha sadisā).
+
+##### 3. Abyākatapadaṃ
+
+##### 1-7. Paṭiccavārādi
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayo
+
+**50.** Lokiyaṃ abyākataṃ dhammaṃ paṭicca lokiyo abyākato dhammo uppajjati hetupaccayā. (1)
+
+Lokuttaraṃ abyākataṃ dhammaṃ paṭicca lokuttaro abyākato dhammo uppajjati hetupaccayā… tīṇi. <sub>[M 4.357 T 5.185]</sub>
+
+Lokiyaṃ abyākatañca lokuttaraṃ abyākatañca dhammaṃ paṭicca lokiyo abyākato dhammo uppajjati hetupaccayā. (1) (saṃkhittaṃ.) <sub>[V 4.433]</sub>
+
+**51.** Hetuyā pañca, ārammaṇe dve…pe… āsevane ekaṃ, kamme pañca, vipāke pañca…pe… avigate pañca (saṃkhittaṃ, anulomaṃ).
+
+**52.** Nahetuyā ekaṃ, naārammaṇe tīṇi, naadhipatiyā dve…pe… napurejāte cattāri, napacchājāte pañca…pe… nakamme ekaṃ, navipāke ekaṃ, naāhāre ekaṃ…pe… namagge ekaṃ, nasampayutte tīṇi, navippayutte dve, nonatthiyā tīṇi, novigate tīṇi (saṃkhittaṃ, paccanīyaṃ).
+
+(sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisā vitthāretabbā.)
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayo
+
+**53.** Lokiyo abyākato dhammo lokiyassa abyākatassa dhammassa hetupaccayena paccayo. (1)
+
+Lokuttaro abyākato dhammo lokuttarassa abyākatassa dhammassa hetupaccayena paccayo… tīṇi (saṃkhittaṃ).
+
+**54.** Hetuyā cattāri, ārammaṇe tīṇi, adhipatiyā cattāri, anantare cattāri, sahajāte pañca, aññamaññe dve, nissaye satta, upanissaye cattāri, purejāte dve, pacchājāte dve, āsevane ekaṃ, kamme cattāri, vipāke cattāri, āhāre cattāri…pe… magge cattāri, sampayutte dve, vippayutte tīṇi, atthiyā satta…pe… avigate satta (saṃkhittaṃ). <sub>[T 5.186]</sub>
+
+(yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+
+<p align="center"><em>Lokiyadukakusalattikaṃ niṭṭhitaṃ.</em></p>
+
+##### 13-1. Kenaciviññeyyaduka-kusalattikaṃ
+
+##### 1. Kusalapadaṃ
+
+##### 1-7. Paṭiccavārādi
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayo
+
+**55.** Kenaci viññeyyaṃ kusalaṃ dhammaṃ paṭicca kenaci viññeyyo kusalo dhammo uppajjati hetupaccayā. Kenaci viññeyyaṃ kusalaṃ dhammaṃ paṭicca kenaci naviññeyyo kusalo dhammo uppajjati hetupaccayā. Kenaci viññeyyaṃ kusalaṃ dhammaṃ paṭicca kenaci viññeyyo kusalo ca kenaci naviññeyyo kusalo ca dhammā uppajjanti hetupaccayā. (3) (saṃkhittaṃ.) <sub>[M 4.358 V 4.434]</sub>
+
+**56.** Hetuyā nava, ārammaṇe nava…pe… avigate nava (saṃkhittaṃ).
+
+###### Paccanīyaṃ
+
+###### Naadhipatipaccayo
+
+**57.** Kenaci viññeyyaṃ kusalaṃ dhammaṃ paṭicca kenaci viññeyyo kusalo dhammo uppajjati naadhipatipaccayā (saṃkhittaṃ).
+
+**58.** Naadhipatiyā nava, napurejāte nava, napacchājāte nava, naāsevane nava, nakamme nava, navipāke nava…pe… navippayutte nava (saṃkhittaṃ).
+
+(sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisā vitthāretabbā.) <sub>[T 5.187]</sub>
+
+###### Paccayacatukkaṃ
+
+###### Hetupaccayo
+
+**59.** Kenaci viññeyyo kusalo dhammo kenaci viññeyyassa kusalassa dhammassa hetupaccayena paccayo (saṃkhittaṃ). <sub>[V 4.435]</sub>
+
+**60.** Hetuyā nava, ārammaṇe nava, adhipatiyā nava, anantare nava, samanantare nava…pe… kamme nava…pe… avigate nava (saṃkhittaṃ).
+
+Nahetuyā nava, naārammaṇe nava (saṃkhittaṃ).
+
+Hetupaccayā naārammaṇe nava (saṃkhittaṃ).
+
+Nahetupaccayā ārammaṇe nava (saṃkhittaṃ).
+
+(yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ. Kenaci viññeyyaṃ akusalampi kenaci viññeyyaṃ abyākatampi kenaci viññeyyakusalasadisaṃ vitthāretabbaṃ). <sub>[M 4.359]</sub>
+
+<p align="center"><em>Kenaciviññeyyadukakusalattikaṃ niṭṭhitaṃ.</em></p>
+
+<p align="center"><em>Cūḷantaradukaṃ niṭṭhitaṃ.</em></p>

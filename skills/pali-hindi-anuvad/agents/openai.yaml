@@ -1,0 +1,6 @@
+interface:
+  display_name: "पाली–हिंदी अर्थनिष्ठ अनुवाद"
+  short_description: "सहज हिंदी, स्पष्ट भावार्थ और सटीक दार्शनिक अर्थ"
+  default_prompt: "Use $pali-hindi-anuvad to translate or revise this Pali passage in natural, meaning-faithful Hindi, with the translation, brief meaning and necessary commentary clearly separated."
+policy:
+  allow_implicit_invocation: true
