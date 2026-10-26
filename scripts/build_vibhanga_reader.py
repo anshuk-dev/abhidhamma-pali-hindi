@@ -35,6 +35,7 @@ def build_vibhanga(out):
  target=out/'books/02-vibhanga';target.mkdir(parents=True,exist_ok=True)
  for kind in ['pali','hindi']:(target/'documents'/kind).mkdir(parents=True,exist_ok=True)
  for a in ['style.css','reader.js']:shutil.copy2(ASSETS/a,target/a)
+ if (HINDI/'README.md').is_file():shutil.copy2(HINDI/'README.md',target/'documents/hindi/README.md')
  rows=[];entries=[]
  for i,p in enumerate(sorted(PALI.glob('*.md'))):
   s=p.read_text();root=s.split('## Mūla (root text)',1)[1].split('## Aṭṭhakathā',1)[0];ids=re.findall(r'^\*\*(\d+)\.\*\*',root,re.M);digest=hashlib.sha256(p.read_bytes()).hexdigest();h=HINDI/p.name;t=h.read_text() if h.exists() else '';done=[m.translate(DIG) for m in re.findall(r'^#### मूल अनुच्छेद ([०-९]+)',t,re.M)]
