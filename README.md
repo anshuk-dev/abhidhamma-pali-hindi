@@ -7,7 +7,7 @@
 | क्रम | ग्रंथ | हिंदी Markdown | स्थिति |
 | --- | --- | --- | --- |
 | 1 | धम्मसंगणी | [धम्मसंगणी](books/01-dhammasangani/3-Abhidhammapiṭaka/01-Dhammasaṅgaṇīpāḷi-Hindi/) | पूरा |
-| 2 | विभंग | [हिंदी Markdown](books/02-vibhanga/3-Abhidhammapiṭaka/02-Vibhaṅgapāḷi-Hindi/) | १४/१८ अध्याय पूरे, सिक्खापदविभंग तक। कुल ७१३ उपलब्ध क्रमांक; अगला पटिसम्भिदाविभंग ७१८ |
+| 2 | विभंग | [हिंदी Markdown](books/02-vibhanga/3-Abhidhammapiṭaka/02-Vibhaṅgapāḷi-Hindi/) | १४/१८ अध्याय पूरे; पटिसम्भिदाविभंग के सुत्तन्त व कुशल-अकुशल ७१८–७३१ उपलब्ध। कुल ७२७ क्रमांक; अगला विपाक-विभाग ७३२ |
 | 3 | धातुकथा | अभी शेष | क्रम में शेष |
 | 4 | पुग्गलपञ्ञत्ति | अभी शेष | क्रम में शेष |
 | 5 | कथावत्थु | [कथावत्थु](books/05-kathavatthu/3-Abhidhammapiṭaka/05-Kathāvatthupāḷi-Hindi/) | पूरा |
