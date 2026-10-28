@@ -9,7 +9,7 @@
 | 1 | धम्मसंगणी | [धम्मसंगणी](books/01-dhammasangani/3-Abhidhammapiṭaka/01-Dhammasaṅgaṇīpāḷi-Hindi/) | पूरा |
 | 2 | विभंग | [हिंदी Markdown](books/02-vibhanga/3-Abhidhammapiṭaka/02-Vibhaṅgapāḷi-Hindi/) | पूरा; १८/१८ अध्याय, सभी १०४० उपलब्ध मूल क्रमांक, बिना क्रमांक वाले आरम्भ और प्रकरण-समापन। पाठगत सीमाएँ सम्बन्धित अंशों में स्पष्ट हैं |
 | 3 | धातुकथा | [हिंदी Markdown](books/03-dhatukatha/3-Abhidhammapiṭaka/03-Dhātukathāpāḷi-Hindi/) | पूरा; उद्देस और चौदहों नय, ५१८/५१८ मूल क्रमांक, १५/१५ फ़ाइलें, गाथाएँ और ग्रंथ-समापन। पाठगत सीमाएँ अलग स्पष्ट |
-| 4 | पुग्गलपञ्ञत्ति | [हिंदी Markdown](books/04-puggalapannatti/3-Abhidhammapiṭaka/04-Puggalapaññattipāḷi-Hindi/) | मातिका और निर्देश मूल १–१६६ अनूदित; १८२/२२५ उपलब्ध इकाइयाँ। निर्देश १६७–२०९ शेष; दोनों भागों के क्रमांक अलग हैं |
+| 4 | पुग्गलपञ्ञत्ति | [हिंदी Markdown](books/04-puggalapannatti/3-Abhidhammapiṭaka/04-Puggalapaññattipāḷi-Hindi/) | मातिका और निर्देश मूल १–१७३ अनूदित; १८९/२२५ उपलब्ध इकाइयाँ। निर्देश १७४–२०९ शेष; दोनों भागों के क्रमांक अलग हैं |
 | 5 | कथावत्थु | [कथावत्थु](books/05-kathavatthu/3-Abhidhammapiṭaka/05-Kathāvatthupāḷi-Hindi/) | पूरा |
 | 6 | यमक | अभी शेष | क्रम में शेष |
 | 7 | पट्ठान | [पट्ठान](books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi/) | पूरा |
