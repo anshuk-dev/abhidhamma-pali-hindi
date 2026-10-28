@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | 1 | धम्मसंगणी | [धम्मसंगणी](books/01-dhammasangani/3-Abhidhammapiṭaka/01-Dhammasaṅgaṇīpāḷi-Hindi/) | पूरा |
 | 2 | विभंग | [हिंदी Markdown](books/02-vibhanga/3-Abhidhammapiṭaka/02-Vibhaṅgapāḷi-Hindi/) | पूरा; १८/१८ अध्याय, सभी १०४० उपलब्ध मूल क्रमांक, बिना क्रमांक वाले आरम्भ और प्रकरण-समापन। पाठगत सीमाएँ सम्बन्धित अंशों में स्पष्ट हैं |
-| 3 | धातुकथा | [हिंदी Markdown](books/03-dhatukatha/3-Abhidhammapiṭaka/03-Dhātukathāpāḷi-Hindi/) | उद्देस पूरा; प्रथम नय में चित्त-सम्बन्ध तक। १४१/५१८ मूल क्रमांक। अगला १४२ |
+| 3 | धातुकथा | [हिंदी Markdown](books/03-dhatukatha/3-Abhidhammapiṭaka/03-Dhātukathāpāḷi-Hindi/) | उद्देस और प्रथम नय पूरे; १७०/५१८ मूल क्रमांक। अगला द्वितीय नय १७१ |
 | 4 | पुग्गलपञ्ञत्ति | अभी शेष | क्रम में शेष |
 | 5 | कथावत्थु | [कथावत्थु](books/05-kathavatthu/3-Abhidhammapiṭaka/05-Kathāvatthupāḷi-Hindi/) | पूरा |
 | 6 | यमक | अभी शेष | क्रम में शेष |
