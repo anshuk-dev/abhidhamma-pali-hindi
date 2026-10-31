@@ -6,6 +6,7 @@ import html
 import json
 import re
 import shutil
+import sys
 import tempfile
 import unicodedata
 from urllib.parse import quote, unquote, urlsplit
@@ -13,14 +14,15 @@ from markdown_it import MarkdownIt
 from mdit_py_plugins.footnote import footnote_plugin
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT.parents[1] / 'scripts'))
+import site_theme as theme  # noqa: E402  shared library shell and assets
+
 HINDI = ROOT / '3-Abhidhammapiṭaka/05-Kathāvatthupāḷi-Hindi'
 PALI = ROOT / '3-Abhidhammapiṭaka/05-Kathāvatthupāḷi'
-ASSETS = ROOT / 'reader-kathavatthu'
 DIGITS = str.maketrans('०१२३४५६७८९', '0123456789')
 HINDI_DIGITS = str.maketrans('0123456789', '०१२३४५६७८९')
 MD = MarkdownIt('commonmark', {'html': True}).enable('table').use(footnote_plugin)
-CSS_VERSION = hashlib.sha256((ASSETS / 'style.css').read_bytes()).hexdigest()[:12]
-JS_VERSION = hashlib.sha256((ASSETS / 'reader.js').read_bytes()).hexdigest()[:12]
+PREFIX = 'कथावत्थुपाळि — '
 
 
 def name(path):
@@ -62,30 +64,20 @@ def render(text, original=False):
     return MD.renderer.render(tokens, MD.options, {})
 
 
-def page(title, body, subtitle):
-    return f'''<!doctype html>
-<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark"><meta name="description" content="मूल पाली से संदर्भ सहित हिंदी भावानुवाद, क्रमबद्ध संवाद और अलग तात्पर्य।"><title>{html.escape(title)} · कथावत्थु</title>
-<script>try{{document.documentElement.dataset.theme=localStorage.getItem('kathavatthu-theme')||'light'}}catch(e){{}}</script>
-<link rel="stylesheet" href="style.css?v={CSS_VERSION}"><script src="reader.js?v={JS_VERSION}" defer></script></head>
-<body><a class="skip" href="#main">पाठ पर जाएँ</a>
-<header class="topbar"><a class="brand" href="index.html">कथावत्थु <span>हिंदी अध्ययन</span></a>
-<details class="preferences"><summary>पढ़ने के विकल्प</summary><div class="preferences-panel">
-<button id="font-dec" type="button" aria-label="अक्षर छोटे करें">अ−</button>
-<button id="font-inc" type="button" aria-label="अक्षर बड़े करें">अ+</button>
-<button id="theme-toggle" type="button" aria-pressed="false">रात का मोड</button></div></details></header>
-<main id="main" tabindex="-1"><div class="page-heading"><h1>{html.escape(title)}</h1><p>{html.escape(subtitle)}</p></div>{body}</main>
-<footer><span>मूलाधारित हिंदी प्रारूप · स्वतंत्र विशेषज्ञ समीक्षा शेष</span><a href="#main">ऊपर जाएँ</a></footer></body></html>'''
+def page(title, body, subtitle, kind='reading'):
+    return theme.page(book='kathavatthu', book_title='कथावत्थु', title=title, body=body, subtitle=subtitle, kind=kind,
+                      description='मूल पाली से संदर्भ सहित हिंदी भावानुवाद, क्रमबद्ध संवाद और अलग तात्पर्य।',
+                      note='मूलाधारित हिंदी प्रारूप · स्वतंत्र विशेषज्ञ समीक्षा शेष')
 
 
 def generate(output):
     output.mkdir(parents=True, exist_ok=True)
     for sub in ('documents/hindi', 'documents/pali'):
         (output / sub).mkdir(parents=True, exist_ok=True)
-    for asset in ('style.css', 'reader.js'):
-        shutil.copyfile(ASSETS / asset, output / asset)
+    theme.install(output)
     entries = []
     paths = sorted((p for p in HINDI.glob('*.md') if p.name != 'README.md'), key=first_unit)
+    titles = [p.read_text().splitlines()[0].lstrip('# ').replace(PREFIX, '') for p in paths]
     for index, path in enumerate(paths):
         source = PALI / path.name
         text, source_text = path.read_text(), source.read_text()
@@ -106,40 +98,34 @@ def generate(output):
         pali_download = 'documents/pali/' + quote(filename)
         shutil.copyfile(path, output / 'documents/hindi' / filename)
         shutil.copyfile(source, output / 'documents/pali' / filename)
-        controls = f'''<nav class="reading-nav" aria-label="पाठ के विकल्प"><a href="index.html">सभी उपलब्ध पाठ</a>
+        controls = f'''<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ के विकल्प"><a href="index.html">सभी उपलब्ध पाठ</a>
 <a href="#unit-{ids[0]}">अनुवाद शुरू करें</a><a href="{quote(original_slug)}#unit-{ids[0]}">मूल पाली</a>
 <a href="{hindi_download}" download>हिंदी MD</a><a href="{pali_download}" download>मूल MD</a></nav>
 <form id="jump-form"><label for="jump-unit-input">मूल अनुच्छेद ({unit_range})</label>
 <input id="jump-unit-input" type="text" pattern="[0-9०-९]+" required inputmode="numeric" aria-describedby="jump-status" placeholder="{number(ids[0])}">
-<button type="submit">खोलें</button><span id="jump-status" role="status" aria-live="polite"></span></form>'''
+<button type="submit">खोलें</button><span id="jump-status" role="status" aria-live="polite"></span></form></div>'''
         subtitle = f'{status} · मूल अनुच्छेद {unit_range} · विशेषज्ञ समीक्षा शेष'
         metadata, reading = text.split('\n## ', 1)
         reading = '## ' + reading
         metadata = metadata.split('\n', 1)[1]
-        headings = re.findall(r'^#{2,3} (.+)$', reading, re.M)
-        toc = '<details class="contents"><summary>इस पाठ के विषय</summary><ol>' + ''.join(
-            f'<li><a href="#section-{i}">{html.escape(heading)}</a></li>'
-            for i, heading in enumerate(headings, 1)) + '</ol></details>'
-        adjacent = []
-        if index:
-            adjacent.append(f'<a href="{quote(name(paths[index - 1])[:-3] + ".html")}">पिछला पाठ</a>')
-        if index + 1 < len(paths):
-            adjacent.append(f'<a href="{quote(name(paths[index + 1])[:-3] + ".html")}">अगला पाठ</a>')
-        chapter_nav = '<nav class="chapter-nav" aria-label="पाठों के बीच जाएँ">' + ''.join(adjacent) + '</nav>'
+        headings = [(len(marks), f'section-{i}', heading) for i, (marks, heading) in enumerate(re.findall(r'^(#{2,3}) (.+)$', reading, re.M), 1)]
+        before = (quote(name(paths[index - 1])[:-3] + '.html'), titles[index - 1]) if index else None
+        after = (quote(name(paths[index + 1])[:-3] + '.html'), titles[index + 1]) if index + 1 < len(paths) else None
+        chapter_nav = theme.chapter_nav(previous=before, following=after, index=('index.html', 'सभी उपलब्ध पाठ'))
         source_details = '<details class="source-details"><summary>स्रोत और प्रारूप की जानकारी</summary>' + render(metadata) + '</details>'
-        (output / slug).write_text(page(title, controls + toc + '<article class="reading">' + render(reading) + '</article>' + chapter_nav + source_details, subtitle))
+        (output / slug).write_text(page(title, controls + theme.contents(headings) + '<article class="reading">' + render(reading) + '</article>' + chapter_nav + source_details, subtitle))
         notes = '\n'.join(re.findall(r'^\[\^[^\]]+\]:.*$', source_text, re.M))
-        original = '<nav class="reading-nav"><a href="' + quote(slug) + '">हिंदी अनुवाद</a></nav>'
-        original += '<article class="reading">' + render(root + '\n\n' + notes, original=True) + '</article>'
-        (output / original_slug).write_text(page('मूल पाली — ' + title, original, 'पूर्ण मूल पाठ · ' + status))
+        original = '<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ के विकल्प"><a href="index.html">सभी उपलब्ध पाठ</a><a href="' + quote(slug) + '">हिंदी अनुवाद</a></nav></div>'
+        original += '<article class="reading" lang="pi-Latn">' + render(root + '\n\n' + notes, original=True) + '</article>'
+        (output / original_slug).write_text(page('मूल पाली — ' + title, original, 'पूर्ण मूल पाठ · ' + status, 'pali'))
         entries.append({'title': title, 'file': filename, 'page': slug, 'translated_units': len(ids),
                         'first_unit': ids[0], 'last_unit': ids[-1], 'complete': complete,
                         'source_units': len(source_ids), 'hindi_sha256': hashlib.sha256(path.read_bytes()).hexdigest(),
                         'source_sha256': digest})
     assert entries, 'No translated files'
-    rows = ''.join(f'<li class="chapter-row"><a href="{quote(e["page"])}"><span class="chapter-number">{i}</span>'
-                   f'<span><strong>{html.escape(e["title"].replace("कथावत्थुपाळि — ", ""))}</strong><small>मूल अनुच्छेद {number(e["first_unit"])}–{number(e["last_unit"])}</small></span>'
-                   f'<span class="chapter-length">{"पूरा पाठ उपलब्ध" if e["complete"] else "अनुवाद जारी"}</span></a></li>'
+    rows = ''.join(theme.row(quote(e['page']), number(i), html.escape(e['title'].replace(PREFIX, '')),
+                             f'मूल अनुच्छेद {number(e["first_unit"])}–{number(e["last_unit"])}',
+                             theme.badge('done', 'पूरा पाठ उपलब्ध') if e['complete'] else theme.badge('progress', 'अनुवाद जारी'))
                    for i, e in enumerate(entries, 1))
     complete_count = sum(e['complete'] for e in entries)
     overview = f'''<div class="introduction"><p>मूल पाली से संदर्भ सहित हिंदी भावानुवाद। प्रश्न, प्रत्युत्तर और तर्क का आशय—क्रमबद्ध संवाद, अलग भावार्थ और आवश्यक दार्शनिक टिप्पणी के साथ।</p>
@@ -148,9 +134,9 @@ def generate(output):
 <div class="start-reading"><a class="primary-link" href="{quote(entries[0]['page'])}#unit-{entries[0]['first_unit']}">पढ़ना शुरू करें</a><a id="resume-reading" hidden href="index.html">पिछला पठन खोलें</a></div></div>'''
     library = f'''<section class="library" aria-label="उपलब्ध पाठ"><label for="chapter-search">पाठ खोजें</label>
 <input id="chapter-search" type="search" placeholder="व्यक्ति, Puggala…" autocomplete="off">
-<p id="search-count" class="muted" aria-live="polite">{number(len(entries))} उपलब्ध पाठ · ग्रंथ के क्रम में</p><ol class="chapter-list">{rows}</ol>
+<p id="search-count" class="muted" aria-live="polite" data-noun="पाठ">{number(len(entries))} उपलब्ध पाठ · ग्रंथ के क्रम में</p><ol class="chapter-list">{rows}</ol>
 <p id="search-empty" hidden>कोई पाठ नहीं मिला।</p></section>'''
-    (output / 'index.html').write_text(page('कथावत्थु — हिंदी भावानुवाद', overview + library, 'अभिधम्मपिटक · अध्ययन के लिए निजी रीडर'))
+    (output / 'index.html').write_text(page('कथावत्थु — हिंदी भावानुवाद', overview + library, 'अभिधम्मपिटक · अध्ययन के लिए निजी रीडर', 'index'))
     (output / 'catalog.json').write_text(json.dumps(entries, ensure_ascii=False, indent=2) + '\n')
     for p in output.glob('*.html'):
         for href in re.findall(r'(?:href|src)="([^"]+)"', p.read_text()):

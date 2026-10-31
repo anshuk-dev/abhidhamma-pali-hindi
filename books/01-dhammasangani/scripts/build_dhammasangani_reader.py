@@ -6,6 +6,7 @@ import html
 import json
 import re
 import shutil
+import sys
 import tempfile
 import unicodedata
 from urllib.parse import quote, unquote, urlsplit
@@ -13,9 +14,11 @@ from markdown_it import MarkdownIt
 from mdit_py_plugins.footnote import footnote_plugin
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT.parents[1] / 'scripts'))
+import site_theme as theme  # noqa: E402  shared library shell and assets
+
 PALI = ROOT / '3-Abhidhammapiṭaka/01-Dhammasaṅgaṇīpāḷi'
 HINDI = ROOT / '3-Abhidhammapiṭaka/01-Dhammasaṅgaṇīpāḷi-Hindi'
-ASSETS = ROOT / 'reader-dhammasangani'
 FILES = ['02-Mātikā.md', '01-Cittuppādakaṇḍaṃ.md', '02-Rūpakaṇḍaṃ.md', '03-Nikkhepakaṇḍaṃ.md', '04-Aṭṭhakathākaṇḍaṃ.md']
 TITLES = ['मातिका', '१. चित्तुप्पादकण्ड', '२. रूपकण्ड', '३. निक्खेपकण्ड', '४. अट्ठकथाकण्ड']
 DIGITS = str.maketrans('०१२३४५६७८९', '0123456789')
@@ -74,25 +77,18 @@ def render(text, matika=False, original=False):
     return rendered.replace('<table>', '<div class="table-scroll" role="region" aria-label="वर्गीकरण की तालिका" tabindex="0"><table>').replace('</table>', '</table></div>')
 
 
-def page(title, body, subtitle):
-    css = hashlib.sha256((ASSETS / 'style.css').read_bytes()).hexdigest()[:12]
-    js = hashlib.sha256((ASSETS / 'reader.js').read_bytes()).hexdigest()[:12]
-    return f'''<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark"><meta name="description" content="धम्मसंगणी का अर्थनिष्ठ हिंदी अनुवाद, अलग भावार्थ और मूल पाली।"><title>{html.escape(title)} · धम्मसंगणी</title>
-<script>try{{document.documentElement.dataset.theme=localStorage.getItem('dhammasangani-theme')||'light'}}catch(e){{}}</script>
-<link rel="stylesheet" href="style.css?v={css}"><script src="reader.js?v={js}" defer></script></head>
-<body><a class="skip" href="#main">पाठ पर जाएँ</a><header class="topbar"><a class="brand" href="index.html">धम्मसंगणी <span>हिंदी अध्ययन</span></a>
-<details class="preferences"><summary>पढ़ने के विकल्प</summary><div class="preferences-panel"><button id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><button id="font-inc" aria-label="अक्षर बड़े करें">अ+</button><button id="theme-toggle" aria-pressed="false">रात का मोड</button></div></details></header>
-<main id="main" tabindex="-1"><div class="page-heading"><h1>{html.escape(title)}</h1><p>{html.escape(subtitle)}</p></div>{body}</main>
-<footer><span>मूलाधारित हिंदी प्रारूप · स्वतंत्र विशेषज्ञ समीक्षा शेष</span><a href="#main">ऊपर जाएँ</a></footer></body></html>'''
+def page(title, body, subtitle, kind='reading'):
+    return theme.page(book='dhammasangani', book_title='धम्मसंगणी', title=title, body=body, subtitle=subtitle, kind=kind,
+                      description='धम्मसंगणी का अर्थनिष्ठ हिंदी अनुवाद, अलग भावार्थ और मूल पाली।',
+                      note='मूलाधारित हिंदी प्रारूप · स्वतंत्र विशेषज्ञ समीक्षा शेष')
 
 
 def generate(output):
     output.mkdir(parents=True, exist_ok=True)
     for sub in ('documents/hindi', 'documents/pali'):
         (output / sub).mkdir(parents=True, exist_ok=True)
-    for asset in ('style.css', 'reader.js'):
-        shutil.copyfile(ASSETS / asset, output / asset)
+    theme.install(output)
+    translated = [i for i, name in enumerate(FILES) if (HINDI / name).exists() and hindi_ids((HINDI / name).read_text())]
     entries = []
     for index, (name, title) in enumerate(zip(FILES, TITLES)):
         source, hindi = PALI / name, HINDI / name
@@ -113,29 +109,33 @@ def generate(output):
         complete = bool(ids) and ids == all_ids
         progress = ('२२ तिक और १४२ द्विक · मातिका पूर्ण' if complete else 'मातिका का अनुवाद जारी') if matika else (f'मूल अनुच्छेद {number(ids[0].split("-")[1])}–{number(ids[-1].split("-")[1])}' if ids else 'हिंदी अनुवाद अभी शेष')
         if ids:
-            controls = f'<nav class="reading-nav" aria-label="पाठ के विकल्प"><a href="index.html">ग्रंथ की विषय-सूची</a><a href="#{ids[0]}">अनुवाद शुरू करें</a><a href="{quote(original_slug)}#{ids[0]}">मूल पाली</a><a download href="documents/hindi/{quote(filename(name))}">हिंदी MD</a><a download href="documents/pali/{quote(filename(name))}">मूल MD</a></nav>'
+            controls = (f'<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ के विकल्प"><a href="index.html">ग्रंथ की विषय-सूची</a><a href="#{ids[0]}">अनुवाद शुरू करें</a><a href="{quote(original_slug)}#{ids[0]}">मूल पाली</a><a download href="documents/hindi/{quote(filename(name))}">हिंदी MD</a><a download href="documents/pali/{quote(filename(name))}">मूल MD</a></nav>')
             kind = '<label for="jump-kind">वर्ग</label><select id="jump-kind"><option value="tika">तिक (१–२२)</option><option value="duka">द्विक (१–१४२)</option></select>' if matika else ''
-            controls += f'<form id="jump-form">{kind}<label for="jump-unit-input">मूल क्रमांक</label><input id="jump-unit-input" type="text" pattern="[0-9०-९]+" inputmode="numeric" required aria-describedby="jump-status"><button type="submit">खोलें</button><span id="jump-status" role="status" aria-live="polite"></span></form>'
+            controls += f'<form id="jump-form">{kind}<label for="jump-unit-input">मूल क्रमांक</label><input id="jump-unit-input" type="text" pattern="[0-9०-९]+" inputmode="numeric" required aria-describedby="jump-status"><button type="submit">खोलें</button><span id="jump-status" role="status" aria-live="polite"></span></form></div>'
             metadata, reading = text.split('\n## ', 1)
             reading = '## ' + reading
-            headings = re.findall(r'^#{2,3} (.+)$', reading, re.M)
-            toc = '<details class="contents"><summary>इस पाठ के विषय</summary><ol>' + ''.join(f'<li><a href="#section-{i}">{html.escape(h)}</a></li>' for i, h in enumerate(headings, 1)) + '</ol></details>'
-            body = controls + toc + '<article class="reading">' + render(reading) + '</article>'
+            headings = [(len(marks), f'section-{i}', heading) for i, (marks, heading) in enumerate(re.findall(r'^(#{2,3}) (.+)$', reading, re.M), 1)]
+            position = translated.index(index)
+            neighbours = [translated[position - 1] if position else None, translated[position + 1] if position + 1 < len(translated) else None]
+            before, after = [(quote(filename(FILES[n][:-3]) + '.html'), TITLES[n]) if n is not None else None for n in neighbours]
+            body = controls + theme.contents(headings) + '<article class="reading">' + render(reading) + '</article>'
+            body += theme.chapter_nav(previous=before, following=after, index=('index.html', 'ग्रंथ की विषय-सूची'))
             body += '<details class="source-details"><summary>स्रोत और प्रारूप की जानकारी</summary>' + render(metadata.split('\n', 1)[1]) + '</details>'
             (output / slug).write_text(page(title, body, progress + ' · विशेषज्ञ समीक्षा शेष'))
-        notes = '\n'.join(re.findall(r'^\[\^[^\]]+\]:.*$', root, re.M))
-        original = f'<nav class="reading-nav"><a href="index.html">ग्रंथ की विषय-सूची</a>' + (f'<a href="{quote(slug)}">हिंदी अनुवाद</a>' if ids else '<span>इस कण्ड का हिंदी अनुवाद अभी शेष है</span>') + f'<a download href="documents/pali/{quote(filename(name))}">मूल MD</a></nav>'
-        original += '<article class="reading">' + render(root, matika, True) + '</article>'
-        (output / original_slug).write_text(page('मूल पाली — ' + title, original, 'पूर्ण मूल पाठ · ' + progress))
+        original = '<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ के विकल्प"><a href="index.html">ग्रंथ की विषय-सूची</a>' + (f'<a href="{quote(slug)}">हिंदी अनुवाद</a>' if ids else '<span>इस कण्ड का हिंदी अनुवाद अभी शेष है</span>') + f'<a download href="documents/pali/{quote(filename(name))}">मूल MD</a></nav></div>'
+        original += '<article class="reading" lang="pi-Latn">' + render(root, matika, True) + '</article>'
+        (output / original_slug).write_text(page('मूल पाली — ' + title, original, 'पूर्ण मूल पाठ · ' + progress, 'pali'))
         entries.append({'title': title, 'file': name, 'page': slug if ids else original_slug, 'ids': ids, 'source_units': len(all_ids), 'translated_units': len(ids), 'complete': complete, 'hindi_sha256': hashlib.sha256(hindi.read_bytes()).hexdigest() if text else None, 'source_sha256': digest})
-    rows = ''.join(f'<li class="chapter-row{empty}"><a href="{quote(e["page"])}"><span class="chapter-number">{number(i)}</span><span><strong>{html.escape(e["title"])}</strong><small>{number(e["translated_units"])}/{number(e["source_units"])} मूल वर्ग/अनुच्छेद हिंदी में</small></span><span class="chapter-length">{status}</span></a></li>' for i, e in enumerate(entries, 1) for empty, status in [('', 'पूरा पाठ उपलब्ध') if e['complete'] else ('', 'अनुवाद जारी') if e['ids'] else (' pending', 'अभी मूल पाली पढ़ें')])
+    rows = ''.join(theme.row(quote(e['page']), number(i), html.escape(e['title']), f'{number(e["translated_units"])}/{number(e["source_units"])} मूल वर्ग/अनुच्छेद हिंदी में', theme.badge(*status))
+                   for i, e in enumerate(entries, 1)
+                   for status in [('done', 'पूरा पाठ उपलब्ध') if e['complete'] else ('progress', 'अनुवाद जारी') if e['ids'] else ('pending', 'अभी मूल पाली पढ़ें')])
     body_count = sum(e['translated_units'] for e in entries[1:])
     intro = f'''<div class="introduction"><p>अभिधम्म के धर्म-वर्गीकरण और चित्त के विश्लेषण को सहज हिंदी में पढ़ें। पूरा मूल-अर्थ, उससे अलग भावार्थ और जहाँ आवश्यक हो वहाँ पारिभाषिक तथा अट्ठकथा/टीका-स्पष्टीकरण।</p>
 <p class="publication-status">मातिका: {number(entries[0]['translated_units'])}/१६४ वर्ग · चार कण्ड: {number(body_count)}/१६१६ मूल अनुच्छेद</p>
 <p class="muted">अनुवाद क्रमशः जोड़ा जा रहा है। ये पाठ-उपलब्धता की गिनतियाँ हैं; अनुच्छेदों की लम्बाई अलग है। स्वतंत्र विशेषज्ञ समीक्षा शेष है।</p>
 <div class="start-reading"><a class="primary-link" href="{quote(entries[0]['page'])}">मातिका से पढ़ें</a><a id="resume-reading" hidden href="index.html">पिछला पठन खोलें</a></div></div>'''
-    library = '<section class="library" aria-label="ग्रंथ की विषय-सूची"><label for="chapter-search">पाठ खोजें</label><input id="chapter-search" type="search" placeholder="मातिका, चित्त, रूप…" autocomplete="off"><p id="search-count" class="muted" aria-live="polite">५ मूल खण्ड · ग्रंथ के क्रम में</p><ol class="chapter-list">' + rows + '</ol><p id="search-empty" hidden>कोई पाठ नहीं मिला।</p></section>'
-    (output / 'index.html').write_text(page('धम्मसंगणी — हिंदी भावानुवाद', intro + library, 'अभिधम्मपिटक · अध्ययन के लिए निजी रीडर'))
+    library = '<section class="library" aria-label="ग्रंथ की विषय-सूची"><label for="chapter-search">पाठ खोजें</label><input id="chapter-search" type="search" placeholder="मातिका, चित्त, रूप…" autocomplete="off"><p id="search-count" class="muted" aria-live="polite" data-noun="पाठ">५ मूल खण्ड · ग्रंथ के क्रम में</p><ol class="chapter-list">' + rows + '</ol><p id="search-empty" hidden>कोई पाठ नहीं मिला।</p></section>'
+    (output / 'index.html').write_text(page('धम्मसंगणी — हिंदी भावानुवाद', intro + library, 'अभिधम्मपिटक · अध्ययन के लिए निजी रीडर', 'index'))
     (output / 'catalog.json').write_text(json.dumps(entries, ensure_ascii=False, indent=2) + '\n')
     for p in output.glob('*.html'):
         content = p.read_text()

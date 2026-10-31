@@ -9,4 +9,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 -m pip install -r requirements.txt
+      # Readers built inside their book folders share theme/; their committed output must match.
+      - run: python3 books/01-dhammasangani/scripts/build_dhammasangani_reader.py --check
+      - run: python3 books/05-kathavatthu/scripts/build_kathavatthu_reader.py --check
+      - run: python3 books/07-patthana/scripts/build_minimal_reader.py --check
+      - run: python3 books/07-patthana/scripts/validate_reader.py
       - run: python3 scripts/build_library.py --check

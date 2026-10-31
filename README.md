@@ -25,4 +25,14 @@ python3 scripts/build_library.py --check
 python3 -m http.server 8770 --directory dist
 ```
 
+मुखपृष्ठ और सातों रीडर एक ही रूप-रेखा से बनते हैं: `theme/style.css`, `theme/reader.js` और पृष्ठ-ढाँचा `scripts/site_theme.py` ([रूप-रेखा के नियम](theme/DESIGN.md))। धम्मसंगणी, कथावत्थु और पट्ठान के रीडर अपने ग्रंथ-folder में बनते हैं। `theme/` या इनके builder बदलें तो ऊपर के build से पहले इन्हें फिर बनाएँ:
+
+```sh
+python3 books/01-dhammasangani/scripts/build_dhammasangani_reader.py
+python3 books/05-kathavatthu/scripts/build_kathavatthu_reader.py
+python3 books/07-patthana/scripts/build_minimal_reader.py
+```
+
+CI इन तीनों का `--check`, पट्ठान का validator और फिर पूरे ग्रंथालय का `--check` चलाता है।
+
 Private repository; GitHub Pages बंद। Sites का owner-private प्रकाशन अलग चरण है। पुराने अलग repos/Sites सुरक्षित हैं; आगे साझा संग्रह मुख्य प्रकाशन-स्थान है।

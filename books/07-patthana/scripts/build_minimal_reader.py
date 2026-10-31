@@ -1,12 +1,15 @@
 """Render the authoritative Hindi Markdown, with Pali originals kept separate."""
 from __future__ import annotations
-import argparse, hashlib, html, json, re, shutil, unicodedata
+import argparse, hashlib, html, json, re, shutil, sys, tempfile, unicodedata
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 from markdown_it import MarkdownIt
 from mdit_py_plugins.footnote import footnote_plugin
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT.parents[1]/'scripts'))
+import site_theme as theme  # noqa: E402  shared library shell and assets
+
 HINDI = ROOT/'3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi'
 SOURCES = ROOT/'3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi'
 OUTPUT = ROOT/'3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML'
@@ -99,25 +102,14 @@ def render(text, original=False, output=None):
     rendered = rendered.replace('<table>', '<div class="table-scroll" tabindex="0" aria-label="तालिका"><table>').replace('</table>','</table></div>')
     return rendered, ordinal
 
-def page(title, content, controls='', prefix='', subtitle='अर्थानुसार हिन्दी'):
-    return f'''<!doctype html>
-<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark"><title>{html.escape(title)} · पट्ठान</title>
-<script>try{{document.documentElement.dataset.theme=localStorage.getItem('patthana-theme')||'light'}}catch(e){{}}</script>
-<link rel="stylesheet" href="{prefix}style.css"><script src="{prefix}reader.js" defer></script></head>
-<body><a class="skip" href="#main">पाठ पर जाएँ</a>
-<header class="topbar"><a class="brand" href="{prefix}index.html">पट्ठान <span>हिन्दी अध्ययन</span></a>
-<details class="preferences"><summary>पढ़ने के विकल्प</summary><div class="preferences-panel">
-<button id="font-dec" type="button" aria-label="अक्षर छोटे करें">अ−</button>
-<button id="font-inc" type="button" aria-label="अक्षर बड़े करें">अ+</button>
-<button id="theme-toggle" type="button" aria-pressed="false">रात का मोड</button></div></details></header>
-<main id="main"><div class="page-heading"><h1>{html.escape(title)}</h1><p>{subtitle}</p></div>
-{controls}{content}</main><footer>अर्थानुसार हिन्दी मसौदा · स्वतंत्र विशेषज्ञ अनुमोदन शेष है।<a href="#main">ऊपर जाएँ</a></footer></body></html>'''
+def page(title, content, controls='', prefix='', subtitle='अर्थानुसार हिन्दी', kind='reading'):
+    return theme.page(book='patthana', book_title='पट्ठान', title=title, body=controls+content, subtitle=subtitle,
+                      kind=kind, prefix=prefix, note='अर्थानुसार हिन्दी मसौदा · स्वतंत्र विशेषज्ञ अनुमोदन शेष है।')
 
 def build(output=OUTPUT):
     output.mkdir(parents=True, exist_ok=True)
     for folder in ('original','documents/hindi','documents/pali'): (output/folder).mkdir(parents=True, exist_ok=True)
-    for name in ('style.css','reader.js'): shutil.copyfile(ASSETS/name,output/name)
+    theme.install(output)
     chapters = []
     for path in HINDI.glob('*.md'):
         if path.name == 'README.md': continue
@@ -142,42 +134,51 @@ def build(output=OUTPUT):
 <input id="jump-unit-input" type="number" inputmode="numeric" min="1" max="{c['units']}" required>
 <button type="submit">जाएँ</button><span class="muted">कुल {c['units']}</span>
 <span id="jump-status" role="status" aria-live="polite"></span></form>''' if c['units'] else ''
-        controls = f'''<nav class="reading-nav" aria-label="पाठ के भाग"><a href="index.html">सभी पाठ</a>
+        controls = f'''<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ के भाग"><a href="index.html">सभी पाठ</a>
 <a href="#translation">हिन्दी पाठ</a><a href="#explanation">व्याख्या</a><a href="#terms">शब्दार्थ</a>
-<a href="original/{href}">पालि मूल</a></nav>{jump}'''
-        links = []
-        if i: links.append(f'<a rel="prev" href="{quote(chapters[i-1]["page"])}">पिछला पाठ</a>')
-        links.append('<a href="index.html">विषय सूची</a>')
-        if i+1<len(chapters): links.append(f'<a rel="next" href="{quote(chapters[i+1]["page"])}">अगला पाठ</a>')
+<a href="original/{href}">पालि मूल</a></nav>{jump}</div>'''
+        before = (quote(chapters[i-1]['page']), chapters[i-1]['title']) if i else None
+        after = (quote(chapters[i+1]['page']), chapters[i+1]['title']) if i+1 < len(chapters) else None
         details = f'''<details class="source-details"><summary>स्रोत और डाउनलोड</summary>
 <p>Tipiṭaka.app · Chaṭṭha Saṅgāyana Tipiṭaka · Vipassana Research Institute</p>
 <p>स्रोत पहचान: {c['source_id']}</p><p class="hash">SHA-256: {c['source_sha256']}</p>
 <a href="documents/hindi/{quote(c['file'])}" download>हिन्दी Markdown</a> ·
 <a href="documents/pali/{quote(c['file'])}" download>मूल Markdown</a></details>'''
-        content = '<article class="reading">'+c['rendered']+'</article>'+details
-        content += '<nav class="chapter-nav" aria-label="अगला या पिछला पाठ">'+''.join(links)+'</nav>'
+        content = '<article class="reading">'+c['rendered']+'</article>'
+        content += theme.chapter_nav(previous=before, following=after, index=('index.html', 'विषय सूची'))+details
         (output/c['page']).write_text(page(c['title'],content,controls,subtitle=f'पाठ {i+1} / 76 · अर्थानुसार हिन्दी और सरल व्याख्या'))
         s=(SOURCES/c['file']).read_text().split('## Mūla (root text)',1)[1]
         s=re.split(r'^## ',s,maxsplit=1,flags=re.M)[0].strip()
         original_html,_=render(s,True,output)
-        back=f'<nav class="reading-nav"><a href="../{href}">हिन्दी पाठ पर लौटें</a></nav>'
-        (output/'original'/c['page']).write_text(page(c['title'],'<article class="reading pali">'+original_html+'</article>',back,'../','पालि मूल · केवल मूल-पाठ'))
+        back=f'<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ के विकल्प"><a href="../index.html">सभी पाठ</a><a href="../{href}">हिन्दी पाठ पर लौटें</a></nav></div>'
+        (output/'original'/c['page']).write_text(page(c['title'],'<article class="reading pali" lang="pi-Latn">'+original_html+'</article>',back,'../','पालि मूल · केवल मूल-पाठ','pali'))
         alias=legacy[i]+'.html'
         if alias!=c['page']:
             (output/alias).write_text(f'<!doctype html><html lang="hi"><meta charset="utf-8"><meta http-equiv="refresh" content="0;url={href}"><title>पट्ठान</title><a href="{href}">अद्यतन पाठ खोलें</a><script>location.replace({json.dumps(href)}+location.hash)</script></html>')
     rows=[]
     for i,c in enumerate(chapters,1):
-        rows.append(f'<li class="chapter-row"><a href="{quote(c["page"])}"><span class="chapter-number">{i:02}</span><span><strong>{html.escape(c["title"])}</strong><small>{html.escape(c["file"].removesuffix(".md"))}</small></span><span class="chapter-length">{c["units"] or "परिचय"}{" खंड" if c["units"] else ""}</span></a></li>')
-    content='''<section class="library"><label for="chapter-search">प्रकरण खोजें</label>
+        rows.append(theme.row(quote(c['page']),f'{i:02}',html.escape(c['title']),html.escape(c['file'].removesuffix('.md')),
+                              f'<span class="chapter-length">{c["units"] or "परिचय"}{" खंड" if c["units"] else ""}</span>'))
+    start=(f'<div class="start-reading"><a class="primary-link" href="{quote(chapters[0]["page"])}">पढ़ना शुरू करें</a>'
+           '<a id="resume-reading" hidden href="index.html">पिछला पठन खोलें</a></div>')
+    content=start+'''<section class="library"><label for="chapter-search">प्रकरण खोजें</label>
 <input id="chapter-search" type="search" placeholder="नाम या क्रमांक लिखें" autocomplete="off">
-<p id="search-count" class="muted" aria-live="polite">76 पाठ</p>
+<p id="search-count" class="muted" aria-live="polite" data-noun="पाठ">76 पाठ</p>
 <p id="search-empty" hidden>कोई पाठ नहीं मिला। छोटा शब्द या दूसरा क्रमांक लिखें।</p><ol class="chapter-list">'''+''.join(rows)+'</ol></section>'
-    (output/'index.html').write_text(page('पट्ठान — हिन्दी में',content,subtitle='76 मूल पाठ · अर्थानुसार अनुवाद, सरल व्याख्या और शब्दार्थ'))
+    (output/'index.html').write_text(page('पट्ठान — हिन्दी में',content,subtitle='76 मूल पाठ · अर्थानुसार अनुवाद, सरल व्याख्या और शब्दार्थ',kind='index'))
     (output/'catalog.json').write_text(json.dumps([{k:v for k,v in c.items() if k!='rendered'} for c in chapters],ensure_ascii=False,indent=2)+'\n')
     print(f'Built {len(chapters)} current Hindi chapters, {sum(c["units"] for c in chapters)} unit anchors, 76 separate Pali originals: {output}')
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('--output',type=Path,default=OUTPUT)
-    build(parser.parse_args().output.resolve())
+    parser.add_argument('--check',action='store_true',help='rebuild in a temporary folder and compare with --output')
+    args=parser.parse_args()
+    if args.check:
+        with tempfile.TemporaryDirectory() as folder:
+            build(Path(folder))
+            files=lambda base:{p.relative_to(base):p.read_bytes() for p in base.rglob('*') if p.is_file()}
+            assert files(Path(folder))==files(args.output.resolve()),'Reader is stale; rebuild the HTML folder.'
+    else:
+        build(args.output.resolve())
 
