@@ -1,0 +1,18 @@
+# कामावचर और कुशल — नाम की सीमा तथा लक्षण-विवेचन
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-939"></span>
+**Kāmāvacara**nti  ‘‘katame dhammā kāmāvacarā? Heṭṭhato avīcinirayaṃ uparito paranimmitavasavattiṃ pariyantaṃ katvā’’tiādinā (dha. sa. 1287) nayena vuttesu kāmāvacaradhammesu pariyāpannaṃ. Tatrāyaṃ vacanattho – uddānato  dve kāmā, vatthukāmo ca kilesakāmo ca. Tattha kilesakāmo atthato chandarāgova vatthukāmo tebhūmakavaṭṭaṃ. Kilesakāmo cettha kāmetīti **kāmo;** itaro pana kāmiyatīti kāmo. Yasmiṃ pana padese duvidhopeso kāmo pavattivasena avacarati, so catunnaṃ apāyānaṃ, manussānaṃ, channañca devalokānaṃ vasena ekādasavidho padeso. Kāmo ettha avacaratīti **kāmāvacaro,** sasatthāvacaro viya. Yathā hi yasmiṃ padese sasatthā purisā avacaranti, so vijjamānesupi aññesu dvipadacatuppadesu avacarantesu, tesaṃ abhilakkhitattā ‘sasatthāvacaro’tveva vuccati, evaṃ vijjamānesupi aññesu rūpāvacarādīsu tattha avacarantesu, tesaṃ abhilakkhitattā ayaṃ padeso ‘kāmāvacaro’tveva vuccati. Svāyaṃ yathā rūpabhavo rūpaṃ, evaṃ uttarapadalopaṃ katvā ‘kāmo’tveva vuccati. Evamidaṃ cittaṃ imasmiṃ ekādasapadesasaṅkhāte kāme avacaratīti kāmāvacaraṃ.
+
+<span class="unit-anchor" id="source-940"></span>
+Kiñcāpi hi etaṃ rūpārūpabhavesupi avacarati, yathā pana saṅgāme avacaraṇato saṅgāmāvacaroti laddhanāmako nāgo nagare carantopi ‘saṅgāmāvacaro’tveva vuccati, thalajalacarā ca pāṇā athale  ajale ca ṭhitāpi ‘thalacarā jalacarā’tveva vuccanti, evamidaṃ aññattha avacarantampi kāmāvacaramevāti veditabbaṃ. Ārammaṇakaraṇavasena vā ettha kāmo avacaratītipi kāmāvacaraṃ. Kāmañcesa rūpārūpāvacaresupi avacarati, yathā pana vadatīti ‘vaccho’, mahiyaṃ setīti ‘mahiṃso’ti vutte, na sattā yattakā vadanti, mahiyaṃ vā senti sabbesaṃ taṃ nāmaṃ hoti, evaṃsampadamidaṃ veditabbaṃ. Apica kāmabhavasaṅkhāte kāme paṭisandhiṃ avacāretītipi **kāmāvacaraṃ**.
+
+<span class="unit-anchor" id="source-941"></span>
+**Kusala**nti kucchitānaṃ salanādīhi atthehi kusalaṃ. Apica ārogyaṭṭhena anavajjaṭṭhena kosallasambhūtaṭṭhena ca kusalaṃ. Yatheva hi ‘kacci nu bhoto kusala’nti (jā. 1.15.146; 2.20.129) rūpakāye anāturatāya agelaññena nibyādhitāya ārogyaṭṭhena kusalaṃ vuttaṃ, evaṃ arūpadhammepi kilesāturatāya kilesagelaññassa ca kilesabyādhino  abhāvena ārogyaṭṭhena kusalaṃ veditabbaṃ. Kilesavajjassa pana kilesadosassa kilesadarathassa ca abhāvā anavajjaṭṭhena  kusalaṃ. Kosallaṃ vuccati paññā; kosallato sambhūtattā kosallasambhūtaṭṭhena kusalaṃ.
+
+<span class="unit-anchor" id="source-942"></span>
+‘Ñāṇasampayuttaṃ’ tāva evaṃ hotu; ñāṇavippayuttaṃ kathanti. Tampi ruḷhīsaddena kusalameva. Yathā hi tālapaṇṇehi akatvā kilañjādīhi katampi taṃsarikkhattā ruḷhīsaddena tālavaṇṭantveva vuccati, evaṃ ‘ñāṇavippayutta’mpi kusalantveva veditabbaṃ. Nippariyāyena pana ‘ñāṇasampayuttaṃ’ ārogyaṭṭhena anavajjaṭṭhena kosallasambhūtaṭṭhenāti tividhenapi kusalanti nāmaṃ labhati, ñāṇavippayuttaṃ duvidheneva. Iti yañca jātakapariyāyena yañca bāhitikasuttapariyāyena yañca abhidhammapariyāyena kusalaṃ kathitaṃ sabbaṃ taṃ tīhipi atthehi imasmiṃ citte labbhati.
+
+<span class="unit-anchor" id="source-943"></span>
+Tadetaṃ lakkhaṇādivasena anavajjasukhavipākalakkhaṇaṃ, akusalaviddhaṃsanarasaṃ, vodānapaccupaṭṭhānaṃ, yonisomanasikārapadaṭṭhānaṃ. Avajjapaṭipakkhattā vā anavajjalakkhaṇameva kusalaṃ, vodānabhāvarasaṃ, iṭṭhavipākapaccupaṭṭhānaṃ, yathāvuttapadaṭṭhānameva. Lakkhaṇādīsu hi tesaṃ tesaṃ dhammānaṃ sabhāvo vā sāmaññaṃ vā **lakkhaṇaṃ** nāma. Kiccaṃ vā sampatti vā **raso** nāma. Upaṭṭhānākāro vā phalaṃ vā paccupaṭṭhānaṃ nāma. Āsannakāraṇaṃ **padaṭṭhānaṃ** nāma. Iti yattha yattha lakkhaṇādīni vakkhāma tattha tattha imināva nayena tesaṃ nānattaṃ veditabbaṃ.
