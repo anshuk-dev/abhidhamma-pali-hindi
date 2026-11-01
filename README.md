@@ -36,3 +36,9 @@ python3 books/07-patthana/scripts/build_minimal_reader.py
 CI इन तीनों का `--check`, पट्ठान का validator और फिर पूरे ग्रंथालय का `--check` चलाता है।
 
 Private repository; GitHub Pages बंद। Sites का owner-private प्रकाशन अलग चरण है। पुराने अलग repos/Sites सुरक्षित हैं; आगे साझा संग्रह मुख्य प्रकाशन-स्थान है।
+
+## अट्ठकथा — अलग संरचित विभाग
+
+[अट्ठकथा-संग्रह](atthakatha/README.md) में अट्ठसालिनी, सम्मोहविनोदनी और पञ्चप्रकरण-अट्ठकथा अलग क्रम में हैं। अट्ठसालिनी की२०आरम्भिक गाथाएँ और निदानकथा के पहले दो गद्य-अनुच्छेद उपलब्ध हैं; शेष अनुवाद जारी है।
+
+[सक्रिय अट्ठकथा goal](ATTHAKATHA_GOAL.md) · [अनुवाद-पद्धति](ATTHAKATHA_PLAN.md)

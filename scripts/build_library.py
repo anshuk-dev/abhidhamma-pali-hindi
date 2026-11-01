@@ -7,6 +7,7 @@ from build_vibhanga_reader import build_vibhanga
 from build_dhatukatha_reader import build_dhatukatha
 from build_puggalapannatti_reader import build_puggalapannatti
 from build_yamaka_reader import build_yamaka
+from build_atthakatha_reader import build_atthakatha
 ROOT=Path(__file__).resolve().parents[1]
 BOOKS=[
  ('01-dhammasangani','धम्मसंगणी','धर्म-वर्गीकरण और चित्त का विश्लेषण','मातिका और मूल १–१६१६ उपलब्ध','01-Dhammasaṅgaṇīpāḷi'),
@@ -60,15 +61,24 @@ def generate(out):
   done=len([p for p in hindi.glob('*.md') if p.name!='README.md'])
   entries.append({'slug':slug,'title':title,'description':desc,'progress':progress,'complete':ready,'hindi_files':done,'reader':f'books/{slug}/index.html' if ready or reader_units.get(slug) else None})
  link_library(out)
+ commentary=build_atthakatha(out)
+ available_commentaries=' और '.join(e['title'] for e in commentary if e['hindi_files'])
+ commentary_status=('तीनों अट्ठकथा-संग्रहों का अनुवाद पूरा है।' if all(e['complete'] for e in commentary)
+                    else f'अभी {available_commentaries} के हिंदी पाठ उपलब्ध हैं; आगे का अनुवाद जारी है।')
  rows=''
  for i,e in enumerate(entries,1):
   end=theme.badge('done','पूरा') if e['complete'] else theme.badge('progress','जारी') if e['reader'] else theme.badge('pending','अनुवाद शेष')
   rows+=theme.row(e['reader'],theme.devanagari(i),html.escape(e['title']),html.escape(e['progress']),end,html.escape(e['description']))
  intro=f'<div class="introduction"><p>{INTRO}</p><p class="publication-status">{STATUS}</p></div>'
- library=('<section class="library" aria-label="ग्रंथ-सूची"><label for="chapter-search">ग्रंथ खोजें</label>'
+ intro+='<nav class="reading-nav" aria-label="ग्रंथालय के विभाग"><a href="#mula">मूल ग्रंथ</a><a href="atthakatha/index.html">अट्ठकथा</a></nav>'
+ library=('<section class="library" id="mula" aria-label="ग्रंथ-सूची"><h2>मूल ग्रंथ</h2><label for="chapter-search">मूल ग्रंथ खोजें</label>'
   '<input id="chapter-search" type="search" placeholder="विभंग, धातुकथा, पट्ठान…" autocomplete="off">'
   '<p id="search-count" aria-live="polite" data-noun="ग्रंथ">सात मूल ग्रंथ, पारम्परिक क्रम में</p>'
   f'<ol class="chapter-list book-list">{rows}</ol><p id="search-empty" hidden>इस नाम का ग्रंथ नहीं मिला।</p></section>'
+  '<section class="introduction" id="atthakatha" aria-label="अट्ठकथा"><h2>अट्ठकथा</h2>'
+  '<p>मूल ग्रंथों की अर्थ-व्याख्या: अट्ठसालिनी, सम्मोहविनोदनी और पञ्चप्रकरण-अट्ठकथा। तैयार हिंदी पाठ और अध्याय-क्रम अलग विभाग में मिलेंगे।</p>'
+  f'<p>{commentary_status}</p>'
+  '<div class="start-reading"><a class="primary-link" href="atthakatha/index.html">अट्ठकथाएँ खोलें</a></div></section>'
   f'<p class="help">{HELP}</p>')
  body=theme.page(book='library',book_title='अभिधम्म हिंदी ग्रंथालय',title='सात ग्रंथ। एक ग्रंथालय।',kicker='निजी अध्ययन संग्रह',kind='home',body=intro+library,note=FOOTER,
   description='अभिधम्म के सात मूल ग्रंथों का साझा निजी हिंदी अध्ययन ग्रंथालय।',document_title='अभिधम्म — हिंदी ग्रंथालय',skip='पुस्तक-सूची पर जाएँ')
@@ -85,7 +95,7 @@ def generate(out):
    target=p.parent/unquote(parts.path)
    assert target.is_file(),(p,href)
    checked+=1
- print('Library valid:',sum(e['complete'] for e in entries),'complete books;',sum(e['hindi_files'] for e in entries),'Hindi files;',checked,'local links/assets.')
+ print('Library valid:',sum(e['complete'] for e in entries),'complete Mula books;',sum(e['hindi_files'] for e in entries),'Mula Hindi files;',sum(e['hindi_files'] for e in commentary),'Atthakatha Hindi files;',checked,'local links/assets.')
  return entries
 
 if __name__=='__main__':
