@@ -1,0 +1,9 @@
+# किसी विज्ञान से ज्ञेय और अज्ञेय
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-2280"></span>
+Kenaci viññeyyadukaniddese **cakkhuviññeyyā**ti cakkhuviññāṇena vijānitabbā. Sesapadesupi eseva nayo. Ettha ca **kenaci viññeyyā**ti cakkhuviññāṇādīsu kenaci ekena cakkhuviññāṇena vā sotaviññāṇena vā vijānitabbā. **Kenaci na viññeyyā**ti teneva cakkhuviññāṇena vā sotaviññāṇena vā na vijānitabbā. ‘Evaṃ sante dvinnampi padānaṃ atthanānattato duko hotī’ti heṭṭhā vuttattā ‘ye te dhammā cakkhuviññeyyā na te dhammā sotaviññeyyā’ti ayaṃ duko na hoti. Rūpaṃ pana cakkhuviññeyyaṃ saddo na cakkhuviññeyyoti imamatthaṃ gahetvā ‘ye te dhammā cakkhuviññeyyā na te dhammā sotaviññeyyā, ye vā pana te dhammā sotaviññeyyā na te dhammā cakkhuviññeyyā’ti ayameko dukoti veditabbo. Evaṃ ekekaindriyamūlake cattāro cattāro katvā vīsati dukā vibhattāti veditabbā.
+
+<span class="unit-anchor" id="source-2281"></span>
+Kiṃ  pana ‘manoviññāṇena kenaci viññeyyā kenaci na viññeyyā’ natthi? Tenettha dukā na vuttāti? No natthi, vavatthānābhāvato pana na vuttā. Na hi, yathā cakkhuviññāṇena aviññeyyā evāti vavatthānaṃ atthi, evaṃ manoviññāṇenāpīti vavatthānābhāvato ettha dukā na vuttā. Manoviññāṇena  pana kenaci viññeyyā ceva aviññeyyā cāti ayamattho atthi. Tasmā so avuttopi yathālābhavasena veditabbo. Manoviññāṇanti hi saṅkhyaṃ gatehi kāmāvacaradhammehi kāmāvacaradhammā eva tāva kehici viññeyyā kehici aviññeyyā. Tehiyeva rūpāvacarādidhammāpi kehici viññeyyā kehici aviññeyyā. Rūpāvacarehipi kāmāvacarā kehici viññeyyā kehici aviññeyyā. Teheva rūpāvacarādayopi  kehici viññeyyā kehici aviññeyyā. Arūpāvacarehi pana kāmāvacarā rūpāvacarā apariyāpannā ca neva viññeyyā. Arūpāvacarā pana kehici viññeyyā kehici aviññeyyā. Tepi ca kecideva viññeyyā keci aviññeyyā. Apariyāpannehi kāmāvacarādayo neva viññeyyā. Apariyāpannā pana nibbānena aviññeyyattā kehici viññeyyā kehici aviññeyyā. Tepi ca maggaphalānaṃ aviññeyyattā kecideva viññeyyā keci aviññeyyāti.

@@ -1,0 +1,24 @@
+# चार आसव, दस दृष्टियाँ और मार्ग-प्रहाण
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-2282"></span>
+Āsavaniddese pañcakāmaguṇiko rāgo **kāmāsavo** nāma. Rūpārūpabhavesu chandarāgo jhānanikanti sassatadiṭṭhisahajāto rāgo bhavavasena patthanā **bhavāsavo** nāma. Dvāsaṭṭhi diṭṭhiyo **diṭṭhāsavo** nāma. Aṭṭhasu ṭhānesu aññāṇaṃ **avijjāsavo** nāma. Tattha tattha āgatesu pana āsavesu asammohatthaṃ ekavidhādibhedo veditabbo. Atthato hete cirapārivāsiyaṭṭhena āsavāti evaṃ ekavidhāva honti. Vinaye pana ‘‘diṭṭhadhammikānaṃ āsavānaṃ saṃvarāya samparāyikānaṃ āsavānaṃ paṭighātāyā’’ti (pārā. 39) duvidhena āgatā. Suttante **saḷāyatane** tāva ‘‘tayome, āvuso, āsavā – kāmāsavo bhavāsavo avijjāsavo’’ti (saṃ. ni. 4.321) tividhena āgatā. Nibbedhikapariyāye ‘‘atthi, bhikkhave, āsavā nirayagamanīyā, atthi āsavā tiracchānayonigamanīyā, atthi āsavā pettivisayagamanīyā, atthi āsavā manussalokagamanīyā, atthi āsavā devalokagamanīyā’’ti (a. ni. 6.63) pañcavidhena āgatā. Chakkanipāte **āhuneyyasutte** – ‘‘atthi āsavā saṃvarā pahātabbā, atthi āsavā paṭisevanā pahātabbā, atthi āsavā adhivāsanā pahātabbā, atthi āsavā parivajjanā pahātabbā, atthi āsavā  vinodanā pahātabbā, atthi āsavā bhāvanā pahātabbā’’ti (a. ni. 6.58) chabbidhena āgatā. **Sabbāsavapariyāye** (ma. ni. 1.14 ādayo) ‘dassanapahātabbehi’ saddhiṃ sattavidhena āgatā. Idha panete kāmāsavādibhedato catubbidhena āgatā. Tatrāyaṃ vacanattho – pañcakāmaguṇasaṅkhāte kāme āsavo **‘kāmāsavo’**. Rūpārūpasaṅkhāte kammato ca upapattito ca duvidhepi bhave āsavo **‘bhavāsavo’**. Diṭṭhi eva āsavo **‘diṭṭhāsavo’**. Avijjāva āsavo **‘avijjāsavo’**.
+
+<span class="unit-anchor" id="source-2283"></span>
+**Kāmesū**ti pañcasu kāmaguṇesu. **Kāmacchando**ti kāmasaṅkhāto chando, na kattukamyatāchando, na dhammacchando. Kāmanavasena rajjanavasena ca kāmoyeva rāgo **kāmarāgo**. Kāmanavasena  nandanavasena ca kāmova nandīti **kāmanandī**. Evaṃ sabbattha kāmatthaṃ viditvā taṇhāyanaṭṭhena **kāmataṇhā,** sinehanaṭṭhena **kāmasineho,** pariḍayhanaṭṭhena **kāmapariḷāho,** mucchanaṭṭhena **kāmamucchā,** gilitvā pariniṭṭhāpanaṭṭhena **kāmajjhosāna**nti veditabbaṃ. **Ayaṃ vuccatī**ti ayaṃ aṭṭhahi padehi vibhatto kāmāsavo nāma vuccati.
+
+<span class="unit-anchor" id="source-2284"></span>
+**Bhavesu bhavachando**ti rūpārūpabhavesu bhavapatthanāvaseneva pavatto chando **‘bhavachando’**. Sesapadānipi imināva nayena veditabbāni.
+
+<span class="unit-anchor" id="source-2285"></span>
+**Sassato lokoti vā**tiādīhi dasahākārehi diṭṭhippabhedova vutto. Tattha **sassato loko**ti ettha khandhapañcakaṃ lokoti gahetvā ‘ayaṃ loko nicco dhuvo sabbakāliko’ti gaṇhantassa ‘sassata’nti gahaṇākārappavattā diṭṭhi. **Asassato**ti  tameva lokaṃ ‘ucchijjati vinassatī’ti gaṇhantassa ucchedagahaṇākārappavattā diṭṭhi. **Antavā**ti parittakasiṇalābhino ‘suppamatte vā sarāvamatte vā’ kasiṇe samāpannassa antosamāpattiyaṃ pavattitarūpārūpadhamme lokoti ca kasiṇaparicchedantena ca ‘antavā’ti gaṇhantassa ‘antavā loko’ti gahaṇākārappavattā diṭṭhi. Sā sassatadiṭṭhipi hoti ucchedadiṭṭhipi. Vipulakasiṇalābhino pana tasmiṃ kasiṇe samāpannassa antosamāpattiyaṃ pavattitarūpārūpadhamme lokoti ca kasiṇaparicchedantena  ca ‘ananto’ti gaṇhantassa ‘anantavā loko’ti gahaṇākārappavattā diṭṭhi. Sā sassatadiṭṭhipi hoti, ucchedadiṭṭhipi.
+
+<span class="unit-anchor" id="source-2286"></span>
+**Taṃ jīvaṃ taṃ sarīra**nti bhedanadhammassa sarīrasseva ‘jīva’nti gahitattā sarīre ucchijjamāne ‘jīvampi ucchijjatī’ti ucchedagahaṇākārappavattā diṭṭhi. Dutiyapade sarīrato aññassa jīvassa gahitattā sarīre ucchijjamānepi ‘jīvaṃ na ucchijjatī’ti sassatagahaṇākārappavattā diṭṭhi. **Hoti tathāgato paraṃ maraṇā**tiādīsu satto tathāgato nāma. So paraṃ maraṇā hotīti gaṇhato paṭhamā sassatadiṭṭhi. Na hotīti gaṇhato dutiyā ucchedadiṭṭhi. Hoti ca na ca hotīti gaṇhato tatiyā ekaccasassatadiṭṭhi. **Neva hoti na nahotī**ti gaṇhato catutthā amarāvikkhepadiṭṭhi. **Ime dhammā āsavā**ti ime kāmāsavañca bhavāsavañca rāgavasena ekato katvā, saṅkhepato tayo, vitthārato cattāro dhammā āsavā nāma.
+
+<span class="unit-anchor" id="source-2287"></span>
+Yo  pana brahmānaṃ vimānakapparukkhaābharaṇesu chandarāgo uppajjati, so kāmāsavo hoti na hotīti? Na hoti. Kasmā? Pañcakāmaguṇikassa rāgassa idheva pahīnattā. Hetugocchakaṃ pana patvā lobho hetu nāma hoti. Ganthagocchakaṃ patvā abhijjhākāyagantho nāma. Kilesagocchakaṃ patvā lobho kileso nāma hoti. Diṭṭhisahajāto pana rāgo kāmāsavo hoti na hotīti? Na hoti; diṭṭhirāgo nāma hoti. Vuttañhetaṃ ‘‘diṭṭhirāgaratte purisapuggale dinnadānaṃ na mahapphalaṃ hoti, na mahānisaṃsa’’nti  (paṭi. ma. 1.129).
+
+<span class="unit-anchor" id="source-2288"></span>
+Ime pana āsave kilesapaṭipāṭiyāpi āharituṃ vaṭṭati, maggapaṭipāṭiyāpi. Kilesapaṭipāṭiyā kāmāsavo anāgāmimaggena pahīyati, bhavāsavo arahattamaggena, diṭṭhāsavo sotāpattimaggena, avijjāsavo arahattamaggena. Maggapaṭipāṭiyā sotāpattimaggena diṭṭhāsavo pahīyati, anāgāmimaggena kāmāsavo, arahattamaggena bhavāsavo avijjāsavo cāti.
