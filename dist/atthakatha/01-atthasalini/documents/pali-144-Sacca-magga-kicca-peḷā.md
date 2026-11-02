@@ -1,0 +1,27 @@
+# चार सत्य वही हैं, प्रहातव्य क्लेश अलग — चार संदूकों का दृष्टान्त
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-1743"></span>
+Idha pana catūsu maggesu cattāriyeva nayasahassāni. Tesu paṭhamajjhānike paṭhamamagge aṭṭhaṅgāni bhājitāni; tathā dutiyādīsu. Tattha paṭhamamagge sammādiṭṭhi micchādiṭṭhiṃ pajahatīti sammādiṭṭhi. Sammāsaṅkappādayopi micchāsaṅkappādīnaṃ pajahanaṭṭheneva veditabbā. Evaṃ sante ‘paṭhamamaggeneva dvāsaṭṭhiyā diṭṭhigatānaṃ pahīnattā uparimaggattayena pahātabbā diṭṭhi nāma natthi. Tattha sammādiṭṭhīti nāmaṃ kathaṃ hotī’ti? ‘Yathā visaṃ atthi vā, hotu mā vā, agado agado tveva vuccati, evaṃ micchādiṭṭhi atthi vā, hotu mā vā, ayaṃ sammādiṭṭhi eva nāma’.
+
+<span class="unit-anchor" id="source-1744"></span>
+‘Yadi  evaṃ nāmamattamevetaṃ hoti, uparimaggattaye pana sammādiṭṭhiyā kiccābhāvo āpajjati, maggaṅgāni na paripūrenti, tasmā sammādiṭṭhi sakiccakā kātabbā maggaṅgāni pūretabbānī’ti. Sakiccakā cettha sammādiṭṭhi yathālābhaniyamena dīpetabbā. Uparimaggattayavajjho hi eko māno atthi, so diṭṭhiṭṭhāne tiṭṭhati. Sā taṃ mānaṃ pajahatīti sammādiṭṭhi. Sotāpattimaggasmiñhi sammādiṭṭhi micchādiṭṭhiṃ pajahati. Sotāpannassa pana sakadāgāmimaggavajjho māno atthi, so diṭṭhiṭṭhāne tiṭṭhati sā taṃ mānaṃ pajahatīti sammādiṭṭhi. Tasseva sattaakusalacittasahajāto saṅkappo atthi. Teheva cittehi vācaṅgacopanaṃ atthi, kāyaṅgacopanaṃ atthi, paccayaparibhogo atthi, sahajātavāyāmo  atthi, asatibhāvo atthi, sahajātacittekaggatā atthi. Ete micchāsaṅkappādayo nāma sakadāgāmimagge sammāsaṅkappādayo. Tesaṃ pahānena sammāsaṅkappādayoti veditabbā. Evaṃ sakadāgāmimagge aṭṭhaṅgāni sakiccakāni katvā āgatāni. Sakadāgāmissa anāgāmimaggavajjho māno atthi. So diṭṭhiṭṭhāne tiṭṭhati. Tasseva sattahi cittehi sahajātā saṅkappādayo. Tesaṃ pahānena anāgāmimagge aṭṭhannaṃ aṅgānaṃ sakiccakatā veditabbā. Anāgāmissa arahattamaggavajjho māno atthi. So diṭṭhiṭṭhāne tiṭṭhati. Yāni panassa pañca akusalacittāni, tehi sahajātā saṅkappādayo. Tesaṃ pahānena arahattamagge aṭṭhannaṃ aṅgānaṃ sakiccakatā veditabbā.
+
+<span class="unit-anchor" id="source-1745"></span>
+Imesu catūsu maggesu paṭhamamaggena cattāri saccāni diṭṭhāni. ‘Uparimaggattayaṃ diṭṭhakameva passati, adiṭṭhakaṃ passatī’ti diṭṭhakameva passatīti ayaṃ ācariyānaṃ samānatthakathā. Vitaṇḍavādī panāha ‘adiṭṭhaṃ passatī’ti. So vattabbo – ‘paṭhamamagge katamaṃ indriyaṃ bhājesī’ti? Jānamāno ‘anaññātaññassāmītindriya’nti vakkhati. ‘Uparimaggesu katara’nti? Vuttepi ‘aññindriya’nti vakkhati. So vattabbo – ‘adiṭṭhasaccadassane sati uparimaggesupi anaññātaññassāmītindriyameva bhājehi. Evaṃ te pañho samessatī’ti. ‘Kilese pana aññe añño pajahati; pahīne eva pajahatī’ti? ‘Aññe añño pajahatī’ti. ‘Yadi aññe añño, appahīne kilese pajahati. Saccānipi adiṭṭhāneva passatī’ti evaṃvādī puggalo pucchitabbo – ‘saccāni nāma katī’ti? Jānanto ‘cattārī’ti vakkhati. So vattabbo – ‘tava vāde soḷasa saccāni āpajjanti. Tvaṃ buddhehipi adiṭṭhaṃ passasi. Bahusaccako nāma tvaṃ. Evaṃ mā gaṇha. Saccadassanaṃ nāma apubbaṃ natthi, kilese pana appahīne pajahatī’ti.
+
+<span class="unit-anchor" id="source-1746"></span>
+Tattha  saccadassanassa apubbābhāve peḷopamaṃ nāma gahitaṃ – ekassa kira cattāro ratanapeḷā sāragabbhe ṭhapitā. So rattibhāge peḷāsu uppannakicco dvāraṃ vivaritvā, dīpaṃ jāletvā, dīpena vihate andhakāre, peḷāsu pākaṭabhāvaṃ gatāsu, tāsu kiccaṃ katvā dvāraṃ pidahitvā gato. Puna andhakāraṃ avatthari. Dutiyavārepi tatiyavārepi tatheva akāsi. Catutthavāre dvāre vivaṭe andhakāre peḷā na paññāyantīti vīmaṃsantasseva  sūriyo uggañchi, sūriyobhāsena vihate andhakāre peḷāsu kiccaṃ katvā pakkāmi.
+
+<span class="unit-anchor" id="source-1747"></span>
+Tattha cattāro peḷā viya cattāri saccāni. Tāsu kicce uppanne dvāravivaraṇakālo viya sotāpattimaggassa vipassanābhinīharaṇakālo. Andhakāraṃ viya saccapaṭicchādakatamaṃ. Dīpo bhāso viya sotāpattimaggobhāso. Vihate andhakāre tassa purisassa peḷānaṃ pākaṭabhāvo viya maggañāṇassa saccānaṃ pākaṭabhāvo. Maggañāṇassa pākaṭāni pana maggasamaṅgissa puggalassa pākaṭāneva honti. Peḷāsu kiccaṃ katvā gatakālo viya sotāpattimaggassa attanā pahātabbakilese pajahitvā niruddhakālo. Puna andhakārāvattharaṇaṃ viya uparimaggattayavajjhasaccapaṭicchādakatamaṃ.
+
+<span class="unit-anchor" id="source-1748"></span>
+Dutiyavāre dvāravivaraṇakālo viya sakadāgāmimaggassa vipassanābhinīharaṇakālo. Dīpobhāso viya sakadāgāmimaggobhāso. Peḷāsu kiccaṃ katvā gatakālo viya sakadāgāmimaggassa attanā pahātabbakilese pajahitvā niruddhakālo. Puna andhakārāvattharaṇaṃ viya uparimaggadvayavajjhasaccapaṭicchādakatamaṃ.
+
+<span class="unit-anchor" id="source-1749"></span>
+Tatiyavāre dvāravivaraṇakālo viya anāgāmimaggassa vipassanābhinīharaṇakālo. Dīpobhāso viya anāgāmimaggobhāso. Peḷāsu kiccaṃ katvā gatakālo viya anāgāmimaggassa attanā pahātabbakilese pajahitvā niruddhakālo. Puna andhakārāvattharaṇaṃ viya upariarahattamaggavajjhasaccapaṭicchādakatamaṃ.
+
+<span class="unit-anchor" id="source-1750"></span>
+Catutthavāre dvāravivaraṇakālo viya arahattamaggassa vipassanābhinīharaṇakālo. Sūriyuggamanaṃ viya arahattamagguppādo. Andhakāravidhamanaṃ viya arahattamaggassa saccapaṭicchādakatamavinodanaṃ. Vihate andhakāre tassa peḷānaṃ pākaṭabhāvo viya arahattamaggañāṇassa catunnaṃ  saccānaṃ pākaṭabhāvo. Ñāṇassa pākaṭāni pana puggalassa pākaṭāneva honti. Peḷāsu kiccaṃ katvā gatakālo viya arahattamaggassa sabbakilesakhepanaṃ. Sūriyuggamanato paṭṭhāya ālokasseva pavattikālo viya arahattamaggassa uppannakālato paṭṭhāya puna saccapaṭicchādakatamābhāvo. Idaṃ tāva saccadassanassa apubbābhāve opammaṃ.

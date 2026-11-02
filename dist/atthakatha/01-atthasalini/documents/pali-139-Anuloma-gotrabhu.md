@@ -1,0 +1,18 @@
+# अनुलोम और गोत्रभू — संस्कारों से निर्वाण-आलम्बन की ओर
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-1705"></span>
+Idāni  ‘nimittaṃ paṭipadāpatī’ti ettha evaṃ aṅgapariṇāmavato maggassa uppādakāle gotrabhu kuto vuṭṭhāti? Maggo kutoti? Gotrabhu tāva nimittato vuṭṭhāti, pavattaṃ chettuṃ na sakkoti, ekatovuṭṭhāno hesa. Maggo nimittato vuṭṭhāti, pavattampi chindati ubhatovuṭṭhāno hesa. Tesaṃ ayaṃ uppattinayo – yasmiñhi vāre maggavuṭṭhānaṃ hoti, tasmiṃ anulomaṃ neva ekaṃ hoti, na pañcamaṃ. Ekañhi āsevanaṃ na labhati, pañcamaṃ bhavaṅgassa āsannattā pavedhati. Tadā hi javanaṃ patitaṃ nāma hoti. Tasmā neva ekaṃ hoti na pañcamaṃ. Mahāpaññassa pana dve anulomāni honti, tatiyaṃ gotrabhu, catutthaṃ maggacittaṃ, tīṇi phalāni, tato bhavaṅgotaraṇaṃ. Majjhimapaññassa tīṇi anulomāni honti, catutthaṃ gotrabhu, pañcamaṃ maggacittaṃ, dve phalāni, tato bhavaṅgotaraṇaṃ. Mandapaññassa cattāri anulomāni, honti pañcamaṃ gotrabhu, chaṭṭhaṃ maggacittaṃ, sattamaṃ phalaṃ, tato bhavaṅgotaraṇaṃ. Tatra mahāpaññamandapaññānaṃ vasena akathetvā majjhimapaññassa vasena kathetabbaṃ.
+
+<span class="unit-anchor" id="source-1706"></span>
+Yasmiñhi  vāre maggavuṭṭhānaṃ hoti, tasmiṃ kiriyāhetukamanoviññāṇadhātu upekkhāsahagatā manodvārāvajjanaṃ hutvā vipassanāgocare khandhe ārammaṇaṃ katvā bhavaṅgaṃ āvaṭṭeti. Tadanantaraṃ teneva āvajjanena gahitakkhandhe gahetvā uppajjati paṭhamaṃ javanaṃ anulomañāṇaṃ. Taṃ tesu khandhesu aniccāti vā dukkhāti vā anattāti  vā pavattitvā oḷārikaṃ oḷārikaṃ saccapaṭicchādakatamaṃ vinodetvā tīṇi lakkhaṇāni bhiyyo bhiyyo pākaṭāni katvā nirujjhati. Tadanantaraṃ uppajjati dutiyānulomaṃ. Tesu purimaṃ anāsevanaṃ. Dutiyassa purimaṃ āsevanaṃ hoti. Tampi laddhāsevanattā tikkhaṃ sūraṃ pasannaṃ hutvā tasmiṃyevārammaṇe tenevākārena pavattitvā majjhimappamāṇaṃ saccapaṭicchādakatamaṃ vinodetvā tīṇi lakkhaṇāni bhiyyo bhiyyo pākaṭāni katvā nirujjhati. Tadanantaraṃ uppajjati tatiyānulomaṃ. Tassa dutiyaṃ āsevanaṃ hoti. Tampi laddhāsevanattā tikkhaṃ sūraṃ pasannaṃ hutvā tasmiṃyevārammaṇe tenevākārena pavattitvā tadavasesaṃ aṇusahagataṃ saccapaṭicchādakatamaṃ vinodetvā niravasesaṃ katvā tīṇi lakkhaṇāni bhiyyo bhiyyo pākaṭāni  katvā nirujjhati. Evaṃ tīhi anulomehi saccapaṭicchādakatame vinodite tadanantaraṃ uppajjati gotrabhuññāṇaṃ nibbānaṃ ārammaṇaṃ kurumānaṃ.
+
+<span class="unit-anchor" id="source-1707"></span>
+Tatrāyaṃ upamā – eko kira cakkhumā puriso nakkhattayogaṃ jānissāmīti rattibhāge nikkhamitvā candaṃ passituṃ uddhaṃ ullokesi. Tassa valāhakehi paṭicchannattā cando na paññāyittha. Atheko vāto uṭṭhahitvā thūlathūle valāhake viddhaṃsesi. Aparo majjhime. Aparo sukhume. Tato so puriso vigatavalāhake nabhe candaṃ disvā nakkhattayogaṃ aññāsi.
+
+<span class="unit-anchor" id="source-1708"></span>
+Tattha tayo valāhakā viya saccapaṭicchādakathūlamajjhimasukhumakilesandhakārā. Tayo vātā viya tīṇi anulomacittāni. Cakkhumā puriso viya gotrabhuññāṇaṃ. Cando viya nibbānaṃ. Ekekassa vātassa yathākkamena valāhakattayaviddhaṃsanaṃ viya ekekassa anulomacittassa saccapaṭicchādakatamavinodanaṃ. Vigatavalāhake nabhe tassa purisassa visuddhacandadassanaṃ viya vigate saccapaṭicchādake  tame gotrabhuññāṇassa suvisuddhanibbānārammaṇakaraṇaṃ.
+
+<span class="unit-anchor" id="source-1709"></span>
+Yatheva hi tayo vātā candapaṭicchādake valāhakeyeva viddhaṃsetuṃ sakkonti, na candaṃ daṭṭhuṃ, evaṃ anulomāni saccapaṭicchādakatameyeva vinodetuṃ sakkonti, na nibbānaṃ ārammaṇaṃ kātuṃ. Yathā so puriso candameva daṭṭhuṃ sakkoti na valāhake viddhaṃsetuṃ, evaṃ gotrabhuññāṇaṃ nibbānameva ārammaṇaṃ kātuṃ sakkoti na kilesatamaṃ vinodetuṃ. Evaṃ anulomaṃ saṅkhārārammaṇaṃ hoti, gotrabhu nibbānārammaṇaṃ.
