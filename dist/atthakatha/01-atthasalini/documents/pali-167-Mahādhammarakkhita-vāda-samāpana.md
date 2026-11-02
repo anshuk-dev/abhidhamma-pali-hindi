@@ -1,0 +1,24 @@
+# महाधम्मरक्खित और तीनों मतों की अंतिम परीक्षा
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-1925"></span>
+Idāni **mahādhammarakkhitattheravāde dasakamaggakathā** hoti. Tattha sāketapañhaussadakittanāni pākatikāneva. Hetukittane pana ayaṃ viseso. Tihetukakammaṃ tihetukavipākampi duhetukavipākampi  ahetukavipākampi deti. Duhetukakammaṃ tihetukameva na deti, itaraṃ deti. Tihetukakammena paṭisandhi tihetukāva hoti; duhetukāhetukā na hoti. Duhetukakammena duhetukāhetukā hoti, tihetukā na hoti. Asaṅkhārikakammaṃ vipākaṃ asaṅkhārikameva deti, no sasaṅkhārikaṃ. Sasaṅkhārikampi sasaṅkhārikameva deti, no asaṅkhārikaṃ. Ārammaṇena vedanā parivattetabbā. Javanaṃ piṇḍajavanameva javati. Ādito paṭṭhāya cittāni kathetabbāni.
+
+<span class="unit-anchor" id="source-1926"></span>
+Tatrāyaṃ kathā – eko paṭhamakusalacittena kammaṃ āyūhati, paṭhamavipākacitteneva paṭisandhiṃ gaṇhāti. Ayaṃ kammasadisā paṭisandhi. Tassa vuḍḍhippattassa cakkhudvāre ‘iṭṭhārammaṇe’ āpāthagate vuttanayeneva tayo moghavārā honti. Athassa heṭṭhā vuttānaṃ terasannaṃ somanassasahagatajavanānaṃ  aññatarena javitapariyosāne paṭhamavipākacittameva tadārammaṇaṃ  hoti. Taṃ ‘mūlabhavaṅgaṃ’ ‘tadārammaṇa’nti dve nāmāni labhati. Evamassa cakkhuviññāṇādīni tīṇi, idañca tadārammaṇanti, cattāri gaṇanūpagacittāni honti. ‘Iṭṭhamajjhattārammaṇe’ heṭṭhā vuttānaṃyeva dvādasannaṃ upekkhāsahagatajavanānaṃ aññatarena javitapariyosāne upekkhāsahagataṃ tihetukaṃ asaṅkhārikacittaṃ tadārammaṇatāya pavattati. Taṃ ‘āgantukabhavaṅgaṃ’‘tadārammaṇa’nti dve nāmāni labhati. Evamassa upekkhāsahagatasantīraṇaṃ idañca tadārammaṇanti dve gaṇanūpagacittāni. Tāni purimehi catūhi saddhiṃ cha honti. Evaṃ ekāya cetanāya kamme āyūhite pañcasu dvāresu samatiṃsa cittāni uppajjanti. Aggahitaggahaṇena pana cakkhudvāre cha, sotaviññāṇādīni cattārīti dasa honti. Ambopamaniyāmakathā pākatikāyeva.
+
+<span class="unit-anchor" id="source-1927"></span>
+Dutiyatatiyacatutthakusalacittehi kamme āyūhitepi ettakāneva vipākacittāni honti. Catūhi upekkhāsahagatacittehi āyūhitepi eseva nayo. Idha pana paṭhamaṃ iṭṭhamajjhattārammaṇaṃ dassetabbaṃ. Pacchā iṭṭhārammaṇena vedanā parivattetabbā. Ambopamaniyāmakathā pākatikā eva. Yantopamā na labbhati. ‘Kusalato pana catunnaṃ ñāṇavippayuttānaṃ aññatarena kamme āyūhite’ti ito paṭṭhāya sabbaṃ vitthāretvā ahetukaṭṭhakaṃ kathetabbaṃ. Ettāvatā mahādhammarakkhitattheravāde dasakamaggo niṭṭhito hoti, saddhiṃ ahetukaṭṭhakenāti.
+
+<span class="unit-anchor" id="source-1928"></span>
+Imesaṃ pana tiṇṇaṃ therānaṃ katarassa vādo gahetabboti? Na kassaci ekaṃsena. Sabbesaṃ pana vādesu yuttaṃ gahetabbaṃ. Paṭhamavādasmiñhi sasaṅkhārāsaṅkhāravidhānaṃ paccayabhedato adhippetaṃ. Tenettha, asaṅkhārikakusalassa dubbalapaccayehi uppannaṃ sasaṅkhārikavipākaṃ, sasaṅkhārikakusalassa balavapaccayehi uppannaṃ asaṅkhārikavipākañca gahetvā, labbhamānānipi kiriyajavanāni pahāya, kusalajavanena tadārammaṇaṃ ārammaṇena ca vedanaṃ  niyāmetvā, sekkhaputhujjanavasena soḷasakamaggo kathito. Yaṃ panettha akusalajavanāvasāne ahetukavipākameva tadārammaṇaṃ dassitaṃ, taṃ itaresu na dassitameva. Tasmā taṃ tattha tesu vuttaṃ sahetukavipākañca, etthāpi sabbamidaṃ labbhateva. Tatrāyaṃ nayo – yadā hi kusalajavanānaṃ antarantarā akusalaṃ javati, tadā kusalāvasāne āciṇṇasadisameva, akusalāvasāne  sahetukaṃ tadārammaṇaṃ yuttaṃ. Yadā nirantaraṃ akusalameva tadā ahetukaṃ. Evaṃ tāva paṭhamavāde yuttaṃ gahetabbaṃ.
+
+<span class="unit-anchor" id="source-1929"></span>
+Dutiyavāde pana kusalato sasaṅkhārāsaṅkhāravidhānaṃ adhippetaṃ. Tenettha asaṅkhārikakusalassa asaṅkhārikameva vipākaṃ, sasaṅkhārikakusalassa ca sasaṅkhārikameva gahetvā, javanena tadārammaṇaniyāmaṃ akatvā, sabbesampi sekkhāsekkhaputhujjanānaṃ uppattiraho piṇḍajavanavaseneva dvādasakamaggo kathito. Tihetukajavanāvasāne panettha tihetukaṃ tadārammaṇaṃ yuttaṃ. Duhetukajavanāvasāne duhetukaṃ, ahetukajavanāvasāne ahetukaṃ bhājetvā pana na vuttaṃ. Evaṃ dutiyavāde yuttaṃ gahetabbaṃ.
+
+<span class="unit-anchor" id="source-1930"></span>
+Tatiyavādepi kusalatova asaṅkhārasasaṅkhāravidhānaṃ adhippetaṃ. ‘Tihetukakammaṃ tihetukavipākampi duhetukavipākampi ahetukavipākampi detī’ti pana vacanato asaṅkhārikatihetukapaṭisandhikassa asaṅkhārikaduhetukenapi tadārammaṇena bhavitabbaṃ. Taṃ adassetvā hetusadisameva tadārammaṇaṃ dassitaṃ. Taṃ purimāya hetukittanaladdhiyā na yujjati. Kevalaṃ dasakamaggavibhāvanatthameva vuttaṃ. Itarampi pana labbhateva. Evaṃ tatiyavādepi yuttaṃ gahetabbaṃ. Ayañca sabbāpi paṭisandhijanakasseva kammassa vipākaṃ sandhāya tadārammaṇakathā. ‘Sahetukaṃ bhavaṅgaṃ ahetukassa bhavaṅgassa anantarapaccayena paccayo’ti (paṭṭhā. 3.1.102) vacanato pana nānākammena ahetukapaṭisandhikassāpi sahetukavipākaṃ tadārammaṇaṃ uppajjati. Tassa uppattividhānaṃ mahāpakaraṇe āvi bhavissatīti.
+
+<span class="unit-anchor" id="source-1931"></span>
+Kāmāvacarakusalavipākakathā niṭṭhitā.

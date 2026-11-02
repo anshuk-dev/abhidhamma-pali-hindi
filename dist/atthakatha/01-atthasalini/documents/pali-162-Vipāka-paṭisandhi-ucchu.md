@@ -1,0 +1,27 @@
+# प्रतिसन्धि के अनुसार सोलह, बारह और आठ विपाक
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-1883"></span>
+Sasaṅkhārikatihetukakusalenāpi upekkhāsahagatehi asaṅkhārikasasaṅkhārikakusalacittehipi kamme āyūhite taṃsadisavipākacittehi ādinnāya paṭisandhiyā eseva nayo. Upekkhāsahagatadvaye pana paṭhamaṃ ‘iṭṭhamajjhattārammaṇavasena’ pavattiṃ dassetvā pacchā ‘iṭṭhārammaṇavasena’ dassetabbā.
+
+<span class="unit-anchor" id="source-1884"></span>
+Evampi ekekasmiṃ dvāre dvādasa dvādasa hutvā samasaṭṭhi honti. Aggahitaggahaṇena soḷasa vipākacittāni uppajjanti.
+
+<span class="unit-anchor" id="source-1885"></span>
+Imasmiṃ  ṭhāne **pañcaucchunāḷiyantopamaṃ** nāma gaṇhiṃsu. Ucchupīḷanasamaye kira ekasmā gāmā ekādasa yantavāhā nikkhamitvā ekaṃ ucchuvāṭaṃ disvā tassa paripakkabhāvaṃ ñatvā ucchusāmikaṃ upasaṅkamitvā ‘yantavāhā  maya’nti ārocesuṃ. So ‘ahaṃ tumheyeva pariyesāmī’ti ucchusālaṃ te gahetvā agamāsi. Te tattha nāḷiyantaṃ sajjetvā ‘mayaṃ ekādasa janā, aparampi ekaṃ laddhuṃ vaṭṭati, vetanena gaṇhathā’ti āhaṃsu. Ucchusāmiko ‘ahameva sahāyo bhavissāmī’ti ucchūnaṃ sālaṃ pūrāpetvā tesaṃ sahāyo ahosi. Te attano attano kiccāni katvā, phāṇitapācakena  ucchurase pakke, guḷabandhakena baddhe, ucchusāmikena tulayitvā bhāgesu dinnesu, attano attano bhāgaṃ ādāya ucchusālaṃ sāmikassa paṭicchāpetvā, eteneva upāyena aparāsupi catūsu sālāsu kammaṃ katvā pakkamiṃsu.
+
+<span class="unit-anchor" id="source-1886"></span>
+Tattha pañca yantasālā viya pañca pasādā daṭṭhabbā. Pañca ucchuvāṭā viya pañca ārammaṇāni. Ekādasa vicaraṇakayantavāhā viya ekādasa vipākacittāni. Pañca ucchusālāsāmino viya pañcaviññāṇāni. Paṭhamakasālāyaṃ sāmikena saddhiṃ dvādasannaṃ janānaṃ ekatova hutvā katakammānaṃ bhāgaggahaṇakālo viya ekādasannaṃ vipākacittānaṃ cakkhuviññāṇena saddhiṃ ekato hutvā cakkhudvāre rūpārammaṇe sakasakakiccakaraṇakālo. Sālāsāmikassa sālāya sampaṭicchanakālo viya cakkhuviññāṇassa dvārasaṅkantiakaraṇaṃ. Dutiya tatiya catuttha pañcamasālāya dvādasannaṃ ekato hutvā katakammānaṃ bhāgaggahaṇakālo viya ekādasannaṃ vipākacittānaṃ kāyaviññāṇena saddhiṃ ekato hutvā kāyadvāre phoṭṭhabbārammaṇe sakasakakiccakaraṇakālo. Sālāsāmikassa sālāya sampaṭicchanakālo viya kāyaviññāṇassa dvārasaṅkantiakaraṇaṃ veditabbaṃ. Ettāvatā tihetukakammena paṭisandhi tihetukā hotīti vāro kathito. Yā pana tena duhetukapaṭisandhi hoti, sā paṭicchannāva hutvā gatā.
+
+<span class="unit-anchor" id="source-1887"></span>
+Idāni **duhetukakammena duhetukā paṭisandhi hotī**ti vāro kathetabbo. Duhetukena hi somanassasahagataasaṅkhārikacittena kamme āyūhite taṃsadiseneva duhetukavipākacittena gahitapaṭisandhikassa vuttanayeneva cakkhudvāre  ‘iṭṭhārammaṇe’ āpāthamāgate tayo moghavārā. Duhetukasomanassasahagataasaṅkhārikajavanāvasāne taṃsadisameva mūlabhavaṅgasaṅkhātaṃ tadārammaṇaṃ. Sasaṅkhārikajavanāvasāne taṃsadisameva āgantukabhavaṅgasaṅkhātaṃ tadārammaṇaṃ. ‘Iṭṭhamajjhattārammaṇe’ dvinnaṃ upekkhāsahagatajavanānaṃ avasāne tādisāneva dve tadārammaṇāni uppajjanti. Idha ekekasmiṃ  dvāre aṭṭha aṭṭha katvā samacattālīsa cittāni. Aggahitaggahaṇena pana cakkhudvāre aṭṭha, sotaghānajivhākāyaviññāṇāni cattārīti dvādasa honti. Evaṃ ekāya cetanāya kamme āyūhite dvādasa  vipākacittāni uppajjanti. Ambopamapañcaniyāmakathā pākatikā eva. Duhetukasesacittattayasadisavipākena gahitapaṭisandhikepi eseva nayo. Yantavāhopamāya panettha satta yantavāhā. Tehi tattha yante nāma sajjite sālāsāmikaṃ aṭṭhamaṃ katvā vuttanayānusārena yojanā veditabbā. Ettāvatā duhetukakammena duhetukapaṭisandhi hotīti vāro kathito.
+
+<span class="unit-anchor" id="source-1888"></span>
+Idāni **ahetukapaṭisandhikathā** hoti – catunnañhi duhetukakusalacittānaṃ aññatarena kamme āyūhite kusalavipākaupekkhāsahagatāhetukamanoviññāṇadhātucittena gahitapaṭisandhikassa paṭisandhi kammasadisāti na vattabbā. Kammañhi duhetukaṃ paṭisandhi ahetukā. Tassa vuḍḍhippattassa cakkhudvāre ‘iṭṭhamajjhattārammaṇe’ āpāthamāgate purimanayeneva tayo moghavārā veditabbā. Catunnaṃ pana duhetukakusalacittānaṃ aññatarajavanassa pariyosāne ahetukacittaṃ tadārammaṇabhāvena patiṭṭhāti. Taṃ ‘mūlabhavaṅgaṃ’‘tadārammaṇa’nti dve nāmāni labhati. Evamettha cakkhuviññāṇaṃ sampaṭicchanaṃ upekkhāsahagatasantīraṇaṃ tadārammaṇampi upekkhāsahagatamevāti tesu ekaṃ gahetvā gaṇanūpagāni tīṇeva honti.
+
+<span class="unit-anchor" id="source-1889"></span>
+‘Iṭṭhārammaṇe’ pana santīraṇampi tadārammaṇampi somanassasahagatameva. Tesu ekaṃ gahetvā purimāni tīṇi cattāri honti. Evaṃ pañcasu dvāresu cattāri cattāri katvā ekāya cetanāya kamme āyūhite vīsati vipākacittāni uppajjantīti  veditabbāni. Aggahitaggahaṇena pana cakkhudvāre cattāri sotaghānajivhākāyaviññāṇāni cattārīti aṭṭha honti. Idaṃ ‘ahetukaṭṭhakaṃ’ nāma. Idaṃ manussalokena gahitaṃ.
+
+<span class="unit-anchor" id="source-1890"></span>
+Catūsu pana apāyesu pavatte labbhati. Yadā hi mahāmoggallānatthero niraye padumaṃ māpetvā padumakaṇṇikāya nisinno nerayikānaṃ dhammakathaṃ kathesi, tadā tesaṃ theraṃ passantānaṃ kusalavipākaṃ cakkhuviññāṇaṃ uppajjati. Saddaṃ suṇantānaṃ sotaviññāṇaṃ, candanavane divāvihāraṃ nisīditvā gatassa cīvaragandhaghāyanakāle ghānaviññāṇaṃ, nirayaggiṃ nibbāpetuṃ devaṃ vassāpetvā pānīyadānakāle jivhāviññāṇaṃ, mandamandavātasamuṭṭhāpanakāle kāyaviññāṇanti evaṃ cakkhuviññāṇādīni pañca, ekaṃ sampaṭicchanaṃ, dve santīraṇānīti ahetukaṭṭhakaṃ labbhati. Nāgasupaṇṇavemānikapetānampi akusalena paṭisandhi hoti. Pavatte kusalaṃ vipaccati. Tathā cakkavattino maṅgalahatthiassādīnaṃ. Ayaṃ tāva ‘iṭṭhaiṭṭhamajjhattārammaṇesu’ kusalajavanavasena kathāmaggo.
