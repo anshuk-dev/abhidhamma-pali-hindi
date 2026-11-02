@@ -1,0 +1,15 @@
+# परित्त, महग्गत, अप्रमाण और प्रज्ञप्ति के आलम्बन
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-2415"></span>
+Tattha parittārammaṇattike tāva **sabbo kāmāvacarassa vipāko**ti ettha dvipañcaviññāṇāni cakkhupasādādayo nissāya niyameneva iṭṭhāniṭṭhādibhede rūpasaddagandharasaphoṭṭhabbadhamme ārabbha pavattantīti parittārammaṇāni. Kusalākusalavipākā pana dve manodhātuyo hadayavatthuṃ nissāya cakkhuviññāṇādīnaṃ anantarā niyamato rūpādīneva ārabbha pavattantīti parittārammaṇā. Kusalavipākāhetukamanoviññāṇadhātu somanassasahagatā pañcadvāre santīraṇavasena chasu dvāresu tadārammaṇavasenāti niyamato rūpādīni cha parittārammaṇāneva ārabbha pavattatīti parittārammaṇā. Kusalākusalavipākāhetukamanoviññāṇadhātudvayaṃ pañcadvāre santīraṇavasena chasu dvāresu tadārammaṇavasena niyamato rūpādīni cha parittārammaṇāneva ārabbha pavattati. Paṭisandhivasena pavattamānampi parittaṃ kammaṃ kammanimittaṃ gatinimittaṃ vā ārammaṇaṃ karoti, pavattiyaṃ bhavaṅgavasena, pariyosāne cutivasena pavattamānampi tadeva ārammaṇaṃ karotīti parittārammaṇaṃ. Aṭṭha pana sahetukavipākacittuppādā ettha vuttanayeneva tadārammaṇavasena paṭisandhibhavaṅgacutivasena ca parittadhammeyeva ārabbha pavattanti. Kiriyamanodhātu pañcadvāre rūpādīni ārabbha pavattati. Somanassasahagatāhetukakiriyamanoviññāṇadhātu chasu dvāresu paccuppanne manodvāre atītānāgatepi paritte rūpādidhammeyeva ārabbha khīṇāsavānaṃ pahaṭṭhākāraṃ kurumānā pavattatīti parittārammaṇā. Evamime pañcavīsati cittuppādā ekanteneva **parittārammaṇā**ti veditabbā.
+
+<span class="unit-anchor" id="source-2416"></span>
+Viññāṇañcāyatananevasaññānāsaññāyatanadhammā  attano attano heṭṭhimaṃ samāpattiṃ ārabbha pavattanato  **mahaggatārammaṇā**. Eva maggaphaladhammā nibbānārammaṇattā **appamāṇārammaṇā**.
+
+<span class="unit-anchor" id="source-2417"></span>
+Kusalato  cattāro kiriyato cattāroti aṭṭha ñāṇavippayuttacittuppādā sekkhaputhujjanakhīṇāsavānaṃ asakkaccadānapaccavekkhaṇadhammasavanādīsu kāmāvacaradhamme ārabbha pavattikāle parittārammaṇā. Atipaguṇānaṃ paṭhamajjhānādīnaṃ paccavekkhaṇakāle mahaggatārammaṇā. Kasiṇanimittādipaññattipaccavekkhaṇakāle navattabbārammaṇā. Akusalato cattāro diṭṭhigatasampayuttacittuppādā pañcapaṇṇāsāya kāmāvacaradhammānaṃ ‘satto satto’ti parāmasanaassādanābhinandanakāle parittārammaṇā. Tenevākārena sattavīsati mahaggatadhamme ārabbha pavattikāle mahaggatārammaṇā. Paṇṇattidhamme ārabbha pavattanakāle siyā navattabbārammaṇā. Diṭṭhivippayuttānaṃ teyeva dhamme ārabbha kevalaṃ assādanābhinandanavasena, pavattiyaṃ paṭighasampayuttānaṃ domanassavasena, vicikicchāsampayuttacittuppādassa aniṭṭhaṅgatavasena, uddhaccasahagatassa vikkhepavasena avūpasamavasena ca pavattiyaṃ parittamahaggatanavattabbārammaṇatā veditabbā. Etesu pana ekadhammopi appamāṇe ārabbha pavattituṃ na sakkoti, tasmā na appamāṇārammaṇā.
+
+<span class="unit-anchor" id="source-2418"></span>
+Kusalato cattāro kiriyato cattāroti aṭṭha ñāṇasampayuttacittuppādā sekkhaputhujjanakhīṇāsavānaṃ sakkaccadānapaccavekkhaṇadhammasavanādīsu yathāvuttappakāre dhamme ārabbha pavattikāle parittamahaggatanavattabbārammaṇā honti. Gotrabhukāle lokuttaradhamme paccavekkhaṇakāle ca nesaṃ **appamāṇārammaṇatā** veditabbā.
