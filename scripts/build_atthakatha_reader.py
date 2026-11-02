@@ -1,6 +1,6 @@
 """Structured commentary readers, distinct from the seven completed Mūla books."""
 from pathlib import Path
-from urllib.parse import quote, unquote, urlsplit
+from urllib.parse import quote, unquote, urlsplit, urlunsplit
 import hashlib
 import html
 import json
@@ -26,7 +26,7 @@ def plain(token):
     return ''.join(c.content for c in token.children or [] if c.type in ('text', 'code_inline'))
 
 
-def render(text):
+def render(text, chapter_links=None):
     headings = []
     tokens = MD.parse(text)
     for i, token in enumerate(tokens):
@@ -40,8 +40,11 @@ def render(text):
             href = child.attrGet('href') or ''
             u = urlsplit(href)
             if not u.scheme and not u.netloc and u.path:
-                if unquote(u.path) == 'README.md':
+                path = unicodedata.normalize('NFC', unquote(u.path))
+                if path == 'README.md':
                     child.attrSet('href', 'index.html')
+                elif path in (chapter_links or {}):
+                    child.attrSet('href', urlunsplit(('', '', quote(chapter_links[path]), u.query, u.fragment)))
                 else:
                     raise ValueError('Unmapped local commentary link: ' + href)
     return MD.renderer.render(tokens, MD.options, {}), headings
@@ -90,6 +93,7 @@ def build_atthakatha(out):
         assert hashlib.sha256(encoded).hexdigest() == source['sha256'] == c['source_sha256']
         assert [p['i'] for p in source['paras']] == list(range(c['source_total']))
         chapters = c['chapters']
+        chapter_links = {unicodedata.normalize('NFC', ch['file']): unicodedata.normalize('NFC', ch['file']).removesuffix('.md') + '.html' for ch in chapters}
         rows, ranges, rendered = [], [], []
         for index, chapter in enumerate(chapters):
             start, end = chapter['source_from'], chapter['source_to']
@@ -113,7 +117,7 @@ def build_atthakatha(out):
             provenance = next((p for p in paragraphs if p.startswith('स्रोत: ') and 'SHA-256' in p), '')
             if provenance:
                 paragraphs.remove(provenance)
-            content, headings = render('\n\n'.join(paragraphs))
+            content, headings = render('\n\n'.join(paragraphs), chapter_links)
             tools = ('<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत">'
                      f'<a href="index.html">पाठ-सूची</a><a href="{quote(original_page)}">मूल पाली अट्ठकथा</a>'
                      f'<a href="documents/{quote(name)}" download>हिंदी Markdown</a></nav></div>')
