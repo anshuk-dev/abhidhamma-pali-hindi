@@ -1,0 +1,18 @@
+# संज्ञा और चेतना — पहचानना और सहजात धर्मों को प्रवृत्त करना
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-1164"></span>
+Nīlādibhedaṃ ārammaṇaṃ sañjānātīti **saññā**. Sā sañjānanalakkhaṇā paccābhiññāṇarasā. Catubhūmikasaññā hi nosañjānanalakkhaṇā nāma natthi. Sabbā sañjānanalakkhaṇāva. Yā panettha abhiññāṇena sañjānāti sā paccābhiññāṇarasā nāma hoti.
+
+<span class="unit-anchor" id="source-1165"></span>
+Tassā, vaḍḍhakissa dārumhi abhiññāṇaṃ katvā puna tena abhiññāṇena taṃ paccābhijānanakāle, purisassa kāḷatilakādiabhiññāṇaṃ sallakkhetvā puna tena abhiññāṇena asuko nāma esoti tassa paccābhijānanakāle, rañño piḷandhanagopakabhaṇḍāgārikassa tasmiṃ tasmiṃ piḷandhane nāmapaṇṇakaṃ bandhitvā ‘asukaṃ piḷandhanaṃ nāma āharā’ti vutte dīpaṃ jāletvā ratanagabbhaṃ pavisitvā paṇṇaṃ vācetvā tassa tasseva piḷandhanassa āharaṇakāle ca pavatti veditabbā.
+
+<span class="unit-anchor" id="source-1166"></span>
+Aparo nayo – sabbasaṅgāhikavasena hi sañjānanalakkhaṇā saññā. Punasañjānanapaccayanimittakaraṇarasā, dāruādīsu tacchakādayo viya. Yathāgahitanimittavasena abhinivesakaraṇapaccupaṭṭhānā, hatthidassakaandhā viya. Ārammaṇe anogāḷhavuttitāya  aciraṭṭhānapaccupaṭṭhānā vā, vijju viya. Yathāupaṭṭhitavisayapadaṭṭhānā, tiṇapurisakesu migapotakānaṃ ‘purisā’ti uppannasaññā viya. Yā panettha ñāṇasampayuttā hoti sā saññā ñāṇameva anuvattati. Sasambhārapathavīādīsu sesadhammā pathavīādīni viyāti veditabbā.
+
+<span class="unit-anchor" id="source-1167"></span>
+Cetayatīti  **cetanā** saddhiṃ attanā sampayuttadhamme ārammaṇe abhisandahatīti attho. Sā cetayitalakkhaṇā, cetanābhāvalakkhaṇāti attho. Āyūhanarasā. Catubhūmikacetanā hi nocetayitalakkhaṇā nāma natthi. Sabbā cetayitalakkhaṇāva. Āyūhanarasatā pana kusalākusalesu eva hoti. Kusalākusalakammāyūhanaṭṭhānañhi patvā sesasampayuttadhammānaṃ ekadesamattakameva kiccaṃ hoti. Cetanā pana atirekaussāhā atirekavāyāmā, diguṇussāhā diguṇavāyāmā. Tenāhu porāṇā – ‘‘thāvariyasabhāvasaṇṭhitā ca panesā cetanā’’ti. **Thāvariyo**ti khettasāmī vuccati. Yathā khettasāmī puriso pañcapaṇṇāsa balipurise gahetvā ‘lāyissāmī’ti ekato khettaṃ otarati. Tassa atireko ussāho atireko vāyāmo, diguṇo ussāho diguṇo vāyāmo hoti, ‘nirantaraṃ gaṇhathā’tiādīni vadati, sīmaṃ ācikkhati, tesaṃ surābhattagandhamālādīni jānāti, maggaṃ samakaṃ harati. Evaṃsampadamidaṃ veditabbaṃ. Khettasāmipuriso viya hi cetanā. Pañcapaṇṇāsa balipurisā viya cittaṅgavasena uppannā pañcapaṇṇāsa kusalā dhammā. Khettasāmipurisassa diguṇussāhadiguṇavāyāmakaraṇakālo viya kusalākusalakammāyūhanaṭṭhānaṃ patvā cetanāya diguṇussāho diguṇavāyāmo hoti. Evamassā āyūhanarasatā veditabbā.
+
+<span class="unit-anchor" id="source-1168"></span>
+Sā panesā saṃvidahanapaccupaṭṭhānā. Saṃvidahamānā hi ayaṃ upaṭṭhāti, sakiccaparakiccasādhakā, jeṭṭhasissamahāvaḍḍhakīādayo viya. Yathā hi jeṭṭhasisso upajjhāyaṃ dūratova āgacchantaṃ disvā sayaṃ adhīyamāno itarepi dārake attano attano ajjhayanakamme pavattayati, tasmiñhi adhīyituṃ āraddhe tepi adhīyanti, tadanuvattitāya. Yathā ca mahāvaḍḍhakī sayaṃ tacchanto itarepi tacchake attano attano  tacchanakamme pavattayati, tasmiñhi tacchituṃ āraddhe tepi tacchanti, tadanuvattitāya. Yathā ca yodhanāyako sayaṃ yujjhamāno itarepi yodhe sampahāravuttiyaṃ pavattayati, tasmiñhi yujjhituṃ āraddhe tepi anivattamānā yujjhanti, tadanuvattitāya. Evamesāpi attano kiccena ārammaṇe pavattamānā aññepi sampayuttadhamme attano attano kiriyāya pavatteti. Tassā hi attano kiccaṃ āraddhāya, taṃsampayuttāpi ārabhanti. Tena vuttaṃ – ‘sakiccaparakiccasādhakā, jeṭṭhasissamahāvaḍḍhakīādayo viyā’ti. Accāyikakammānussaraṇādīsu ca panāyaṃ sampayuttānaṃ ussāhanabhāvena pavattamānā pākaṭā hotīti veditabbā.
