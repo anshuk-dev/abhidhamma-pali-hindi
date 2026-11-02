@@ -1,0 +1,12 @@
+# विचिकित्सा के आठ विषय
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-2238"></span>
+**Satthari kaṅkhatī**ti satthu sarīre vā guṇe vā ubhayattha vā kaṅkhati. Sarīre kaṅkhamāno ‘dvattiṃsavaralakkhaṇapaṭimaṇḍitaṃ nāma sarīraṃ atthi nu kho natthī’ti kaṅkhati. Guṇe kaṅkhamāno ‘atītānāgatapaccuppannajānanasamatthaṃ sabbaññutañāṇaṃ atthi nu kho natthī’ti kaṅkhati. Ubhayattha kaṅkhamāno ‘asītianubyañjanabyāmappabhānurañjitāya sarīranipphattiyā samannāgato sabbañeyyajānanasamatthaṃ sabbaññutaññāṇaṃ paṭivijjhitvā ṭhito lokatārako buddho nāma atthi nu kho natthī’ti kaṅkhati. Ayañhissa attabhāve guṇe vā kaṅkhanato ubhayattha kaṅkhati nāma. **Vicikicchatī**ti ārammaṇaṃ nicchetuṃ asakkonto kicchati kilamati. **Nādhimuccatī**ti tattheva adhimokkhaṃ na labhati. **Na sampasīdatī**ti cittaṃ anāvilaṃ katvā pasīdituṃ na sakkoti, guṇesu nappasīdati.
+
+<span class="unit-anchor" id="source-2239"></span>
+**Dhamme kaṅkhatī**tiādīsu pana ‘kilese pajahantā cattāro ariyamaggā, paṭippassaddhakilesāni cattāri sāmaññaphalāni, maggaphalānaṃ ārammaṇapaccayabhūtaṃ amataṃ mahānibbānaṃ nāma atthi nu kho natthī’ti kaṅkhantopi ‘ayaṃ dhammo niyyāniko nu kho aniyyāniko’ti kaṅkhantopi **dhamme kaṅkhati**  nāma. ‘Cattāro  maggaṭṭhakā cattāro phalaṭṭhakāti idaṃ saṅgharatanaṃ atthi nu kho natthī’ti kaṅkhantopi, ‘ayaṃ saṅgho suppaṭipanno nu kho duppaṭipanno’ti kaṅkhantopi, ‘etasmiṃ saṅgharatane dinnassa vipākaphalaṃ atthi nu kho natthī’ti kaṅkhantopi **saṅghe kaṅkhati** nāma. ‘Tisso pana sikkhā atthi nu kho natthī’ti kaṅkhantopi, ‘tisso sikkhā sikkhitapaccayena ānisaṃso atthi nu kho natthī’ti kaṅkhantopi **sikkhāya kaṅkhati** nāma.
+
+<span class="unit-anchor" id="source-2240"></span>
+Pubbanto  vuccati atītāni khandhadhātāyatanāni. Aparanto anāgatāni. Tattha atītesu khandhādīsu ‘atītāni nu kho, na nu kho’ti kaṅkhanto **pubbante kaṅkha**ti nāma. Anāgatesu ‘anāgatāni nu kho, na nu kho’ti kaṅkhanto **aparante kaṅkhati** nāma. Ubhayattha kaṅkhanto **pubbantāparante kaṅkhati** nāma. ‘Dvādasapadikaṃ paccayavaṭṭaṃ atthi nu kho natthī’ti kaṅkhanto **idappaccayatāpaṭiccasamuppannesu dhammesu kaṅkhati** nāma. Tatrāyaṃ vacanattho – imesaṃ jarāmaraṇādīnaṃ paccayā ‘idappaccayā’. Idappaccayānaṃ bhāvo ‘idappaccayatā’. Idappaccayā eva vā ‘idappaccayatā’; jātiādīnametaṃ adhivacanaṃ. Jātiādīsu taṃ taṃ paṭicca āgamma samuppannāti ‘paṭiccasamuppannā’. Idaṃ vuttaṃ hoti – idappaccayatāya ca paṭiccasamuppannesu ca dhammesu kaṅkhatīti.
