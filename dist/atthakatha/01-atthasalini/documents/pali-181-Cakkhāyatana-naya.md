@@ -1,0 +1,24 @@
+# चक्षुरायतन के चौदह नाम और बावन नय
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-2053"></span>
+Cakkhu ca taṃ āyatanañcāti **cakkhāyatanaṃ. Yaṃ cakkhu catunnaṃ mahābhūtānaṃ upādāya pasādo**ti idhāpi upayogattheyeva sāmivacanaṃ; cattāri mahābhūtāni  upādiyitvā pavattappasādoti attho. Iminā pasādacakkhumeva gaṇhāti, sesacakkhuṃ paṭikkhipati. Yaṃ pana indriyagocarasutte ‘‘ekaṃ mahābhūtaṃ upādāya  pasādo pathavīdhātuyā tīhi mahābhūtehi saṅgahito āpodhātuyā ca tejodhātuyā ca vāyodhātuyā ca,’’ catuparivattasutte ‘‘dvinnaṃ mahābhūtānaṃ upādāya pasādo pathavīdhātuyā ca āpodhātuyā ca dvīhi mahābhūtehi saṅgahito tejodhātuyā ca vāyodhātuyā cā’’ti vuttaṃ, taṃ pariyāyena vuttaṃ. Ayañhi suttantikakathā nāma pariyāyadesanā. Yo ca catunnaṃ mahābhūtānaṃ upādāya pasādo so tesu ekekassāpi dinnaṃ dvinnampi pasādoyevāti iminā pariyāyena tattha desanā āgatā. Abhidhammo pana nippariyāyadesanā nāma. Tasmā idha ‘catunnaṃ mahābhūtānaṃ upādāya pasādo’ti vuttaṃ.
+
+<span class="unit-anchor" id="source-2054"></span>
+‘Ayaṃ me attā’ti bālajanena pariggahitattā attabhāvo vuccati sarīrampi khandhapañcakampi. Tasmiṃ pariyāpanno tannissitoti **attabhāvapariyāpanno** cakkhuviññāṇena passituṃ na sakkāti **anidassano**. Paṭighaṭṭanānighaṃso ettha jāyatīti **sappaṭigho**.
+
+<span class="unit-anchor" id="source-2055"></span>
+**Yenā**tiādīsu ayaṃ saṅkhepattho – yena karaṇabhūtena cakkhunā ayaṃ satto idaṃ vuttappakāraṃ rūpaṃ atīte passi vā, vattamāne passati vā, anāgate passissati vā, sacassa aparibhinnaṃ cakkhu bhaveyya, athānena āpāthagataṃ rūpaṃ passe vā, atītaṃ vā rūpaṃ atītena cakkhunā passi, paccuppannaṃ paccuppannena passati, anāgataṃ anāgatena passissati, sace taṃ rūpaṃ cakkhussa āpāthaṃ āgaccheyya cakkhunā taṃ rūpaṃ passeyyāti idamettha parikappavacanaṃ. Dassanapariṇāyakaṭṭhena **cakkhuṃpetaṃ,** sañjātisamosaraṇaṭṭhena **cakkhāyatanaṃpetaṃ,** suññatabhāvanissattaṭṭhena **cakkhudhātupesā**. Dassanalakkhaṇe indaṭṭhaṃ kāretīti **cakkhundriyaṃpetaṃ**. Lujjanapalujjanaṭṭhena **lokopeso**. Vaḷañjanaṭṭhena **dvārāpesā**. Apūraṇīyaṭṭhena **samuddopeso**. Parisuddhaṭṭhena **paṇḍaraṃpetaṃ**. Phassādīnaṃ abhijāyanaṭṭhena **khettaṃpetaṃ**. Tesaṃyeva patiṭṭhānaṭṭhena **vatthuṃpetaṃ**. Samavisamaṃ dassentaṃ attabhāvaṃ netīti **nettaṃpetaṃ**. Tenevaṭṭhena **nayanaṃpetaṃ**. Sakkāyapariyāpannaṭṭhena  **orimaṃ tīraṃpetaṃ**. Bahusādhāraṇaṭṭhena assāmikaṭṭhena ca **suñño gāmopeso**ti.
+
+<span class="unit-anchor" id="source-2056"></span>
+Ettāvatā ‘passi vā’tiādīhi catūhi padehi cakkhuṃpetantiādīni cuddasa nāmāni yojetvā cakkhāyatanassa cattāro vavatthāpananayā vuttāti veditabbā. Kathaṃ? Ettha hi yena cakkhunā anidassanena sappaṭighena rūpaṃ sanidassanaṃ sappaṭighaṃ passi vā cakkhuṃpetaṃ…pe… suñño gāmopeso, idaṃ taṃ rūpaṃ cakkhāyatananti ayameko nayo. Evaṃ sesāpi veditabbā.
+
+<span class="unit-anchor" id="source-2057"></span>
+Idāni yasmā vijjuniccharaṇādikālesu anoloketukāmassāpi rūpaṃ cakkhupasādaṃ ghaṭṭeti, tasmā taṃ ākāraṃ dassetuṃ dutiyo niddesavāro āraddho. Tattha **yamhi cakkhumhī**ti yamhi adhikaraṇabhūte cakkhumhi. **Rūpa**nti paccattavacanametaṃ. Tattha **paṭihaññi vā**ti atītattho. **Paṭihaññati**  **vā**ti paccuppannattho. **Paṭihaññissati vā**ti anāgatattho. **Paṭihaññe vā**ti vikappanattho. Atītañhi rūpaṃ atīte cakkhusmiṃ paṭihaññi nāma. Paccuppannaṃ paccuppanne paṭihaññati nāma. Anāgataṃ anāgate paṭihaññissati nāma. Sace taṃ rūpaṃ cakkhussa āpāthaṃ āgaccheyya, cakkhumhi paṭihaññeyya taṃ rūpanti ayamettha parikappo. Atthato pana pasādaṃ ghaṭṭayamānameva rūpaṃ paṭihaññati nāma. Idhāpi purimanayeneva cattāro vavatthāpananayā veditabbā.
+
+<span class="unit-anchor" id="source-2058"></span>
+Idāni yasmā attano icchāya oloketukāmassa rūpe cakkhuṃ upasaṃharato cakkhu rūpasmiṃ paṭihaññati, tasmā taṃ ākāraṃ dassetuṃ tatiyo niddesavāro āraddho. So atthato pākaṭoyeva. Ettha pana cakkhu ārammaṇaṃ sampaṭicchamānameva rūpamhi paṭihaññati nāma. Idhāpi purimanayeneva cattāro vavatthāpananayā veditabbā.
+
+<span class="unit-anchor" id="source-2059"></span>
+Ito  paraṃ phassapañcamakānaṃ uppattidassanavasena pañca, tesaṃyeva ārammaṇapaṭibaddhauppattidassanavasena pañcāti, dasa vārā dassitā. Tattha **cakkhuṃ nissāyā**ti cakkhuṃ nissāya, paccayaṃ katvā. **Rūpaṃ ārabbhā**ti rūpārammaṇaṃ āgamma, sandhāya, paṭicca. Iminā cakkhupasādavatthukānaṃ phassādīnaṃ purejātapaccayena  cakkhudvārajavanavīthipariyāpannānaṃ ārammaṇādhipatiārammaṇūpanissayapaccayehi rūpassa paccayabhāvo dassito. Itaresu pañcasu vāresu rūpaṃ ārammaṇamassāti rūpārammaṇoti evaṃ ārammaṇapaccayamatteneva paccayabhāvo dassito. Yathā pana purimesu tīsu, evaṃ imesupi dasasu vāresu cattāro cattāro vavatthāpananayā veditabbā. Evaṃ katamaṃ taṃ rūpaṃ cakkhāyatananti pucchāya uddhaṭaṃ cakkhuṃ ‘idaṃ ta’nti nānappakārato dassetuṃ, purimā tayo, ime dasāti, terasa niddesavārā dassitā. Ekekasmiñcettha catunnaṃ catunnaṃ vavatthāpananayānaṃ āgatattā dvipaññāsāya nayehi paṭimaṇḍetvāva dassitāti veditabbā.
