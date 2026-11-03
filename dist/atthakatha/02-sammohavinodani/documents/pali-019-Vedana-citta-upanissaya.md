@@ -1,0 +1,15 @@
+# वेदना, चित्त-प्रक्रिया और उपनिश्रय
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-150"></span>
+Idāni  atthavaṇṇanā hoti. Tattha sattavidhaniddeso tāva uttānatthoyeva. Catuvīsatividhaniddese **cakkhusamphassapaccayā vedanākkhandho atthi kusalo**ti kāmāvacaraaṭṭhakusalacittavasena veditabbo. **Atthi akusalo**ti dvādasaakusalacittavasena veditabbo. **Atthi abyākato**ti tisso manodhātuyo, tisso ahetukamanoviññāṇadhātuyo, aṭṭha mahāvipākāni, dasa kāmāvacarakiriyāti catuvīsatiyā cittānaṃ vasena veditabbo.
+
+<span class="unit-anchor" id="source-151"></span>
+Tattha aṭṭha kusalāni dvādasa akusalāni ca javanavasena labbhanti. Kiriyamanodhātu āvajjanavasena labbhati. Dve vipākamanodhātuyo sampaṭicchanavasena, tisso vipākamanoviññāṇadhātuyo santīraṇatadārammaṇavasena, kiriyāhetukamanoviññāṇadhātu voṭṭhabbanavasena, aṭṭha mahāvipākacittāni tadārammaṇavasena, nava kiriyacittāni javanavasena labbhanti. Sotaghānajivhākāyadvāresupi eseva nayo.
+
+<span class="unit-anchor" id="source-152"></span>
+Manodvāre pana **atthi kusalo**ti catubhūmakakusalavasena kathitaṃ, **atthi akusalo**ti dvādasaakusalavasena. **Atthi abyākato**ti ekādasannaṃ kāmāvacaravipākānaṃ, dasannaṃ kiriyānaṃ, navannaṃ rūpāvacarārūpāvacarakiriyānaṃ, catunnaṃ sāmaññaphalānanti catuttiṃsacittuppādavasena kathitaṃ. Tattha catubhūmakakusalañceva akusalañca javanavasena labbhati. Kiriyato ahetukamanoviññāṇadhātu āvajjanavasena, ekādasa vipākacittāni tadārammaṇavasena, tebhūmakakiriyā ceva sāmaññaphalāni ca javanavaseneva labbhanti. Tāni sattavidhādīsu yattha katthaci ṭhatvā kathetuṃ vaṭṭanti. Tiṃsavidhe pana ṭhatvā dīpiyamānāni sukhadīpanāni hontīti tiṃsavidhasmiṃyeva ṭhatvā dīpayiṃsu.
+
+<span class="unit-anchor" id="source-153"></span>
+Etāni hi sabbānipi cittāni cakkhudvāre upanissayakoṭiyā, samatikkamavasena, bhāvanāvasenāti tīhākārehi labbhanti. Tathā sotadvāramanodvāresupi. Ghānajivhākāyadvāresu pana samatikkamavasena, bhāvanāvasenāti dvīhevākārehi labbhantīti veditabbāni. Kathaṃ? Idha bhikkhu vihāracārikaṃ caramāno kasiṇamaṇḍalaṃ disvā ‘kiṃ nāmeta’nti pucchitvā  ‘kasiṇamaṇḍala’nti vutte puna ‘kiṃ iminā karontī’ti pucchati. Athassa ācikkhanti – ‘evaṃ bhāvetvā jhānāni uppādetvā, samāpattipadaṭṭhānaṃ vipassanaṃ vaḍḍhetvā, arahattaṃ pāpuṇantī’ti. Ajjhāsayasampanno kulaputto ‘bhāriyaṃ eta’nti asallakkhetvā ‘mayāpi esa guṇo  nibbattetuṃ vaṭṭati, na kho pana sakkā esa nipajjitvā niddāyantena nibbattetuṃ, āditova vīriyaṃ kātuṃ sīlaṃ sodhetuṃ vaṭṭatī’ti cintetvā sīlaṃ sodheti. Tato sīle patiṭṭhāya dasa palibodhe upacchinditvā, ticīvaraparamena santosena santuṭṭho, ācariyupajjhāyānaṃ vattapaṭivattaṃ katvā, kammaṭṭhānaṃ uggaṇhitvā, kasiṇaparikammaṃ katvā, samāpattiyo uppādetvā, samāpattipadaṭṭhānaṃ vipassanaṃ vaḍḍhetvā, arahattaṃ pāpuṇāti. Tattha sabbāpi parikammavedanā kāmāvacarā, aṭṭhasamāpattivedanā rūpāvacarārūpāvacarā, maggaphalavedanā lokuttarāti evaṃ cakkhuviññāṇaṃ catubhūmikavedanānibbattiyā balavapaccayo hotīti catubhūmikavedanā cakkhusamphassapaccayā nāma jātā. Evaṃ tāva **‘upanissayavasena’** labbhanti.
