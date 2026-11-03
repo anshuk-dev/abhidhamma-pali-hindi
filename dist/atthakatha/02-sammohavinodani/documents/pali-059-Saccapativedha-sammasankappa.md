@@ -1,0 +1,24 @@
+# सत्य का प्रतिवेध और सम्यक्संकल्प
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-525"></span>
+**Sammādiṭṭhi**niddese ‘‘dukkhe ñāṇa’’ntiādinā catusaccakammaṭṭhānaṃ dassitaṃ. Tattha purimāni dve saccāni vaṭṭaṃ, pacchimāni vivaṭṭaṃ. Tesu bhikkhuno vaṭṭe kammaṭṭhānābhiniveso hoti, vivaṭṭe natthi abhiniveso. Purimāni hi dve saccāni ‘‘pañcakkhandhā dukkhaṃ, taṇhā samudayo’’ti evaṃ saṅkhepena ca ‘‘katame pañcakkhandhā? Rūpakkhandho’’tiādinā nayena vitthārena ca ācariyassa santike uggaṇhitvā vācāya punappunaṃ parivattento yogāvacaro kammaṃ karoti; itaresu pana dvīsu saccesu ‘‘nirodhasaccaṃ iṭṭhaṃ kantaṃ manāpaṃ, maggasaccaṃ iṭṭhaṃ kantaṃ manāpa’’nti evaṃ savaneneva kammaṃ karoti. So evaṃ kammaṃ karonto cattāri saccāni ekena paṭivedhena paṭivijjhati, ekābhisamayena abhisameti; dukkhaṃ  pariññāpaṭivedhena paṭivijjhati, samudayaṃ pahānapaṭivedhena, nirodhaṃ sacchikiriyapaṭivedhena, maggaṃ bhāvanāpaṭivedhena paṭivijjhati; dukkhaṃ pariññābhisamayena…pe… maggaṃ bhāvanābhisamayena abhisameti.
+
+<span class="unit-anchor" id="source-526"></span>
+Evamassa pubbabhāge dvīsu saccesu uggahaparipucchāsavanadhāraṇasammasanapaṭivedho hoti, dvīsu savanapaṭivedhoyeva; aparabhāge tīsu kiccato paṭivedho hoti, nirodhe ārammaṇapaṭivedho. Tattha sabbampi paṭivedhañāṇaṃ lokuttaraṃ, savanadhāraṇasammasanañāṇaṃ lokiyaṃ kāmāvacaraṃ, paccavekkhaṇā pana pattasaccassa hoti. Ayañca ādikammiko. Tasmā sā idha na vuttā. Imassa ca bhikkhuno pubbe pariggahato ‘dukkhaṃ parijānāmi, samudayaṃ pajahāmi, nirodhaṃ sacchikaromi, maggaṃ bhāvemī’ti ābhogasamannāhāramanasikārapaccavekkhaṇā natthi, pariggahato paṭṭhāya hoti; aparabhāge pana dukkhaṃ pariññātameva hoti…pe… maggo bhāvitova hoti.
+
+<span class="unit-anchor" id="source-527"></span>
+Tattha dve saccāni duddasattā gambhīrāni, dve gambhīrattā duddasāni. Dukkhasaccañhi uppattito pākaṭaṃ; khāṇukaṇṭakappahārādīsu ‘aho dukkha’nti vattabbatampi āpajjati. Samudayampi  khāditukāmatābhuñjitukāmatādivasena uppattito pākaṭaṃ. Lakkhaṇapaṭivedhato pana ubhayampi gambhīraṃ. Iti tāni duddasattā gambhīrāni. Itaresaṃ pana dvinnaṃ dassanatthāya payogo bhavaggagahaṇatthaṃ hatthappasāraṇaṃ viya, avīciphusanatthaṃ pādappasāraṇaṃ viya, satadhā bhinnavālassa koṭiyā koṭiṃ paṭipādanaṃ viya ca hoti. Iti tāni gambhīrattā duddasāni. Evaṃ duddasattā gambhīresu gambhīrattā ca duddasesu catūsu saccesu uggahādivasena pubbabhāgañāṇuppattiṃ sandhāya idaṃ ‘‘dukkhe ñāṇa’’ntiādi vuttaṃ. Paṭivedhakkhaṇe pana ekameva ñāṇaṃ hoti.
+
+<span class="unit-anchor" id="source-528"></span>
+**Sammāsaṅkappa**niddese kāmato nissaṭoti **nekkhammasaṅkappo**. Byāpādato nissaṭoti **abyāpādasaṅkappo**. Vihiṃsāya nissaṭoti **avihiṃsāsaṅkappo**. Tattha nekkhammavitakko kāmavitakkassa padaghātaṃ padacchedaṃ karonto  uppajjati, abyāpādavitakko byāpādavitakkassa, avihiṃsāvitakko vihiṃsāvitakkassa. Nekkhammavitakko ca kāmavitakkassa paccanīko hutvā uppajjati, abyāpādaavihiṃsāvitakkā byāpādavihiṃsāvitakkānaṃ.
+
+<span class="unit-anchor" id="source-529"></span>
+Tattha yogāvacaro kāmavitakkassa padaghātanatthaṃ kāmavitakkaṃ vā sammasati aññaṃ vā pana kiñci saṅkhāraṃ. Athassa vipassanākkhaṇe vipassanāsampayutto saṅkappo tadaṅgavasena kāmavitakkassa padaghātaṃ padacchedaṃ karonto uppajjati, vipassanaṃ ussukkāpetvā maggaṃ pāpeti. Athassa maggakkhaṇe maggasampayutto saṅkappo samucchedavasena kāmavitakkassa padaghātaṃ padacchedaṃ karonto uppajjati; byāpādavitakkassāpi padaghātanatthaṃ byāpādavitakkaṃ vā aññaṃ vā saṅkhāraṃ sammasati; vihiṃsāvitakkassa padaghātanatthaṃ vihiṃsāvitakkaṃ vā aññaṃ vā saṅkhāraṃ sammasati. Athassa vipassanākkhaṇeti sabbaṃ purimanayeneva yojetabbaṃ.
+
+<span class="unit-anchor" id="source-530"></span>
+Kāmavitakkādīnaṃ  pana tiṇṇaṃ pāḷiyaṃ vibhattesu aṭṭhatiṃsārammaṇesu ekakammaṭṭhānampi apaccanīkaṃ nāma natthi. Ekantato pana kāmavitakkassa tāva asubhesu paṭhamajjhānameva paccanīkaṃ, byāpādavitakkassa mettāya tikacatukkajjhānāni, vihiṃsāvitakkassa karuṇāya tikacatukkajjhānāni. Tasmā asubhe parikammaṃ katvā jhānaṃ samāpannassa samāpattikkhaṇe jhānasampayutto saṅkappo vikkhambhanavasena kāmavitakkassa paccanīko hutvā uppajjati. Jhānaṃ pādakaṃ katvā vipassanaṃ paṭṭhapentassa vipassanākkhaṇe vipassanāsampayutto saṅkappo tadaṅgavasena kāmavitakkassa paccanīko hutvā uppajjati. Vipassanaṃ ussukkāpetvā maggaṃ pāpentassa maggakkhaṇe  maggasampayutto saṅkappo samucchedavasena kāmavitakkassa paccanīko hutvā uppajjati. Evaṃ uppanno nekkhammasaṅkappoti vuccatīti veditabbo.
+
+<span class="unit-anchor" id="source-531"></span>
+Mettāya pana parikammaṃ katvā, karuṇāya parikammaṃ katvā jhānaṃ samāpajjatīti sabbaṃ purimanayeneva yojetabbaṃ. Evaṃ uppanno abyāpādasaṅkappoti vuccati, avihiṃsāsaṅkappoti ca vuccatīti  veditabbo. Evamete nekkhammasaṅkappādayo vipassanājhānavasena uppattīnaṃ nānattā pubbabhāge nānā; maggakkhaṇe pana imesu tīsu ṭhānesu uppannassa akusalasaṅkappassa padacchedato anuppattisādhanavasena maggaṅgaṃ pūrayamāno ekova kusalasaṅkappo uppajjati. Ayaṃ sammāsaṅkappo nāma.

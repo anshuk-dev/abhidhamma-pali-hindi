@@ -1,0 +1,12 @@
+# मार्ग में विद्या, आचरण और तीन शिक्षाएँ
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-540"></span>
+Tattha lokiyamagge sabbāneva maggaṅgāni yathānurūpaṃ chasu ārammaṇesu aññatarārammaṇāni honti. Lokuttaramagge pana catusaccapaṭivedhāya pavattassa ariyassa nibbānārammaṇaṃ avijjānusayasamugghātakaṃ paññācakkhu sammādiṭṭhi. Tathā sampannadiṭṭhissa taṃsampayuttaṃ tividhamicchāsaṅkappasamugghātakaṃ cetaso nibbānapadābhiniropanaṃ sammāsaṅkappo. Tathā passantassa vitakkentassa ca taṃsampayuttāva catubbidhavacīduccaritasamugghātikāya micchāvācāya virati sammāvācā. Tathā viramantassa taṃsampayuttāva micchākammantasamucchedikā tividhakāyaduccaritavirati sammākammanto. Tesaṃyeva sammāvācākammantānaṃ vodānabhūtā taṃsampayuttāva kuhanādisamucchedikā micchāājīvavirati sammāājīvo. Imissā sammāvācākammantājīvasaṃkhātāya sīlabhūmiyaṃ patiṭṭhamānassa tadanurūpo taṃsampayuttova kosajjasamucchedako  anuppannuppannānaṃ akusalakusalānaṃ anuppādapahānuppādaṭṭhitisādhako ca vīriyārambho sammāvāyāmo. Evaṃ vāyamantassa taṃsampayuttova micchāsativiniddhunanako kāyādīsu kāyānupassanādisādhako ca cetaso asammoso sammāsati. Iti anuttarāya satiyā suvihitacittārakkhassa taṃsampayuttāva micchāsamādhisamugghātikā cittekaggatā sammāsamādhīti. Esa  lokuttaro ariyo aṭṭhaṅgiko maggo yo saha lokiyena maggena dukkhanirodhagāminī paṭipadāti saṅkhaṃ gato.
+
+<span class="unit-anchor" id="source-541"></span>
+So kho panesa maggo sammādiṭṭhisaṅkappānaṃ vijjāya, sesadhammānaṃ caraṇena saṅgahitattā **vijjā ceva caraṇañca**. Tathā tesaṃ dvinnaṃ vipassanāyānena, itaresaṃ samathayānena saṅgahitattā **samatho ceva vipassanā ca**. Tesaṃ vā dvinnaṃ paññākkhandhena, tadanantarānaṃ tiṇṇaṃ sīlakkhandhena, avasesānaṃ samādhikkhandhena adhipaññāadhisīlaadhicittasikkhāhi ca saṅgahitattā **khandhattayañceva sikkhāttayañca** hoti; yena samannāgato ariyasāvako dassanasamatthehi cakkhūhi gamanasamatthehi ca  pādehi samannāgato addhiko viya vijjācaraṇasampanno hutvā vipassanāyānena kāmasukhallikānuyogaṃ, samathayānena attakilamathānuyoganti antadvayaṃ parivajjetvā majjhimapaṭipadaṃ paṭipanno paññākkhandhena mohakkhandhaṃ, sīlakkhandhena dosakkhandhaṃ, samādhikkhandhena ca lobhakkhandhaṃ padālento adhipaññāsikkhāya paññāsampadaṃ, adhisīlasikkhāya sīlasampadaṃ, adhicittasikkhāya samādhisampadanti tisso sampattiyo patvā amataṃ nibbānaṃ sacchikaroti, ādimajjhapariyosānakalyāṇaṃ sattatiṃsabodhipakkhiyadhammaratanavicittaṃ sammattaniyāmasaṅkhātaṃ ariyabhūmiñca okkanto hotīti.
+
+<span class="unit-anchor" id="source-542"></span>
+Suttantabhājanīyavaṇṇanā.
