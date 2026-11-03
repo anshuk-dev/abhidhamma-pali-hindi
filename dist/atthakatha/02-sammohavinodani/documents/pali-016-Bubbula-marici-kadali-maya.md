@@ -1,0 +1,15 @@
+# बुलबुला, मृगतृष्णा, केले का तना और माया
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-131"></span>
+Yathā pana pubbuḷo asāro, evaṃ vedanāpi. Yathā ca so abalo, agayhupago, na sakkā taṃ gahetvā phalakaṃ vā āsanaṃ vā kātuṃ, gahitaggahitopi bhijjateva; evaṃ vedanāpi abalā, agayhupagā, na sakkā ‘niccā’ti vā ‘dhuvā’ti vā gahetuṃ, gahitāpi na tathā tiṭṭhati. Evaṃ agayhupagatāyapi vedanā **‘pubbuḷasadisā’**. Yathā pana tasmiṃ tasmiṃ udakabindumhi pubbuḷo uppajjati ceva nirujjhati ca, na ciraṭṭhitiko hoti; evaṃ vedanāpi uppajjati ceva nirujjhati ca, na ciraṭṭhitikā hoti, ekaccharakkhaṇe koṭisatasahassasaṅkhyā uppajjitvā nirujjhati. Yathā ca pubbuḷo udakatalaṃ, udakabinduṃ, udakajallakaṃ saṅkaḍḍhitvā puṭaṃ katvā gahaṇavātañcāti cattāri kāraṇāni paṭicca uppajjati; evaṃ vedanāpi vatthuṃ, ārammaṇaṃ, kilesajālaṃ, phassasaṅghaṭṭanañcāti cattāri kāraṇāni paṭicca uppajjati. Evampi vedanā pubbuḷasadisā.
+
+<span class="unit-anchor" id="source-132"></span>
+Saññāpi asārakaṭṭhena **‘marīcisadisā’**. Tathā agayhupagaṭṭhena; na hi sakkā taṃ gahetvā pivituṃ vā nhāyituṃ vā bhājanaṃ vā pūretuṃ. Apica yathā marīci vipphandati, sañjātūmivego  viya khāyati; evaṃ nīlasaññādibhedā saññāpi nīlādianubhavanatthāya phandati vipphandati. Yathā ca marīci mahājanaṃ vippalambheti, ‘paripuṇṇavāpī viya paripuṇṇanadī viya dissatī’ti vadāpeti; evaṃ saññāpi vippalambheti, ‘idaṃ nīlakaṃ subhaṃ sukhaṃ nicca’nti vadāpeti. Pītakādīsupi eseva nayo. Evaṃ vippalambhanenāpi marīcisadisā.
+
+<span class="unit-anchor" id="source-133"></span>
+Saṅkhārāpi asārakaṭṭhena **‘kadalikkhandhasadisā’**. Tathā agayhupagaṭṭhena. Yatheva hi kadalikkhandhato kiñci gahetvā na sakkā gopānasīādīnamatthāya upanetuṃ, upanītampi na tathā hoti; evaṃ saṅkhārāpi na sakkā niccādivasena gahetuṃ, gahitāpi na tathā honti. Yathā ca kadalikkhandho bahuvaṭṭisamodhāno hoti, evaṃ saṅkhārakkhandhopi bahudhammasamodhāno. Yathā ca kadalikkhandho nānālakkhaṇo, aññoyeva hi bāhirāya pattavaṭṭiyā vaṇṇo, añño tato abbhantarabbhantarānaṃ; evameva saṅkhārakkhandhopi aññadeva phassassa lakkhaṇaṃ, aññaṃ cetanādīnaṃ. Samodhānetvā pana saṅkhārakkhandhotveva vuccatīti. Evampi saṅkhārakkhandho kadalikkhandhasadiso.
+
+<span class="unit-anchor" id="source-134"></span>
+Viññāṇampi asārakaṭṭhena **‘māyāsadisaṃ’**. Tathā agayhupagaṭṭhena. Yathā ca māyā ittarā lahupaccupaṭṭhānā, evaṃ viññāṇaṃ. Tañhi tatopi ittaratarañceva lahupaccupaṭṭhānatarañca. Teneva hi cittena puriso āgato viya, gato viya, ṭhito viya, nisinno viya hoti. Aññadeva cāgamanakāle cittaṃ, aññaṃ gamanakālādīsu. Evampi viññāṇaṃ māyāsadisaṃ. Māyā ca mahājanaṃ vañceti, yaṃ kiñcideva ‘idaṃ suvaṇṇaṃ rajataṃ muttā’tipi gahāpeti. Viññāṇampi  mahājanaṃ vañceti, teneva cittena āgacchantaṃ viya, gacchantaṃ viya, ṭhitaṃ viya, nisinnaṃ viya katvā gāhāpeti. Aññadeva ca āgamane cittaṃ, aññaṃ gamanādīsu. Evampi viññāṇaṃ māyāsadisaṃ. Visesato ca subhārammaṇampi oḷārikampi ajjhattikarūpaṃ asubhanti daṭṭhabbaṃ. Vedanā tīhi dukkhatāhi avinimuttato dukkhāti saññāsaṅkhārā avidheyyato anattāti viññāṇaṃ udayabbayadhammato aniccanti daṭṭhabbaṃ.
