@@ -1,0 +1,9 @@
+# भवचक्र — उपमाओं के दो क्रम
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-984"></span>
+Yasmā panettha salakkhaṇasāmaññalakkhaṇavasena dhammānaṃ adassanato andho viya avijjā, andhassa upakkhalanaṃ viya avijjāpaccayā saṅkhārā, upakkhalitassa patanaṃ  viya saṅkhārapaccayā viññāṇaṃ, patitassa gaṇḍapātubhāvo viya viññāṇapaccayā nāmarūpaṃ, gaṇḍabhedapīḷakā viya nāmarūpapaccayā saḷāyatanaṃ, gaṇḍapīḷakāghaṭṭanaṃ viya saḷāyatanapaccayā phasso, ghaṭṭanadukkhaṃ viya phassapaccayā vedanā, dukkhassa paṭikārābhilāso viya vedanāpaccayā taṇhā, paṭikārābhilāsena asappāyaggahaṇaṃ viya taṇhāpaccayā upādānaṃ, upādinnaasappāyālepanaṃ viya upādānapaccayā bhavo, asappāyālepanena gaṇḍavikārapātubhāvo viya bhavapaccayā jāti, gaṇḍavikārato gaṇḍabhedo viya jātipaccayā jarāmaraṇaṃ.
+
+<span class="unit-anchor" id="source-985"></span>
+Yasmā vā panettha avijjā appaṭipattimicchāpaṭipattibhāvena satte abhibhavati paṭalaṃ viya akkhīni, tadabhibhūto ca bālo ponobbhavikehi saṅkhārehi attānaṃ veṭheti kosakārakimi viya kosappadesehi, saṅkhārapariggahitaṃ viññāṇaṃ gatīsu patiṭṭhaṃ labhati pariṇāyakapariggahito viya rājakumāro rajje, upapattinimittaṃ parikappanato viññāṇaṃ paṭisandhiyaṃ anekappakāraṃ nāmarūpaṃ abhinibbatteti māyākāro viya māyaṃ, nāmarūpe patiṭṭhitaṃ saḷāyatanaṃ vuddhiṃ virūḷhiṃ vepullaṃ pāpuṇāti subhūmiyaṃ patiṭṭhito vanappagumbo viya, āyatanaghaṭṭanato phasso jāyati araṇīsahitābhimaddanato aggi viya, phassena phuṭṭhassa vedanā pātubhavati agginā phuṭṭhassa ḍāho viya, vedayamānassa taṇhā vaḍḍhati loṇūdakaṃ pivato pipāsā viya, tasito bhavesu abhilāsaṃ karoti pipāsito viya pānīye, tadassupādānaṃ upādānena bhavaṃ upādiyati āmisalobhena maccho baḷisaṃ viya, bhave sati jāti hoti bīje sati aṅkuro viya, jātassa avassaṃ jarāmaraṇaṃ uppannassa  rukkhassa patanaṃ viya, tasmā evaṃ **‘upamāhi’** petaṃ bhavacakkaṃ viññātabbaṃ yathārahaṃ.
