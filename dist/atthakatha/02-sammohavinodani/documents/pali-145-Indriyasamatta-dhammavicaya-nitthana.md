@@ -1,0 +1,15 @@
+# इन्द्रियों का संतुलन और स्मृति की सर्वत्र आवश्यकता
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-1324"></span>
+**Indriyasamattapaṭipādanā** nāma saddhādīnaṃ indriyānaṃ samabhāvakaraṇaṃ. Sace hissa saddhindriyaṃ balavaṃ hoti, itarāni mandāni, tato vīriyindriyaṃ paggahakiccaṃ, satindriyaṃ upaṭṭhānakiccaṃ, samādhindriyaṃ avikkhepakiccaṃ, paññindriyaṃ dassanakiccaṃ kātuṃ na sakkoti. Tasmā taṃ dhammasabhāvapaccavekkhaṇena vā yathā vā manasikaroto balavaṃ jātaṃ, tathā amanasikārena hāpetabbaṃ. Vakkalittheravatthu cettha nidassanaṃ. Sace pana vīriyindriyaṃ  balavaṃ hoti, atha neva saddhindriyaṃ adhimokkhakiccaṃ kātuṃ sakkoti, na itarāni itarakiccabhedaṃ. Tasmā taṃ passaddhādibhāvanāya hāpetabbaṃ. Tatrāpi soṇattheravatthu dassetabbaṃ. Evaṃ sesesupi ekassa balavabhāve sati itaresaṃ attano kiccesu asamatthatā veditabbā.
+
+<span class="unit-anchor" id="source-1325"></span>
+Visesato panettha saddhāpaññānaṃ samādhivīriyānañca samataṃ pasaṃsanti. Balavasaddho hi mandapañño muddhappasanno hoti, avatthusmiṃ pasīdati. Balavapañño mandasaddho kerāṭikapakkhaṃ bhajati, bhesajjasamuṭṭhito viya rogo atekiccho hoti ‘cittuppādamatteneva kusalaṃ hotī’ti atidhāvitvā dānādīni puññāni akaronto niraye uppajjati. Ubhinnaṃ pana samatāya vatthusmiṃyeva pasīdati. Balavasamādhiṃ pana mandavīriyaṃ, samādhissa kosajjapakkhattā, kosajjaṃ adhibhavati. Balavavīriyaṃ mandasamādhiṃ, vīriyassa uddhaccapakkhattā, uddhaccaṃ adhibhavati. Samādhi pana vīriyena saṃyojito kosajje patituṃ na labhati. Vīriyaṃ samādhinā saṃyojitaṃ uddhacce patituṃ na labhati. Tasmā tadubhayampi samaṃ kātabbaṃ. Ubhayasamatāya hi appanā hoti. Apica samādhikammikassa balavatīpi saddhā vaṭṭati. Evaṃ so saddahanto okappento appanaṃ pāpuṇissati.
+
+<span class="unit-anchor" id="source-1326"></span>
+Samādhipaññāsu pana samādhikammikassa ekaggatā balavatī vaṭṭati. Evañhi so appanaṃ pāpuṇāti. Vipassanākammikassa paññā balavatī vaṭṭati. Evañhi so lakkhaṇapaṭivedhaṃ pāpuṇāti. Ubhinnaṃ pana samatāya appanā hotiyeva. Sati pana sabbattha balavatī vaṭṭati. Sati hi cittaṃ uddhaccapakkhikānaṃ saddhāvīriyapaññānaṃ vasena uddhaccapātato, kosajjapakkhikena ca samādhinā kosajjapātato rakkhati. Tasmā sā, loṇadhūpanaṃ viya sabbabyañjanesu, sabbakammikaamacco viya ca sabbarājakiccesu, sabbattha icchitabbā. Tenāha ‘‘sati ca pana sabbatthikā vuttā bhagavatā. Kiṃ kāraṇā? Cittañhi satipaṭisaraṇaṃ, ārakkhapaccupaṭṭhānā  ca sati; na vinā satiyā cittassa paggahaniggaho hotī’’ti.
+
+<span class="unit-anchor" id="source-1327"></span>
+**Duppaññapuggalaparivajjanā** nāma khandhādibhede anogāḷhapaññānaṃ dummedhapuggalānaṃ ārakā parivajjanaṃ. **Paññavantapuggalasevanā** nāma samapaññāsalakkhaṇapariggāhikāya udayabbayapaññāya samannāgatapuggalasevanā. **Gambhīrañāṇacariyapaccavekkhaṇā** nāma gambhīresu khandhādīsu pavattāya gambhīrapaññāya pabhedapaccavekkhaṇā. **Tadadhimuttatā** nāma ṭhānanisajjādīsu dhammavicayasambojjhaṅgasamuṭṭhāpanatthaṃ ninnapoṇapabbhāracittatā. Evaṃ uppannassa panassa arahattamaggena bhāvanāpāripūri hotīti pajānāti.
