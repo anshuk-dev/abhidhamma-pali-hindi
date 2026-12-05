@@ -13,22 +13,29 @@
   const smooth = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
   const page = location.pathname.split('/').pop();
 
-  // Day/night: one choice for the whole library; without a choice, follow the system.
-  const themeButton = document.getElementById('theme-toggle');
+  // Appearance preferences are shared by the library, Mūla and commentary readers.
+  const themeChoice = document.getElementById('theme-choice');
+  const fontChoice = document.getElementById('font-choice');
+  const accentChoice = document.getElementById('accent-choice');
   const systemDark = matchMedia('(prefers-color-scheme: dark)');
-  const theme = () => root.dataset.theme || (systemDark.matches ? 'dark' : 'light');
-  const syncTheme = () => {
-    if (!themeButton) return;
-    const dark = theme() === 'dark';
-    themeButton.textContent = dark ? 'दिन का मोड' : 'रात का मोड';
-    themeButton.setAttribute('aria-pressed', String(dark));
+  const syncAppearance = () => {
+    const mode = root.dataset.theme || (systemDark.matches ? 'dark' : 'light');
+    root.dataset.colorMode = ['dark', 'contrast'].includes(mode) ? 'dark' : 'light';
+    if (themeChoice) themeChoice.value = root.dataset.theme || 'system';
+    if (fontChoice) fontChoice.value = root.dataset.font || 'serif';
+    if (accentChoice) accentChoice.value = root.dataset.accent || 'default';
   };
-  syncTheme();
-  systemDark.addEventListener?.('change', syncTheme);
-  themeButton?.addEventListener('click', () => {
-    root.dataset.theme = theme() === 'dark' ? 'light' : 'dark';
-    save('abhidhamma-theme', root.dataset.theme);
-    syncTheme();
+  syncAppearance();
+  systemDark.addEventListener?.('change', syncAppearance);
+  for (const [select, attribute, key, fallback] of [
+    [themeChoice, 'theme', 'abhidhamma-theme', 'system'],
+    [fontChoice, 'font', 'abhidhamma-font', 'serif'],
+    [accentChoice, 'accent', 'abhidhamma-accent', 'default'],
+  ]) select?.addEventListener('change', () => {
+    if (select.value === fallback) delete root.dataset[attribute];
+    else root.dataset[attribute] = select.value;
+    save(key, select.value);
+    syncAppearance();
   });
 
   // Reading size: shared across books, applied to the reading column only.
@@ -38,21 +45,31 @@
   const inc = document.getElementById('font-inc');
   const stored = Number(read('abhidhamma-font-size') || read(book + '-font-size'));
   let size = Number.isFinite(stored) && stored > 0 ? stored : null;
-  const current = () => size ?? (parseFloat(getComputedStyle(reading[0]).fontSize) || 20);
+  const current = () => size ?? ((reading.length ? parseFloat(getComputedStyle(reading[0]).fontSize) : parseFloat(getComputedStyle(root).getPropertyValue('--reading-size'))) || 20);
   const setSize = () => {
     if (size !== null) {
-      size = Math.max(16, Math.min(28, Math.round(size)));
-      reading.forEach(el => el.style.setProperty('--reading-size', size + 'px'));
-    }
+      size = Math.max(16, Math.min(30, Math.round(size)));
+      root.style.setProperty('--reading-size', size + 'px');
+    } else root.style.removeProperty('--reading-size');
     if (dec) dec.disabled = current() <= 16;
-    if (inc) inc.disabled = current() >= 28;
+    if (inc) inc.disabled = current() >= 30;
+    const output = document.getElementById('font-size');
+    if (output) output.textContent = devanagari(Math.round(current())) + ' px';
   };
-  if (reading.length) {
-    setSize();
-    for (const [button, delta] of [[dec, -2], [inc, 2]]) {
-      button?.addEventListener('click', () => { size = current() + delta; setSize(); save('abhidhamma-font-size', size); });
-    }
+  setSize();
+  for (const [button, delta] of [[dec, -2], [inc, 2]]) {
+    button?.addEventListener('click', () => { size = current() + delta; setSize(); save('abhidhamma-font-size', size); });
   }
+  document.getElementById('appearance-reset')?.addEventListener('click', () => {
+    for (const key of ['theme', 'font', 'accent']) delete root.dataset[key];
+    save('abhidhamma-theme', 'system');
+    save('abhidhamma-font', 'serif');
+    save('abhidhamma-accent', 'default');
+    save('abhidhamma-font-size', '0');
+    size = null;
+    setSize();
+    syncAppearance();
+  });
 
   // The preferences panel closes with Escape or a click elsewhere.
   const preferences = document.querySelector('.preferences');

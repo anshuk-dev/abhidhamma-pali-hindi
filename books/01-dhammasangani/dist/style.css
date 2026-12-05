@@ -1,3 +1,10 @@
+@font-face { font-family: "Hind"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/Hind-400.ttf") format("truetype"); }
+@font-face { font-family: "Hind"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/Hind-600.ttf") format("truetype"); }
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/NotoSansDevanagari-400.ttf") format("truetype"); }
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/NotoSansDevanagari-600.ttf") format("truetype"); }
+@font-face { font-family: "Noto Serif Devanagari"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/NotoSerifDevanagari-400.ttf") format("truetype"); }
+@font-face { font-family: "Noto Serif Devanagari"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/NotoSerifDevanagari-600.ttf") format("truetype"); }
+
 /* अभिधम्म हिंदी ग्रंथालय: one stylesheet for the library home and all seven readers.
    Design notes: theme/DESIGN.md. Builders copy this file unchanged next to each page. */
 
@@ -41,7 +48,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme=light]) {
+  :root:not([data-theme]) {
     color-scheme: dark;
     --paper: #242421;
     --surface: #2c2c28;
@@ -58,6 +65,38 @@
     --shadow: 0 10px 30px rgb(0 0 0 / .4);
   }
 }
+
+:root[data-theme=sepia] {
+  --paper: #f5ead6; --surface: #fff6e6; --sunken: #eadeca;
+  --ink: #382a1d; --muted: #70583f; --line: #cdbda3; --control: #9c8566;
+  --accent: #7e4c27; --accent-soft: #ecdbc5; --accent-ink: #ffffff;
+}
+:root[data-theme=forest] {
+  --paper: #eaf0e8; --surface: #f7faf4; --sunken: #dde7da;
+  --ink: #203629; --muted: #48624f; --line: #bdcebf; --control: #708774;
+  --accent: #285e40; --accent-soft: #dce8df; --accent-ink: #ffffff;
+}
+:root[data-theme=contrast] {
+  color-scheme: dark;
+  --paper: #101010; --surface: #191919; --sunken: #222222;
+  --ink: #ffffff; --muted: #dddddd; --line: #aaaaaa; --control: #cccccc;
+  --accent: #ffdb70; --accent-soft: #342d18; --accent-ink: #101010;
+  --progress-ink: #ffdf90; --progress-soft: #342d18;
+  --shadow: 0 10px 30px rgb(0 0 0 / .4);
+}
+:root[data-accent=blue] { --accent: #315b72; }
+:root[data-accent=green] { --accent: #23643c; }
+:root[data-accent=ochre] { --accent: #93501c; }
+:root[data-accent=plum] { --accent: #703e73; }
+:root[data-color-mode=dark][data-accent=blue] { --accent: #9cc3d8; }
+:root[data-color-mode=dark][data-accent=green] { --accent: #a4d5b0; }
+:root[data-color-mode=dark][data-accent=ochre] { --accent: #f2bf8b; }
+:root[data-color-mode=dark][data-accent=plum] { --accent: #dcafe0; }
+:root[data-accent] { --accent-soft: color-mix(in srgb, var(--paper) 88%, var(--accent)); }
+:root[data-font=serif] { --font-text: "Noto Serif Devanagari", "Kohinoor Devanagari", serif; }
+:root[data-font=sans] { --font-text: "Noto Sans Devanagari", "Kohinoor Devanagari", sans-serif; }
+:root[data-font=hind] { --font-text: "Hind", "Noto Sans Devanagari", sans-serif; }
+:root[data-font=system] { --font-text: "Kohinoor Devanagari", "Nirmala UI", "Devanagari Sangam MN", system-ui, sans-serif; }
 
 /* Base */
 *, *::before, *::after { box-sizing: border-box; }
@@ -143,17 +182,26 @@ input::placeholder { color: var(--muted); opacity: 1; }
   top: calc(100% + .5rem);
   right: 0;
   z-index: 10;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem;
-  width: max-content;
-  max-width: calc(100vw - 2rem);
-  padding: .75rem;
+  display: grid;
+  gap: .45rem;
+  width: min(22rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 6rem);
+  max-height: calc(100dvh - 6rem);
+  overflow-y: auto;
+  padding: 1rem;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 12px;
   box-shadow: var(--shadow);
 }
+.preferences-panel > label, .preferences-panel > #size-label { margin-top: .5rem; font-size: .85rem; font-weight: 600; }
+.preferences-panel > label:first-child { margin-top: 0; }
+.preferences-panel select { width: 100%; min-width: 0; }
+.size-controls { display: flex; align-items: center; gap: .75rem; }
+.size-controls button { min-width: 52px; }
+.size-controls output { flex: 1; text-align: center; font-variant-numeric: tabular-nums; }
+.appearance-preview { margin: .75rem 0; padding: .75rem 0; border-block: 1px solid var(--line); font-family: var(--font-text); font-size: var(--reading-size); line-height: 1.8; overflow-wrap: anywhere; }
+.preferences-note { margin: .2rem 0 0; color: var(--muted); font-size: .78rem; }
 
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
 .site-footer .bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; padding-top: 1.5rem; padding-bottom: 2rem; }

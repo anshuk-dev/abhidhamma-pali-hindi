@@ -1,0 +1,30 @@
+# अवसर मिलने पर क्रमिक विपाक और कल्याणकर्म में बाधा
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-1978"></span>
+Yathā hi kocideva puriso kenacideva kammena rājānaṃ ārādheyya. Athassa rājā ṭhānantaraṃ datvā janapadaṃ dadeyya. So taṃ sammā paribhuñjituṃ asakkonto makkaṭena gahitabhattapuṭaṃ viya bhindeyya; yassa yaṃ yānaṃ vā vāhanaṃ vā dāsaṃ vā dāsiṃ vā ārāmaṃ vā vatthuṃ vā sampannarūpaṃ passati, sabbaṃ balakkārena gaṇheyya. Manussā ‘rājavallabho’ti kiñci vattuṃ na sakkuṇeyyuṃ. So aññassa vallabhatarassa rājamahāmattassa virujjheyya. So taṃ gahetvā supothitaṃ pothāpetvā bhūmiṃ piṭṭhiyā ghaṃsāpento nikkaḍḍhāpetvā rājānaṃ upasaṅkamitvā ‘asuko nāma te, deva, janapadaṃ bhindatī’ti gaṇhāpeyya. Rājā bandhanāgāre bandhāpetvā ‘asukena nāma kassa kiṃ avahaṭa’nti nagare bheriṃ carāpeyya. Manussā āgantvā ‘mayhaṃ idaṃ gahitaṃ, mayhaṃ idaṃ gahita’nti viravasahassaṃ uṭṭhāpeyyuṃ. Rājā bhiyyoso mattāya kuddho nānappakārena taṃ bandhanāgāre kilametvā ghātāpetvā ‘gacchatha naṃ susāne chaḍḍetvā saṅkhalikā āharathā’ti vadeyya. Evaṃsampadamidaṃ daṭṭhabbaṃ.
+
+<span class="unit-anchor" id="source-1979"></span>
+Tassa hi purisassa hi kenacideva kammena rājānaṃ ārādhetvā ṭhānantaraṃ laddhakālo viya puthujjanassāpi kenacideva puññakammena sagge nibbattakālo. Tasmiṃ janapadaṃ bhinditvā manussānaṃ santakaṃ gaṇhante kassaci kiñci vattuṃ avisahanakālo viya imasmimpi sagge nibbatte  akusalassa vipaccanokāsaṃ alabhanakālo. Tassa ekadivasaṃ ekasmiṃ rājavallabhatare  virajjhitvā tena kuddhena naṃ pothāpetvā rañño ārocetvā bandhanāgāre bandhāpitakālo viya imassa saggato cavitvā niraye nibbattakālo. Manussānaṃ ‘mayhaṃ idaṃ gahitaṃ, mayhaṃ idaṃ gahita’nti viravakālo viya tasmiṃ niraye nibbatte sabbākusalakammānaṃ sannipatitvā gahaṇakālo. Susāne chaḍḍetvā saṅkhalikānaṃ āharaṇakālo viya ekekasmiṃ kamme khīṇe itarassa itarassa vipākena nirayato sīsaṃ anukkhipitvā sakalakappaṃ nirayamhi paccanakālo. Kappaṭṭhitikakammañhi katvā ekakappaṃ nirayamhi paccanakasattā neva eko, na dve, na sataṃ, na sahassaṃ. Evaṃ paccanakasattā kira gaṇanapathaṃ vītivattā.
+
+<span class="unit-anchor" id="source-1980"></span>
+**Atthekaccāni kalyāṇāni kammasamādānāni gativipattipaṭibāḷhāni na vipaccantī**tiādīsupi evaṃ yojanā veditabbā. Idhekaccassa bahūni kalyāṇakammāni honti. Tāni gatisampattiyaṃ ṭhitassa vipacceyuṃ. So pana ekena pāpakammena gativipattiyaṃ niraye vā asurakāye vā nibbatto. Tādise ca ṭhāne kusalaṃ vipākaṃ dātuṃ na sakkoti, ekantaṃ akusalameva sakkotīti. Evamassa tāni kammāni gativipattipaṭibāḷhāni na vipaccantīti pajānāti.
+
+<span class="unit-anchor" id="source-1981"></span>
+Aparassāpi bahūni kalyāṇakammāni honti. Tāni upadhisampattiyaṃ ṭhitassa vipacceyyuṃ. So pana ekena pāpakammena upadhivipattiyaṃ patiṭṭhito dubbaṇṇo hoti pisācasadiso. So sacepi rājakule nibbatto pituaccayena  ‘kiṃ imassa nissirīkassa rajjenā’ti rajjaṃ na labhati. Senāpatigehādīsu nibbattopi senāpatiṭṭhānādīni na labhati.
+
+<span class="unit-anchor" id="source-1982"></span>
+Imassa panatthassāvibhāvatthaṃ dīparājavatthu kathetabbaṃ – rājā kira putte jāte deviyā pasīditvā varaṃ adāsi. Sā varaṃ gahetvā ṭhapesi. Kumāro sattaṭṭhavassakāleva rājaṅgaṇe kukkuṭe yujjhāpesi. Eko kukkuṭo uppatitvā kumārassa akkhīni bhindi. Kumāramātā devī puttassa pannarasasoḷasavassakāle ‘rajjaṃ vāressāmī’ti rājānaṃ upasaṅkamitvā āha – ‘‘deva, tumhehi kumārassa jātakāle varo dinno. Mayā so gahetvā ṭhapito; idāni naṃ gaṇhāmī’’ti. ‘‘Sādhu, devi, gaṇhāhī’’ti. ‘‘Mayā, deva, tumhākaṃ santikā kiñci aladdhaṃ nāma natthi. Idāni pana mama puttassa rajjaṃ vāremī’’ti. ‘‘Devi, tava putto aṅgavikalo. Na sakkā tassa rajjaṃ dātu’’nti. ‘‘Tumhe mayhaṃ ruccanakavaraṃ adātuṃ asakkontā kasmā varaṃ adatthā’’ti? Rājā ativiya nippīḷiyamāno ‘‘na sakkā tuyhaṃ puttassa sakalalaṅkādīpe rajjaṃ dātuṃ; nāgadīpe pana chattaṃ assāpetvā vasatū’’ti nāgadīpaṃ pesesi. So dīparājā nāma ahosi. Sace cakkhuvikalo nābhavissā tiyojanasatike sakalatambapaṇṇidīpe sabbasampattiparivāraṃ rajjaṃ alabhissā. Evaṃ upadhivipattipaṭibāḷhāni na vipaccantīti pajānāti.
+
+<span class="unit-anchor" id="source-1983"></span>
+Aparassāpi bahūni kalyāṇakammāni honti. Tāni kālasampattiyaṃ ṭhitassa vipacceyyuṃ. So pana ekena pāpakammena kālavipattiyaṃ durājadumanussakāle kasaṭe niroje appāyuke gatikoṭike nibbatto. Tādise ca kāle kalyāṇakammaṃ vipākaṃ dātuṃ na sakkotīti. Evaṃ kālavipattipaṭibāḷhāni na vipaccantīti pajānāti.
+
+<span class="unit-anchor" id="source-1984"></span>
+Aparassāpi bahūni kalyāṇakammāni honti. Tāni payogasampattiyaṃ ṭhitassa vipacceyyuṃ. Ayaṃ pana payogavipattiyaṃ ṭhito pāṇaṃ hanti…pe… sabbaṃ dussīlyaṃ pūreti. Tathā tena saddhiṃ samajātikānipi kulāni āvāhavivāhaṃ na karonti; ‘itthidhutto surādhutto akkhadhutto ayaṃ pāpapuriso’ti ārakā parivajjenti. Kalyāṇakammāni vipaccituṃ na sakkonti. Evaṃ payogavipattipaṭibāḷhāni na vipaccantīti pajānāti. Evaṃ catasso sampattiyo  āgamma vipākadāyakaṃ kalyāṇakammaṃ catūhi vipattīhi paṭibāhitattā na vipaccati.
+
+<span class="unit-anchor" id="source-1985"></span>
+Aparassāpi bahūni kalyāṇakammāni honti. Tāni gativipattiyaṃ ṭhitassa na vipacceyyuṃ. So pana ekena kalyāṇakammena gatisampattiyaṃyeva nibbatto. Tatthassa tāni kammāni upagantvā vārena vārena vipākaṃ denti – kālena manussaloke nibbattāpenti, kālena devaloke. Evaṃ gativipattipaṭibāhitattā vipākaṃ dātuṃ asakkontāni gatimampattiṃ āgamma vipaccantīti pajānāti.
+
+<span class="unit-anchor" id="source-1986"></span>
+Aparassāpi bahūni kalyāṇakammāni honti. Tāni upadhivipattiyaṃ ṭhitassa na vipacceyyuṃ. So pana ekena kalyāṇakammena  upadhisampattiyaṃyeva patiṭṭhito abhirūpo dassanīyo pāsādiko brahmavacchasadiso. Tassa upadhisampattiyaṃ ṭhitattā kalyāṇakammāni vipākaṃ denti. Sace rājakule nibbattati aññesu jeṭṭhakabhātikesu santesupi ‘etassa attabhāvo  samiddho, etassa chatte ussāpite lokassa phāsu bhavissatī’ti tameva rajje abhisiñcanti. Uparājagehādīsu nibbatto pituaccayena oparajjaṃ, senāpatiṭṭhānaṃ, bhaṇḍāgārikaṭṭhānaṃ, seṭṭhiṭṭhānaṃ labhati. Evaṃ upadhivipattipaṭibāhitattā vipākaṃ dātuṃ asakkontāni upadhisampattiṃ āgamma vipaccantīti pajānāti.

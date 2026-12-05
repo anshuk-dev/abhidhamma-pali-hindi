@@ -9,8 +9,9 @@ const last = collection.chapters.at(-1);
 const chapterPath = `/atthakatha/${collection.slug}/${last.file.replace(/\.md$/, ".html")}`;
 const mdPath = `/atthakatha/${collection.slug}/documents/${last.file}`;
 const css = fs.readdirSync("dist", {recursive: true}).find(path => path.endsWith(".css"));
+const fontPath = "/fonts/NotoSerifDevanagari-400.ttf";
 const bookPaths = ["01-dhammasangani", "02-vibhanga", "03-dhatukatha", "04-puggalapannatti", "05-kathavatthu", "06-yamaka", "07-patthana"].map(slug => `/books/${slug}/`);
-for (const path of ["/", chapterPath, mdPath, "/atthakatha/catalog.json", `/${css.replaceAll("\\", "/")}`, ...bookPaths]) {
+for (const path of ["/", chapterPath, mdPath, fontPath, "/atthakatha/catalog.json", `/${css.replaceAll("\\", "/")}`, ...bookPaths]) {
   const response = await fetch(origin + path, {redirect: "manual"});
   assert.equal(response.status, 401, `Anonymous access must be denied: ${path}`);
   assert.match(response.headers.get("cache-control"), /no-store/);
@@ -30,7 +31,8 @@ const get = path => fetch(origin + path, {headers: {Cookie: cookie}, redirect: "
 for (const path of ["/", chapterPath, "/books/06-yamaka/10-Indriyayamakaṃ.html", ...bookPaths]) {
   const response = await get(path);assert.equal(response.status, 200, path);
   assert.match(response.headers.get("cache-control"), /no-store/);
-  await response.arrayBuffer();
+  const html = await response.text();
+  for (const id of ["theme-choice", "font-choice", "accent-choice", "appearance-reset"]) assert.ok(html.includes(`id="${id}"`), `${path}: appearance control ${id}`);
 }
 const index = await get(`/atthakatha/${collection.slug}/`);
 const devanagari = String(collection.chapters.length).replace(/\d/g, digit => "०१२३४५६७८९"[Number(digit)]);
@@ -38,6 +40,8 @@ assert.match(await index.text(), new RegExp(`${devanagari} पाठ`));
 const document = await get(mdPath);
 assert.equal(await document.text(), fs.readFileSync(`dist${mdPath}`, "utf8"));
 const style = await get(`/${css.replaceAll("\\", "/")}`);assert.equal(style.status, 200);
+const font = await get(fontPath);assert.equal(font.status, 200);
+assert.deepEqual(Buffer.from(await font.arrayBuffer()), fs.readFileSync(`dist${fontPath}`));
 const tampered = await fetch(origin + chapterPath, {headers: {Cookie: cookie + "tampered"}});
 assert.equal(tampered.status, 401);
-console.log(`PASS ${origin}: anonymous HTML/assets/Markdown/catalog/all 7 books locked; wrong passcode rejected; signed login, all 7 books, ${collection.chapters.length}-text commentary index, exact Markdown and CSS verified; tampered cookie rejected.`);
+console.log(`PASS ${origin}: anonymous HTML/assets/fonts/Markdown/catalog/all 7 books locked; wrong passcode rejected; signed login, all 7 books with appearance controls, ${collection.chapters.length}-text commentary index, exact Markdown, CSS and font verified; tampered cookie rejected.`);

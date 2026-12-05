@@ -21,8 +21,15 @@ LIBRARY_NAME = 'अभिधम्म ग्रंथालय'
 HINDI_DIGITS = str.maketrans('0123456789', '०१२३४५६७८९')
 # Applies a saved day/night choice before first paint. Older readers stored it per book.
 THEME_INIT = ("<script>try{var d=document.documentElement,s=localStorage,"
-              "t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme');"
-              "if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}</script>")
+              "t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),"
+              "f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),"
+              "z=Number(s.getItem('abhidhamma-font-size'));"
+              "if(['light','sepia','forest','dark','contrast'].includes(t))d.dataset.theme=t;"
+              "d.dataset.colorMode=t==='dark'||t==='contrast'||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';"
+              "if(['serif','sans','hind','system'].includes(f))d.dataset.font=f;"
+              "if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;"
+              "if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')"
+              "}catch(e){}</script>")
 
 
 def devanagari(value):
@@ -38,6 +45,7 @@ def install(folder):
     folder.mkdir(parents=True, exist_ok=True)
     for name in ASSETS:
         shutil.copyfile(THEME / name, folder / name)
+    shutil.copytree(THEME / 'fonts', folder / 'fonts', dirs_exist_ok=True)
 
 
 def library_crumb(href):
@@ -60,8 +68,15 @@ def page(*, book, book_title, title, body, kind='reading', heading=None, kicker=
     else:
         current = ' aria-current="page"' if kind == 'index' else ''
         crumbs = f'{LIBRARY_SLOT}<a class="crumb-book" href="{prefix}index.html"{current}>{esc(book_title)}</a>'
-    sizes = ('<button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button>'
-             '<button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button>') if kind in ('reading', 'pali') else ''
+    preferences = '''<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system">उपकरण के अनुसार</option><option value="light">कागज़</option><option value="sepia">सेपिया</option><option value="forest">हरित</option><option value="dark">रात</option><option value="contrast">अधिक कॉन्ट्रास्ट</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option></select>
+<label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+<span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div>
+<p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p>'''
     meta = f'<meta name="description" content="{esc(description)}">\n' if description else ''
     top = f'<p class="kicker">{esc(kicker)}</p>' if kicker else ''
     sub = f'<p class="subtitle">{esc(subtitle)}</p>' if subtitle else ''
@@ -73,7 +88,7 @@ def page(*, book, book_title, title, body, kind='reading', heading=None, kicker=
 <link rel="stylesheet" href="{prefix}style.css?v={version('style.css')}"><script src="{prefix}reader.js?v={version('reader.js')}" defer></script></head>
 <body><a class="skip" href="#main">{esc(skip)}</a>
 <header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान">{crumbs}</nav>
-<details class="preferences"><summary>पढ़ने के विकल्प</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के विकल्प">{sizes}<button type="button" id="theme-toggle" aria-pressed="false">रात का मोड</button></div></details></div></header>
+<details class="preferences"><summary>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प">{preferences}</div></details></div></header>
 <main id="main" tabindex="-1"><div class="page-heading">{top}<h1>{heading or esc(title)}</h1>{sub}</div>
 {body}
 </main>
