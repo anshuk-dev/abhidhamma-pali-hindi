@@ -1,0 +1,21 @@
+# प्रथम तथागतबल — दृष्टिसम्पन्न आर्यश्रावक के विषय में असम्भव बातें
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-1914"></span>
+## (10.) Dasakaniddesavaṇṇanā
+
+<span class="unit-anchor" id="source-1915"></span>
+## Paṭhamabalaniddeso
+
+<span class="unit-anchor" id="source-1916"></span>
+Dasavidhena  ñāṇavatthuniddese **aṭṭhāna**nti hetupaṭikkhepo. **Anavakāso**ti paccayapaṭikkhepo. Ubhayenāpi kāraṇameva paṭikkhipati. Kāraṇañhi tadāyattavuttitāya attano phalassa ṭhānanti ca avakāsoti ca vuccati. **Ya**nti yena kāraṇena. **Diṭṭhisampanno**ti maggadiṭṭhiyā sampanno sotāpanno ariyasāvako. **Kañci**  **saṅkhāra**nti catubhūmakesu saṅkhatasaṅkhāresu kañci ekaṃ saṅkhārampi. **Niccato upagaccheyyā**ti niccoti gaṇheyya. **Netaṃ ṭhānaṃ vijjatī**ti etaṃ kāraṇaṃ natthi, na upalabbhati. **Yaṃ puthujjano**ti yena kāraṇena puthujjano. **Ṭhānametaṃ vijjatī**ti etaṃ kāraṇaṃ atthi; sassatadiṭṭhiyā hi so tebhūmakesu saṅkhāresu kañci saṅkhāraṃ niccato gaṇheyyāti attho. Catutthabhūmakasaṅkhāro pana tejussadattā divasaṃ santatto ayoguḷo viya makkhikānaṃ diṭṭhiyā vā aññesaṃ vā akusalānaṃ ārammaṇaṃ na hoti. Iminā nayena **kañci saṅkhāraṃ sukhato**tiādīsupi attho veditabbo. **Sukhato upagaccheyyā**ti ‘‘ekantasukhī attā hoti arogo parammaraṇā’’ti (ma. ni. 3.21) evaṃ attadiṭṭhivasena sukhato gāhaṃ sandhāyetaṃ vuttaṃ. Diṭṭhivippayuttacittena pana ariyasāvako pariḷāhābhibhūto pariḷāhavūpasamatthaṃ, mattahatthīparitāsito viya, sucikāmo pokkhabrāhmaṇo gūthaṃ kañci saṅkhāraṃ sukhato upagacchati. Attavāde kasiṇādipaṇṇattisaṅgahatthaṃ saṅkhāranti avatvā **kañci dhamma**nti vuttaṃ. Idhāpi ariyasāvakassa catubhūmakavasena paricchedo veditabbo, puthujjanassa tebhūmakavasena; sabbavāresu vā ariyasāvakassāpi tebhūmakavaseneva paricchedo vaṭṭati. Yaṃ yañhi puthujjano  gaṇhāti, tato tato ariyasāvako gāhaṃ viniveṭheti. Puthujjano hi yaṃ yaṃ niccaṃ sukhaṃ attāti gaṇhāti, taṃ taṃ ariyasāvako aniccaṃ dukkhaṃ anattāti gaṇhanto gāhaṃ viniveṭheti.
+
+<span class="unit-anchor" id="source-1917"></span>
+**Mātara**ntiādīsu janikāva mātā. Manussabhūtova khīṇāsavo arahāti adhippeto. Kiṃ pana ariyasāvako aññaṃ jīvitā voropeyyāti? Etampi aṭṭhānaṃ. Sacepi bhavantaragataṃ ariyasāvakaṃ attano ariyasāvakabhāvaṃ ajānantampi koci evaṃ vadeyya – ‘imaṃ kunthakipillikaṃ jīvitā voropetvā sakalacakkavāḷagabbhe cakkavattirajjaṃ paṭipajjāhī’ti, neva so taṃ jīvitā voropeyya. Atha vāpi  naṃ evaṃ vadeyyuṃ – ‘sace imaṃ na ghātessasi, sīsaṃ  te chindissāmā’ti, sīsamevassa chindeyyuṃ, neva so taṃ ghāteyya. Puthujjanabhāvassa pana mahāsāvajjabhāvadassanatthaṃ ariyasāvakassa ca baladīpanatthametaṃ vuttaṃ. Ayañhettha adhippāyo – sāvajjo puthujjanabhāvo, yatra hi nāma puthujjano mātughātādīnipi ānantariyāni karissati. Mahābalo ariyasāvako; so etāni kammāni na karotīti.
+
+<span class="unit-anchor" id="source-1918"></span>
+**Paduṭṭhena cittenā**ti dosasampayuttena vadhakacittena. **Lohitaṃ uppādeyyā**ti jīvamānakasarīre khuddakamakkhikāya pivanamattampi lohitaṃ uppādeyya. **Saṅghaṃ bhindeyyā**ti samānasaṃvāsakaṃ samānasīmāyaṃ ṭhitaṃ pañcahi kāraṇehi saṅghaṃ bhindeyya, vuttañhetaṃ – ‘‘pañcahupāli, ākārehi saṅgho bhijjati – kammena, uddesena, voharanto, anussāvanena, salākaggāhenā’’ti (pari. 458).
+
+<span class="unit-anchor" id="source-1919"></span>
+Tattha **‘kammenā’**ti apalokanādīsu catūsu kammesu aññatarena kammena. **‘Uddesenā’**ti pañcasu pātimokkhuddesesu aññatarena uddesena. **‘Voharanto’**ti kathayanto, tāhi tāhi uppattīhi ‘adhammaṃ dhammo’tiādīni aṭṭhārasa bhedakaravatthūni dīpento. **‘Anussāvanenā’**ti ‘nanu tumhe jānātha mayhaṃ uccākulā pabbajitabhāvaṃ bahussutabhāvañca! Mādiso nāma uddhammaṃ ubbinayaṃ satthusāsanaṃ gāheyyāti cittampi uppādetuṃ tumhākaṃ na yuttaṃ. Kiṃ mayhaṃ avīci nīluppalavanaṃ viya sītalo? Kimahaṃ apāyato na bhāyāmī’tiādinā nayena kaṇṇamūle vacībhedaṃ katvā anussāvanena. **‘Salākaggāhenā’**ti evaṃ anussāvetvā tesaṃ cittaṃ upatthambhetvā anivattanadhamme katvā ‘‘gaṇhatha imaṃ salāka’’nti salākaggāhena. Ettha ca kammameva uddeso vā pamāṇaṃ vohārānussāvanasalākaggāhā pana pubbabhāgā. Aṭṭhārasavatthudīpanavasena hi voharantena tattha rucijananatthaṃ anussāvetvā salākāya gāhitāyapi abhinnova hoti saṅgho. Yadā pana evaṃ cattāro vā atirekā vā salākaṃ gāhetvā āveṇikaṃ kammaṃ vā uddesaṃ vā karonti, tadā saṅgho  bhinno nāma hoti.
