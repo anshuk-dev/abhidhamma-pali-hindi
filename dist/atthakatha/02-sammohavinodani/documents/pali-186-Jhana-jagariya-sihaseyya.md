@@ -1,0 +1,21 @@
+# जागरण-अनुयोग, सजग विश्राम और बोधिपक्षीय धर्म
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-1583"></span>
+**Indriyesu guttadvāro bhojane mattaññū**tipadadvayassa niddese kaṇhapakkhassa paṭhamavacane payojanaṃ ācāraniddese vuttanayeneva veditabbaṃ. Tattha **katamā indriyesu aguttadvāratā**tiādīsu pana yaṃ vattabbaṃ, taṃ sabbaṃ nikkhepakaṇḍavaṇṇanāyaṃ vuttameva.
+
+<span class="unit-anchor" id="source-1584"></span>
+**Jāgariyānuyoga**niddese  **pubbarattāpararatta**nti ettha aḍḍharattasaṅkhātāya rattiyā pubbe pubbarattaṃ; iminā paṭhamayāmañceva pacchābhattañca gaṇhāti. Rattiyā pacchā apararattaṃ; iminā pacchimayāmañceva purebhattañca gaṇhāti. Majjhimayāmo panassa bhikkhuno niddākilamathavinodanokāsoti na gahito. **Jāgariyānuyoga**nti jāgariyassa asupanabhāvassa anuyogaṃ. **Anuyutto hotī**ti taṃ anuyogasaṅkhātaṃ āsevanaṃ bhāvanaṃ anuyutto hoti sampayutto. Niddese panassa idha bhikkhu divasanti pubbaṇho, majjhanho, sāyanhoti tayopi divasakoṭṭhāsā gahitā. **Caṅkamena nisajjāyā**ti sakalampi divasaṃ iminā iriyāpathadvayeneva viharanto. Cittassa āvaraṇato āvaraṇīyehi dhammehi pañcahipi nīvaraṇehi sabbākusaladhammehi vā cittaṃ parisodheti. Tehi dhammehi visodheti parimoceti. Ṭhānaṃ panettha kiñcāpi na gahitaṃ, caṅkamanisajjāsannissitaṃ pana katvā gahetabbameva. **Paṭhamayāma**nti sakalasmimpi paṭhamayāme. **Majjhimayāma**nti rattindivassa chaṭṭhakoṭṭhāsasaṅkhāte majjhimayāme.
+
+<span class="unit-anchor" id="source-1585"></span>
+**Sīhaseyya**nti ettha kāmabhogīseyyā, petaseyyā, sīhaseyyā, tathāgataseyyāti catasso seyyā. Tattha ‘‘yebhuyyena, bhikkhave, kāmabhogī vāmena passena sentī’’ti ayaṃ **kāmabhogīseyyā**. Tesu hi yebhuyyena dakkhiṇapassena sayāno nāma natthi. ‘‘Yebhuyyena, bhikkhave, petā uttānā sentī’’ti ayaṃ **petaseyyā;** appamaṃsalohitattā hi aṭṭhisaṅghāṭajaṭitā ekena passena sayituṃ na sakkonti, uttānāva senti. Sīho, bhikkhave, migarājā dakkhiṇena passena seyyaṃ kappeti…pe… attamano hotī’’ti (a. ni. 4.246) ayaṃ **sīhaseyyā;** tejussadattā hi sīho migarājā dve purimapāde ekasmiṃ ṭhāne dve pacchimapāde ekasmiṃ ṭhāne ṭhapetvā naṅguṭṭhaṃ antarasatthimhi pakkhipitvā  purimapādapacchimapādanaṅguṭṭhānaṃ ṭhitokāsaṃ sallakkhetvā dvinnaṃ purimapādānaṃ matthake sīsaṃ ṭhapetvā sayati; divasampi sayitvā pabujjhamāno na uttasanto pabujjhati, sīsaṃ pana ukkhipitvā purimapādādīnaṃ ṭhitokāsaṃ sallakkheti; sace kiñci ṭhānaṃ vijahitvā ṭhitaṃ hoti ‘nayidaṃ tuyhaṃ jātiyā na sūrabhāvassa anurūpa’nti anattamano hutvā tattheva sayati, na gocarāya pakkamati; avijahitvā ṭhite pana ‘tuyhaṃ jātiyā ca sūrabhāvassa ca anurūpamida’nti haṭṭhatuṭṭho uṭṭhāya sīhavijambhitaṃ vijambhitvā kesarabhāraṃ  vidhunitvā tikkhattuṃ sīhanādaṃ naditvā gocarāya pakkamati. Catutthajjhānaseyyā pana **tathāgataseyyā**ti vuccati. Tāsu idha sīhaseyyā āgatā. Ayañhi tejussadairiyāpathattā uttamaseyyā nāma.
+
+<span class="unit-anchor" id="source-1586"></span>
+**Pāde pāda**nti dakkhiṇapāde vāmapādaṃ. **Accādhāyā**ti atiādhāya īsakaṃ atikkamma ṭhapetvā gopphakena hi gopphake jāṇunā vā jāṇumhi saṅghaṭṭiyamāne abhiṇhaṃ vedanā uppajjati, cittaṃ ekaggaṃ na hoti, seyyā aphāsukā hoti; yathā pana na saṅghaṭṭeti, evaṃ atikkamma ṭhapite vedanā nuppajjati, cittaṃ ekaggaṃ hoti, seyyā phāsukā hoti. Tena vuttaṃ ‘‘pāde pādaṃ accādhāyā’’ti. **Sato sampajāno**ti satiyā ceva sampajānapaññāya ca samannāgato hutvā. Iminā supariggāhakaṃ satisampajaññaṃ kathitaṃ. **Uṭṭhānasaññaṃ manasikaritvā**ti asukavelāya nāma uṭṭhahissāmī’ti evaṃ uṭṭhānavelāparicchedakaṃ uṭṭhānasaññaṃ citte upetvā. Evaṃ katvā nipanno hi yathāparicchinnakāleyeva uṭṭhātuṃ yutto.
+
+<span class="unit-anchor" id="source-1587"></span>
+**Sātaccaṃ nepakka**nti satataṃ pavattayitabbato sātaccasaṅkhātaṃ vīriyañceva paripākagatattā nepakkasaṅkhātaṃ paññañca yutto anuyutto pavattayamānoyeva jāgariyānuyogaṃ anuyutto viharatīti attho. Ettha ca vīriyaṃ lokiyalokuttaramissakaṃ kathitaṃ, paññāpi vīriyagatikā eva; vīriye lokiyamhi lokiyā, lokuttare lokuttarāti attho.
+
+<span class="unit-anchor" id="source-1588"></span>
+**Bodhipakkhiyānaṃ**  **dhammāna**nti catusaccabodhisaṅkhātassa  maggañāṇassa pakkhe bhavānaṃ dhammānaṃ. Ettāvatā sabbepi sattatiṃsa bodhipakkhiyadhamme samūhato gahetvā lokiyāyapi bhāvanāya ekārammaṇe ekato pavattanasamatthe bojjhaṅgeyeva dassento **satta bojjhaṅgā**tiādimāha. Te lokiyalokuttaramissakāva kathitāti veditabbā. Sesamettha heṭṭhā vuttanayattā uttānatthameva.
