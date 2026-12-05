@@ -110,6 +110,105 @@
         ],
         "createdAt": "2026-12-05T19:59:42.957Z",
         "reason": "Codex review: static scanner mixes mutually exclusive light/dark CSS variables and assumes white/black inheritance. Browser computed-color checks across 25 theme/accent combinations passed (body >=11.18:1, links >=5.17:1, notes >=6.12:1). Scope is this generated reader only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/67-Dhammānulomapaccanīye dukatikapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T20:23:45.148Z",
+        "reason": "Codex review: shared stylesheet bytes match current theme and these pages have no inline color overrides. Scanner combines dark-only colors with light defaults. All 80 theme/accent combinations passed computed text contrast; body >=10.73:1, links >=5.17:1, muted >=5.33:1. This generated page only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/66-Dhammānulomapaccanīye dukapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T20:23:45.161Z",
+        "reason": "Codex review: shared stylesheet bytes match current theme and these pages have no inline color overrides. Scanner combines dark-only colors with light defaults. All 80 theme/accent combinations passed computed text contrast; body >=10.73:1, links >=5.17:1, muted >=5.33:1. This generated page only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/65-Dhammānulomapaccanīye tikapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T20:23:45.174Z",
+        "reason": "Codex review: shared stylesheet bytes match current theme and these pages have no inline color overrides. Scanner combines dark-only colors with light defaults. All 80 theme/accent combinations passed computed text contrast; body >=10.73:1, links >=5.17:1, muted >=5.33:1. This generated page only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/64-Dhammapaccanīye dukadukapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T20:23:45.185Z",
+        "reason": "Codex review: shared stylesheet bytes match current theme and these pages have no inline color overrides. Scanner combines dark-only colors with light defaults. All 80 theme/accent combinations passed computed text contrast; body >=10.73:1, links >=5.17:1, muted >=5.33:1. This generated page only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/63-Dhammapaccanīye tikatikapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T20:23:45.196Z",
+        "reason": "Codex review: shared stylesheet bytes match current theme and these pages have no inline color overrides. Scanner combines dark-only colors with light defaults. All 80 theme/accent combinations passed computed text contrast; body >=10.73:1, links >=5.17:1, muted >=5.33:1. This generated page only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/62-Dhammapaccanīye tikadukapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T20:23:45.208Z",
+        "reason": "Codex review: shared stylesheet bytes match current theme and these pages have no inline color overrides. Scanner combines dark-only colors with light defaults. All 80 theme/accent combinations passed computed text contrast; body >=10.73:1, links >=5.17:1, muted >=5.33:1. This generated page only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/61-Dhammapaccanīye dukatikapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T20:23:45.219Z",
+        "reason": "Codex review: shared stylesheet bytes match current theme and these pages have no inline color overrides. Scanner combines dark-only colors with light defaults. All 80 theme/accent combinations passed computed text contrast; body >=10.73:1, links >=5.17:1, muted >=5.33:1. This generated page only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/60-Dhammapaccanīye dukapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T20:23:45.231Z",
+        "reason": "Codex review: shared stylesheet bytes match current theme and these pages have no inline color overrides. Scanner combines dark-only colors with light defaults. All 80 theme/accent combinations passed computed text contrast; body >=10.73:1, links >=5.17:1, muted >=5.33:1. This generated page only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/59-Dhammapaccanīye tikapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T20:23:45.243Z",
+        "reason": "Codex review: shared stylesheet bytes match current theme and these pages have no inline color overrides. Scanner combines dark-only colors with light defaults. All 80 theme/accent combinations passed computed text contrast; body >=10.73:1, links >=5.17:1, muted >=5.33:1. This generated page only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/59-Dhammapaccanīye tikapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T20:23:45.255Z",
+        "reason": "Codex review: shared stylesheet bytes match current theme and these pages have no inline color overrides. Scanner combines dark-only colors with light defaults. All 80 theme/accent combinations passed computed text contrast; body >=10.73:1, links >=5.17:1, muted >=5.33:1. This generated page only."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/59-Dhammapaccanīye tikapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T20:23:45.266Z",
+        "reason": "Codex review: four table-scroll wrappers intentionally frame edge-to-edge tables; th/td already have .55em .8em padding. Wrapper padding would duplicate the inset. This generated page only."
       }
     ]
   }

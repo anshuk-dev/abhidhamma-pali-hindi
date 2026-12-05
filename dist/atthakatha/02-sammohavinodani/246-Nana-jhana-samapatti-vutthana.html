@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="hi" data-book="02-sammohavinodani" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>सप्तम तथागतबल — झान, समापत्ति और उनसे उठने के भेद · सम्मोहविनोदनी</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">सम्मोहविनोदनी</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>सप्तम तथागतबल — झान, समापत्ति और उनसे उठने के भेद</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-246-Nana-jhana-samapatti-vutthana.html">मूल पाली अट्ठकथा</a><a href="documents/246-Nana-jhana-samapatti-vutthana.md" download>हिंदी Markdown</a></nav></div><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">सत्तमबलनिद्देसो — ध्यान करने वाले चार प्रकार के व्यक्ति</a></li><li class="toc-h3"><a href="#section-3">प्रवेश और उठने की गति के चार भेद</a></li><li class="toc-h3"><a href="#section-4">समाधि की पहचान और समापत्ति की कुशलता</a></li><li class="toc-h3"><a href="#section-5">झान, विमोक्ष और समाधि</a></li><li class="toc-h3"><a href="#section-6">हानि, विशेष और व्युत्थान</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">आवश्यक शब्दार्थ और टिप्पणी</a></li></ol></details><article class="reading"><span class="unit-anchor" id="unit-2043"></span><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">सत्तमबलनिद्देसो — ध्यान करने वाले चार प्रकार के व्यक्ति</h3>
+<p>सप्तम बल के निर्देश में ध्यान करने वाला <strong>झायी</strong> कहलाता है। ‘चार झायी’ से चार प्रकार के व्यक्ति कहे गए हैं।</p>
+<p>पहले चतुष्क में पहला व्यक्ति समापत्ति प्राप्त होने पर भी समझता है: ‘मैंने समापत्ति नहीं पाई है।’ अभ्यास का विषय कर्मस्थान होते हुए भी वह उसे कर्मस्थान नहीं समझता। यह ऐसा व्यक्ति है जिसे झान प्राप्त हुआ है, लेकिन उसमें पर्याप्त अभ्यास-दक्षता नहीं है।</p>
+<p>दूसरे को समापत्ति प्राप्त नहीं है, फिर भी वह समझता है: ‘मैंने समापत्ति पाई है।’ जो कर्मस्थान नहीं है, उसे वह कर्मस्थान समझता है। यह <strong>निद्राझायी</strong> कहलाता है। सोकर जागने के बाद वह ऐसा मान बैठता है।</p>
+<p>तीसरे को समापत्ति प्राप्त है और वह जानता है: ‘मैं समापत्ति प्राप्त हूँ।’ विषय कर्मस्थान ही है और वह उसे कर्मस्थान ही समझता है। यह झान में अभ्यास-दक्ष व्यक्ति है।</p>
+<p>चौथे को समापत्ति प्राप्त नहीं है और वह जानता है: ‘मैं समापत्ति प्राप्त नहीं हूँ।’ जो कर्मस्थान नहीं है, उसे वह कर्मस्थान नहीं समझता।</p>
+<p>इस प्रकार यहाँ दो व्यक्ति वास्तविक ध्यानप्राप्त नहीं हैं। फिर भी ध्यानियों के इस वर्गीकरण में सम्मिलित होने के कारण उन्हें भी ‘झायी’ कहा गया है।</p>
+<h3 id="section-3">प्रवेश और उठने की गति के चार भेद</h3>
+<p>दूसरे चतुष्क में प्रयत्न और विशेष प्रयास से समाधि के अवरोधक धर्मों को दबाते हुए प्रवेश करना <strong>देर से समापत्ति में प्रवेश करना</strong> है। एक-दो चित्तवार ठहरकर अकस्मात् उठ जाना <strong>जल्दी उठना</strong> है।</p>
+<p>समाधि के अवरोधक धर्मों को सहजता से दूर करके प्रवेश करना <strong>जल्दी समापत्ति में प्रवेश करना</strong> है। निर्धारित समय पर न उठकर समय बीत जाने के बाद उठना <strong>देर से उठना</strong> है। शेष दो प्रकार भी इसी ढंग से समझने चाहिए। इस प्रकार चार भेद होते हैं:</p>
+<table>
+<thead>
+<tr>
+<th>समापत्ति में प्रवेश</th>
+<th>समापत्ति से उठना</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>देर से</td>
+<td>जल्दी</td>
+</tr>
+<tr>
+<td>जल्दी</td>
+<td>देर से</td>
+</tr>
+<tr>
+<td>देर से</td>
+<td>देर से</td>
+</tr>
+<tr>
+<td>जल्दी</td>
+<td>जल्दी</td>
+</tr>
+</tbody>
+</table>
+<p>ये चारों व्यक्ति समापत्ति प्राप्त हैं।</p>
+<h3 id="section-4">समाधि की पहचान और समापत्ति की कुशलता</h3>
+<p>तीसरे चतुष्क में ‘यह झान पाँच अङ्गों वाला है; यह चार अङ्गों वाला है’—इस प्रकार झान के अङ्गों को निर्धारित करने में कुशल व्यक्ति <strong>समाधि में समाधिकुशल</strong> कहलाता है। लेकिन जो नीवरणों को दबाकर चित्त को उसके ध्यान-आश्रय में ठहराने में कुशल नहीं है, वह <strong>समाधि में समापत्तिकुशल नहीं</strong> कहलाता है। शेष तीन को भी इसी ढंग से समझना चाहिए:</p>
+<table>
+<thead>
+<tr>
+<th>झान के अङ्ग पहचानने की कुशलता</th>
+<th>समापत्ति साधने की कुशलता</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>है</td>
+<td>नहीं है</td>
+</tr>
+<tr>
+<td>नहीं है</td>
+<td>है</td>
+</tr>
+<tr>
+<td>है</td>
+<td>है</td>
+</tr>
+<tr>
+<td>नहीं है</td>
+<td>नहीं है</td>
+</tr>
+</tbody>
+</table>
+<p>ये चार भी समापत्ति प्राप्त व्यक्ति ही हैं।</p>
+<h3 id="section-5">झान, विमोक्ष और समाधि</h3>
+<p>अब जिन झानों के आधार पर ये व्यक्ति ‘झायी’ कहलाते हैं, उन्हें दिखाने के लिए ‘चार झान’ आदि कहा गया है। चार झानों और पहले तीन विमोक्षों का अर्थ पहले धम्मसंगणी की अट्ठकथा में स्पष्ट किया जा चुका है। [धम्मसंगणी-अट्ठकथा १६०, २४८।] शेष विमोक्षों का विमोक्ष-अर्थ भी वहीं बताए नय से समझना चाहिए।</p>
+<p>यहाँ और भी समझें: क्रम में पहले सात को <strong>विमोक्ष</strong> इसलिए कहते हैं कि प्रत्येक अर्पणा के क्षण में वे प्रतिपक्षी धर्मों से छूटते हैं और अपने आलम्बन में अधिमुक्त होते हैं। आठवाँ संज्ञा और वेदयित से सर्वथा मुक्त होने के कारण <strong>अपगत-विमोक्ष</strong> कहलाता है।</p>
+<p>समाधियों में चार झान वाले नय और पाँच झान वाले नय—दोनों में प्रथम झान की समाधि <strong>सवितर्क-सविचार</strong> है। पाँच झान वाले नय में दूसरे झान की समाधि <strong>अवितर्क-विचारमात्र</strong> है। चार और पाँच—दोनों नयों में ऊपर के तीन झानों की समाधि <strong>अवितर्क-अविचार</strong> है।</p>
+<p>क्रम की आठ समापत्तियाँ ‘समाधि’ भी कहलाती हैं और ‘समापत्ति’ भी। क्यों? उनमें चित्त की एकाग्रता है। निरोधसमापत्ति में वह नहीं है; इसलिए उसे ‘समाधि’ नाम नहीं दिया जाता।</p>
+<h3 id="section-6">हानि, विशेष और व्युत्थान</h3>
+<p><strong>‘हानि का भागी धर्म’</strong> वह दशा है जिसमें अपरिपक्व अभ्यास वाले प्रथम झान आदि से उठे व्यक्ति की संज्ञाएँ और मनसिकार काम आदि की ओर बढ़ते हैं। <strong>‘विशेष का भागी धर्म’</strong> वह दशा है जिसमें अभ्यास-दक्षता वाले प्रथम झान आदि से उठे व्यक्ति की संज्ञाएँ और मनसिकार दूसरे झान आदि की ओर बढ़ते हैं।</p>
+<p><strong>‘वोदान भी व्युत्थान है’</strong>—इससे अभ्यास-दक्षता के द्वारा होने वाला विशुद्ध व्युत्थान कहा गया है। नीचे का प्रत्येक अभ्यास-दक्ष झान ऊपर के अगले झान का निकट आधार बनता है। इसलिए वोदान को भी व्युत्थान कहा गया है।</p>
+<p><strong>‘उस-उस समाधि से उठना भी व्युत्थान है’</strong>—इससे भवङ्ग-व्युत्थान कहा गया है। सभी झानों से भवङ्ग के द्वारा उठना होता है। लेकिन निरोध से फलसमापत्ति के द्वारा ही उठते हैं। यह ‘पालीमुत्तक-व्युत्थान’ कहलाता है।</p>
+<p>सप्तम बल के निर्देश की व्याख्या समाप्त।</p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>समापत्ति प्राप्त होना, उसे सही पहचानना और इच्छित ढंग से उसमें प्रवेश करके उठना एक ही कुशलता नहीं हैं। पहले तीन चतुष्क इन्हीं भेदों को खोलते हैं। इसलिए केवल अपने अनुभव के बारे में प्रबल धारणा को झान-प्राप्ति का प्रमाण नहीं माना गया है।</p>
+<p>विमोक्ष और व्युत्थान के पद भी हर जगह एक ही अर्थ में नहीं आते। प्रतिपक्षी धर्मों से छूटना, अगले झान की ओर उन्नति और वर्तमान समाधि से उठना अलग प्रसंग हैं। निरोधसमापत्ति का उठना फिर विशेष रूप से फलसमापत्ति के द्वारा बताया गया है।</p>
+<h2 id="section-8">आवश्यक शब्दार्थ और टिप्पणी</h2>
+<ul>
+<li><strong>दो तालिकाओं का आधार:</strong> अट्ठकथा शेष भेद ‘इसी नय से समझें’ कहती है। उनका क्रम स्थानीय विभंग-मूल के सम्बन्धित चार-चार प्रकारों से लेकर खोला गया है; कोई नया पाँचवाँ प्रकार नहीं जोड़ा गया है। पहली तालिका के चारों और दूसरी तालिका के चारों समापत्तिलाभी हैं; पहले चतुष्क के दो अलाभियों को इनमें न मिलाएँ।</li>
+<li><strong>निद्राझायी:</strong> मूलटीका, §८२८, बताती है कि कर्मस्थान का मनसिकार करते हुए नींद आ गई और जागने पर व्यक्ति ने समझा कि वह समापत्ति में था। यह विशेष भ्रम का उदाहरण है; हर विश्राम अथवा हर नींद को यहाँ ध्यान का नाम नहीं दिया गया है।</li>
+<li><strong>चित्तमञ्जूसा:</strong> मूलटीका चित्त के इस आश्रय को नीवरणों से विशुद्ध चित्त-सन्तति, समाधि अथवा कर्मस्थान के रूप में खोलती है। अनुटीका निर्धारित अवधि तक समापत्ति-चित्त प्रवृत्त रखने की कुशलता स्पष्ट करती है। इसका अर्थ कोई भौतिक ‘चित्त की पेटी’ नहीं है। ‘चित्तवार’ भी स्रोत का तकनीकी काल-निर्देश है; उसे मनमाने सेकण्डों में नहीं बदला गया है।</li>
+<li><strong>विमोक्ष और निरोध:</strong> पहले सात में आलम्बन से छूटना नहीं, प्रतिपक्षी धर्मों से छूटकर आलम्बन में अधिमुक्त होना कहा गया है। आठवें में संज्ञा–वेदयित का अपगम है। निरोधसमापत्ति को स्थायी विनाश अथवा सभी आठ समापत्तियों को निर्वाण का पर्याय न बनाएँ।</li>
+<li><strong>वोदान:</strong> यहाँ अभ्यास से झान की प्रतिपक्षी धर्मों से विशुद्धि और अगले झान के लिए उसकी आधारभूत दक्षता का प्रसंग है। इसे केवल ‘समाधि समाप्त होना’ कर देने से उन्नति वाला अर्थ छूट जाएगा।</li>
+<li><strong>‘पालीमुत्तक’ की सीमा:</strong> मूलटीका स्पष्ट करती है कि निरोध से उठना ऊपर उद्धृत दो व्युत्थान-सूत्रों में संगृहीत नहीं है। इसका अर्थ यह नहीं कि पूरे पाली कैनन में उसका कोई निर्देश नहीं। टीका स्वयं पट्ठान १.१.४१७ के अनन्तरप्रत्यय-वचन का प्रमाण देती है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/atta-ap-vbh#p2043">Tipitaka.app — सप्तम बल का निर्देश</a>। पुस्तक <code>atta-ap-vbh</code>, सुरक्षित snapshot के स्थान <code>p2043–p2049</code>। स्रोत SHA-256: <code>ffa8699ddd9c738520a55e7dbaada7ea5a890ed359ec573d9865f4a6f64db89e</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="245-Nana-indriya-bhabbabhava.html"><small>← पिछला पाठ</small><span>चरित, इन्द्रियों की दशा और मार्ग-प्रतिवेध की योग्यता</span></a><a class="next" rel="next" href="247-Nana-dasabala-sabbannuta-bheda.html"><small>अगला पाठ →</small><span>आठवें से दसवें बल तक — दशबलज्ञान और सर्वज्ञताज्ञान का भेद</span></a><a class="up" href="index.html">अट्ठकथा की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>अट्ठकथा का हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
