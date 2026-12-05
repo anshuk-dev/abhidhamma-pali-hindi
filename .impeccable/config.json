@@ -4,15 +4,6 @@
     "ignoreFiles": [],
     "ignoreValues": [
       {
-        "rule": "side-tab",
-        "value": "*",
-        "files": [
-          "theme/style.css"
-        ],
-        "createdAt": "2026-12-05T19:59:42.773Z",
-        "reason": "Codex review: two intentional semantic quotation/publication-status callouts, with text and background tint; preserve established reader design. This rule exposes no finer ignore value."
-      },
-      {
         "rule": "low-contrast",
         "value": "*",
         "files": [

@@ -9,9 +9,9 @@ const last = collection.chapters.at(-1);
 const chapterPath = `/atthakatha/${collection.slug}/${last.file.replace(/\.md$/, ".html")}`;
 const mdPath = `/atthakatha/${collection.slug}/documents/${last.file}`;
 const css = fs.readdirSync("dist", {recursive: true}).find(path => path.endsWith(".css"));
-const fontPath = "/fonts/NotoSerifDevanagari-400.ttf";
+const fontPaths = fs.readdirSync("theme/fonts").filter(name => name.endsWith(".ttf")).map(name => `/fonts/${name}`);
 const bookPaths = ["01-dhammasangani", "02-vibhanga", "03-dhatukatha", "04-puggalapannatti", "05-kathavatthu", "06-yamaka", "07-patthana"].map(slug => `/books/${slug}/`);
-for (const path of ["/", chapterPath, mdPath, fontPath, "/atthakatha/catalog.json", `/${css.replaceAll("\\", "/")}`, ...bookPaths]) {
+for (const path of ["/", chapterPath, mdPath, ...fontPaths, "/atthakatha/catalog.json", `/${css.replaceAll("\\", "/")}`, ...bookPaths]) {
   const response = await fetch(origin + path, {redirect: "manual"});
   assert.equal(response.status, 401, `Anonymous access must be denied: ${path}`);
   assert.match(response.headers.get("cache-control"), /no-store/);
@@ -33,6 +33,10 @@ for (const path of ["/", chapterPath, "/books/06-yamaka/10-Indriyayamakaṃ.html
   assert.match(response.headers.get("cache-control"), /no-store/);
   const html = await response.text();
   for (const id of ["theme-choice", "font-choice", "accent-choice", "appearance-reset"]) assert.ok(html.includes(`id="${id}"`), `${path}: appearance control ${id}`);
+  for (const [id, expected] of [["theme-choice", 16], ["font-choice", 14], ["accent-choice", 5]]) {
+    const options = html.match(new RegExp(`<select id="${id}">([\\s\\S]*?)</select>`))?.[1];
+    assert.equal((options?.match(/<option /g) || []).length, expected, `${path}: ${id} choices`);
+  }
 }
 const index = await get(`/atthakatha/${collection.slug}/`);
 const devanagari = String(collection.chapters.length).replace(/\d/g, digit => "०१२३४५६७८९"[Number(digit)]);
@@ -40,8 +44,10 @@ assert.match(await index.text(), new RegExp(`${devanagari} पाठ`));
 const document = await get(mdPath);
 assert.equal(await document.text(), fs.readFileSync(`dist${mdPath}`, "utf8"));
 const style = await get(`/${css.replaceAll("\\", "/")}`);assert.equal(style.status, 200);
-const font = await get(fontPath);assert.equal(font.status, 200);
-assert.deepEqual(Buffer.from(await font.arrayBuffer()), fs.readFileSync(`dist${fontPath}`));
+for (const fontPath of fontPaths) {
+  const font = await get(fontPath);assert.equal(font.status, 200);
+  assert.deepEqual(Buffer.from(await font.arrayBuffer()), fs.readFileSync(`dist${fontPath}`));
+}
 const tampered = await fetch(origin + chapterPath, {headers: {Cookie: cookie + "tampered"}});
 assert.equal(tampered.status, 401);
-console.log(`PASS ${origin}: anonymous HTML/assets/fonts/Markdown/catalog/all 7 books locked; wrong passcode rejected; signed login, all 7 books with appearance controls, ${collection.chapters.length}-text commentary index, exact Markdown, CSS and font verified; tampered cookie rejected.`);
+console.log(`PASS ${origin}: anonymous HTML/assets/fonts/Markdown/catalog/all 7 books locked; wrong passcode rejected; signed login, all 7 books with 16 themes / 14 fonts / 5 accents, ${collection.chapters.length}-text commentary index, exact Markdown, CSS and all ${fontPaths.length} font files verified; tampered cookie rejected.`);

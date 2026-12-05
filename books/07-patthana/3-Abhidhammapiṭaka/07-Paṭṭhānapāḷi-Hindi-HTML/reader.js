@@ -18,9 +18,10 @@
   const fontChoice = document.getElementById('font-choice');
   const accentChoice = document.getElementById('accent-choice');
   const systemDark = matchMedia('(prefers-color-scheme: dark)');
+  const darkThemes = new Set([...themeChoice?.options || []].filter(option => option.dataset.mode === 'dark').map(option => option.value));
   const syncAppearance = () => {
     const mode = root.dataset.theme || (systemDark.matches ? 'dark' : 'light');
-    root.dataset.colorMode = ['dark', 'contrast'].includes(mode) ? 'dark' : 'light';
+    root.dataset.colorMode = darkThemes.has(mode) ? 'dark' : 'light';
     if (themeChoice) themeChoice.value = root.dataset.theme || 'system';
     if (fontChoice) fontChoice.value = root.dataset.font || 'serif';
     if (accentChoice) accentChoice.value = root.dataset.accent || 'default';

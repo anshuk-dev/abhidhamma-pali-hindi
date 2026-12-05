@@ -19,14 +19,37 @@ ASSETS = ('style.css', 'reader.js')
 LIBRARY_SLOT = '<!--library-crumb-->'
 LIBRARY_NAME = 'अभिधम्म ग्रंथालय'
 HINDI_DIGITS = str.maketrans('0123456789', '०१२३४५६७८९')
+THEMES = (
+    ('system', 'उपकरण के अनुसार', 'system'),
+    ('light', 'कागज़', 'light'), ('sepia', 'सेपिया', 'light'),
+    ('forest', 'हरित', 'light'), ('dark', 'रात', 'dark'),
+    ('contrast', 'अधिक कॉन्ट्रास्ट', 'dark'),
+    ('white', 'श्वेत', 'light'), ('sand', 'रेत', 'light'),
+    ('clay', 'मृत्तिका', 'light'), ('rose', 'गुलाब', 'light'),
+    ('lavender', 'लैवेंडर', 'light'), ('mist', 'धुंध', 'light'),
+    ('ocean', 'सागर', 'light'), ('midnight', 'मध्यरात्रि', 'dark'),
+    ('graphite', 'ग्रेफाइट', 'dark'), ('coffee', 'कॉफ़ी', 'dark'),
+)
+FONTS = (
+    ('serif', 'नोटो सेरिफ़ · पारंपरिक'), ('sans', 'नोटो सैंस · साफ़'),
+    ('hind', 'हिन्द · सरल'), ('system', 'उपकरण का फ़ॉन्ट'),
+    ('mukta', 'मुक्ता · सहज'), ('eczar', 'एक्ज़ार · पुस्तक शैली'),
+    ('laila', 'लैला · कोमल'), ('karma', 'कर्म · संतुलित'),
+    ('martel', 'मार्टेल · खुला'), ('halant', 'हलन्त · शास्त्रीय'),
+    ('sahitya', 'साहित्य · साहित्यिक'), ('arya', 'आर्य · सुगठित'),
+    ('rajdhani', 'राजधानी · संक्षिप्त'), ('tiro', 'तिरो देवनागरी · मुद्रित'),
+)
+THEME_IDS = json.dumps([key for key, _, _ in THEMES if key != 'system'])
+DARK_IDS = json.dumps([key for key, _, mode in THEMES if mode == 'dark'])
+FONT_IDS = json.dumps([key for key, _ in FONTS])
 # Applies a saved day/night choice before first paint. Older readers stored it per book.
 THEME_INIT = ("<script>try{var d=document.documentElement,s=localStorage,"
               "t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),"
               "f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),"
               "z=Number(s.getItem('abhidhamma-font-size'));"
-              "if(['light','sepia','forest','dark','contrast'].includes(t))d.dataset.theme=t;"
-              "d.dataset.colorMode=t==='dark'||t==='contrast'||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';"
-              "if(['serif','sans','hind','system'].includes(f))d.dataset.font=f;"
+              f"if({THEME_IDS}.includes(t))d.dataset.theme=t;"
+              f"d.dataset.colorMode={DARK_IDS}.includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';"
+              f"if({FONT_IDS}.includes(f))d.dataset.font=f;"
               "if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;"
               "if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')"
               "}catch(e){}</script>")
@@ -68,17 +91,20 @@ def page(*, book, book_title, title, body, kind='reading', heading=None, kicker=
     else:
         current = ' aria-current="page"' if kind == 'index' else ''
         crumbs = f'{LIBRARY_SLOT}<a class="crumb-book" href="{prefix}index.html"{current}>{esc(book_title)}</a>'
-    preferences = '''<label for="theme-choice">थीम</label>
-<select id="theme-choice"><option value="system">उपकरण के अनुसार</option><option value="light">कागज़</option><option value="sepia">सेपिया</option><option value="forest">हरित</option><option value="dark">रात</option><option value="contrast">अधिक कॉन्ट्रास्ट</option></select>
+    theme_options = ''.join(f'<option value="{key}" data-mode="{mode}">{label}</option>' for key, label, mode in THEMES)
+    font_options = ''.join(f'<option value="{key}">{label}</option>' for key, label in FONTS)
+    preferences = f'''<div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice">{theme_options}</select>
 <label for="font-choice">पाठ का फ़ॉन्ट</label>
-<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option></select>
-<label for="accent-choice">मुख्य रंग</label>
+<select id="font-choice">{font_options}</select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
 <select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
-<span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div>
-<p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
 <button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p>'''
     meta = f'<meta name="description" content="{esc(description)}">\n' if description else ''
-    top = f'<p class="kicker">{esc(kicker)}</p>' if kicker else ''
+    top = f'<p class="page-meta">{esc(kicker)}</p>' if kicker else ''
     sub = f'<p class="subtitle">{esc(subtitle)}</p>' if subtitle else ''
     return f'''<!doctype html>
 <html lang="hi" data-book="{book}" data-page="{kind}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -88,8 +114,8 @@ def page(*, book, book_title, title, body, kind='reading', heading=None, kicker=
 <link rel="stylesheet" href="{prefix}style.css?v={version('style.css')}"><script src="{prefix}reader.js?v={version('reader.js')}" defer></script></head>
 <body><a class="skip" href="#main">{esc(skip)}</a>
 <header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान">{crumbs}</nav>
-<details class="preferences"><summary>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प">{preferences}</div></details></div></header>
-<main id="main" tabindex="-1"><div class="page-heading">{top}<h1>{heading or esc(title)}</h1>{sub}</div>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प">{preferences}</div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>{heading or esc(title)}</h1>{top}{sub}</div>
 {body}
 </main>
 <footer class="site-footer"><div class="bar"><span>{esc(note)}</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

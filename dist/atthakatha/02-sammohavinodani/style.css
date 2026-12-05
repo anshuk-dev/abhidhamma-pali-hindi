@@ -5,6 +5,26 @@
 @font-face { font-family: "Noto Serif Devanagari"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/NotoSerifDevanagari-400.ttf") format("truetype"); }
 @font-face { font-family: "Noto Serif Devanagari"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/NotoSerifDevanagari-600.ttf") format("truetype"); }
 
+@font-face { font-family: "Mukta"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/Mukta-400.ttf") format("truetype"); }
+@font-face { font-family: "Mukta"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/Mukta-600.ttf") format("truetype"); }
+@font-face { font-family: "Eczar"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/Eczar-400.ttf") format("truetype"); }
+@font-face { font-family: "Eczar"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/Eczar-600.ttf") format("truetype"); }
+@font-face { font-family: "Laila"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/Laila-400.ttf") format("truetype"); }
+@font-face { font-family: "Laila"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/Laila-600.ttf") format("truetype"); }
+@font-face { font-family: "Karma"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/Karma-400.ttf") format("truetype"); }
+@font-face { font-family: "Karma"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/Karma-600.ttf") format("truetype"); }
+@font-face { font-family: "Martel"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/Martel-400.ttf") format("truetype"); }
+@font-face { font-family: "Martel"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/Martel-600.ttf") format("truetype"); }
+@font-face { font-family: "Halant"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/Halant-400.ttf") format("truetype"); }
+@font-face { font-family: "Halant"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/Halant-600.ttf") format("truetype"); }
+@font-face { font-family: "Sahitya"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/Sahitya-400.ttf") format("truetype"); }
+@font-face { font-family: "Sahitya"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/Sahitya-700.ttf") format("truetype"); }
+@font-face { font-family: "Arya"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/Arya-400.ttf") format("truetype"); }
+@font-face { font-family: "Arya"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/Arya-700.ttf") format("truetype"); }
+@font-face { font-family: "Rajdhani"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/Rajdhani-400.ttf") format("truetype"); }
+@font-face { font-family: "Rajdhani"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/Rajdhani-600.ttf") format("truetype"); }
+@font-face { font-family: "Tiro Devanagari Hindi"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/TiroDevanagariHindi-400.ttf") format("truetype"); }
+
 /* अभिधम्म हिंदी ग्रंथालय: one stylesheet for the library home and all seven readers.
    Design notes: theme/DESIGN.md. Builders copy this file unchanged next to each page. */
 
@@ -22,9 +42,9 @@
   --accent-soft: #e8eff2;
   --progress-ink: #6b4e12;
   --progress-soft: #f4e9cf;
-  --shadow: 0 10px 30px rgb(35 33 29 / .12);
+  --shadow: 0 16px 48px rgb(35 33 29 / .16);
   --font-text: "Noto Serif Devanagari", "Kohinoor Devanagari", "Nirmala UI", "Devanagari Sangam MN", Georgia, serif;
-  --font-ui: "Kohinoor Devanagari", "Noto Sans Devanagari", "Nirmala UI", "Devanagari Sangam MN", system-ui, sans-serif;
+  --font-ui: "Noto Sans Devanagari", "Kohinoor Devanagari", "Nirmala UI", system-ui, sans-serif;
   --reading-size: 20px;
   --measure: 50rem;
   --gutter: 1.5rem;
@@ -68,7 +88,7 @@
 
 :root[data-theme=sepia] {
   --paper: #f5ead6; --surface: #fff6e6; --sunken: #eadeca;
-  --ink: #382a1d; --muted: #70583f; --line: #cdbda3; --control: #9c8566;
+  --ink: #382a1d; --muted: #70583f; --line: #cdbda3; --control: #947c60;
   --accent: #7e4c27; --accent-soft: #ecdbc5; --accent-ink: #ffffff;
 }
 :root[data-theme=forest] {
@@ -84,6 +104,65 @@
   --progress-ink: #ffdf90; --progress-soft: #342d18;
   --shadow: 0 10px 30px rgb(0 0 0 / .4);
 }
+:root[data-theme=white] {
+  --paper: #ffffff; --surface: #f7f8fa; --sunken: #edf0f4;
+  --ink: #20262e; --muted: #556170; --line: #d4dbe3; --control: #7e8a98;
+  --accent: #345879; --accent-soft: #e8eef5; --accent-ink: #ffffff;
+}
+:root[data-theme=sand] {
+  --paper: #f2ede3; --surface: #faf7f0; --sunken: #e9e1d4;
+  --ink: #322c24; --muted: #665c4c; --line: #cfc4b2; --control: #93836b;
+  --accent: #6b542b; --accent-soft: #e7decb; --accent-ink: #ffffff;
+}
+:root[data-theme=clay] {
+  --paper: #f5ece6; --surface: #fcf6f1; --sunken: #ecded3;
+  --ink: #3c2b25; --muted: #74594c; --line: #d6beb0; --control: #a07b67;
+  --accent: #89472f; --accent-soft: #efdbd0; --accent-ink: #ffffff;
+}
+:root[data-theme=rose] {
+  --paper: #faf0f1; --surface: #fff8f8; --sunken: #f0dfe3;
+  --ink: #3b2930; --muted: #755663; --line: #d9bec8; --control: #a17b8a;
+  --accent: #8a3c5b; --accent-soft: #efdce4; --accent-ink: #ffffff;
+}
+:root[data-theme=lavender] {
+  --paper: #f3f0f8; --surface: #fcfaff; --sunken: #e7e0f0;
+  --ink: #322c40; --muted: #665975; --line: #cdc2db; --control: #92819f;
+  --accent: #655080; --accent-soft: #e5deef; --accent-ink: #ffffff;
+}
+:root[data-theme=mist] {
+  --paper: #eef2f3; --surface: #f8fbfc; --sunken: #e0e8eb;
+  --ink: #29363c; --muted: #526670; --line: #c0cfd5; --control: #738892;
+  --accent: #3d6170; --accent-soft: #dce7ec; --accent-ink: #ffffff;
+}
+:root[data-theme=ocean] {
+  --paper: #edf5f4; --surface: #f8fcfb; --sunken: #daebe7;
+  --ink: #203c39; --muted: #4d6965; --line: #b9d0ca; --control: #6d8e85;
+  --accent: #26675e; --accent-soft: #d8e9e4; --accent-ink: #ffffff;
+}
+:root[data-theme=midnight] {
+  color-scheme: dark;
+  --paper: #141d2b; --surface: #1c283a; --sunken: #233247;
+  --ink: #e5ecf5; --muted: #b0bfd0; --line: #3c4d63; --control: #8496ad;
+  --accent: #a9c9f2; --accent-soft: #273b56; --accent-ink: #14243a;
+  --progress-ink: #ecd59f; --progress-soft: #3b3427;
+  --shadow: 0 16px 48px rgb(0 0 0 / .4);
+}
+:root[data-theme=graphite] {
+  color-scheme: dark;
+  --paper: #202124; --surface: #292b30; --sunken: #32353b;
+  --ink: #eeeef1; --muted: #bdbfc7; --line: #4a4d56; --control: #9599a5;
+  --accent: #c2c9df; --accent-soft: #3b4051; --accent-ink: #232837;
+  --progress-ink: #ead59f; --progress-soft: #3d3628;
+  --shadow: 0 16px 48px rgb(0 0 0 / .4);
+}
+:root[data-theme=coffee] {
+  color-scheme: dark;
+  --paper: #29211d; --surface: #352b25; --sunken: #40332b;
+  --ink: #f1e8da; --muted: #cbbbA8; --line: #5b493b; --control: #a48e77;
+  --accent: #e4bd90; --accent-soft: #503c2b; --accent-ink: #302215;
+  --progress-ink: #ecd29a; --progress-soft: #463723;
+  --shadow: 0 16px 48px rgb(0 0 0 / .4);
+}
 :root[data-accent=blue] { --accent: #315b72; }
 :root[data-accent=green] { --accent: #23643c; }
 :root[data-accent=ochre] { --accent: #93501c; }
@@ -97,6 +176,16 @@
 :root[data-font=sans] { --font-text: "Noto Sans Devanagari", "Kohinoor Devanagari", sans-serif; }
 :root[data-font=hind] { --font-text: "Hind", "Noto Sans Devanagari", sans-serif; }
 :root[data-font=system] { --font-text: "Kohinoor Devanagari", "Nirmala UI", "Devanagari Sangam MN", system-ui, sans-serif; }
+:root[data-font=mukta] { --font-text: "Mukta", "Noto Sans Devanagari", sans-serif; }
+:root[data-font=eczar] { --font-text: "Eczar", "Noto Serif Devanagari", serif; }
+:root[data-font=laila] { --font-text: "Laila", "Noto Serif Devanagari", serif; }
+:root[data-font=karma] { --font-text: "Karma", "Noto Serif Devanagari", serif; }
+:root[data-font=martel] { --font-text: "Martel", "Noto Serif Devanagari", serif; }
+:root[data-font=halant] { --font-text: "Halant", "Noto Serif Devanagari", serif; }
+:root[data-font=sahitya] { --font-text: "Sahitya", "Noto Serif Devanagari", serif; }
+:root[data-font=arya] { --font-text: "Arya", "Noto Sans Devanagari", sans-serif; }
+:root[data-font=rajdhani] { --font-text: "Rajdhani", "Noto Sans Devanagari", sans-serif; }
+:root[data-font=tiro] { --font-text: "Tiro Devanagari Hindi", "Noto Serif Devanagari", serif; }
 
 /* Base */
 *, *::before, *::after { box-sizing: border-box; }
@@ -145,7 +234,7 @@ input::placeholder { color: var(--muted); opacity: 1; }
 /* Header and footer */
 .bar { max-width: calc(var(--measure) + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
 .site-header { border-bottom: 1px solid var(--line); }
-.site-header .bar { display: flex; align-items: center; justify-content: space-between; gap: .75rem 1rem; min-height: 4rem; }
+.site-header .bar { display: flex; align-items: center; justify-content: space-between; gap: .75rem 1rem; min-height: 4.5rem; }
 .crumbs { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .55rem; min-width: 0; }
 .crumbs a { text-decoration: none; }
 .crumb-library { color: var(--muted); font-size: .95rem; }
@@ -162,10 +251,11 @@ input::placeholder { color: var(--muted); opacity: 1; }
   padding: 0 1rem;
   list-style: none;
   font-size: .9rem;
-  background: var(--surface);
-  border: 1px solid var(--control);
-  border-radius: 999px;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 12px;
 }
+.preferences > summary svg { flex: none; }
 .preferences > summary::-webkit-details-marker { display: none; }
 .preferences > summary::after {
   content: "";
@@ -184,37 +274,49 @@ input::placeholder { color: var(--muted); opacity: 1; }
   z-index: 10;
   display: grid;
   gap: .45rem;
-  width: min(22rem, calc(100vw - 2rem));
+  width: min(24rem, calc(100vw - 2rem));
   max-height: calc(100vh - 6rem);
   max-height: calc(100dvh - 6rem);
   overflow-y: auto;
-  padding: 1rem;
+  padding: 1.35rem;
   background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 12px;
+  border: 0;
+  border-radius: 16px;
   box-shadow: var(--shadow);
 }
 .preferences-panel > label, .preferences-panel > #size-label { margin-top: .5rem; font-size: .85rem; font-weight: 600; }
 .preferences-panel > label:first-child { margin-top: 0; }
-.preferences-panel select { width: 100%; min-width: 0; }
-.size-controls { display: flex; align-items: center; gap: .75rem; }
-.size-controls button { min-width: 52px; }
-.size-controls output { flex: 1; text-align: center; font-variant-numeric: tabular-nums; }
-.appearance-preview { margin: .75rem 0; padding: .75rem 0; border-block: 1px solid var(--line); font-family: var(--font-text); font-size: var(--reading-size); line-height: 1.8; overflow-wrap: anywhere; }
+.preferences-heading { display: flex; flex-direction: column; gap: .2rem; padding-bottom: .85rem; margin-bottom: .15rem; border-bottom: 1px solid var(--line); }
+.preferences-heading strong { font-family: var(--font-ui); font-size: 1.13rem; font-weight: 600; }
+.preferences-heading span { color: var(--muted); font-size: .82rem; }
+.preferences-panel select { width: 100%; min-width: 0; background-color: var(--paper); border-color: var(--control); border-radius: 10px; }
+.preferences-panel select:hover, .preferences-panel select:focus-visible { border-color: var(--accent); }
+.preferences-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .8rem; margin-top: .5rem; }
+.preference-field { display: flex; flex-direction: column; gap: .45rem; min-width: 0; }
+.preference-field > :is(label, span) { font-size: .85rem; font-weight: 600; }
+.preference-field select { padding-inline: .45rem; }
+.size-controls { display: flex; align-items: center; gap: .3rem; }
+.size-controls button { min-width: 44px; padding-inline: .4rem; }
+.size-controls output { flex: 1; text-align: center; font-size: .8rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.appearance-sample { margin: .75rem 0 .5rem; padding: .85rem 1rem; background: var(--sunken); border-radius: 12px; }
+.appearance-sample > span { color: var(--muted); font-size: .75rem; }
+.appearance-preview { margin: .4rem 0 0; font-family: var(--font-text); font-size: var(--reading-size); line-height: 1.8; overflow-wrap: anywhere; }
+#appearance-reset { color: var(--accent); background: transparent; border-color: var(--line); border-radius: 10px; }
+#appearance-reset:hover { background: var(--accent-soft); }
 .preferences-note { margin: .2rem 0 0; color: var(--muted); font-size: .78rem; }
 
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
 .site-footer .bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; padding-top: 1.5rem; padding-bottom: 2rem; }
 
 /* Page heading and introductions */
-main { display: block; max-width: calc(var(--measure) + 2 * var(--gutter)); margin: 0 auto; padding: 2.75rem var(--gutter) 4.5rem; }
+main { display: block; max-width: calc(var(--measure) + 2 * var(--gutter)); margin: 0 auto; padding: 3.5rem var(--gutter) 5rem; }
 main:focus { outline: none; }
-.page-heading { margin: 0 0 2rem; padding: 0 0 1.5rem; border-bottom: 1px solid var(--line); }
-.kicker { margin: 0 0 .4rem; color: var(--muted); font-size: .9rem; }
+.page-heading { margin: 0 0 2.5rem; padding: 0 0 2rem; border-bottom: 1px solid var(--line); }
+.page-meta { margin: .9rem 0 0; color: var(--muted); font-size: .88rem; }
 .page-heading h1 {
   margin: 0;
   font-family: var(--font-text);
-  font-size: clamp(1.65rem, 1.25rem + 1.6vw, 2.35rem);
+  font-size: clamp(1.8rem, 1.35rem + 1.6vw, 2.6rem);
   font-weight: 650;
   line-height: 1.45;
   text-wrap: balance;
@@ -225,10 +327,9 @@ main:focus { outline: none; }
 .introduction > p:first-child { max-width: 42em; margin: 0 0 1.25rem; font-family: var(--font-text); font-size: 1.15rem; line-height: 1.9; }
 .publication-status {
   margin: 0 0 1rem;
-  padding: .8rem 1.1rem;
+  padding: 1rem 1.25rem;
   background: var(--accent-soft);
-  border-left: 3px solid var(--accent);
-  border-radius: 0 10px 10px 0;
+  border-radius: 12px;
   font-weight: 500;
   line-height: 1.75;
 }
@@ -243,7 +344,7 @@ main > .start-reading { margin: 0 0 2.5rem; }
   padding: .5rem 1.3rem;
   color: var(--accent-ink);
   background: var(--accent);
-  border-radius: 999px;
+  border-radius: 12px;
   font-weight: 600;
   text-decoration: none;
 }
@@ -251,7 +352,8 @@ main > .start-reading { margin: 0 0 2.5rem; }
 
 /* Search and lists */
 .library > label { display: block; margin: 0 0 .45rem; font-weight: 600; }
-.library > input { width: 100%; padding: .7rem 1rem; }
+.library > input { width: 100%; padding: .8rem 1.1rem; background: var(--surface); border-color: var(--control); border-radius: 12px; }
+.library > input:focus-visible { border-color: var(--accent); }
 #search-count { margin: .8rem 0 0; color: var(--muted); font-size: .9rem; }
 #search-empty { margin: 1.5rem 0; color: var(--muted); }
 .chapter-list { margin: .75rem 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
@@ -287,7 +389,7 @@ main > .start-reading { margin: 0 0 2.5rem; }
 .badge-progress { color: var(--progress-ink); background: var(--progress-soft); }
 .badge-pending { color: var(--muted); border-color: var(--control); }
 
-.book-list .chapter-row > a, .book-list .chapter-row > .row { grid-template-columns: 3rem minmax(0, 1fr) auto; align-items: start; padding-top: 1.35rem; padding-bottom: 1.35rem; }
+.book-list .chapter-row > a, .book-list .chapter-row > .row { grid-template-columns: 3rem minmax(0, 1fr) auto; align-items: start; padding-top: 1.65rem; padding-bottom: 1.65rem; }
 .book-list .chapter-number { color: var(--accent); font-family: var(--font-text); font-size: 1.45rem; line-height: 1.45; }
 .book-list .chapter-text strong { font-family: var(--font-text); font-size: 1.4rem; line-height: 1.45; }
 .book-desc { color: var(--ink); }
@@ -357,8 +459,7 @@ main > .start-reading { margin: 0 0 2.5rem; }
   margin: 1.2em 0;
   padding: .7em 1.15em;
   background: var(--sunken);
-  border-left: 3px solid var(--control);
-  border-radius: 0 10px 10px 0;
+  border-radius: 12px;
 }
 .reading blockquote > :last-child { margin-bottom: 0; }
 .reading strong { font-weight: 650; }
