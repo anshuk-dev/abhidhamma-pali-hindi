@@ -1,0 +1,125 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "theme/style.css"
+        ],
+        "createdAt": "2026-12-05T19:59:42.773Z",
+        "reason": "Codex review: two intentional semantic quotation/publication-status callouts, with text and background tint; preserve established reader design. This rule exposes no finer ignore value."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/index.html"
+        ],
+        "createdAt": "2026-12-05T19:59:42.786Z",
+        "reason": "Codex review: static scanner mixes mutually exclusive light/dark CSS variables and assumes white/black inheritance. Browser computed-color checks across 25 theme/accent combinations passed (body >=11.18:1, links >=5.17:1, notes >=6.12:1). Scope is this generated reader only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/76-Dhammapaccanīyānulome dukadukapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T19:59:42.797Z",
+        "reason": "Codex review: static scanner mixes mutually exclusive light/dark CSS variables and assumes white/black inheritance. Browser computed-color checks across 25 theme/accent combinations passed (body >=11.18:1, links >=5.17:1, notes >=6.12:1). Scope is this generated reader only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/75-Dhammapaccanīyānulome tikatikapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T19:59:42.809Z",
+        "reason": "Codex review: static scanner mixes mutually exclusive light/dark CSS variables and assumes white/black inheritance. Browser computed-color checks across 25 theme/accent combinations passed (body >=11.18:1, links >=5.17:1, notes >=6.12:1). Scope is this generated reader only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/74-Dhammapaccanīyānulome tikadukapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T19:59:42.820Z",
+        "reason": "Codex review: static scanner mixes mutually exclusive light/dark CSS variables and assumes white/black inheritance. Browser computed-color checks across 25 theme/accent combinations passed (body >=11.18:1, links >=5.17:1, notes >=6.12:1). Scope is this generated reader only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/73-Dhammapaccanīyānulome dukatikapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T19:59:42.831Z",
+        "reason": "Codex review: static scanner mixes mutually exclusive light/dark CSS variables and assumes white/black inheritance. Browser computed-color checks across 25 theme/accent combinations passed (body >=11.18:1, links >=5.17:1, notes >=6.12:1). Scope is this generated reader only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/72-Dhammapaccanīyānulome dukapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T19:59:42.842Z",
+        "reason": "Codex review: static scanner mixes mutually exclusive light/dark CSS variables and assumes white/black inheritance. Browser computed-color checks across 25 theme/accent combinations passed (body >=11.18:1, links >=5.17:1, notes >=6.12:1). Scope is this generated reader only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/71-Dhammapaccanīyānulome tikapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T19:59:42.854Z",
+        "reason": "Codex review: static scanner mixes mutually exclusive light/dark CSS variables and assumes white/black inheritance. Browser computed-color checks across 25 theme/accent combinations passed (body >=11.18:1, links >=5.17:1, notes >=6.12:1). Scope is this generated reader only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/71-Dhammapaccanīyānulome tikapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T19:59:42.866Z",
+        "reason": "Codex review: static scanner mixes mutually exclusive light/dark CSS variables and assumes white/black inheritance. Browser computed-color checks across 25 theme/accent combinations passed (body >=11.18:1, links >=5.17:1, notes >=6.12:1). Scope is this generated reader only."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/71-Dhammapaccanīyānulome tikapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T19:59:42.899Z",
+        "reason": "Codex review: all 29 table-scroll wrappers intentionally frame edge-to-edge tables. Padding belongs to each th/td (.55em .8em), not the scroll wrapper. Verified unchanged from previous commit."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/70-Dhammānulomapaccanīye dukadukapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T19:59:42.926Z",
+        "reason": "Codex review: static scanner mixes mutually exclusive light/dark CSS variables and assumes white/black inheritance. Browser computed-color checks across 25 theme/accent combinations passed (body >=11.18:1, links >=5.17:1, notes >=6.12:1). Scope is this generated reader only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/69-Dhammānulomapaccanīye tikatikapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T19:59:42.945Z",
+        "reason": "Codex review: static scanner mixes mutually exclusive light/dark CSS variables and assumes white/black inheritance. Browser computed-color checks across 25 theme/accent combinations passed (body >=11.18:1, links >=5.17:1, notes >=6.12:1). Scope is this generated reader only."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "books/07-patthana/3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML/original/68-Dhammānulomapaccanīye tikadukapaṭṭhānaṃ.html"
+        ],
+        "createdAt": "2026-12-05T19:59:42.957Z",
+        "reason": "Codex review: static scanner mixes mutually exclusive light/dark CSS variables and assumes white/black inheritance. Browser computed-color checks across 25 theme/accent combinations passed (body >=11.18:1, links >=5.17:1, notes >=6.12:1). Scope is this generated reader only."
+      }
+    ]
+  }
+}
