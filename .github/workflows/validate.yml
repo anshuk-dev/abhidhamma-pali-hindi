@@ -15,3 +15,5 @@ jobs:
       - run: python3 books/07-patthana/scripts/build_minimal_reader.py --check
       - run: python3 books/07-patthana/scripts/validate_reader.py
       - run: python3 scripts/build_library.py --check
+      - name: Check Cloudflare passcode access
+        run: node --test cloudflare/worker.test.mjs

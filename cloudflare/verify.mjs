@@ -1,0 +1,43 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+
+const origin = new URL(process.argv[2] || "http://localhost:8791").origin;
+const secrets = JSON.parse(fs.readFileSync(new URL(".dev.vars.json", import.meta.url), "utf8"));
+const catalog = JSON.parse(fs.readFileSync("atthakatha/catalog.json", "utf8"));
+const collection = catalog.collections[1];
+const last = collection.chapters.at(-1);
+const chapterPath = `/atthakatha/${collection.slug}/${last.file.replace(/\.md$/, ".html")}`;
+const mdPath = `/atthakatha/${collection.slug}/documents/${last.file}`;
+const css = fs.readdirSync("dist", {recursive: true}).find(path => path.endsWith(".css"));
+const bookPaths = ["01-dhammasangani", "02-vibhanga", "03-dhatukatha", "04-puggalapannatti", "05-kathavatthu", "06-yamaka", "07-patthana"].map(slug => `/books/${slug}/`);
+for (const path of ["/", chapterPath, mdPath, "/atthakatha/catalog.json", `/${css.replaceAll("\\", "/")}`, ...bookPaths]) {
+  const response = await fetch(origin + path, {redirect: "manual"});
+  assert.equal(response.status, 401, `Anonymous access must be denied: ${path}`);
+  assert.match(response.headers.get("cache-control"), /no-store/);
+}
+const post = (passcode, next = chapterPath) => fetch(origin + "/__auth/login", {
+  method: "POST", headers: {Origin: origin},
+  body: new URLSearchParams({passcode, next}), redirect: "manual"
+});
+const wrong = await post("incorrect-verification-code");
+assert.equal(wrong.status, 401);assert.equal(wrong.headers.get("set-cookie"), null);
+const login = await post(secrets.ACCESS_PASSCODE);
+assert.equal(login.status, 303);assert.equal(login.headers.get("location"), chapterPath);
+const setCookie = login.headers.get("set-cookie");
+for (const value of ["Secure", "HttpOnly", "SameSite=Lax"]) assert.ok(setCookie.includes(value));
+const cookie = setCookie.split(";")[0];
+const get = path => fetch(origin + path, {headers: {Cookie: cookie}, redirect: "follow"});
+for (const path of ["/", chapterPath, "/books/06-yamaka/10-Indriyayamakaṃ.html", ...bookPaths]) {
+  const response = await get(path);assert.equal(response.status, 200, path);
+  assert.match(response.headers.get("cache-control"), /no-store/);
+  await response.arrayBuffer();
+}
+const index = await get(`/atthakatha/${collection.slug}/`);
+const devanagari = String(collection.chapters.length).replace(/\d/g, digit => "०१२३४५६७८९"[Number(digit)]);
+assert.match(await index.text(), new RegExp(`${devanagari} पाठ`));
+const document = await get(mdPath);
+assert.equal(await document.text(), fs.readFileSync(`dist${mdPath}`, "utf8"));
+const style = await get(`/${css.replaceAll("\\", "/")}`);assert.equal(style.status, 200);
+const tampered = await fetch(origin + chapterPath, {headers: {Cookie: cookie + "tampered"}});
+assert.equal(tampered.status, 401);
+console.log(`PASS ${origin}: anonymous HTML/assets/Markdown/catalog/all 7 books locked; wrong passcode rejected; signed login, all 7 books, ${collection.chapters.length}-text commentary index, exact Markdown and CSS verified; tampered cookie rejected.`);
