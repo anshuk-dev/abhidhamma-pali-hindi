@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="hi" data-book="02-sammohavinodani" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>वाणी से लाभ की खोज — बढ़ाई, इशारे और निन्दा · सम्मोहविनोदनी</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">सम्मोहविनोदनी</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>वाणी से लाभ की खोज — बढ़ाई, इशारे और निन्दा</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-256-Khuddaka-lapana-nemittikata.html">मूल पाली अट्ठकथा</a><a href="documents/256-Khuddaka-lapana-nemittikata.md" download>हिंदी Markdown</a></nav></div><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">लपना — पहले ही बात बढ़ाना और प्रशंसा में लपेटना</a></li><li class="toc-h3"><a href="#section-3">तेलकन्दरिका की बेटी का उदाहरण</a></li><li class="toc-h3"><a href="#section-4">प्रिय वचन, चापलूसी और थोड़ा सच मिलाकर बोलना</a></li><li class="toc-h3"><a href="#section-5">नैमित्तिकता — देने के लिए संकेत करना</a></li><li class="toc-h3"><a href="#section-6">जातकभाणक और साँप का बहाना</a></li><li class="toc-h3"><a href="#section-7">निप्पेसिकता — दूसरे को दबाकर लाभ माँगना</a></li><li class="toc-h3"><a href="#section-8">मिले हुए लाभ से दूसरा लाभ खोजते जाना</a></li><li class="toc-h2"><a href="#section-9">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-10">आवश्यक शब्दार्थ और टिप्पणी</a></li></ol></details><article class="reading"><span class="unit-anchor" id="unit-2135"></span><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">लपना — पहले ही बात बढ़ाना और प्रशंसा में लपेटना</h3>
+<p>लपना के निर्देश में <strong>आलपना</strong> आरम्भ से ही बात छेड़ना है। विहार आए लोगों को देखकर कहना:</p>
+<p>‘आप लोग किसलिए आए हैं? क्या भिक्षुओं को निमन्त्रण देने? यदि ऐसा है, तो जाइए; मैं पीछे भिक्षुओं को लेकर आऊँगा।’</p>
+<p>अथवा अपने को सामने रखकर कहना: ‘मैं तिस्स हूँ। राजा मुझ पर प्रसन्न हैं। अमुक और अमुक राजमहामात्य मुझ पर प्रसन्न हैं।’ इस प्रकार अपने को विषय बनाकर बात करना भी आलपना है।</p>
+<p>पूछे जाने पर इसी ढंग की बात करना <strong>लपना</strong> है। गृहस्थ ऊब न जाएँ, इस भय से उन्हें अवसर देते हुए अच्छी तरह बात चलाते रहना <strong>सल्लपना</strong> है। ‘बड़े गृहस्थ, महान नाविक, महान दानपति’ आदि कहकर ऊँचा चढ़ाकर बोलना <strong>उल्लपना</strong> है। हर ओर से ऐसा करना <strong>समुल्लपना</strong> है।</p>
+<p><strong>उन्नहना</strong> में इस तरह बातों में बाँधना है: ‘उपासको, पहले ऐसे समय आप दान देते थे। अब क्यों नहीं देते?’ जब तक वे ‘देंगे, भन्ते; अवसर नहीं मिल रहा’ आदि न कह दें, तब तक उन्हें घेरे रखना इसका अर्थ है।</p>
+<p>अथवा हाथ में ईख का गुच्छा देखकर पूछता है: ‘कहाँ से आए, उपासको?’</p>
+<p>‘ईख के खेत से, भन्ते।’</p>
+<p>‘क्या वहाँ की ईख मीठी है?’</p>
+<p>‘खाकर जानना चाहिए, भन्ते।’</p>
+<p>‘नहीं, उपासको। भिक्षु के लिए “ईख दो” कहना उचित नहीं है।’</p>
+<p>सामने वाला बात से निकलना भी चाहे, तो भी उसे फिर लपेटने वाली ऐसी बातचीत उन्नहना है। हर ओर से बार-बार ऐसा करना <strong>समुन्नहना</strong> है।</p>
+<p><strong>उक्काचना</strong> में ऊँचा उठाकर उभारना है: ‘यह कुल मुझे ही जानता है। यहाँ देने योग्य वस्तु होती है, तो मुझे ही देता है।’</p>
+<h3 id="section-3">तेलकन्दरिका की बेटी का उदाहरण</h3>
+<p>यहाँ तेलकन्दरिका की कथा बतानी चाहिए। दो भिक्षु एक गाँव में गए और आसनशाला में बैठ गए। एक लड़की को देखकर उसे बुलाया। वह आई, तो एक ने दूसरे से पूछा:</p>
+<p>‘भन्ते, यह किसकी लड़की है?’</p>
+<p>‘आवुसो, हमारी उपासिका तेलकन्दरिका की बेटी है। इसकी माँ के घर जाता हूँ, तो घी देती है—घड़े भरकर ही देती है। यह भी अपनी माँ की तरह घड़े भरकर ही देती है।’</p>
+<p>इस प्रकार वह उसे प्रशंसा से उभारता है। हर ओर से बार-बार ऐसा करना <strong>समुक्काचना</strong> है।</p>
+<h3 id="section-4">प्रिय वचन, चापलूसी और थोड़ा सच मिलाकर बोलना</h3>
+<p><strong>अनुप्रियभाणिता</strong> सत्य अथवा धर्म के अनुकूल होने को देखे बिना बार-बार केवल प्रिय बात बोलते रहना है। <strong>चाटुकाम्यता</strong> अपने को नीचे रखकर दीन व्यवहार करना है।</p>
+<p><strong>मुग्गसूप्यता</strong> मूँग के शोरबे जैसा होना है। मूँग पकते समय कुछ दाने नहीं पकते, शेष पक जाते हैं। वैसे ही जिसकी बात में थोड़ा-सा सच होता है और शेष झूठ—वह मुग्गसूप्य कहलाता है। उसकी दशा मुग्गसूप्यता है।</p>
+<p><strong>पारिभटयता</strong> में कुल के बच्चों को धाय की तरह गोद में अथवा कन्धे पर उठाए रखना है। जो उन्हें इस प्रकार उठाकर रखता है, उसके इस काम और उसकी दशा का यह नाम है।</p>
+<h3 id="section-5">नैमित्तिकता — देने के लिए संकेत करना</h3>
+<p>नैमित्तिकता के निर्देश में <strong>निमित्त</strong> ऐसा कोई भी शारीरिक अथवा वाचिक कर्म है जो दूसरों को आवश्यक सामग्री देने में लगा दे। उस संकेत को कुशलता से करना <strong>निमित्तकर्म</strong> है।</p>
+<p>इसका यह उदाहरण है। एक पिण्डपातिक अपने उपासक लोहार के घर के सामने गया। पूछा गया: ‘क्या है, भन्ते?’ उसने चीवर के भीतर से हाथ निकालकर बसूले से चोट करने का ढंग दिखाया। लोहार ने कहा: ‘मैं समझ गया, भन्ते।’ बसूला बनाकर दे दिया।</p>
+<p><strong>ओभास</strong> आवश्यक सामग्री से जुड़ी बात है। <strong>ओभासकर्म</strong> इस प्रकार का संकेत देना है। बछड़ों को चराने वाले बच्चों को देखकर पूछता है:</p>
+<p>‘ये बछड़े दूध वाली गायों के हैं या छाछ वाली गायों के?’</p>
+<p>‘दूध वाली गायों के, भन्ते।’</p>
+<p>‘दूध वाली गायों के नहीं हैं। यदि होते, तो भिक्षुओं को भी दूध मिलता।’</p>
+<p>ऐसी बातों से उन बच्चों के माता-पिता तक सन्देश पहुँचवाकर दूध आदि दिलवाना ओभासकर्म है। <strong>सामन्तजप्पा</strong> पास की बात कहकर संकेत देना है।</p>
+<h3 id="section-6">जातकभाणक और साँप का बहाना</h3>
+<p>यहाँ जातकभाणक की कथा कहनी चाहिए। एक जातकभाणक स्थविर भोजन करना चाहते थे। अपनी उपासिका के घर जाकर बैठ गए। वह देना नहीं चाहती थी। ‘चावल नहीं हैं’ कहकर, मानो चावल लाने जा रही हो, पड़ोसी के घर चली गई।</p>
+<p>भिक्षु ने भीतरी कमरे में जाकर देखा: दरवाजे के कोने में ईख थी, बर्तन में गुड़ था, टोकरी में नमक लगी मछली का टुकड़ा था, कुम्भी में चावल और घड़े में घी था। वह बाहर आकर बैठ गया। गृहिणी लौटी और बोली: ‘चावल नहीं मिले।’</p>
+<p>स्थविर ने कहा: ‘उपासिके, मैंने पहले ही संकेत देख लिया था कि आज भिक्षा नहीं मिलेगी।’</p>
+<p>‘क्या संकेत, भन्ते?’</p>
+<p>‘दरवाजे के कोने में रखी ईख जैसा साँप देखा। “इसे मारूँगा” सोचकर देखा, तो बर्तन में रखी गुड़ की भेली जैसा पत्थर दिखा। उस ढेले की चोट से साँप ने जो फन किया, वह टोकरी में रखे नमकीन मछली के टुकड़े जैसा था। वह ढेले को डसना चाहता था; उसके दाँत कुम्भी के चावलों जैसे थे। क्रोधित होने पर उसके मुख से जो विषमिली लार निकली, वह घड़े में रखे घी जैसी थी।’</p>
+<p>उसने सोचा: ‘इस मुँड़े सिर वाले को धोखा देना सम्भव नहीं है।’ ईख दी, भात पकाया और घी, गुड़ तथा मछली के साथ दिया। इस तरह पास की बात कहकर संकेत देना सामन्तजप्पा समझना चाहिए।</p>
+<p><strong>परिकथा</strong> उस वस्तु को पाने के लिए बात को बार-बार घुमा-फिराकर कहना है।</p>
+<h3 id="section-7">निप्पेसिकता — दूसरे को दबाकर लाभ माँगना</h3>
+<p>निप्पेसिकता के निर्देश में <strong>आक्रोशना</strong> दस आक्रोश-वस्तुओं से गाली देना है। <strong>वम्भना</strong> तुच्छ करके बोलना है। <strong>गरहना</strong> ‘श्रद्धा नहीं है, प्रसाद नहीं है’ आदि कहकर दोष लगाना है।</p>
+<p>‘इसकी यहाँ बात मत करो’ कहकर बात से बाहर फेंकना <strong>उक्खेपना</strong> है। आधार और कारण जोड़कर सब ओर से ऐसा करना <strong>समुक्खेपना</strong> है। अथवा न देने वाले को ‘आह, दानपति!’ कहकर ऊँचा उठाना उक्खेपना है; ‘महान दानपति!’ कहकर बहुत ऊँचा उठाना समुक्खेपना है।</p>
+<p>‘इस बीज खाने वाले के जीवन से क्या लाभ?’ कहकर उपहास करना <strong>खिपना</strong> है। ‘इसे अदाता क्यों कहते हो? यह तो हमेशा सबको “नहीं है” का वचन देता ही है!’—इस तरह और अधिक उपहास करना <strong>संखिपना</strong> है।</p>
+<p>अदाता होने का अथवा अवगुण का आरोप उस पर पहुँचाना <strong>पापना</strong> है। हर ओर से ऐसा करना <strong>सम्पापना</strong> है। <strong>अवर्णहारिका</strong> में ‘अपनी बदनामी के भय से भी यह मुझे देगा’ सोचकर घर-घर, गाँव-गाँव और जनपद-जनपद उसकी निन्दा पहुँचाना है।</p>
+<p><strong>परपृष्ठमांसिकता</strong> में सामने मीठा बोलना और पीठ पीछे उसकी निन्दा करना है। सामने देखकर न कह सकने वाले का पीछे निन्दा करना मानो उसकी पीठ का मांस खाना है। इसीलिए वह परपृष्ठमांसिकता कहलाती है।</p>
+<p>यह निप्पेसिकता कहलाती है, क्योंकि जैसे बाँस की पतली पट्टी तेल-मालिश का तेल पोंछती है, वैसे यह दूसरे के गुणों को रगड़कर पोंछ देती है। अथवा जैसे गन्धद्रव्य को कूट-पीसकर गन्ध पाने का प्रयास होता है, वैसे दूसरे के गुणों को कूटकर चूर-चूर करने के द्वारा लाभ की माँग होती है।</p>
+<h3 id="section-8">मिले हुए लाभ से दूसरा लाभ खोजते जाना</h3>
+<p>लाभ के द्वारा लाभ की खोज के निर्देश में <strong>निजिगीसनता</strong> तलाशना है। ‘यहाँ से मिला’ का अर्थ इस घर से मिला है; ‘वहाँ’ का अर्थ उस दूसरे घर में है। <strong>एट्ठि</strong> चाहना, <strong>गवेट्ठि</strong> खोजना और <strong>परियेट्ठि</strong> बार-बार खोजना है।</p>
+<p>यहाँ उस भिक्षु की कथा कहनी चाहिए जिसने आरम्भ से मिली हुई भिक्षा वहाँ-वहाँ कुल के बच्चों को देते हुए अन्त में दूध की यवागू पाई और चला गया।</p>
+<p>‘एसना’ आदि पद ‘एट्ठि’ आदि के ही पर्याय हैं। इसलिए एट्ठि का अर्थ एसना, गवेट्ठि का गवेसना और परियेट्ठि का परियेसना है। यहाँ इन्हीं को परस्पर जोड़कर समझना चाहिए।</p>
+<h2 id="section-9">संक्षिप्त भावार्थ</h2>
+<p>लाभ माँगना केवल सीधे ‘दे दो’ कहकर नहीं होता। पहले ही निमन्त्रण की बात छेड़ना, दाता को ऊँचा चढ़ाना, सीधे न माँगने का नाम लेकर इच्छा जताना, वस्तुओं का घुमाकर उल्लेख करना और निन्दा का भय दिखाना भी उसके उपाय हो सकते हैं। इसलिए यहाँ वाणी की शैली और उसके पीछे के प्रयोजन को साथ पढ़ना आवश्यक है।</p>
+<p>उदाहरणों में शब्द का ऊपर का अर्थ अलग और संकेत अलग होता है। ‘छाछ वाली गाय’ कहना दूध न मिलने की शिकायत है। साँप की कहानी घर की सारी खाद्य-वस्तुओं की ओर संकेत है। ‘यह हमेशा देता है’ की प्रशंसा उसके लगातार ‘नहीं’ कहने का उपहास बन जाती है।</p>
+<h2 id="section-10">आवश्यक शब्दार्थ और टिप्पणी</h2>
+<ul>
+<li><strong>निमित्त और ओभास:</strong> यहाँ ध्यान का निमित्त अथवा ज्ञान का प्रकाश नहीं, देने को उकसाने वाला संकेत और आवश्यक सामग्री से जुड़ी इशारे वाली बात है। समान शब्द देखकर पूर्व ध्यान-प्रसंग का अर्थ यहाँ नहीं लगाया गया है।</li>
+<li><strong>मुग्गसूप्य की उपमा:</strong> तुलना थोड़े और बहुत के अनुपात की है। बात में थोड़े सच के साथ बहुत झूठ मिलना इसका स्पष्ट अर्थ है; पके मूँग को ‘सच’ मानकर उपमा उलटी नहीं की गई है।</li>
+<li><strong>बच्चों को उठाना:</strong> यहाँ कुलों से लाभ की खोज वाले आचरण का प्रसंग है। अन्तिम दूध-यवागू वाली कथा भी मिले लाभ को आगे देकर दूसरे लाभ की खोज का संक्षिप्त संकेत है। बच्चों की परोपकारी देखभाल को अपने आप यह दोष नहीं कहा गया है।</li>
+<li><strong>निन्दा और व्यंग्य:</strong> मूलटीका और अनुटीका, §८६४, प्रशंसा के मुख से भी निन्दा करना स्पष्ट करती हैं। इसलिए ‘दानपति’ वाले वाक्य को यहाँ सच्ची प्रशंसा बनाकर नहीं लिखा गया है।</li>
+<li><strong>आधार और कारण:</strong> निप्पेसिकता में दोष लगाने का पूरा विषय केवल असत्य आरोप नहीं है। स्रोत आधार–कारण जोड़ने का नय भी देता है; लाभ के लिए दूसरे का गुणगौरव कुचलना और बदनामी का भय बनाना उसका प्रसंग है।</li>
+<li><strong>लाभ से लाभ:</strong> मूलटीका, §८६५, थोड़े लाभ के द्वारा छल से अधिक लेने की इच्छा खोलती है। यहाँ यवागू की कथा का केवल संकेत दिया गया है; उसके पात्रों के नाम या नए संवाद नहीं गढ़े गए हैं।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/atta-ap-vbh#p2135">Tipitaka.app — लपना से लाभ के द्वारा लाभ की खोज तक</a>। पुस्तक <code>atta-ap-vbh</code>, सुरक्षित snapshot के स्थान <code>p2135–p2142</code>। स्रोत SHA-256: <code>ffa8699ddd9c738520a55e7dbaada7ea5a890ed359ec573d9865f4a6f64db89e</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="255-Khuddaka-kuhana-tividha.html"><small>← पिछला पाठ</small><span>कुहना की तीन विधियाँ — त्याग, उपलब्धि और आचरण का दिखावा</span></a><a class="next" rel="next" href="257-Khuddaka-mana-navabheda.html"><small>अगला पाठ →</small><span>मान के तीन आधारभूत और नौ व्यक्ति-सापेक्ष भेद</span></a><a class="up" href="index.html">अट्ठकथा की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>अट्ठकथा का हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

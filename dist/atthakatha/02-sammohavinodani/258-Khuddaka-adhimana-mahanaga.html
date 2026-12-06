@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="hi" data-book="02-sammohavinodani" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>अतिमान और अधिमान — अप्राप्त को प्राप्त मान लेना · सम्मोहविनोदनी</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">सम्मोहविनोदनी</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>अतिमान और अधिमान — अप्राप्त को प्राप्त मान लेना</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-258-Khuddaka-adhimana-mahanaga.html">मूल पाली अट्ठकथा</a><a href="documents/258-Khuddaka-adhimana-mahanaga.md" download>हिंदी Markdown</a></nav></div><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">अतिमान — दूसरों से ऊपर मानना</a></li><li class="toc-h3"><a href="#section-3">मानातिमान — पहले मान के ऊपर और मान</a></li><li class="toc-h3"><a href="#section-4">ओमान — अपने को नीचे रखना</a></li><li class="toc-h3"><a href="#section-5">अधिमान — कार्य पूरा हुए बिना पूर्णता मान लेना</a></li><li class="toc-h3"><a href="#section-6">यह किसे उठता है और किसे नहीं?</a></li><li class="toc-h3"><a href="#section-7">महानाग स्थविर और धम्मदिन्न की कथा</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">आवश्यक शब्दार्थ और टिप्पणी</a></li><li class="toc-h2"><a href="#section-10">अनुवाद-संबंधी अनिश्चितता</a></li></ol></details><article class="reading"><span class="unit-anchor" id="unit-2153"></span><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">अतिमान — दूसरों से ऊपर मानना</h3>
+<p>अतिमान के निर्देश में श्रेष्ठ आदि के रूप में किसी विशेष व्यक्ति को नहीं लिया गया है। जन्म आदि आधारों के अनुसार ही निर्देश है। <strong>‘अतिमन्यते’</strong> का अर्थ है: ‘जन्म आदि में मेरे समान कोई नहीं’—इस प्रकार दूसरों से आगे बढ़कर अपने को मानता है।</p>
+<h3 id="section-3">मानातिमान — पहले मान के ऊपर और मान</h3>
+<p>मानातिमान के निर्देश में <strong>‘जो ऐसा मान है’</strong> से इस प्रकार उठा मान अभिप्रेत है:</p>
+<p>‘यह पहले मेरे समान था। अब मैं श्रेष्ठ हूँ; मैं अधिक हीन हूँ।’ [अन्तिम वाक्यांश पर नीचे पाठ-संबंधी अनिश्चितता देखें।]</p>
+<p>जैसे भार के ऊपर और भार हो, वैसे पहले के समानमान का आश्रय लेकर उसके ऊपर का मान दिखाने के लिए इसे मानातिमान कहा गया है।</p>
+<h3 id="section-4">ओमान — अपने को नीचे रखना</h3>
+<p>ओमान का निर्देश हीनमान के निर्देश के समान ही है। जिनको समझाना है, उनके अनुसार उसे पहले ‘मैं हीन हूँ’ वाला मान कहा गया; यहाँ ओमान नाम से कहा गया है।</p>
+<p>यहाँ यह भी समझें: ‘तुम जन्म से बड़े हो? तुम्हारा जन्म तो कौए के जन्म जैसा है। तुम गोत्रवान हो? तुम्हारा गोत्र चण्डाल-गोत्र जैसा है। तुम्हारी आवाज है? वह तो कौए की आवाज जैसी है’—इस प्रकार अपने को नीचे करके प्रवृत्त होने वाला मान ओमान है।</p>
+<h3 id="section-5">अधिमान — कार्य पूरा हुए बिना पूर्णता मान लेना</h3>
+<p>अधिमान के निर्देश में <strong>‘अप्राप्त में प्राप्त-संज्ञा’</strong> चार सत्यों को प्राप्त न हुए भी प्राप्त मान लेने से है। <strong>‘अकृत’</strong> में चार मार्गों द्वारा किया जाने वाला कार्य अभी किया नहीं गया है। <strong>‘अनधिगत’</strong> में चार-सत्य-धर्म अधिगत नहीं है। <strong>‘असाक्षात्कृत’</strong> में अर्हत्त्व के द्वारा प्रत्यक्ष नहीं किया गया है। इसे अधिमान, अर्थात् प्राप्ति का मान, कहा जाता है।</p>
+<h3 id="section-6">यह किसे उठता है और किसे नहीं?</h3>
+<p>आर्यश्रावक को यह नहीं उठता। मार्ग, फल, निर्वाण, प्रहीण क्लेशों और बचे हुए क्लेशों के प्रत्यवेक्षण से उसमें सौमनस्य उत्पन्न होता है और आर्यगुणों के प्रतिवेध में उसे संशय नहीं रहता। इसलिए स्रोतापन्न आदि में ‘मैं सकृदागामी हूँ’ आदि के रूप में ऐसा मान नहीं उठता।</p>
+<p>दुश्शील को भी यह नहीं उठता; उसे आर्यगुणों की प्राप्ति की आशा ही नहीं होती। शीलवान होने पर भी जिसने कर्मस्थान छोड़ दिया है और निद्रा में रमने आदि में लगा है, उसे भी यह नहीं उठता।</p>
+<p>लेकिन जिसका शील परिशुद्ध है, जो कर्मस्थान में अप्रमत्त है, जिसने नाम–रूप का निर्धारण किया है, प्रत्ययों का परिग्रह करके संशय पार किया है और तीन लक्षणों से संस्कारों का विमर्शन करते हुए विपश्यना आरम्भ की है—उसे यह उठ सकता है।</p>
+<p>उठने पर केवल समथ का लाभी अथवा केवल विपश्यना का लाभी अपनी मान्यता को बीच की किसी उपलब्धि पर ठहराता है। दस, बीस अथवा तीस वर्ष तक क्लेशों का प्रकट व्यवहार न देखकर वह समझता है: ‘मैं स्रोतापन्न हूँ’, ‘सकृदागामी हूँ’ अथवा ‘अनागामी हूँ।’</p>
+<p>समथ और विपश्यना—दोनों का लाभी अपनी मान्यता को सीधे अर्हत्त्व पर ठहराता है। समाधि के बल से उसके क्लेश दबे हुए हैं; विपश्यना के बल से संस्कारों का अच्छी तरह परिग्रह हो चुका है। इसलिए साठ, अस्सी अथवा सौ वर्ष तक भी क्लेश प्रकट नहीं होते। उसके चित्त का व्यवहार क्षीणास्रव जैसा होता है।</p>
+<p>इतने लम्बे समय तक क्लेशों का प्रकट होना न देखकर वह बीच की उपलब्धि पर नहीं ठहरता और समझता है: ‘मैं अर्हत् हूँ।’ उच्चमालङ्कवासी महानाग स्थविर, हङ्कनकवासी महादत्त स्थविर और चित्तलपब्बत के निङ्कपोण्ण प्रधानघर में रहने वाले चूलसुम स्थविर जैसे उदाहरण हैं।</p>
+<h3 id="section-7">महानाग स्थविर और धम्मदिन्न की कथा</h3>
+<p>इसका एक उदाहरण स्पष्ट किया जाता है। तलङ्गरवासी धम्मदिन्न नाम के स्थविर थे। वे प्रतिसम्भिदाओं के पूर्ण प्रभेद से सम्पन्न महान क्षीणास्रव थे और बड़े भिक्षुसंघ को उपदेश देते थे।</p>
+<p>एक दिन अपने दिवाविहार-स्थान में बैठकर उन्होंने आवर्जन किया:</p>
+<p>‘क्या हमारे आचार्य उच्चतलिङ्कवासी महानाग स्थविर का श्रमण-कार्य अन्त तक पहुँच गया है या नहीं?’</p>
+<p>उन्होंने देखा कि आचार्य अभी पृथग्जन ही हैं। यह भी जाना: ‘मैं नहीं गया, तो वे पृथग्जन अवस्था में ही देहत्याग करेंगे।’ ऋद्धि से आकाश में उठे, दिवाविहार-स्थान में बैठे स्थविर के पास उतरे, वन्दना और करणीय सेवा की, फिर एक ओर बैठ गए।</p>
+<p>महानाग ने पूछा: ‘आवुसो धम्मदिन्न, असमय क्यों आए?’</p>
+<p>उन्होंने कहा: ‘भन्ते, प्रश्न पूछने आया हूँ।’</p>
+<p>‘पूछो, आवुसो। जानता होऊँगा, तो बताऊँगा।’</p>
+<p>धम्मदिन्न ने एक हजार प्रश्न पूछे। स्थविर ने हर पूछे प्रश्न का उत्तर बिना अटके दिया। तब धम्मदिन्न ने कहा:</p>
+<p>‘भन्ते, आपका ज्ञान बहुत तीक्ष्ण है। यह धर्म आपने कब अधिगत किया?’</p>
+<p>‘आवुसो, आज से साठ वर्ष पहले।’</p>
+<p>‘भन्ते, समाधि का अभ्यास भी करते हैं?’</p>
+<p>‘आवुसो, यह कोई कठिन काम नहीं है।’</p>
+<p>‘तो भन्ते, एक हाथी रचिए।’</p>
+<p>स्थविर ने पूरा सफेद हाथी रचा। धम्मदिन्न ने कहा:</p>
+<p>‘अब भन्ते, ऐसा कीजिए कि यह हाथी कान मोड़कर, पूँछ तानकर, सूँड़ मुँह में डालकर और भयानक चिंघाड़ करते हुए आपके सामने की ओर आए।’</p>
+<p>स्थविर ने वैसा किया। तेजी से आते हाथी का भयङ्कर रूप देखकर वे उठे और भागने लगे। क्षीणास्रव स्थविर ने हाथ बढ़ाकर उनके चीवर का कोना पकड़ा और कहा:</p>
+<p>‘भन्ते, क्षीणास्रव में ऐसा भयभीत संकोच होता है क्या?’</p>
+<p>उस समय महानाग ने अपना पृथग्जन होना जाना। उन्होंने कहा: ‘आवुसो धम्मदिन्न, मेरा आश्रय बनिए।’ उनके पैरों के पास उकड़ूँ बैठ गए।</p>
+<p>धम्मदिन्न ने कहा: ‘भन्ते, आपका आश्रय बनने के लिए ही मैं आया हूँ। चिन्ता मत कीजिए।’ उन्होंने कर्मस्थान बताया।</p>
+<p>स्थविर ने कर्मस्थान ग्रहण किया, चंक्रमण पर चढ़े और तीसरे कदम पर अग्रफल अर्हत्त्व प्राप्त कर लिया। कहा जाता है कि स्थविर द्वेषचरित थे।</p>
+<h2 id="section-8">संक्षिप्त भावार्थ</h2>
+<p>यहाँ <strong>अतिमान</strong> और <strong>अधिमान</strong> अलग पद हैं। अतिमान दूसरों से बढ़कर अपने को मानना है। अधिमान उस उपलब्धि को प्राप्त समझ लेना है जिसका कार्य अभी पूरा नहीं हुआ। इस दूसरे प्रसंग में विषय केवल जानबूझकर धोखा देना नहीं है; निष्ठापूर्वक साधना करने वाला भी दबे हुए क्लेशों को समाप्त मान सकता है।</p>
+<p>महानाग की कथा में वे एक हजार प्रश्नों के उत्तर जानते हैं और समाधि में भी समर्थ हैं। समस्या केवल कम जानकारी की नहीं, क्लेश के दब जाने और उसके मार्ग द्वारा प्रहाण का भेद न पहचानने की है। अन्त में वही भेद खुलता है।</p>
+<h2 id="section-9">आवश्यक शब्दार्थ और टिप्पणी</h2>
+<ul>
+<li><strong>ओमान में सम्बोधन:</strong> दूसरे पुरुष ‘तुम’ वाले वाक्यों के बाद स्रोत स्वयं ‘अपने को नीचे करके’ कहता है। ऊपर उसी के अनुसार उनका आशय रखा गया है। पक्षियों और गोत्रों के हीनता-सूचक मूल्यांकन इस ग्रंथ के उदाहरण हैं।</li>
+<li><strong>यह अधिमान किस अर्थ में?</strong> पूर्व पापेच्छता में छल से अप्राप्त गुण का बोध कराना था। यहाँ साधक अपनी प्राप्ति को लेकर स्वयं भ्रमित है। दुश्शील आदि के बारे में निषेध इसी विशेष अधिमान का है; उसे उनके हर प्रकार के असत्य दावे की असम्भवता न समझें।</li>
+<li><strong>अप्रवृत्ति और प्रहाण:</strong> दस–बीस–तीस और साठ–अस्सी–सौ वर्ष की संख्याएँ स्रोत के उदाहरण हैं। दीर्घकाल तक क्लेश न दिखना और उनका मार्ग द्वारा कट जाना एक नहीं किए गए हैं।</li>
+<li><strong>कथा की ऋद्धि और संकोच:</strong> हाथी स्थविर द्वारा रचा गया है। उसे अचानक आए वास्तविक जंगली हाथी की घटना नहीं किया गया। भौतिक प्रतिक्रिया की सार्वभौमिक आधुनिक कसौटी बनाने के बजाय कथा में अधिमान खुलने का प्रसंग सुरक्षित रखा गया है।</li>
+<li><strong>द्वेषचरित का अन्तिम वाक्य:</strong> मूलटीका, §८८२, दो व्याख्याएँ देती है: ऐसे स्वभाव के कारण शिष्य ने सीधे ‘आप क्षीणास्रव नहीं हैं’ कहने के बजाय उपाय अपनाया; अथवा इसी स्वभाव के कारण तीसरे कदम पर शीघ्र विराग उत्पन्न हुआ। मुख्य कथन के आगे नया व्यक्तित्व-निदान नहीं जोड़ा गया है।</li>
+</ul>
+<h2 id="section-10">अनुवाद-संबंधी अनिश्चितता</h2>
+<p>मानातिमान के वाक्य में सुरक्षित snapshot और स्थानीय संयुक्त प्रति—दोनों में ‘अब मैं श्रेष्ठ हूँ; <strong>मैं अधिक हीन हूँ</strong>’ के लिए <code>idāni ahaṃ seṭṭho, ahaṃ hīnataro</code> आता है। यह पहले के समानमान के ऊपर उठे मान की अगली व्याख्या से कठिनाई पैदा करता है। मूलटीका, §८८०, भी इसे पहले मान के ऊपर का मान बताती है। इसलिए ‘यह अधिक हीन है’ जैसा पाठ सम्भव लगता है, लेकिन उसे स्वतंत्र पाठ-प्रमाण के बिना मुख्य अनुवाद में चुपचाप नहीं रखा गया है।</p>
+<p>महानाग के निवास का नाम पहले उदाहरण में ‘उच्चमालङ्क’ और कथा के आरम्भ में ‘उच्चतलिङ्क’ रूप में आता है। दोनों स्रोत-रूप रखे गए हैं; उनकी आधुनिक भौगोलिक पहचान का दावा नहीं किया गया है।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/atta-ap-vbh#p2153">Tipitaka.app — मान के विशेष भेद और महानाग की कथा</a>। पुस्तक <code>atta-ap-vbh</code>, सुरक्षित snapshot के स्थान <code>p2153–p2160</code>। स्रोत SHA-256: <code>ffa8699ddd9c738520a55e7dbaada7ea5a890ed359ec573d9865f4a6f64db89e</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="257-Khuddaka-mana-navabheda.html"><small>← पिछला पाठ</small><span>मान के तीन आधारभूत और नौ व्यक्ति-सापेक्ष भेद</span></a><a class="next" rel="next" href="259-Khuddaka-asmimana-vitakka.html"><small>अगला पाठ →</small><span>‘मैं हूँ’ का मान और गृहाश्रित वितर्क — एकक-विभाग का समापन</span></a><a class="up" href="index.html">अट्ठकथा की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>अट्ठकथा का हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
