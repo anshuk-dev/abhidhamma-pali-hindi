@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="hi" data-book="03-pancappakarana" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>परखकर बोलना, आजीविका और अन्धकार-प्रकाश — वर्तमान दशा तथा आगे की दिशा · पञ्चप्रकरण-अट्ठकथा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">पञ्चप्रकरण-अट्ठकथा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>परखकर बोलना, आजीविका और अन्धकार-प्रकाश — वर्तमान दशा तथा आगे की दिशा</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-037-Puggala-tama-joti-ajiva.html">मूल पाली अट्ठकथा</a><a href="documents/037-Puggala-tama-joti-ajiva.md" download>हिंदी Markdown</a></nav></div><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">बिना परखे प्रशंसा और उचित समय पर कथन</a></li><li class="toc-h3"><a href="#section-3">परिश्रम और पुण्यफल से जीविका</a></li><li class="toc-h3"><a href="#section-4">अन्धकार और अन्धकार की ओर जाना</a></li><li class="toc-h3"><a href="#section-5">विपत्ति के अलग आधार</a></li><li class="toc-h3"><a href="#section-6">प्रकाश और प्रकाश की ओर जाना</a></li><li class="toc-h3"><a href="#section-7">अवनत और उन्नत के चार भेद</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">आवश्यक शब्दार्थ और टिप्पणी</a></li></ol></details><article class="reading"><span class="unit-anchor" id="unit-361"></span><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">बिना परखे प्रशंसा और उचित समय पर कथन</h3>
+<p>‘बिना अन्वेषण और गहराई से जाने, निन्दा के योग्य की प्रशंसा करता है’ आदि में ‘बिना अन्वेषण’ का अर्थ बिना तौले और बिना जाँचकर ग्रहण किए है। ‘गहराई से जाने बिना’ अर्थात प्रज्ञा से गुणों में भीतर न उतरे हुए।</p>
+<p>‘भूत’ विद्यमान होने से कहा गया है और ‘तथ्य’ अविपरीत होने से। ‘समय पर’ उचित और उपयुक्त समय पर है। ‘वह वहाँ समय जानने वाला है’—इसका आशय यह है कि किसी प्रश्न का उत्तर देने के लिए वह पहचानता है: ‘इस समय पूछे जाने पर भी मुझे नहीं कहना चाहिए; इस समय कहना चाहिए।’ ऐसा व्यक्ति समय पर बोलने वाला है।</p>
+<p>‘उपेक्षक होकर रहता है’ का अर्थ मध्यस्थ उपेक्षा में स्थित होकर रहना है। शेष अर्थ सभी स्थानों में स्पष्ट है।</p>
+<h3 id="section-3">परिश्रम और पुण्यफल से जीविका</h3>
+<p>जो केवल उत्थान और वीर्य में दिन बिताकर, उससे निकला थोड़ा-सा फल प्राप्त करके जीविका चलाता है, किन्तु उस परिश्रम के आधार पर कोई पुण्यफल नहीं प्राप्त करता—उसी के विषय में ‘जिस व्यक्ति के प्रयत्न करने पर…’ आदि कहा गया है।</p>
+<p>‘उससे ऊपर के देव’ ब्रह्मकायिक आदि देव हैं। उनके लिए उत्थान-वीर्य से करने योग्य कार्य नहीं है; वे पुण्यफल का ही उपभोग करते हैं। ‘पुण्यवान् के भी’ कथन में पुण्यवान् क्षत्रिय-ब्राह्मण आदि और भूम्यदेवों से निर्माणरति तक के देव लिए गए हैं। ये सब प्रयास का फल और पुण्य का फल, दोनों भोगते हैं।</p>
+<p>निरय के सत्त्व उत्थान से जीविका उत्पन्न नहीं कर सकते; उनके लिए पुण्यफल से भी कोई जीविका उत्पन्न नहीं होती।</p>
+<h3 id="section-4">अन्धकार और अन्धकार की ओर जाना</h3>
+<p>अन्धकार आदि के निर्देश में ‘हीन कुल में जन्मा…’ आदि से कहे गए अन्धकार से जुड़ा होने के कारण ‘तम’ है। काय-दुश्चरित आदि से फिर निरय के अन्धकार में जाने के कारण ‘तमपरायण’ है।</p>
+<p>‘निषादकुल’ मृग का शिकार करने वाले आदि का कुल है। ‘वेनकुल’ बाँस-पट्टियों से सामग्री बनाने वालों का कुल है। ‘रथकारकुल’ यहाँ चर्मकारों का कुल है। ‘पुक्कुसकुल’ फूल हटाने वालों का कुल है। ‘कष्ट से जीविका वाला’ दुःख से जीवन चलाने वाला है।</p>
+<p>‘दुर्वर्ण’ का दृष्टान्त धूल लगे पिशाच और जले हुए ठूँठ जैसे वर्ण से दिया है। ‘दुर्दर्शनीय’ ऐसा रूप है जो जन्म देने वाली माता को भी देखने में मनोनुकूल न लगे। ‘ओकोटिमक’ छोटे कद का है। ‘काण’ एक अथवा दोनों आँखों से न देखने वाला है। ‘कुणि’ एक अथवा दोनों हाथों की विकलता वाला है। ‘खञ्ज’ एक अथवा दोनों पैरों की लँगड़ाहट वाला है। ‘पक्षहत’ पक्षाघात से अशक्त, पीठिका पर सरकने वाला है। ‘प्रदीप के साधन’ तेल की कटोरी आदि दीप-सामग्री हैं।</p>
+<p>‘इस तरह व्यक्ति अन्धकारमय और अन्धकारपरायण होता है’ में एक व्यक्ति बाहर का प्रकाश देखे बिना माता के गर्भ में ही मर जाता है, फिर अपायों में उत्पन्न होते हुए पूरे कल्प तक भी संसार में घूमता है। वह भी अन्धकारमय और अन्धकारपरायण है। ऐसा व्यक्ति कपटाचारी—कुहक—होगा; कपटाचारी के लिए ऐसा जन्म कहा गया है।</p>
+<h3 id="section-5">विपत्ति के अलग आधार</h3>
+<p>‘हीन कुल में, चाण्डालकुल आदि में जन्मा’ से आगमन की विपत्ति और पहले उत्पन्न प्रत्ययों की विपत्ति दिखाई गई है। ‘दरिद्र’ आदि से जीवन-प्रवृत्ति के प्रत्ययों की विपत्ति है। ‘कष्ट से जीविका’ आदि से आजीविका के उपाय की विपत्ति है। दुर्वर्ण आदि से रूप की विपत्ति है। ‘बहुत रोगों वाला’ आदि से दुःख के कारणों का संयोग है। ‘प्राप्त नहीं करता’ आदि से सुख के कारणों और उपभोग की विपत्ति है।</p>
+<p>‘काय से दुश्चरित’ आदि से अन्धकारपरायण होने के कारणों का संयोग है। ‘शरीर के भेद के बाद…’ आदि से आगे के अन्धकार में जाना है। शुक्लपक्ष का अर्थ इसके विपरीत नय से समझना चाहिए।</p>
+<h3 id="section-6">प्रकाश और प्रकाश की ओर जाना</h3>
+<p>तीन प्रकार की कुलसम्पदा में जन्म आदि प्रकाश से जुड़ा होने से ‘ज्योति’ है—अर्थात प्रकाशमय है। काय-सुचरित आदि से स्वर्ग में उत्पत्ति रूप प्रकाश की अवस्था पाने के कारण ‘ज्योतिपरायण’ है।</p>
+<p>‘सम्पन्न क्षत्रियकुल आदि में’ कथन में महाशाल अत्यन्त सम्पन्न कुल हैं। जिन क्षत्रियों की कम-से-कम सौ करोड़ की निधि जमा है और खर्च के लिए तीन कहापण-घड़े घर के बीच रखे हैं, वे क्षत्रिय-महाशाल हैं। जिन ब्राह्मणों की अस्सी करोड़ की निधि और खर्च के लिए डेढ़ कहापण-घड़ा है, वे ब्राह्मण-महाशाल हैं। जिन गृहपतियों की चालीस करोड़ की निधि और खर्च के लिए एक कहापण-घड़ा है, वे गृहपति-महाशाल हैं। उन्हीं के कुल में जन्मा—यह अर्थ है।</p>
+<p>‘आढ्य’ ऐश्वर्यवान् है। जमा धन की विशालता से महाधन है। सोने-चाँदी के पात्र आदि उपभोग की वस्तुएँ बहुत होने से महाभोग है। जमा सोना-चाँदी प्रचुर होने से प्रचुर-जातारूप-रजत है। प्रसन्नता देने वाले वित्त-उपकरण बहुत होने से प्रचुर-वित्तोपकरण है। गोधन आदि तथा सात प्रकार के धान्य बहुत होने से प्रचुर-धनधान्य है।</p>
+<p>‘अभिरूप’ सुन्दर रूप वाला है। ‘दर्शनीय’ जिसे देखने के लिए दूसरा काम छोड़कर दिनभर भी देखा जा सके। ‘प्रासादिक’ देखने भर से चित्त में प्रसाद लाने वाला है। ‘परम’ उत्तम है। ‘वर्ण-पुष्करता’ में पुष्कर शरीर को कहते हैं; उसकी वर्णसम्पदा अभिप्रेत है। ‘समन्वागत’ उससे युक्त है।</p>
+<h3 id="section-7">अवनत और उन्नत के चार भेद</h3>
+<p>वर्तमान अथवा आगे की सम्पदा से रहित अवनत है—अर्थात नीचे की, हीन अवस्था वाला। उसके विपरीत उन्नत है। शेष अर्थ अन्धकार आदि में बताए नय से समझना चाहिए। चार भेद हैं:</p>
+<table>
+<thead>
+<tr>
+<th>नाम</th>
+<th>वर्तमान दशा</th>
+<th>आगे की दशा</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>अवनत-अवनत</td>
+<td>नीचे</td>
+<td>नीचे</td>
+</tr>
+<tr>
+<td>अवनत-उन्नत</td>
+<td>नीचे</td>
+<td>ऊपर</td>
+</tr>
+<tr>
+<td>उन्नत-अवनत</td>
+<td>ऊपर</td>
+<td>नीचे</td>
+</tr>
+<tr>
+<td>उन्नत-उन्नत</td>
+<td>ऊपर</td>
+<td>ऊपर</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-8">संक्षिप्त भावार्थ</h2>
+<p>परख में तथ्य के साथ समय भी देखा गया है। जीवन-दिशा में वर्तमान परिस्थिति और आगे के आचरण-फल अलग हैं। अट्ठकथा जन्म, संसाधन और शरीर की कठिन दशाओं को ‘तम’ के पक्ष में रखती है; किन्तु ‘तमपरायण’ का कारण अलग से काय-दुश्चरित आदि बताती है। विपरीत नय और चारों अवनत-उन्नत भेद बताते हैं कि वर्तमान सुविधा अथवा कठिनाई आगे की दिशा को अपने आप एक ही रूप में बाँध नहीं देती।</p>
+<h2 id="section-9">आवश्यक शब्दार्थ और टिप्पणी</h2>
+<ul>
+<li><strong>भूत और तथ्य:</strong> मूलटीका, चतुष्क §१६६, उदाहरण देती है: दुःशील को दुःशील कहना भूत है। प्राणातिपात से दुःशील व्यक्ति को अदत्तादान से दुःशील न कहकर उसके वास्तविक प्राणातिपात से ही बताना तथ्य है। केवल कोई दोष कहना और दोष का ठीक कारण कहना अलग हैं।</li>
+<li><strong>विपत्ति के स्तर:</strong> मूलटीका §१६८ आगमन-विपत्ति में कर्म, पूर्वोत्पन्न प्रत्यय में शुक्र-शोणित और प्रवृत्ति-प्रत्ययों में आहार आदि बताती है। ये इस ग्रंथ की व्याख्या के पद हैं। सामाजिक कुल, रूप और आगे की नैतिक दिशा को एक ही अर्थ का पद नहीं बनाया गया है।</li>
+<li><strong>प्रकाश-अन्धकार की भाषा:</strong> मूल के ऐतिहासिक सामाजिक और शारीरिक वर्णन सुरक्षित हैं। इन वर्णनों को किसी व्यक्ति का आचरण देखे बिना ही उसे दुश्चरित्र मान लेने का नियम नहीं बनाया गया है; अगले फल की दिशा वाले कारण पाठ स्वयं अलग करता है।</li>
+<li><strong>धन का परिमाण:</strong> सौ, अस्सी और चालीस करोड़ की निधि तथा तीन, डेढ़ और एक कहापण-घड़े का विन्यास मूल का पारम्परिक मानक है। उसे आधुनिक रुपये या मूल्यांकन में नहीं बदला गया है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/atta-ap-pp#p361">Tipitaka.app — विचार, समय और जीवन-दिशा के भेद</a>। पुस्तक <code>atta-ap-pp</code>, सुरक्षित snapshot के स्थान <code>p361–p367</code>। स्रोत SHA-256: <code>d271c7dff1a4b7e5d0bd3f0a525cb4d61528b8e2b0fd562b5f419d3c8c1c19d1</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="036-Puggala-megha-musaka-upama.html"><small>← पिछला पाठ</small><span>कहना, करना और भीतर का सार — बादल से विषधर तक की उपमाएँ</span></a><a class="next" rel="next" href="038-Puggala-rukkha-catuppamana.html"><small>अगला पाठ →</small><span>स्वयं का सार, साथियों का सार और आस्था के चार आधार</span></a><a class="up" href="index.html">अट्ठकथा की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>अट्ठकथा का हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
