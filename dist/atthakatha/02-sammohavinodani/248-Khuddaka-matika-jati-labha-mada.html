@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="hi" data-book="02-sammohavinodani" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>खुद्दकवत्थुविभंग का आरम्भ — जन्म, जीवन और लाभ का मद · सम्मोहविनोदनी</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">सम्मोहविनोदनी</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>खुद्दकवत्थुविभंग का आरम्भ — जन्म, जीवन और लाभ का मद</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-248-Khuddaka-matika-jati-labha-mada.html">मूल पाली अट्ठकथा</a><a href="documents/248-Khuddaka-matika-jati-labha-mada.md" download>हिंदी Markdown</a></nav></div><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">१७. खुद्दकवत्थुविभङ्गो — प्रकीर्ण विषयों का विभाग</a></li><li class="toc-h3"><a href="#section-3">एकक-निर्देश — जातिमद और गोत्रमद</a></li><li class="toc-h3"><a href="#section-4">आरोग्य, यौवन और जीवन का मद</a></li><li class="toc-h3"><a href="#section-5">प्राप्ति और सत्कार का मद</a></li><li class="toc-h3"><a href="#section-6">बड़े अनुयायी-वर्ग और संचित धन का मद</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">आवश्यक शब्दार्थ और टिप्पणी</a></li><li class="toc-h2"><a href="#section-9">अनुवाद-संबंधी अनिश्चितता</a></li></ol></details><article class="reading"><span class="unit-anchor" id="unit-2058"></span><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">१७. खुद्दकवत्थुविभङ्गो — प्रकीर्ण विषयों का विभाग</h3>
+<h4>१. एककमातिकादिवण्णना — एकक आदि की मातिका</h4>
+<p>इसके बाद आने वाले खुद्दकवत्थुविभंग में भी पहले मातिका रखी गई है। फिर उसमें रखे पदों के क्रम से निर्देश किया गया है। उसके वर्गीकरण की सीमा इस प्रकार है:</p>
+<table>
+<thead>
+<tr>
+<th>समूह</th>
+<th>आरम्भिक विषय</th>
+<th>समूहों की संख्या</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>एकक</td>
+<td>जातिमद आदि</td>
+<td>७३</td>
+</tr>
+<tr>
+<td>द्विक</td>
+<td>क्रोध और उपनाह आदि</td>
+<td>१८</td>
+</tr>
+<tr>
+<td>त्रिक</td>
+<td>अकुशलमूल आदि</td>
+<td>३५</td>
+</tr>
+<tr>
+<td>चतुष्क</td>
+<td>चार आस्रव आदि</td>
+<td>१४</td>
+</tr>
+<tr>
+<td>पञ्चक</td>
+<td>निम्नभागीय संयोजन आदि</td>
+<td>१५</td>
+</tr>
+<tr>
+<td>षट्क</td>
+<td>विवादमूल आदि</td>
+<td>१४</td>
+</tr>
+<tr>
+<td>सप्तक</td>
+<td>अनुशय आदि</td>
+<td>७</td>
+</tr>
+<tr>
+<td>अष्टक</td>
+<td>क्लेशवस्तु आदि</td>
+<td>८</td>
+</tr>
+<tr>
+<td>नवक</td>
+<td>आघातवस्तु आदि</td>
+<td>९</td>
+</tr>
+<tr>
+<td>दशक</td>
+<td>क्लेशवस्तु आदि</td>
+<td>७</td>
+</tr>
+<tr>
+<td>अठारह-अठारह के समूह</td>
+<td>आन्तरिक आधार को लेकर तृष्णा के अठारह विचरण आदि</td>
+<td>६</td>
+</tr>
+</tbody>
+</table>
+<p>समझना चाहिए कि इन सबमें <strong>आठ सौ क्लेश</strong> रखे गए हैं। [इस कुल संख्या और ऊपर की गणना में अन्तर पर नीचे टिप्पणी है।] यह मातिका में रखे विषयों की सीमा है।</p>
+<h3 id="section-3">एकक-निर्देश — जातिमद और गोत्रमद</h3>
+<p>अब इसी मातिका के अनुसार ‘यहाँ जातिमद क्या है?’ आदि से निर्देश आरम्भ हुआ है। ‘जन्म–जाति को लेकर’ का अर्थ उसका आश्रय लेकर है। यहाँ ‘होने पर आधारित’ अर्थ में ‘प्रतीत्य’ कहा गया है; इसलिए आशय है—जन्म–जाति होने पर। ‘गोत्र को लेकर’ आदि में भी यही नय है।</p>
+<p>मत्त होने के अर्थ में <strong>मद</strong> है। मत्त होने का ढंग <strong>मज्जना</strong> और मत्त होने की दशा <strong>मज्जितत्त</strong> है। ‘मान, मानना’ आदि का अर्थ पहले धम्मसंगणी की अट्ठकथा में बताया गया है। [धम्मसंगणी-अट्ठकथा ११२१।]</p>
+<p>‘यह कहलाता है’ का आशय है: जन्म–जाति होने पर उसी का आश्रय लेकर जो मान मत्त होने के ढंग से उठता है, वह <strong>जातिमद</strong> कहलाता है। वह क्षत्रिय आदि चारों वर्णों में उठता है। जन्म की दृष्टि से सम्पन्न कहे जाने वाले क्षत्रिय के मन में यह मान उठता है:</p>
+<p>‘मेरे जैसा दूसरा कोई नहीं। बाकी तो बीच में उठकर क्षत्रिय बने हैं; मैं परम्परा से चला आया वंशगत क्षत्रिय हूँ।’</p>
+<p>ब्राह्मण आदि में भी यही ढंग है। गोत्रमद आदि का अर्थ भी इसी प्रकार समझना चाहिए। क्षत्रिय भी मान करता है: ‘मैं कोण्डञ्ञ-गोत्र का हूँ; मैं आदिच्च-गोत्र का हूँ।’ ब्राह्मण भी मान करता है: ‘मैं कस्सप-गोत्र का हूँ; मैं भारद्वाज-गोत्र का हूँ।’ वैश्य और शूद्र भी अपने-अपने कुल–गोत्र का आश्रय लेकर मान करते हैं। अठारह शिल्प-श्रेणियाँ भी ‘हम एक ही श्रेणी में जन्मे हैं’ कहकर मान करती हैं।</p>
+<h3 id="section-4">आरोग्य, यौवन और जीवन का मद</h3>
+<p>‘मैं निरोग हूँ। बाकी लोगों को बहुत रोग हैं; मुझे तो गाय दुहने भर समय के लिए भी कोई बीमारी नहीं होती’—इस प्रकार मत्त होने से जो मान उठता है, वह <strong>आरोग्यमद</strong> है।</p>
+<p>‘मैं जवान हूँ। बाकी जीवों का शरीर खाई के किनारे खड़े वृक्ष जैसा है; मैं तो जीवन की पहली अवस्था में हूँ’—इस प्रकार मत्त होने से उठा मान <strong>यौवनमद</strong> है।</p>
+<p>‘मैं बहुत समय तक जिया हूँ, जी रहा हूँ और जिऊँगा। सुख से जिया हूँ, सुख से जी रहा हूँ और सुख से जिऊँगा’—इस प्रकार मत्त होने से उठा मान <strong>जीवितमद</strong> है।</p>
+<h3 id="section-5">प्राप्ति और सत्कार का मद</h3>
+<p>‘मुझे बहुत लाभ मिलता है। बाकी लोगों को थोड़ा मिलता है; मेरे लाभ की तो कोई सीमा ही नहीं’—इस प्रकार मत्त होने से उठा मान <strong>लाभमद</strong> है।</p>
+<p>‘बाकी लोगों को जैसी-तैसी वस्तुएँ मिलती हैं। मुझे तो अच्छी बनी हुई उत्तम चीवर आदि आवश्यक सामग्री मिलती है’—इस प्रकार मत्त होने से उठा मान <strong>सत्कारमद</strong> है।</p>
+<p>‘लोग दूसरे भिक्षुओं के पाँव की ऊपरी ओर पैर रखते हुए आगे बढ़ जाते हैं; “यह श्रमण है” समझकर उन्हें प्रणाम भी नहीं करते। मुझे तो देखते ही प्रणाम करते हैं। मुझे पत्थर के छत्र जैसा भारी महत्त्व देकर और अग्निपुञ्ज जैसा दुर्निकट मानकर देखते हैं’—इस प्रकार मत्त होने से उठा मान <strong>गरुकारमद</strong> है।</p>
+<p>‘जो प्रश्न उठता है, उसका निर्णय मेरे ही मुख से होता है। भिक्षाटन को जाते समय भी मुझे ही आगे करके, मेरे चारों ओर साथ चलते हैं’—इस प्रकार मत्त होने से उठा मान <strong>पुरेक्खारमद</strong> है।</p>
+<h3 id="section-6">बड़े अनुयायी-वर्ग और संचित धन का मद</h3>
+<p>बड़े अनुयायी-वर्ग वाला गृहस्थ सोचता है: ‘सौ-सौ, हजार-हजार पुरुष मेरे चारों ओर रहते हैं।’ अनागारिक सोचता है: ‘सौ-सौ, हजार-हजार श्रमण मेरे साथ रहते हैं। दूसरों का अनुयायी-वर्ग छोटा है। मेरा बड़ा भी है और शुद्ध भी है।’ इस प्रकार मत्त होने से उठा मान <strong>परिवारमद</strong> है।</p>
+<p>भोग का विषय यद्यपि ‘लाभ’ कहने से लिया जा चुका है, लेकिन यहाँ संचित राशि ली गई है। इसलिए ‘बाकी लोगों को अपने उपयोग भर के लिए भी नहीं मिलता; मेरे तो भण्डार में रखे धन की ही कोई सीमा नहीं’—इस प्रकार मत्त होने से उठा मान <strong>भोगमद</strong> है।</p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>इस विभाग का आरम्भ ऐसी बातों से होता है जिन्हें व्यक्ति अपनी श्रेष्ठता का आधार बना सकता है—जन्म, गोत्र, स्वास्थ्य, जवानी, लम्बा जीवन, लाभ, सम्मान, नेतृत्व, अनुयायी और धन। दोष केवल इन स्थितियों के होने का नाम नहीं है। हर उदाहरण में निर्णायक बात है: उनके सहारे ‘मैं ही श्रेष्ठ हूँ, बाकी तुच्छ हैं’ वाला मत्त मान उठना।</p>
+<p>इसीलिए लाभ, सत्कार, गरुकार और पुरेक्खार को अलग रखा गया है। कितना मिलता है, कितना अच्छा मिलता है, लोग कितना भारी सम्मान देते हैं और किसे आगे रखते हैं—इन अलग आधारों पर भी मान बन सकता है।</p>
+<h2 id="section-8">आवश्यक शब्दार्थ और टिप्पणी</h2>
+<ul>
+<li><strong>मद:</strong> यहाँ मदिरापान नहीं, किसी उपलब्धि या स्थिति के कारण अपने बारे में मत्त मान है। <strong>परिवार</strong> का अर्थ केवल घरेलू रिश्तेदार नहीं; इस प्रसंग में साथ रहने वाला अनुयायी-वर्ग भी है।</li>
+<li><strong>जन्म–जाति को लेकर:</strong> मूलटीका, §८४३–८४४, स्पष्ट करती है कि क्षत्रिय आदि सामाजिक सम्मुतियाँ परमार्थ में स्वतन्त्र पदार्थ नहीं हैं। जिन स्कन्धों के बने रहने पर वह सामाजिक प्रज्ञप्ति होती है, उसी आश्रित उपलब्धता का प्रसंग यहाँ है। उदाहरणों के वर्ण–गोत्र सम्बन्धी दावे मानग्रस्त व्यक्ति के विचार हैं।</li>
+<li><strong>गद्दुहनमत्त:</strong> वास्तविक हिंदी शब्दकोश में <code>gaddūhana</code> का अर्थ ‘दुहना’ और DPD में <code>gadduhana</code> का अर्थ गाय दुहना है। इसलिए यहाँ थोड़ा-सा रोग या खुजली नहीं, गाय दुहने भर समय की अल्प अवधि अभिप्रेत है। स्वास्थ्य के बारे में यह मदग्रस्त व्यक्ति का दावा है।</li>
+<li><strong>गरुकार और पुरेक्खार:</strong> पहले में भारी आदर और पास पहुँचने में संकोच वाला सम्मान है। पत्थर के छत्र का भार और अग्निपुञ्ज की दुर्निकटता उसी दावे की उपमाएँ हैं। मूलटीका ‘पुरेक्खार’ में प्रश्नों के समाधान आदि कार्यों में आगे किए जाने का अर्थ बताती है।</li>
+<li><strong>लाभ और भोग:</strong> लाभ मिलने का प्रवाह है; यहाँ भोग में पहले से संचित धनराशि अलग ली गई है। दोनों का एक शब्द ‘सम्पत्ति’ कर देने से मूल का यह भेद छूट जाता है।</li>
+</ul>
+<h2 id="section-9">अनुवाद-संबंधी अनिश्चितता</h2>
+<p>स्रोत कुल ‘आठ सौ’ कहता है। लेकिन उसी में दी गई ग्यारह समूह-संख्याओं को समूह के आकार से गुणा करके जोड़ने पर <strong>८०१</strong> मिलता है। दोनों संख्याएँ ऊपर अपने-अपने स्थान पर रखी गई हैं; कुल को चुपचाप ८०१ या एककों को ७२ नहीं किया गया है।</p>
+<p>मूलटीका, §८३२, एक अन्य गणना में लिखे तैंतीस त्रिकों को पैंतीस और आठ नवकों को नौ बताती है; वर्तमान अट्ठकथा snapshot में पैंतीस और नौ पहले से हैं। वह अठारह के छह समूहों को तीन छत्तीसकों के रूप में और बासठ दृष्टियों को अन्यत्र बताए जाने के कारण इस गणना में न लिए जाने के रूप में स्पष्ट करती है। उपलब्ध टिप्पणी से ऊपर का ८००–८०१ अन्तर निश्चित रूप से हल नहीं होता; अतिरिक्त पाठगत प्रमाण के बिना उसका कारण निश्चित नहीं बताया गया है।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/atta-ap-vbh#p2058">Tipitaka.app — खुद्दकवत्थुविभंग</a>। पुस्तक <code>atta-ap-vbh</code>, सुरक्षित snapshot के स्थान <code>p2058–p2071</code>। स्रोत SHA-256: <code>ffa8699ddd9c738520a55e7dbaada7ea5a890ed359ec573d9865f4a6f64db89e</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="247-Nana-dasabala-sabbannuta-bheda.html"><small>← पिछला पाठ</small><span>आठवें से दसवें बल तक — दशबलज्ञान और सर्वज्ञताज्ञान का भेद</span></a><a class="next" rel="next" href="249-Khuddaka-vanna-sila-jhana-mada.html"><small>अगला पाठ →</small><span>रूप, ज्ञान, शील और झान के आधार पर उठने वाला मद</span></a><a class="up" href="index.html">अट्ठकथा की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>अट्ठकथा का हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

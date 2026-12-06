@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="hi" data-book="02-sammohavinodani" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>अत्रिच्छता — अपने लाभ से असन्तोष और दूसरे के लाभ की चाह · सम्मोहविनोदनी</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">सम्मोहविनोदनी</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>अत्रिच्छता — अपने लाभ से असन्तोष और दूसरे के लाभ की चाह</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-251-Khuddaka-atricchata-kathavatthu.html">मूल पाली अट्ठकथा</a><a href="documents/251-Khuddaka-atricchata-kathavatthu.md" download>हिंदी Markdown</a></nav></div><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">जो मिला है उससे असन्तुष्ट होकर और की इच्छा</a></li><li class="toc-h3"><a href="#section-3">भिक्षुणी स्थविरा की कथा</a></li><li class="toc-h3"><a href="#section-4">राजा और असिताभू की कथा</a></li><li class="toc-h3"><a href="#section-5">मित्तविन्दक की कथा</a></li><li class="toc-h3"><a href="#section-6">अपने क्षेत्र से आगे बढ़ने वाले अमात्य की कथा</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">आवश्यक शब्दार्थ और टिप्पणी</a></li><li class="toc-h2"><a href="#section-9">अनुवाद-संबंधी अनिश्चितता</a></li></ol></details><article class="reading"><span class="unit-anchor" id="unit-2087"></span><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">जो मिला है उससे असन्तुष्ट होकर और की इच्छा</h3>
+<p>अत्रिच्छता के निर्देश में ‘इतरितर’ का अर्थ वैसे नहीं लेना चाहिए जैसे आर्यवंशसुत्त के प्रसंग में ‘बहुत साधारण या निकृष्ट’ लिया गया है। [अङ्गुत्तरनिकाय ४.२८।] यहाँ आशय है: चीवर आदि में जो-जो मिला है, उससे असन्तुष्ट व्यक्ति। गृहस्थ के लिए रूप, शब्द, गन्ध, रस और स्पर्श में जो-जो मिला है, उससे असन्तुष्ट व्यक्ति।</p>
+<p><strong>‘और चाहना’</strong> अधिक अथवा विशेष चाहना है। चाहने के अर्थ में <strong>इच्छा</strong> है। वही इच्छा <strong>इच्छागत</strong> है, अथवा वह चाहने का ढंग है। अपने लाभ का अतिक्रमण करके इच्छा करना <strong>अतिच्छता</strong> है। ‘राग’ आदि का अर्थ पहले बताया जा चुका है। यही अतिच्छता कहलाती है; <strong>अत्रिच्छता</strong> भी उसी का नाम है।</p>
+<p>उसका लक्षण अपने लाभ से असन्तोष और दूसरे के लाभ की कामना है। अत्रिच्छता वाला व्यक्ति स्वयं पाई हुई उत्तम वस्तु को भी घटिया समझता है और दूसरे की घटिया वस्तु को भी उत्तम समझता है। एक ही बर्तन में पका यवागू, भात या पूआ हो, तो अपने पात्र में परोसा भाग उसे घटिया और दूसरे के पात्र का भाग उत्तम लगता है।</p>
+<p>यह अत्रिच्छता प्रव्रजितों में भी होती है, गृहस्थों में भी और तिरच्छान प्राणियों में भी।</p>
+<h3 id="section-3">भिक्षुणी स्थविरा की कथा</h3>
+<p>इसके ये उदाहरण हैं। एक गृहस्थ ने तीस भिक्षुणियों को निमन्त्रित करके पूओं के साथ भोजन दिया। संघस्थविरा ने सभी भिक्षुणियों के पात्रों में रखे पूए आपस में बदलवाए। अन्त में उसने वही पूआ खाया जो पहले उसे मिला था।</p>
+<h3 id="section-4">राजा और असिताभू की कथा</h3>
+<p>वाराणसी के राजा ने ‘अङ्गारों पर पका मांस खाऊँगा’ सोचकर रानी को साथ लिया और वन में गया। वहाँ उसने एक किन्नरी देखी। रानी को छोड़कर वह उसके पीछे चला गया।</p>
+<p>रानी लौटकर एक आश्रम-स्थान में गई। उसने कसिण का प्रारम्भिक अभ्यास किया और आठ समापत्तियाँ तथा पाँच अभिज्ञाएँ प्राप्त कर लीं। वह बैठी थी कि उसने राजा को लौटते देखा। तब आकाश में उठकर चली गई।</p>
+<p>वृक्ष में रहने वाले देवता ने यह गाथा कही:</p>
+<blockquote>
+<p>अधिक पाने की चाह, अतिलोभ और अतिलोभ के मद से
+मनुष्य इस तरह अपने हित से वंचित होता है—
+जैसे ‘मैं असिताभू से वंचित हुआ’।</p>
+</blockquote>
+<p>[जातक १.२.१६८।]</p>
+<p>जैसे चन्दकिन्नरी को चाहने वाला राजा राजकन्या असिताभू से विहीन और वंचित हुआ, उसी तरह अधिक पाने की इच्छा करते हुए अतिलोभ से व्यक्ति अपने हित से वंचित हो जाता है—यह कहकर देवता ने राजा के साथ परिहास किया।</p>
+<h3 id="section-5">मित्तविन्दक की कथा</h3>
+<p>कस्सप बुद्ध के समय मित्तविन्दक नाम का एक सेठपुत्र था। उसमें श्रद्धा और प्रसाद नहीं था। उसकी माँ ने कहा:</p>
+<p>‘बेटा, आज उपोषथ रखकर विहार में सारी रात धर्मश्रवण करो। मैं तुम्हें एक हजार दूँगी।’</p>
+<p>धन के लोभ से उसने उपोषथ के अङ्ग ग्रहण किए और विहार चला गया। ‘यह जगह हर तरह के भय से रहित है’ सोचकर धर्मासन के नीचे लेट गया। पूरी रात सोकर घर लौट आया। माँ ने प्रातः यवागू पकाकर उसके सामने रखा। उसने पहले एक हजार लिया, तभी यवागू पिया।</p>
+<p>फिर उसने सोचा: ‘मैं धन इकट्ठा करूँगा।’ वह जहाज पर समुद्र-यात्रा करना चाहता था। माँ ने रोका:</p>
+<p>‘बेटा, इस कुल में चालीस कोटि धन है। जाने की आवश्यकता नहीं।’</p>
+<p>उसने माँ की बात की परवाह नहीं की और चल पड़ा। माँ उसके सामने खड़ी हुई। ‘यह मेरे आगे खड़ी होती है!’ सोचकर वह क्रुद्ध हो गया। उसने माँ को पैर से मारा, उसे गिरा दिया और उसके ऊपर से होकर चला गया।</p>
+<p>माँ उठी और बोली: ‘बेटा, मेरे जैसी माँ के साथ ऐसा करके जा रहे हो; क्या तुम यही समझते हो कि जहाँ जाओगे वहाँ सुख मिलेगा?’</p>
+<p>वह जहाज पर चढ़कर चला। सातवें दिन जहाज रुक गया। लोगों ने कहा: ‘निश्चय ही इसमें कोई पापपुरुष है; शलाकाएँ डालो।’ तीन बार शलाका डाली गई और तीनों बार उसी का नाम निकला। लोगों ने उसे एक बेड़ा दिया और समुद्र में उतार दिया।</p>
+<p>वह एक द्वीप पर पहुँचा। वहाँ विमानवासिनी प्रेतियों के साथ सुख-सम्पत्ति भोगने लगा। उन्होंने कहा: ‘आगे मत जाना।’ फिर भी आगे दुगुनी-दुगुनी सम्पत्ति देखकर वह बढ़ता गया। अन्त में उसने एक पुरुष को क्षुरचक्र धारण किए देखा। उसे वह चक्र कमल के फूल जैसा दिखाई दिया।</p>
+<p>उसने कहा: ‘अरे, यह कमल जो तुमने पहन रखा है, मुझे दे दो।’</p>
+<p>उस पुरुष ने कहा: ‘स्वामी, यह कमल नहीं है। यह क्षुरचक्र है।’</p>
+<p>मित्तविन्दक बोला: ‘तुम मुझे धोखा देते हो। क्या मैंने कभी कमल देखा ही नहीं है? तुम लाल चन्दन लगाकर पहने हुए उस कमल को मुझे देना नहीं चाहते।’</p>
+<p>उस पुरुष ने सोचा: ‘इसने भी मेरे जैसा कर्म किया है और उसका फल भोगना चाहता है।’ उसने ‘ले, रे!’ कहकर चक्र उसके सिर पर रख दिया और भाग गया।</p>
+<p>इस अर्थ को जानकर शास्ता ने यह गाथा कही:</p>
+<blockquote>
+<p>चार से आठ पाया, आठ से सोलह;
+सोलह से बत्तीस—और अधिक चाहता हुआ चक्र तक जा पहुँचा।
+इच्छा से पीड़ित उस पुरुष के सिर पर चक्र घूमता है।</p>
+</blockquote>
+<p>[जातक १.१.१०४।]</p>
+<h3 id="section-6">अपने क्षेत्र से आगे बढ़ने वाले अमात्य की कथा</h3>
+<p>एक और अत्रिच्छता वाला अमात्य अपना क्षेत्र छोड़कर दूसरे के क्षेत्र में घुस गया। वहाँ पिटकर वह भागा और एक तपस्वी के निवास में पहुँचा। उपोषथ के अङ्गों का अधिष्ठान करके लेट गया। तपस्वी ने पूछा: ‘तुम्हारे साथ क्या हुआ?’ उसने ये गाथाएँ कहीं:</p>
+<blockquote>
+<p>अपने ही निवास को बहुत तुच्छ समझकर,
+अत्रिच्छता से मैं मल्लग्राम गया।
+वहाँ के लोग गाँव से निकल आए
+और छोटे डण्डे से मुझे खूब पीटा।</p>
+<p>सिर फूटा, अङ्ग रक्त से लथपथ हुए;
+तब अपने ही निवास में लौट आया।
+इसीलिए मैं उपोषथ रखता हूँ—
+अत्रिच्छता फिर लौटकर न आए।</p>
+</blockquote>
+<p>[जातक १.१४.१३८–१३९।]</p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>अत्रिच्छता में वस्तु का वास्तविक गुण निर्णायक नहीं रह जाता। अपने पात्र में वही भोजन साधारण लगता है और दूसरे के पात्र में अच्छा। पहली कथा इसी उलटाव को सीधा दिखाती है: सब बदलने के बाद भी अन्त में अपनी ही मिली वस्तु खानी पड़ी।</p>
+<p>आगे की कथाएँ उस इच्छा की परिणति खोलती हैं। राजा अपने पास की रानी खो देता है। मित्तविन्दक हर नई सम्पत्ति के बाद और आगे जाता है; चेतावनी भी उसे नहीं रोकती और पीड़ा का चक्र उसे कमल दिखता है। अमात्य दूसरे के क्षेत्र में अधिक पाने जाता है और मार खाकर लौटता है। इन उदाहरणों में बढ़ती चाह अपने वास्तविक हित को ही क्षीण करती है।</p>
+<h2 id="section-8">आवश्यक शब्दार्थ और टिप्पणी</h2>
+<ul>
+<li><strong>‘इतरितर’ का प्रसंग:</strong> यहाँ केवल घटिया वस्तु मिल जाने पर असन्तोष नहीं बताया गया है। जो भी मिला है उससे असन्तोष और दूसरे की चीज को अधिक अच्छा मानना विषय है। उत्तम और निकृष्ट के उलट दिखाई देने वाला अगला वाक्य इसी बात को स्पष्ट करता है।</li>
+<li><strong>देवता की गाथा में ‘मैं’:</strong> गाथा देवता कहता है, लेकिन उपहास राजा की दशा का है। उसके बाद अट्ठकथा राजा के असिताभू से विहीन होने की व्याख्या करती है। इसलिए ‘मैं’ को देवता की अपनी रानी खोने का स्वतन्त्र वृत्तान्त नहीं बनाया गया है।</li>
+<li><strong>उपोषथ और कथा की संख्या:</strong> मित्तविन्दक ने धन के लिए उपोषथ ग्रहण किया और धर्मश्रवण के बजाय सोया। एक हजार, चालीस कोटि, सातवाँ दिन और तीन शलाकाएँ उसी कथा की संख्याएँ हैं; मुद्रा का कोई आधुनिक नाम नहीं जोड़ा गया है। माँ गिरने के बाद उठकर उससे बोलती है; यहाँ उसकी हत्या नहीं कही गई है।</li>
+<li><strong>विमानवासिनी प्रेतियाँ:</strong> स्रोत का <code>vimānapetī</code> प्रेत-वर्ग का पद है। सुख-सम्पत्ति का प्रसंग देखकर उसे बिना भेद के देवियों या अप्सराओं का नाम नहीं बना दिया गया है। <strong>क्षुरचक्र</strong> उस्तरे जैसी धार वाला चक्र है; उसे कमल समझना पात्र का विपरीत ग्रहण है।</li>
+<li><strong>कथाएँ और व्याख्या:</strong> ये अट्ठकथा द्वारा दिए दृष्टान्त हैं। ऊपर उनके संवाद और घटनाएँ उसी स्तर पर रखे गए हैं; उन्हें अनुवादक का नया ऐतिहासिक प्रमाण या धन अर्जित करने का व्यावहारिक नियम नहीं बनाया गया है।</li>
+</ul>
+<h2 id="section-9">अनुवाद-संबंधी अनिश्चितता</h2>
+<p>अमात्य की गाथा में सुरक्षित snapshot ‘मल्लग्राम’ देता है। मूलटीका, §८४९, सम्बन्धित पद को ‘मलक’ पढ़कर किसी जनपद अथवा खुले स्थान का अर्थ देती है। ऊपर मुख्य अट्ठकथा का स्थाननाम रखा गया है; दोनों रूपों को प्रमाण के बिना एक ही निश्चित स्थान नहीं कहा गया है। उसी टीका में छोटे डण्डे के साथ दूसरे अर्थ के रूप में पट्टा भी बताया गया है; मुख्य गाथा का डण्डे वाला अर्थ ऊपर रखा गया है।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/atta-ap-vbh#p2087">Tipitaka.app — अत्रिच्छता का निर्देश और कथाएँ</a>। पुस्तक <code>atta-ap-vbh</code>, सुरक्षित snapshot के स्थान <code>p2087–p2104</code>। स्रोत SHA-256: <code>ffa8699ddd9c738520a55e7dbaada7ea5a890ed359ec573d9865f4a6f64db89e</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="250-Khuddaka-pamada-thambha-sarambha.html"><small>← पिछला पाठ</small><span>प्रमाद, चित्त की अकड़ और प्रतिस्पर्धी होड़</span></a><a class="next" rel="next" href="252-Khuddaka-mahicchata-mattannuta.html"><small>अगला पाठ →</small><span>महेच्छता — गुणों का प्रदर्शन और ग्रहण में मात्रा न जानना</span></a><a class="up" href="index.html">अट्ठकथा की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>अट्ठकथा का हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
