@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="hi" data-book="03-pancappakarana" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>इन्द्रिय-विज्ञान के क्षण में मार्ग — सोलह भेद और कुशल आभोग का प्रश्न · पञ्चप्रकरण-अट्ठकथा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">पञ्चप्रकरण-अट्ठकथा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>इन्द्रिय-विज्ञान के क्षण में मार्ग — सोलह भेद और कुशल आभोग का प्रश्न</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-125-Kathavatthu-pancavinnana-magga.html">मूल पाली अट्ठकथा</a><a href="documents/125-Kathavatthu-pancavinnana-magga.md" download>हिंदी Markdown</a></nav></div><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">३. पाँच विज्ञानों से युक्त व्यक्ति के मार्ग की कथा की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">दूसरी व्याख्या: विज्ञान और मार्ग के सोलह भेद</a></li><li class="toc-h3"><a href="#section-4">शून्यता और ‘निमित्त न ग्रहण करना’</a></li><li class="toc-h3"><a href="#section-5">४. पाँच विज्ञान कुशल भी हैं—इस कथा की व्याख्या</a></li><li class="toc-h3"><a href="#section-6">५. पाँच विज्ञान आभोग-सहित हैं—इस कथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">आवश्यक शब्द और टीका-संदर्भ</a></li></ol></details><article class="reading"><span class="unit-anchor" id="unit-1182"></span><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">३. पाँच विज्ञानों से युक्त व्यक्ति के मार्ग की कथा की व्याख्या</h3>
+<p>अब पाँच विज्ञानों से युक्त व्यक्ति में मार्ग की चर्चा होती है। “आँख से रूप देखकर वह निमित्त ग्रहण करने वाला नहीं होता”—इस सुत्त के आधार पर महासांघिकों का मत है कि पाँच विज्ञानों से युक्त व्यक्ति में मार्ग-भावना है। उन्हें सामने रखकर थेरवादी पूछता है और दूसरा पक्ष स्वीकार करता है।</p>
+<p>तब ‘क्या पाँच विज्ञान उत्पन्न वस्तु वाले नहीं हैं?’ आदि प्रश्न किए गए हैं। आपत्ति का आशय है: यदि उस व्यक्ति में मार्ग-भावना है, तो मार्ग का स्वरूप पाँच विज्ञानों जैसा अथवा पाँच विज्ञानों का मार्ग जैसा होना चाहिए। पाँच विज्ञान मार्ग जैसे नहीं हैं, क्योंकि उनका आलम्बन निर्वाण नहीं है और वे लोकोत्तर नहीं हैं। मार्ग भी पाँच विज्ञानों जैसा नहीं है, क्योंकि वह उनके लक्षणों में संगृहीत नहीं है।</p>
+<p>यहाँ पहली व्याख्या है: पाँच विज्ञानों से युक्त व्यक्ति में मार्ग-भावना हो, तो मार्ग से सम्प्रयुक्त मनोविज्ञान भी उस व्यक्ति में होना चाहिए। तब ‘पाँच विज्ञान उत्पन्न वस्तु वाले हैं…’ आदि लक्षण बताते समय पाँच के स्थान पर छह विज्ञान कहने चाहिए थे। लेकिन छह न कहकर पाँच ही कहा गया है। इसलिए पाँच विज्ञानों से युक्त व्यक्ति में मार्ग-भावना नहीं कहनी चाहिए। इसी आशय से थेरवादी पहले प्रतिपक्ष से उन लक्षणों की स्वीकृति लेकर निष्कर्ष कहता है।</p>
+<h3 id="section-3">दूसरी व्याख्या: विज्ञान और मार्ग के सोलह भेद</h3>
+<table>
+<thead>
+<tr>
+<th>बिन्दु</th>
+<th>पाँच इन्द्रिय-विज्ञान</th>
+<th>मार्ग</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>१. उत्पन्न वस्तु</td>
+<td>उत्पन्न हुई वस्तु पर आश्रित हैं।</td>
+<td>वस्तु-रहित भी होता है।</td>
+</tr>
+<tr>
+<td>२. उत्पन्न आलम्बन</td>
+<td>उत्पन्न हुआ विषय है।</td>
+<td>‘नवक्तव्य’ आलम्बन वाला है।</td>
+</tr>
+<tr>
+<td>३. पहले उत्पन्न वस्तु</td>
+<td>उनकी वस्तु पहले उत्पन्न हुई ही होती है।</td>
+<td>वस्तु-रहित भी होता है।</td>
+</tr>
+<tr>
+<td>४. पहले उत्पन्न आलम्बन</td>
+<td>विषय पहले उत्पन्न हुआ होता है।</td>
+<td>उसका आलम्बन उस अर्थ में पूर्वजात नहीं है।</td>
+</tr>
+<tr>
+<td>५. आन्तरिक वस्तु</td>
+<td>उनकी वस्तु आन्तरिक ही है।</td>
+<td>वस्तु-रहित भी होता है।</td>
+</tr>
+<tr>
+<td>६. बाहरी आलम्बन</td>
+<td>रूप आदि बाहरी विषय हैं।</td>
+<td>निर्वाण आलम्बन है।</td>
+</tr>
+<tr>
+<td>७. अभिन्न वस्तु</td>
+<td>अनिरुद्ध वस्तु पर आश्रित होकर चलते हैं।</td>
+<td>वस्तु-रहित भी होता है।</td>
+</tr>
+<tr>
+<td>८. अभिन्न आलम्बन</td>
+<td>अनिरुद्ध रूप आदि को विषय बनाते हैं।</td>
+<td>निर्वाण आलम्बन है।</td>
+</tr>
+<tr>
+<td>९. अलग-अलग वस्तु</td>
+<td>विज्ञानों की वस्तुएँ अलग-अलग हैं।</td>
+<td>वस्तु-रहित अथवा एक वस्तु वाला है।</td>
+</tr>
+<tr>
+<td>१०. अलग-अलग आलम्बन</td>
+<td>उनके आलम्बन अलग-अलग हैं।</td>
+<td>एक आलम्बन है।</td>
+</tr>
+<tr>
+<td>११. गोचर की सीमा</td>
+<td>प्रत्येक अपने रूप आदि विषय में चलता है; दूसरे का गोचर अनुभव नहीं करता।</td>
+<td>रूप आदि में से किसी एक को भी अपना गोचर नहीं बनाता।</td>
+</tr>
+<tr>
+<td>१२. पूर्ववर्ती आवर्जन</td>
+<td>क्रिया-मनोधातु को आगे रखकर उत्पन्न होते हैं; समन्नाहार और मनसिकार के बिना नहीं।</td>
+<td>यहाँ निरावर्जन कहा गया है।</td>
+</tr>
+<tr>
+<td>१३. दूसरे चित्तों से मिश्रण</td>
+<td>सम्प्रतीच्छन आदि से मिश्रित क्रम में उत्पन्न होते हैं।</td>
+<td>उसका वैसा मिश्रण नहीं है।</td>
+</tr>
+<tr>
+<td>१४. पूर्वापरता</td>
+<td>एक-दूसरे के पहले और बाद उत्पन्न होते हैं।</td>
+<td>उनके साथ वैसी पूर्वापरता नहीं है; उनके न उत्पन्न होने के समय तीक्ष्ण विपश्यना में और उनके न होने वाले अरूप स्थान में भी उत्पन्न होता है।</td>
+</tr>
+<tr>
+<td>१५. बीच के चित्त</td>
+<td>सम्प्रतीच्छन आदि बीच में होने से एक-दूसरे के तुरन्त बाद उत्पन्न नहीं होते।</td>
+<td>उसके लिए सम्प्रतीच्छन आदि का बीच में आना नहीं है।</td>
+</tr>
+<tr>
+<td>१६. कार्य</td>
+<td>अपने विषय पर पड़ने के अतिरिक्त आभोग मात्र का भी कार्य नहीं है।</td>
+<td>क्लेशों का समुच्छेद करना कार्य है।</td>
+</tr>
+</tbody>
+</table>
+<p>इस व्याख्या के अनुसार भी थेरवादी इन भेदों से प्रतिपक्ष को मार्ग का पाँच विज्ञानों जैसा न होना स्वीकार कराता है। फिर कहता है कि पाँच विज्ञानों से युक्त व्यक्ति में मार्ग-भावना नहीं कहनी चाहिए।</p>
+<h3 id="section-4">शून्यता और ‘निमित्त न ग्रहण करना’</h3>
+<p>‘शून्यता को आलम्बन बनाकर…’ वाले प्रश्न का अर्थ है: जैसे लोकोत्तर मार्ग शून्य निर्वाण को विषय बनाकर और लौकिक मार्ग केवल संस्कारों के समूह को विषय बनाकर उत्पन्न होता है, क्या तुम्हारे अनुसार चक्षु-विज्ञान भी ऐसा है?</p>
+<p>प्रतिपक्ष ‘आँख और रूपों पर आश्रित होकर…’ इस वचन के कारण निषेध करता है। दूसरी बार ‘निमित्त ग्रहण नहीं करता’ वचन में जो अनिमित्त है, उसी को शून्यता समझकर स्वीकार करता है। ‘आँख पर आश्रित होकर…’ वाले दोनों प्रश्नों में भी यही विधि है।</p>
+<p>‘क्या चक्षु-विज्ञान अतीत-भविष्य को विषय बनाता है?’ का आशय है: मनोविज्ञान से युक्त व्यक्ति में मार्ग-भावना है और मनोविज्ञान अतीत-भविष्य को भी आलम्बन बनाकर उत्पन्न होता है। क्या तुम्हारे मत में चक्षु-विज्ञान भी वैसा है? स्पर्श आदि को विषय बनाने के प्रश्नों में भी यही विधि है।</p>
+<p>‘आँख से रूप देखकर निमित्त ग्रहण नहीं करता’ में जवन-क्षण का निमित्त न ग्रहण करना कहा गया है, चक्षु-विज्ञान-क्षण का नहीं। इसलिए लौकिक मार्ग को सामने रखकर भी वह सुत्त इस स्थापना को सिद्ध नहीं करता।</p>
+<p>पाँच विज्ञानों से युक्त व्यक्ति के मार्ग की कथा की व्याख्या।</p>
+<h3 id="section-5">४. पाँच विज्ञान कुशल भी हैं—इस कथा की व्याख्या</h3>
+<p>अब पाँच विज्ञानों के कुशल भी होने की चर्चा होती है। उसका अर्थ पहले कही हुई विधि से समझना चाहिए।</p>
+<p>पाँच विज्ञान कुशल भी हैं—इस कथा की व्याख्या।</p>
+<h3 id="section-6">५. पाँच विज्ञान आभोग-सहित हैं—इस कथा की व्याख्या</h3>
+<p>अब पाँच विज्ञानों के आभोग-सहित होने की चर्चा होती है। यहाँ आभोग कुशल और अकुशल के अनुसार होता है। शास्ता ने ‘आँख से रूप देखकर निमित्त ग्रहण करता है, निमित्त ग्रहण नहीं करता’ आदि कहा है। उसका अनुचित अर्थ लेकर महासांघिक मानते हैं कि पाँच विज्ञान आभोग-सहित हैं। उन्हें सामने रखकर थेरवादी पूछता है और दूसरा पक्ष स्वीकार करता है। शेष अर्थ पिछली कथा के समान है।</p>
+<p>पाँच विज्ञान आभोग-सहित हैं—इस कथा की व्याख्या।</p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>‘देखकर निमित्त ग्रहण नहीं करता’ पूरे मानसिक क्रम का कथन है। अट्ठकथा उस विशेष क्रिया को जवन-क्षण में रखती है; उसे केवल चक्षु-विज्ञान के उसी क्षण का मार्ग-विकास नहीं मानती। इसी कारण मार्ग और इन्द्रिय-विज्ञानों की वस्तु, विषय, क्रम और कार्य अलग करके दिखाए गए हैं।</p>
+<p>‘पाँच विज्ञानों से युक्त’ यहाँ चक्षु आदि पाँच श्रेणियों के विज्ञान का प्रसंग है; इससे पाँचों को एक ही क्षण साथ उपस्थित नहीं बताया गया है। तालिका स्वयं उनके अलग-अलग विषय और पूर्वापर उत्पत्ति का भेद रखती है।</p>
+<p>आभोग वाले प्रश्न में भी केवल विषय की ओर उन्मुख होने और कुशल-अकुशल रूप में विषय ग्रहण करने की प्रवृत्ति को एक अर्थ में नहीं लेना चाहिए। पहले के आवर्जन का होना उस इन्द्रिय-विज्ञान में उसी प्रकार का नैतिक ग्रहण जोड़ देना नहीं है।</p>
+<h2 id="section-8">आवश्यक शब्द और टीका-संदर्भ</h2>
+<ul>
+<li><strong>वस्तु:</strong> इस तुलना में विज्ञान का शारीरिक आधार; सामान्य अर्थ में बाहरी विषय नहीं। विषय के लिए आलम्बन अलग पद है।</li>
+<li><strong>नवक्तव्य आलम्बन:</strong> निर्वाण के लिए यहाँ अतीत, अनागत या वर्तमान उत्पन्न विषय की तरह न कहे जाने का प्रयोग।</li>
+<li><strong>निरावर्जन:</strong> तालिका में क्रिया-मनोधातु की पूर्वचारिता के साथ इसका भेद रखा गया है। इस संक्षिप्त पद को सभी प्रकार की पूर्ववर्ती मानसिक तैयारी के सर्वथा अभाव का नया कथन नहीं बनाया गया है।</li>
+<li><strong>सम्प्रतीच्छन:</strong> इन्द्रिय-विज्ञान के बाद विषय को ग्रहण करने वाला चित्त; यहाँ बीच के चित्तों का क्रम समझाने के लिए है।</li>
+</ul>
+<p>कथावत्थु-मूलटीका §५७६ में पहली व्याख्या का आधार यह बताया गया है कि छह न कहकर पाँच विज्ञानों के वे लक्षण कहे गए हैं। §५७७ ‘लौकिक’ को विपश्यना-मार्ग बताती है और प्रतिपक्ष के अनिमित्त को शून्यता मानने का आशय स्पष्ट करती है।</p>
+<p>§५८४–५८६ आभोग को कुशल-अकुशल रूप में झुककर चलना समझाती है। वह आलम्बन के प्रकार का ऐसा ग्रहण है जिससे अलोभ आदि अथवा लोभ आदि के साथ सम्प्रयोग होता है। इसलिए इस अर्थ के आभोग को तालिका के पहले होने वाले आवर्जन या मनसिकार का हर स्थान पर एक ही पर्याय नहीं किया गया है।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/atta-ap-pp#p1182">Tipitaka.app — पाँच विज्ञानों में मार्ग, कुशलता और आभोग की कथाएँ</a>। पुस्तक <code>atta-ap-pp</code>, सुरक्षित snapshot के स्थान <code>p1182–p1193</code>। स्रोत SHA-256: <code>d271c7dff1a4b7e5d0bd3f0a525cb4d61528b8e2b0fd562b5f419d3c8c1c19d1</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="124-Kathavatthu-nirodha-rupamagga.html"><small>← पिछला पाठ</small><span>चित्त का निरोध और अगली प्रवृत्ति — क्या रूप भी मार्ग है?</span></a><a class="next" rel="next" href="126-Kathavatthu-sila-vinnatti.html"><small>अगला पाठ →</small><span>शील की प्राप्ति, उसका संचय और विज्ञप्ति — छह चर्चाओं में अर्थभेद</span></a><a class="up" href="index.html">अट्ठकथा की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>अट्ठकथा का हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
