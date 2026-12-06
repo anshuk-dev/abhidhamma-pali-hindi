@@ -1,0 +1,18 @@
+# आधार, तुलना और नामकरण — आचार्यों के प्रज्ञप्ति-विभाग
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-183"></span>
+Aṭṭhakathāmuttakena pana ācariyanayena aparāpi cha paññattiyo – upādāpaññatti, upanidhāpaññatti, samodhānapaññatti, upanikkhittapaññatti, tajjāpaññatti, santatipaññattīti. Tattha yo rūpavedanādīhi ekattena vā aññattena vā rūpavedanādayo viya saccikaṭṭhaparamatthena anupalabbhasabhāvopi rūpavedanādibhede khandhe upādāya nissāya kāraṇaṃ katvā sammato satto. Tāni tāni aṅgāni upādāya ratho gehaṃ muṭṭhi uddhananti ca; te teyeva rūpādayo upādāya ghaṭo paṭo; candasūriyaparivattādayo upādāya kālo, disā; taṃ taṃ bhūtanimittañceva bhāvanānisaṃsañca upādāya nissāya kāraṇaṃ katvā sammataṃ tena tenākārena upaṭṭhitaṃ uggahanimittaṃ paṭibhāganimittanti ayaṃ evarūpā **upādāpaññatti** nāma. Paññapetabbaṭṭhena cesā paññatti nāma, na paññāpanaṭṭhena. Yā pana tassatthassa paññāpanā, ayaṃ avijjamānapaññattiyeva.
+
+<span class="unit-anchor" id="source-184"></span>
+Yā paṭhamadutiyādīni upanidhāya dutiyaṃ tatiyantiādikā, aññamaññañca upanidhāya dīghaṃ rassaṃ, dūraṃ, santikantiādikā paññāpanā; ayaṃ **upanidhāpaññatti** nāma. Apicesā upanidhāpaññatti – tadaññāpekkhūpanidhā, hatthagatūpanidhā, sampayuttūpanidhā, samāropitūpanidhā, avidūragatūpanidhā, paṭibhāgūpanidhā, tabbahulūpanidhā, tabbisiṭṭhūpanidhātiādinā bhedena anekappakārā.
+
+<span class="unit-anchor" id="source-185"></span>
+Tattha dutiyaṃ tatiyantiādikāva tadaññaṃ apekkhitvā vuttatāya **tadaññāpekkhūpanidhā** nāma. Chattapāṇi, satthapāṇītiādikā hatthagataṃ upanidhāya vuttatāya  **hatthagatūpanidhā** nāma. Kuṇḍalī, sikharī, kiriṭītiādikā sampayuttaṃ upanidhāya vuttatāya **sampayuttūpanidhā** nāma. Dhaññasakaṭaṃ, sappikumbhotiādikā samāropitaṃ upanidhāya vuttatāya **samāropitūpanidhā** nāma. Indasālaguhā, piyaṅguguhā, serīsakantiādikā avidūragataṃ upanidhāya vuttatāya **avidūragatūpanidhā** nāma. Suvaṇṇavaṇṇo, usabhagāmītiādikā paṭibhāgaṃ upanidhāya vuttatāya **paṭibhāgūpanidhā** nāma. Padumassaro, brāhmaṇagāmotiādikā tabbahulaṃ upanidhāya vuttatāya **tabbahulūpanidhā** nāma. Maṇikaṭakaṃ, vajirakaṭakantiādikā tabbisiṭṭhaṃ upanidhāya vuttatāya **tabbisiṭṭhūpanidhā** nāma.
+
+<span class="unit-anchor" id="source-186"></span>
+Yā pana tesaṃ tesaṃ samodhānamapekkhitvā tidaṇḍaṃ, aṭṭhapadaṃ, dhaññarāsi, puppharāsītiādikā paññāpanā, ayaṃ **samodhānapaññatti** nāma. Yā purimassa purimassa upanikkhipitvā dve, tīṇi, cattārītiādikā paññāpanā, ayaṃ  **upanikkhittapaññatti** nāma. Yā taṃ taṃ dhammasabhāvaṃ apekkhitvā pathavī, tejo, kakkhaḷatā, uṇhatātiādikā paññāpanā, ayaṃ **tajjāpaññatti** nāma. Yā pana santativicchedābhāvaṃ apekkhitvā āsītiko, nāvutikotiādikā paññāpanā, ayaṃ **santatipaññatti** nāma. Etāsu pana tajjāpaññatti vijjamānapaññattiyeva. Sesā avijjamānapakkhañceva, avijjamānena avijjamānapakkhañca bhajanti.
+
+<span class="unit-anchor" id="source-187"></span>
+Aṭṭhakathāmuttakena ācariyanayeneva aparāpi cha paññattiyo – kiccapaññatti, saṇṭhānapaññatti, liṅgapaññatti, bhūmipaññatti, paccattapaññatti, asaṅkhatapaññattīti. Tattha bhāṇako, dhammakathikotiādikā kiccavasena paññāpanā **kiccapaññatti** nāma. Kiso, thūlo, parimaṇḍalo, caturassotiādikā saṇṭhānavasena paññāpanā **saṇṭhānapaññatti**  nāma. Itthī, purisotiādikā liṅgavasena paññāpanā **liṅgapaññati** nāma. Kāmāvacarā, rūpāvacarā, arūpāvacarā, kosalakā, mādhurātiādikā bhūmivasena paññāpanā **bhūmipaññatti** nāma. Tisso, nāgo, sumanotiādikā paccattanāmakaraṇamattavasena paññāpanā **paccattapaññatti** nāma. Nirodho, nibbānantiādikā asaṅkhatadhammassa paññāpanā **asaṅkhatapaññatti** nāma. Tattha ekaccā bhūmipaññatti asaṅkhatapaññatti ca vijjamānapaññattiyeva, kiccapaññatti vijjamānena avijjamānapakkhaṃ bhajati. Sesā avijjamānapaññattiyo nāma.
