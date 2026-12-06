@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="hi" data-book="02-sammohavinodani" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>धम्महृदयविभंग — दस वारों की योजना और धर्मों का संग्रह · सम्मोहविनोदनी</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">सम्मोहविनोदनी</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>धम्महृदयविभंग — दस वारों की योजना और धर्मों का संग्रह</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-275-Dhammahadaya-sangaha-pariyapanna.html">मूल पाली अट्ठकथा</a><a href="documents/275-Dhammahadaya-sangaha-pariyapanna.md" download>हिंदी Markdown</a></nav></div><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">सब्बसङ्गाहिकवारवण्णना — पूरे अध्याय की रूपरेखा</a></li><li class="toc-h3"><a href="#section-3">उप्पत्तानुप्पत्तिवारवण्णना — उत्पन्न होने और न होने का विभाग</a></li><li class="toc-h3"><a href="#section-4">परियापन्नापरियापन्नवारवण्णना — धातु के भीतर गिने जाने का अर्थ</a></li><li class="toc-h3"><a href="#section-5">धम्मदस्सनवारवण्णना — उपपत्ति-क्षण पर उपस्थित धर्म</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">आवश्यक शब्दार्थ और टिप्पणी</a></li></ol></details><article class="reading"><span class="unit-anchor" id="unit-2288"></span><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">सब्बसङ्गाहिकवारवण्णना — पूरे अध्याय की रूपरेखा</h3>
+<p>अब इसके बाद आने वाले धम्महृदयविभंग में पहले पाली पाठ का विभाग इस तरह समझना चाहिए। यहाँ आरम्भ में ही स्कन्ध आदि बारह विभागों के अनुसार <strong>सर्वसंग्राहक वार</strong> कहा गया है।</p>
+<ol>
+<li>पहला सभी धर्मों को समेटने वाला सर्वसंग्राहक वार है।</li>
+<li>दूसरा उन्हीं धर्मों की कामधातु आदि में उत्पत्ति और अनुत्पत्ति दिखाने वाला वार है।</li>
+<li>तीसरा वहीं अन्तर्गत और अनन्तर्गत धर्म दिखाने वाला वार है।</li>
+<li>चौथा तीन भूमियों में उत्पत्ति-क्षण पर विद्यमान और अविद्यमान धर्म दिखाता है।</li>
+<li>पाँचवाँ उन्हीं धर्मों को भिन्न भूमियों के अनुसार दिखाता है।</li>
+<li>छठा गतियों में उत्पन्न करने वाले कर्म और आयु के परिमाण को दिखाता है।</li>
+<li>सातवाँ अभिज्ञेय आदि का वार है।</li>
+<li>आठवाँ आलम्बन-सहित और आलम्बन-रहित का वार है।</li>
+<li>नवाँ उन्हीं स्कन्ध आदि धर्मों को देखे, सुने आदि के अनुसार समेटकर दिखाता है।</li>
+<li>दसवाँ कुशल-तिक आदि के अनुसार समेटकर दिखाता है।</li>
+</ol>
+<p>इस प्रकार दस वारों में विभाजित पाठ के पहले, सर्वसंग्राहक वार में जब पूछा गया—‘अवीचि से भवाग्र तक, इस पूरे विस्तार में कितने स्कन्ध हैं?’—तब भगवान ने अपने ज्ञानबल को प्रकट करते हुए प्रश्न के अनुरूप <strong>‘पाँच स्कन्ध’</strong> उत्तर दिया। आशय यह है: ‘एक, अथवा चार, अथवा छह कहने के बजाय ठीक पाँच कह सकने वाला दूसरा कोई नहीं है।’ प्रश्न के ठीक अनुरूप उत्तर देना ही सर्वज्ञ का व्याकरण कहलाता है।</p>
+<p><strong>‘बारह आयतन’</strong> आदि में भी यही नय है। रूपस्कन्ध आदि के भेद स्कन्धविभंग आदि में बताए नय के अनुसार समझने चाहिए।</p>
+<h3 id="section-3">उप्पत्तानुप्पत्तिवारवण्णना — उत्पन्न होने और न होने का विभाग</h3>
+<p>दूसरे वार में कामभव में तथा कामधातु में उत्पन्न सत्त्वों में जो धर्म उठते हैं—चाहे वे कामधातु के अन्तर्गत हों या न हों—उन सबको समेटकर <strong>‘कामधातु में पाँच स्कन्ध’</strong> आदि कहा गया है। रूपधातु आदि में भी यही नय है।</p>
+<p>रूपधातु के अन्तर्गत सत्त्वों में घ्राणायतन आदि न होने से गन्धायतन आदि आयतन का कार्य नहीं करते। इसलिए <strong>‘रूपधातु में छह आयतन और नौ धातुएँ’</strong> आदि कहा गया है।</p>
+<p>किन्तु स्थान के अनुसार अथवा सत्त्वों की उत्पत्ति के अनुसार ‘अपरियापन्न धातु’ नाम का कोई प्रदेश या वर्ग नहीं है। इसलिए ‘अपरियापन्न धातु में’ न कहकर, जो-जो अपरियापन्न है, उसी को दिखाने के लिए <strong>‘अपरियापन्न में कितने स्कन्ध?’</strong> आदि कहा गया है।</p>
+<h3 id="section-4">परियापन्नापरियापन्नवारवण्णना — धातु के भीतर गिने जाने का अर्थ</h3>
+<p>तीसरे वार में <strong>‘कामधातु के अन्तर्गत’</strong> का अर्थ कामधातु से सम्बन्ध रखने के अर्थ में अन्तर्गत है। वे उस पर आश्रित, उसके भीतर समाए और कामधातु के रूप में ही गिने गए हैं। शेष पदों में भी यही नय है।</p>
+<p><strong>परियापन्न</strong> भव और स्थान के अनुसार परिसीमित हैं। <strong>अपरियापन्न</strong> उस प्रकार परिसीमित नहीं हैं।</p>
+<h3 id="section-5">धम्मदस्सनवारवण्णना — उपपत्ति-क्षण पर उपस्थित धर्म</h3>
+<p>चौथे वार में <strong>‘ग्यारह आयतन’</strong> शब्दायतन को छोड़कर हैं; वह प्रतिसन्धि में निश्चित रूप से उत्पन्न नहीं होता। सभी जगह इसी नय से अर्थ समझना चाहिए।</p>
+<p>सात आयतनों वाले विभाग में ‘देवों के, असुरों के’—इस तरह गति के अनुसार न कहकर सामान्य रूप से <strong>‘गर्भशायी सत्त्वों के’</strong> कहा गया है। इसलिए जहाँ-जहाँ गर्भशायी सत्त्व सम्भव हैं, वहाँ-वहाँ उनके सात आयतन समझने चाहिए। धातुएँ भी इसी तरह समझनी चाहिए। यहाँ शेष का अर्थ स्पष्ट है।</p>
+<p>पाँचवें वार में जो कहना है, वह धम्मसंगणी की अट्ठकथा में पहले ही कहा गया है।</p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>एक ही धर्म-समूह को अलग प्रश्नों से देखा जा रहा है: कुल कितने विभाग हैं, कहाँ कौन-से धर्म सम्भव हैं, किस धातु में गिने जाते हैं, और उपपत्ति के ठीक क्षण पर कौन उपस्थित हैं। किसी धातु में उत्पन्न सत्त्व में कोई धर्म उठना और उस धर्म का उसी धातु में वर्गीकृत होना एक बात नहीं है। इसी कारण ‘वहाँ उत्पन्न’ और ‘उसके अन्तर्गत’, दोनों वार अलग हैं। अपरियापन्न धर्मों के लिए अलग कोई भौतिक लोक गढ़ने की भी आवश्यकता नहीं है।</p>
+<h2 id="section-7">आवश्यक शब्दार्थ और टिप्पणी</h2>
+<ul>
+<li><strong>दस वार, चार के बाद छठा शीर्षक:</strong> पाँचवें वार के लिए स्रोत यहाँ अलग शीर्षक देकर पुनर्व्याख्या नहीं करता; धम्मसंगणी-अट्ठकथा का संदर्भ देता है। यही वास्तविक पाठ-क्रम है, छूटा हुआ हिंदी अनुवाद नहीं।</li>
+<li><strong>सर्वज्ञ-व्याकरण:</strong> मूलटीका और अनुटीका, §९७९, प्रश्न के आशय के अनुरूप अवितथ उत्तर और सर्वज्ञ-वचन समझकर उत्तर देने का भेद खोलती हैं। ऊपर दूसरे की असमर्थता वाला कथन ज्ञानबल दिखाने की ग्रंथगत प्रस्तुति है; उससे श्रावक द्वारा सीखा हुआ सही उत्तर देना असम्भव नहीं किया गया है।</li>
+<li><strong>सम्भव और उत्पत्ति-क्षण:</strong> मूलटीका, §९७८, दूसरे वार को सम्भव–असम्भव और चौथे को उपपत्ति-क्षण में उत्पत्ति–अनुत्पत्ति के रूप में अलग करना अधिक उपयुक्त बताती है। मुख्य पाठ के शीर्षक और इस व्याख्यात्मक भेद को अलग रखा गया है।</li>
+<li><strong>कामधातु में उत्पन्न सत्त्व:</strong> मूलटीका, §९९१, ऋद्धि से रूपधातु में गए कामावचर सत्त्वों का भी उदाहरण देती है। केवल भौतिक स्थान देखकर चित्तधर्म की भूमि तय नहीं की गई है।</li>
+<li><strong>आयतन का कार्य:</strong> मुख्य पाठ गन्ध आदि के आयतन-कार्य का अभाव कहता है। मूलटीका असंज्ञीसत्त्वों में रूपायतन के उदाहरण से इस तर्क पर प्रश्न उठाती है; अनुटीका दूसरे उपयुक्त सत्त्वों के चक्षु का विषय होने का पक्ष खोलती है। इसलिए किसी इन्द्रिय के न होने से हर बाहरी रूप-वस्तु का सर्वथा अस्तित्वहीन होना निष्कर्ष नहीं है।</li>
+<li><strong>अपरियापन्न:</strong> लोकधातु के रूप में सीमाबद्ध नहीं। इसका अर्थ किसी अलग ‘अपरियापन्न लोक’ में जन्मा जीवसमुदाय नहीं है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/atta-ap-vbh#p2288">Tipitaka.app — धम्महृदयविभंग का आरम्भ</a>। पुस्तक <code>atta-ap-vbh</code>, सुरक्षित snapshot के स्थान <code>p2288–p2297</code>। स्रोत SHA-256: <code>ffa8699ddd9c738520a55e7dbaada7ea5a890ed359ec573d9865f4a6f64db89e</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="274-Khuddaka-tanhavicarita-samapana.html"><small>← पिछला पाठ</small><span>तृष्णा के एक सौ आठ रूप और दृष्टियों का संदर्भ — खुद्दकवत्थुविभंग का समापन</span></a><a class="next" rel="next" href="276-Dhammahadaya-upadakakamma-deva.html"><small>अगला पाठ →</small><span>उपपत्ति उत्पन्न करने वाला कर्म — देवों के भेद और पुण्यफल की विविधता</span></a><a class="up" href="index.html">अट्ठकथा की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>अट्ठकथा का हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
