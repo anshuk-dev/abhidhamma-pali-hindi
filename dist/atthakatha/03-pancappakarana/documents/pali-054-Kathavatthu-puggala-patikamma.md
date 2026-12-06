@@ -1,0 +1,24 @@
+# पुग्गलवादी का प्रत्युत्तर — स्वीकार और निषेध के अर्थ की परीक्षा
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-563"></span>
+Idāni paccanīkanayo hoti. Tattha pucchā paravādissa. So hi ‘‘atthi puggalo attahitāya paṭipanno’’ti gahitattā ‘‘nupalabbhatī’’ti asampaṭicchanto evaṃ pucchati. Sakavādī yathā rūpādidhammā upalabbhanti, evaṃ anupalabbhanīyato **āmantā**ti paṭijānāti. Puna itaro attanā adhippetaṃ saccikaṭṭhaṃyeva sandhāya **yo saccikaṭṭho**tiādimāha. Sammutisaccaparamatthasaccāni vā ekato katvāpi evamāha. Sakavādī ‘puggalo’ti upādāpaññattisabbhāvatopi dvinnaṃ saccānaṃ ekato katvā pucchitattāpi na **heva**nti paṭikkhipati.
+
+<span class="unit-anchor" id="source-564"></span>
+Idāni kiñcāpi tena paṭhamaṃ paramatthasaccavasena nupalabbhanīyatā sampaṭicchitā, pacchā sammutisaccavasena vomissakavasena vā paṭikkhittā. Paravādī pana ‘nupalabbhatī’ti vacanasāmaññamattaṃ chalavādaṃ nissāya yaṃ tayā paṭhamaṃ paṭiññātaṃ, taṃ pacchā paṭikkhittanti bhaṇḍanassa paṭibhaṇḍanaṃ viya attano katassa niggahakammassa paṭikammaṃ karonto **ājānāhi paṭikamma**nti āha. Idāni yathāssa anulomapañcake sakavādinā vādaṭṭhapanaṃ katvā anulomapaṭilomato pāpanāropanāhi niggaho pākaṭo kato, evaṃ paṭikammaṃ pākaṭaṃ karonto **hañci puggalo**tiādimāha. Taṃ heṭṭhā vuttanayeneva atthato veditabbaṃ. Yasmā panettha ṭhapanā nāma paravādīpakkhassa ṭhapanato  ‘‘ayaṃ tava doso’’ti dassetuṃ ṭhapanamattameva hoti, na niggahassa vā paṭikammassa vā pākaṭabhāvakaraṇaṃ, pāpanāropanāhi panassa pākaṭakaraṇaṃ hoti. Tasmā idaṃ anulomapaṭilomato pāpanāropanānaṃ vasena catūhākārehi. Paṭikammassa katattā paṭikammacatukkaṃ nāmāti ekaṃ catukkaṃ veditabbaṃ.
+
+<span class="unit-anchor" id="source-565"></span>
+Evaṃ paṭikammaṃ katvā idāni yvāssa anulomapañcake sakavādinā niggaho kato, tassa tameva chalavādaṃ nissāya dukkaṭabhāvaṃ dassento **tvañce pana maññasī**tiādimāha. Tattha **tvaṃ ce pana maññasī**ti yadi tvaṃ maññasi. **Vattabbe kho**ti idaṃ paccanīke āmantāti paṭiññaṃ sandhāya vuttaṃ. **No ca vattabbe**ti idaṃ pana na hevāti avajānanaṃ sandhāya vuttaṃ. **Tena tava tatthā**ti tena kāraṇena tvaṃyeva tasmiṃ nupalabbhatīti pakkhe – ‘‘hevaṃ paṭijānantanti āmantā’’ti  evaṃ paṭijānanto. **Hevaṃ niggahetabbe**ti puna na hevāti avajānanto evaṃ niggahetabbo. **Atha taṃ niggaṇhāmā**ti athevaṃ niggahārahaṃ taṃ niggaṇhāma. **Suniggahito ca hosī**ti sakena matena niggahitattā suniggahito ca bhavasi.
+
+<span class="unit-anchor" id="source-566"></span>
+Evamassa niggahetabbabhāvaṃ dassetvā idāni taṃ niggaṇhanto **hañcī**tiādimāha. Tattha ṭhapanāpāpanāropanā heṭṭhā vuttanayeneva veditabbā. Pariyosāne pana **idaṃ te micchā**ti idaṃ tava vacanaṃ micchā hotīti attho. Idaṃ chalavādena catūhi ākārehi niggahassa katattā niggahacatukkaṃ nāma.
+
+<span class="unit-anchor" id="source-567"></span>
+Evaṃ niggahaṃ katvāpi idāni ‘‘yadi ayaṃ mayā tava matena kato  niggaho dunniggaho, yo mama tayā heṭṭhā anulomapañcake kato niggaho, sopi dunniggaho’’ti dassento **ese ce dunniggahite**tiādimāha. Tattha **ese ce dunniggahite**ti eso ce tava vādo mayā dunniggahito. Atha vā eso ce tava mayā kato niggaho dunniggaho. **Hevamevaṃ tattha dakkhā**ti tatthāpi tayā mama heṭṭhā kate niggahe evamevaṃ passa. Idāni yvāssa heṭṭhā sakavādinā niggaho kato, taṃ ‘‘vattabbe kho’’tiādivacanena dassetvā puna taṃ niggahaṃ aniggahabhāvaṃ upanento **no ca mayaṃ tayā**tiādimāha. Tattha **no ca mayaṃ tayā tattha hetāya paṭiññāyā**tiādīsu ayamattho – yasmā so tayā mama kato niggaho dunniggaho, tasmā mayaṃ tayā tattha anulomapañcake āmantāti etāya paṭiññāya evaṃ paṭijānantā puna na hevāti paṭikkhepe katepi ‘‘ājānāhi niggaha’’nti evaṃ na niggahetabboyeva. Evaṃ aniggahetabbampi maṃ niggaṇhāsi, īdisena pana niggahena dunniggahitā mayaṃ homa.
+
+<span class="unit-anchor" id="source-568"></span>
+Idāni yaṃ niggahaṃ sandhāya ‘‘dunniggahitā ca homā’’ti avoca, taṃ dassetuṃ **hañci puggalo…pe… idaṃ te micchā**tiāha. Evamidaṃ anulomapaṭilomato  catūhi pāpanāropanāhi niggahassa upanītattā upanayanacatukkaṃ nāma hoti.
+
+<span class="unit-anchor" id="source-569"></span>
+Idāni ‘‘na hevaṃ niggahetabbe’’tiādikaṃ niggamanacatukkaṃ nāma hoti. Tattha **na hevaṃ niggahetabbe**ti yathāhaṃ tayā niggahito, na hi evaṃ niggahetabbo. Etassa hi niggahassa dunniggahabhāvo mayā sādhito. **Tena hī**ti tena kāraṇena, yasmā esa niggaho dunniggaho, tasmā  yaṃ maṃ niggaṇhāsi hañci puggalo…pe… idaṃ te micchāti, idaṃ niggaṇhanaṃ tava micchāti attho. **Tena hi ye kate niggahe**ti yena kāraṇena idaṃ micchā, tena kāraṇena yo tayā niggaho kato, so dukkaṭo. Yaṃ mayā paṭikammaṃ kataṃ, tadeva sukataṃ. Yāpi  cesā paṭikammacatukkādivasena kathāmaggasampaṭipādanā katā, sāpi sukatā. Evametaṃ puggalo upalabbhatītiādikassa anulomapañcakassa nupalabbhatītiādikānaṃ paṭikammaniggahopanayananiggamanacatukkānaṃ vasena anulomapaccanīkapañcakaṃ nāma niddiṭṭhanti veditabbaṃ. Ettāvatā sakavādino pubbapakkhe sati paravādino vacanasāmaññamattena chalavādena jayo hoti.
