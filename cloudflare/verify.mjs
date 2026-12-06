@@ -4,7 +4,10 @@ import fs from "node:fs";
 const origin = new URL(process.argv[2] || "http://localhost:8791").origin;
 const secrets = JSON.parse(fs.readFileSync(new URL(".dev.vars.json", import.meta.url), "utf8"));
 const catalog = JSON.parse(fs.readFileSync("atthakatha/catalog.json", "utf8"));
-const collection = catalog.collections[1];
+const collection = process.argv[3]
+  ? catalog.collections.find(item => item.slug === process.argv[3])
+  : catalog.collections[1];
+assert.ok(collection?.chapters.length, "Choose a commentary collection with published Hindi texts");
 const last = collection.chapters.at(-1);
 const chapterPath = `/atthakatha/${collection.slug}/${last.file.replace(/\.md$/, ".html")}`;
 const mdPath = `/atthakatha/${collection.slug}/documents/${last.file}`;

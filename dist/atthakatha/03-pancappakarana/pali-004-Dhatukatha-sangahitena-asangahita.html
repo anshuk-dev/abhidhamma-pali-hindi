@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="hi" data-book="03-pancappakarana" data-page="pali"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>मूल पाली — दूसरा नय — संगृहीत के द्वारा असंगृहीत धर्मों की गणना · पञ्चप्रकरण-अट्ठकथा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">पञ्चप्रकरण-अट्ठकथा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>मूल पाली — दूसरा नय — संगृहीत के द्वारा असंगृहीत धर्मों की गणना</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="004-Dhatukatha-sangahitena-asangahita.html">हिंदी अनुवाद</a><a href="documents/pali-004-Dhatukatha-sangahitena-asangahita.md" download>पाली Markdown</a><a href="https://tipitaka.app/deva/atta-ap-pp#p38">Tipitaka.app पर स्रोत</a></nav></div><article class="reading pali"><p>पाली अट्ठकथा का संबंधित अंश।</p>
+<p><span class="unit-anchor" id="source-38"></span></p>
+<h2 id="section-1">2. Dutiyanayo saṅgahitenaasaṅgahitapadavaṇṇanā</h2>
+<p><span class="unit-anchor" id="source-39"></span>
+Idāni  saṅgahitena asaṅgahitapadaṃ bhājetuṃ <strong>cakkhāyatanenā</strong>tiādi āraddhaṃ. Tatridaṃ  lakkhaṇaṃ – imasmiñhi vāre yaṃ khandhapadena saṅgahitaṃ hutvā āyatanadhātupadehi asaṅgahitaṃ, khandhāyatanapadehi vā saṅgahitaṃ hutvā dhātupadena asaṅgahitaṃ, tassa khandhādīhi asaṅgahaṃ pucchitvā vissajjanaṃ kataṃ. Taṃ pana rūpakkhandhādīsu na yujjati. Rūpakkhandhena hi rūpakkhandhova saṅgahito. So ca aḍḍhekādasahi āyatanadhātūhi asaṅgahito nāma natthi. Vedanākkhandhena ca vedanākkhandhova saṅgahito. Sopi dhammāyatanadhammadhātūhi asaṅgahito nāma natthi. Evaṃ asaṅgahitatāya abhāvato etāni aññāni ca evarūpāni manāyatanadhammāyatanādīni padāni imasmiṃ vāre na gahitāni. Yāni pana padāni rūpekadesaṃ arūpena asammissaṃ, viññāṇekadesañca aññena asammissaṃ dīpenti, tāni idha gahitāni. Pariyosāne ca –</p>
+<p><span class="unit-anchor" id="source-40"></span></p>
+<blockquote>
+<p>‘‘Dasāyatanā  sattarasa dhātuyo,</p>
+</blockquote>
+<p><span class="unit-anchor" id="source-41"></span></p>
+<blockquote>
+<p>Sattindriyā asaññābhavo ekavokārabhavo;</p>
+</blockquote>
+<p><span class="unit-anchor" id="source-42"></span></p>
+<blockquote>
+<p>Paridevo sanidassanasappaṭighaṃ,</p>
+</blockquote>
+<p><span class="unit-anchor" id="source-43"></span></p>
+<blockquote>
+<p>Anidassanaṃ punadeva sappaṭighaṃ upādā’’ti.</p>
+</blockquote>
+<p><span class="unit-anchor" id="source-44"></span>
+Evaṃ <strong>uddānagāthāya</strong> dassitāneva. Tasmā tesaṃ vaseneva saṅgahāsaṅgaho veditabbo. Pañhavasena hi imasmiṃ vāre āyatanadhātuvaseneva sadisavissajjane vīsati dhamme samodhānetvā eko pañho kato, satta viññāṇadhātuyo samodhānetvā eko, sattindriyāni samodhānetvā eko, dve bhave samodhānetvā eko, paridevena ca sanidassanasappaṭighehi ca eko, anidassanasappaṭighehi eko, sanidassanehi eko, sappaṭighehi ca upādādhammehi ca ekoti aṭṭha pañhā katā. Tesu khandhādivibhāgo  evaṃ veditabbo seyyathidaṃ – paṭhamapañhe tāva <strong>catūhi khandhehī</strong>ti arūpakkhandhehi, <strong>dvīhāyatanehī</strong>ti cakkhāyatanādīsu ekekena saddhiṃ manāyatanena, <strong>aṭṭhahi dhātūhī</strong>ti cakkhudhātuādīsu ekekāya saddhiṃ sattahi viññāṇadhātūhi.</p>
+<p><span class="unit-anchor" id="source-45"></span>
+Tatrāyaṃ nayo – cakkhāyatanena hi khandhasaṅgahena rūpakkhandho saṅgahito. Tasmiṃ saṅgahite rūpakkhandhe āyatanasaṅgahena cakkhāyatanamevekaṃ saṅgahitaṃ. Sesāni dasa āyatanāni asaṅgahitāni. Dhātusaṅgahenapi tena cakkhudhātuyevekā saṅgahitā. Sesā dasa dhātuyo asaṅgahitā. Iti yāni tena asaṅgahitāni dasāyatanāni, tāni cakkhāyatanamanāyatanehi dvīhi  asaṅgahitāni. Yāpi tena asaṅgahitā dasa dhātuyo, tā cakkhudhātuyā ceva sattahi ca viññāṇadhātūhi asaṅgahitāti. Rūpāyatanādīsupi eseva nayo.</p>
+<p><span class="unit-anchor" id="source-46"></span>
+Dutiyapañhe – yasmā yāya kāyaci viññāṇadhātuyā saṅgahito viññāṇakkhandho manāyatanena asaṅgahito nāma natthi, tasmā <strong>āyatanasaṅgahena saṅgahitā</strong>ti vuttaṃ. Ettha pana <strong>catūhi khandhehī</strong>ti rūpādīhi catūhi. <strong>Ekādasahāyatanehī</strong>ti manāyatanavajjehi. <strong>Dvādasahi dhātūhī</strong>ti yathānurūpā cha viññāṇadhātuyo apanetvā sesāhi dvādasahi. Cakkhuviññāṇadhātuyā hi cakkhuviññāṇadhātuyeva saṅgahitā, itarā asaṅgahitā. Sotaviññāṇadhātuādīsupi eseva nayo.</p>
+<p><span class="unit-anchor" id="source-47"></span>
+Tatiyapañhe  – cakkhundriyādīnaṃ vissajjanaṃ cakkhāyatanādisadisameva. Itthindriyapurisindriyesu pana dhammāyatanena saddhiṃ dve āyatanāni, dhammadhātuyā ca saddhiṃ aṭṭha dhātuyo veditabbā.</p>
+<p><span class="unit-anchor" id="source-48"></span>
+Catutthapañhe – <strong>tīhāyatanehī</strong>ti rūpāyatanadhammāyatanamanāyatanehi. Tesu hi bhavesu rūpāyatanadhammāyatanavasena dveva āyatanāni tehi saṅgahitāni. Sesāni nava rūpāyatanāni teheva ca dvīhi, manāyatanena cāti tīhi asaṅgahitāni nāma honti. <strong>Navahi dhātūhī</strong>ti rūpadhātudhammadhātūhi saddhiṃ sattahi viññāṇadhātūhi.</p>
+<p><span class="unit-anchor" id="source-49"></span>
+Pañcamapañhe – <strong>dvīhāyatanehī</strong>ti paṭhamapadaṃ sandhāya saddāyatanamanāyatanehi. Dutiyapadaṃ sandhāya rūpāyatanamanāyatanehi. Dhātuyopi tesaṃyeva ekekena saddhiṃ satta viññāṇadhātuyo veditabbā.</p>
+<p><span class="unit-anchor" id="source-50"></span>
+Chaṭṭhapañhe – <strong>dasahāyatanehī</strong>ti rūpāyatanadhammāyatanavajjehi. <strong>Soḷasahi dhātūhī</strong>ti rūpadhātudhammadhātuvajjeheva. Kathaṃ? Anidassanasappaṭighā hi dhammā nāma nava oḷārikāyatanāni. Tehi khandhasaṅgahena saṅgahite rūpakkhandhe, āyatanasaṅgahena tāneva navāyatanāni saṅgahitāni. Rūpāyatanadhammāyatanāni asaṅgahitāni. Dhātusaṅgahenapi tā eva nava dhātuyo saṅgahitā. Rūpadhātudhammadhātuyo asaṅgahitā. Iti yāni tehi asaṅgahitāni dve āyatanāni, tāni rūpāyatanavajjehi navahi oḷārikāyatanehi, manāyatanena cāti dasahi asaṅgahitāni. Yāpi tehi asaṅgahitā dve dhātuyo, tā rūpadhātuvajjāhi navahi oḷārikadhātūhi, sattahi ca viññāṇadhātūhīti soḷasahi asaṅgahitāti veditabbā.</p>
+<p><span class="unit-anchor" id="source-51"></span>
+Sattamapañhe – <strong>dvīhāyatanehī</strong>ti rūpāyatanamanāyatanehi. <strong>Aṭṭhahi dhātūhī</strong>ti rūpadhātuyā saddhiṃ sattahi viññāṇadhātūhi.</p>
+<p><span class="unit-anchor" id="source-52"></span>
+Aṭṭhamapañhe – <strong>ekādasahāyatanehī</strong>ti sappaṭighadhamme sandhāya dhammāyatanavajjehi, upādādhamme sandhāya phoṭṭhabbāyatanavajjehi. Dhātūsupi eseva nayo. Atthayojanā panettha heṭṭhā vuttanayeneva veditabbāti.</p>
+<p><span class="unit-anchor" id="source-53"></span>
+Saṅgahitenaasaṅgahitapadavaṇṇanā.</p>
+</article>
+</main>
+<footer class="site-footer"><div class="bar"><span>केवल संबंधित अट्ठकथा-अंश; मूल पिटक से अलग परत</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
