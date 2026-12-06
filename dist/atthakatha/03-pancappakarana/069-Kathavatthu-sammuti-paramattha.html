@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="hi" data-book="03-pancappakarana" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>व्यवहार-सत्य और परमार्थ-सत्य — देशना का आशय और पुग्गलकथा का समापन · पञ्चप्रकरण-अट्ठकथा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">पञ्चप्रकरण-अट्ठकथा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>व्यवहार-सत्य और परमार्थ-सत्य — देशना का आशय और पुग्गलकथा का समापन</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-069-Kathavatthu-sammuti-paramattha.html">मूल पाली अट्ठकथा</a><a href="documents/069-Kathavatthu-sammuti-paramattha.md" download>हिंदी Markdown</a></nav></div><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">१९. प्रतिवेध आदि अनुयोगों की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">शून्य की दृष्टि से लोक को देखने वाला कौन?</a></li><li class="toc-h3"><a href="#section-4">अनात्म और अभिप्राययुक्त कथन</a></li><li class="toc-h3"><a href="#section-5">‘व्यक्ति है’ किस अर्थ में?</a></li><li class="toc-h3"><a href="#section-6">बुद्धों की दो प्रकार की कथाएँ</a></li><li class="toc-h3"><a href="#section-7">व्यवहार की भाषा लाँघे बिना परमार्थ का प्रकाशन</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">आवश्यक पारिभाषिक और टीका-संदर्भ</a></li></ol></details><article class="reading"><span class="unit-anchor" id="unit-693"></span><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">१९. प्रतिवेध आदि अनुयोगों की व्याख्या</h3>
+<p>भव पर आश्रित प्रश्न में ‘भव’ का अर्थ उपपत्ति-भव, अर्थात प्राप्त जन्म, है।</p>
+<p>वेदना को अनुभव करते हुए जानने के प्रश्न में वेदना का परिग्रह कर चुका साधक ही उसे ठीक से जानता है; अज्ञानी पृथग्जन उस प्रकार नहीं जानता। कायानुपश्यना आदि के प्रश्नों का अर्थ स्पष्ट है।</p>
+<h3 id="section-3">शून्य की दृष्टि से लोक को देखने वाला कौन?</h3>
+<p>पारायण की गाथा “लोक को शून्य की दृष्टि से देखो” का अर्थ है: स्कन्धों के लोक को सत्त्व से शून्य होने की दृष्टि से देखो।</p>
+<p>“व्यक्ति देखता है?” प्रश्न थेरवादी का है। प्रतिपक्ष का मत है कि “लोक को शून्य की दृष्टि से देखो” गाथा में जो देखता है, वही व्यक्ति है। इसलिए थेरवादी उससे ऐसा पूछता है।</p>
+<p>“रूप के साथ” का अर्थ है रूप-काय के साथ, उससे अलग हुए बिना। प्रतिपक्ष पाँच स्कन्ध वाले भव के अनुसार इसे स्वीकार करता है। फिर “वही जीव है?” पूछे जाने पर सुत्त-विरोध के भय से निषेध करता है।</p>
+<p>“रूप के बिना” को वह चार स्कन्ध वाले भव के अनुसार स्वीकार करता है। फिर “जीव अलग है?” पूछे जाने पर सुत्त-विरोध के भय से ही निषेध करता है।</p>
+<p>“भीतर स्थित होकर” और “बाहर निकलकर”—ये पहले कहे “रूप के साथ” और “रूप के बिना” के लक्षण बताने वाले पद हैं। ‘भीतर स्थित’ का अर्थ है रूप के भीतर स्थित; इधर या उधर बाहर निकले बिना रूप की सीमा के अनुसार ही स्थित। ‘निकलकर’ का अर्थ है रूप की सीमा पार करके, रूप पर आश्रित हुए बिना।</p>
+<h3 id="section-4">अनात्म और अभिप्राययुक्त कथन</h3>
+<p>‘अनात्म’ का अर्थ है आत्मा, जीव, व्यक्ति से रहित। किसी एक धर्म में भी व्यक्ति नहीं है—यही आशय है। इस तरह सभी सुत्तों का अर्थ आगम-अट्ठकथाओं में बताई विधि से समझना चाहिए। यहाँ केवल उनके अभिप्रेत कथन का आशय बताएँगे।</p>
+<p>“भगवान् ने घी का घड़ा कहा है…” आदि उदाहरण यह दिखाने के लिए लाए गए हैं कि सारी देशना का अर्थ केवल सुने गए शब्दों के सीधे ढंग से नहीं लेना चाहिए।</p>
+<p>जैसे सोना लेकर बनाया गया घड़ा, सोने का रूपान्तर होने के कारण, ‘सोने का घड़ा’ कहलाता है, वैसे घी लेकर बनाया गया घी का रूपान्तर ‘घी का घड़ा’ नहीं होता। जिस घड़े में घी रखा गया है, वही ‘घी का घड़ा’ कहलाता है। तेल के घड़े आदि में भी यही अर्थ है।</p>
+<p>और जैसे निर्वाण नित्य और ध्रुव है, वैसे भोजन या यवागू नहीं हैं। लेकिन “समय की सीमा तय किए बिना दिन-प्रतिदिन देंगे” इस प्रकार निश्चित किए जाने से ‘नित्य भोजन’ और ‘ध्रुव यवागू’ कहा जाता है। इन पदों का यहाँ यही अर्थ है।</p>
+<h3 id="section-5">‘व्यक्ति है’ किस अर्थ में?</h3>
+<p>“अपने हित के लिए प्रतिपन्न व्यक्ति है” आदि में भी यही विधि है। रूप आदि धर्म जिस प्रकार अपने विशिष्ट लक्षण और सामान्य लक्षण के आधार पर विद्यमान हैं, व्यक्ति उस प्रकार नहीं है। रूप आदि के होने पर “इस नाम वाला”, “इस गोत्र वाला” ऐसा व्यवहार होता है।</p>
+<p>इसलिए लोक-व्यवहार, लोक-सम्मति और लोक की भाषा के अनुसार ‘व्यक्ति है’—यही अर्थ है। भगवान् ने भी कहा है: “चित्त, ये लोक के नाम, लोक की भाषा, लोक के व्यवहार और लोक की प्रज्ञप्तियाँ हैं” (दीघनिकाय १.४४०)।</p>
+<p>रूप आदि धर्मों के विषय में ‘हैं’ कहने का आशय यह है कि लोक-सम्मति के बिना भी उन्हें उनके विशिष्ट और सामान्य लक्षणों के अनुसार दर्शाया जाता है।</p>
+<h3 id="section-6">बुद्धों की दो प्रकार की कथाएँ</h3>
+<p>बुद्धों की कथाएँ दो हैं: <strong>सम्मुति-कथा</strong> और <strong>परमार्थ-कथा</strong>।</p>
+<p>‘सत्त्व’, ‘व्यक्ति’, ‘देव’, ‘ब्रह्मा’ आदि सम्मुति-कथा कहलाते हैं। ‘अनित्य’, ‘दुःख’, ‘अनात्म’, ‘स्कन्ध’, ‘धातु’, ‘आयतन’, ‘स्मृत्युपस्थान’, ‘सम्यक्प्रधान’ आदि परमार्थ-कथा कहलाते हैं।</p>
+<p>जो व्यक्ति सम्मुति-देशना में ‘सत्त्व’ अथवा ‘ब्रह्मा’ आदि सुनकर जान सकता है, प्रतिवेध कर सकता है, संसार से निकल सकता है और अरहत्त्व की विजय पा सकता है, उसे भगवान् आरम्भ में ‘सत्त्व’, ‘व्यक्ति’, ‘मनुष्य’, ‘देव’ या ‘ब्रह्मा’ आदि के रूप में बताते हैं।</p>
+<p>जो व्यक्ति परमार्थ-देशना में ‘अनित्य’, ‘दुःख’ आदि में से कोई कथन सुनते ही जान सकता है, प्रतिवेध कर सकता है, संसार से निकल सकता है और अरहत्त्व की विजय पा सकता है, उसे अनित्य आदि में से उसी के अनुकूल कथन बताते हैं।</p>
+<p>इसी प्रकार सम्मुति-कथा से समझने वाले को पहले परमार्थ-कथा नहीं बताते। उसे सम्मुति-कथा से बोध कराकर बाद में परमार्थ-कथा बताते हैं। परमार्थ-कथा से समझने वाले को भी पहले सम्मुति-कथा नहीं बताते; उसे परमार्थ-कथा से बोध कराकर बाद में सम्मुति-कथा बताते हैं।</p>
+<p>सामान्यतः आरम्भ से ही परमार्थ-कथा कहने पर देशना रूखी पड़ती है। इसलिए बुद्ध पहले सम्मुति-कथा और उसके बाद परमार्थ-कथा कहते हैं। वे सम्मुति-कथा कहते समय भी सत्य, यथार्थ और अमिथ्या ही कहते हैं; परमार्थ-कथा कहते समय भी सत्य, यथार्थ और अमिथ्या ही कहते हैं।</p>
+<p>इसीलिए कहा गया है:</p>
+<p>वादियों में श्रेष्ठ सम्बुद्ध ने दो सत्य बताए—
+सम्मुति और परमार्थ; तीसरा उपलब्ध नहीं है।</p>
+<p>इनमें:</p>
+<p>संकेत के अनुसार कहा गया कथन सत्य है,
+जिसका आधार लोक की सम्मति है;
+परमार्थ का कथन सत्य है,
+जो धर्मों के यथार्थ लक्षण बताता है।</p>
+<h3 id="section-7">व्यवहार की भाषा लाँघे बिना परमार्थ का प्रकाशन</h3>
+<p>एक और विधि है: भगवान् की दो देशनाएँ हैं—स्कन्ध आदि के रूप में परमार्थ-देशना, और घी के घड़े आदि के रूप में सम्मुति-देशना। भगवान् लोक के नामों को लाँघते नहीं हैं। इसलिए केवल “व्यक्ति है” शब्द सुनकर उस पर दृढ़ सत्ता-ग्रहण नहीं करना चाहिए। शास्ता ने:</p>
+<p>प्रज्ञप्ति का अतिक्रमण किए बिना
+परमार्थ को प्रकाशित किया है।
+इसलिए दूसरा समझदार अध्येता भी लोक के नाम न लाँघे;
+परमार्थ प्रकाशित करते हुए भी लोक के नाम न लाँघे।</p>
+<p>बाकी सब स्थानों का अर्थ स्पष्ट है।</p>
+<p>पुग्गलकथा समाप्त हुई।</p>
+<h2 id="section-8">संक्षिप्त भावार्थ</h2>
+<p>पूरे विवाद का समापन भाषा के प्रयोग से जुड़ता है। ‘व्यक्ति’ कहना व्यवहार में सार्थक है; इस शब्द का प्रयोग अपने आप अलग परमार्थ-व्यक्ति की स्वीकृति नहीं है। घी का घड़ा घी से बना घड़ा नहीं, और नित्य भोजन कभी नष्ट न होने वाला भोजन नहीं। उसी तरह कथन का सही आशय प्रसंग से समझना चाहिए।</p>
+<p>देशना श्रोता के बोध के अनुसार शुरू होती है। किसी को व्यक्ति आदि की व्यवहारगत भाषा से और किसी को सीधे अनित्य-दुःख आदि से समझाया जाता है। फिर दोनों प्रकार की कथा का सम्बन्ध स्पष्ट किया जाता है। अट्ठकथा व्यवहार को झूठ और परमार्थ को केवल उसका उलटा नहीं कहती; दोनों के सत्य होने का आधार अलग बताती है।</p>
+<p>इसलिए परमार्थ बताते समय सामान्य भाषा छोड़ देना भी आवश्यक नहीं। मुख्य सावधानी यह है कि व्यवहार के नाम से उसका अनधिकृत स्वभाव न निकालें, और धर्मों के लक्षण बताने की भाषा को केवल मनमाना नामकरण न बना दें।</p>
+<h2 id="section-9">आवश्यक पारिभाषिक और टीका-संदर्भ</h2>
+<ul>
+<li><strong>यवागू:</strong> पतला अन्न-पेय। ‘ध्रुव यवागू’ में नियमित दान का आशय है; उसका द्रव्य शाश्वत होना नहीं।</li>
+<li><strong>वेदना का परिग्रह:</strong> कथावत्थु-मूलटीका, प्रतिवेध-अनुयोग §२१८, बताती है कि बिना परिग्रह के “मैं सुखी हूँ, दुःखी हूँ” जानना यहाँ अपेक्षित प्रजानन नहीं है। साधक सूक्ष्म वेदनाओं का भी परिच्छेद कर सकता है। इसलिए मुख्य पाठ को पृथग्जन किसी भी सुख-दुःख से अनभिज्ञ है, ऐसा नहीं बनाया गया है।</li>
+<li><strong>भीतर और बाहर:</strong> §२२८ में टीका इन्हें रूप के साथ और रूप के बिना होने के संकेत के रूप में लेती है। यहाँ किसी सूक्ष्म आत्मा की भौतिक यात्रा का स्वतन्त्र वर्णन नहीं जोड़ा गया है।</li>
+</ul>
+<p>§२३७ में टीका भगवान् द्वारा लोक की संज्ञाएँ बिना आत्मदृष्टि के परामर्श के प्रयोग करने का आशय खोलती है। वह स्थूल, मनोमय और अरूप आत्मप्रतिलाभ के व्यवहार का उदाहरण देती है। विशिष्ट और सामान्य लक्षण के आधार पर व्यक्ति की सत्ता अस्वीकार करके लोक-व्यवहार से उसे कहना, किसी अलग व्यक्ति-स्वभाव को स्वीकार करना नहीं है। टीका के अनुसार यदि वैसा स्वभाव होता, तो उसका होना उसी स्वभाव से कहना पड़ता, केवल लोक-व्यवहार से नहीं।</p>
+<p>इसी आधार पर टीका पहले की व्याख्याओं का मेल बैठाने को कहती है—ऐसे ढंग से कि सत्ता-ग्रहण न बने। यह अन्तिम टीका-संदर्भ ऊपर आए व्यवहार और परमार्थ के भेद को स्पष्ट करता है; इसे अलग आत्मा के निषेध से व्यवहार की समस्त वैधता के निषेध में नहीं बदला गया है।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/atta-ap-pp#p693">Tipitaka.app — प्रतिवेध-अनुयोग, देशना के दो प्रकार और पुग्गलकथा का समापन</a>। पुस्तक <code>atta-ap-pp</code>, सुरक्षित snapshot के स्थान <code>p693–p714</code>। स्रोत SHA-256: <code>d271c7dff1a4b7e5d0bd3f0a525cb4d61528b8e2b0fd562b5f419d3c8c1c19d1</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="068-Kathavatthu-abhinnya-saccikattha.html"><small>← पिछला पाठ</small><span>अभिज्ञा, सम्बन्धी और आर्य — व्यवहार के नाम तथा तीसरी सत्ता-कोटि का प्रश्न</span></a><a class="up" href="index.html">अट्ठकथा की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>अट्ठकथा का हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
