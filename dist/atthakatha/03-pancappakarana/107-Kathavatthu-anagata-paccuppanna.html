@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="hi" data-book="03-pancappakarana" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>भविष्य और वर्तमान को जानना — अगले क्षण, कारण और ज्ञान-सन्तति का भेद · पञ्चप्रकरण-अट्ठकथा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">पञ्चप्रकरण-अट्ठकथा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>भविष्य और वर्तमान को जानना — अगले क्षण, कारण और ज्ञान-सन्तति का भेद</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-107-Kathavatthu-anagata-paccuppanna.html">मूल पाली अट्ठकथा</a><a href="documents/107-Kathavatthu-anagata-paccuppanna.md" download>हिंदी Markdown</a></nav></div><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">८. भविष्य-ज्ञानकथा की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">कारण के दस नाम</a></li><li class="toc-h3"><a href="#section-4">९. वर्तमान-ज्ञानकथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">आवश्यक शब्द और टीका-संदर्भ</a></li></ol></details><article class="reading"><span class="unit-anchor" id="unit-1000"></span><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">८. भविष्य-ज्ञानकथा की व्याख्या</h3>
+<p>अब भविष्य के ज्ञान की चर्चा होती है। भविष्य में अन्तर वाला भी है और अनन्तर, अर्थात ठीक अगला भी। इनमें अनन्तर भविष्य का ज्ञान निश्चय ही नहीं है। जैसे उसके विषय में नहीं है, वैसे ही एक ही वीथि, एक ही जवन के अन्तर्गत आने वाले के विषय में भी नहीं है।</p>
+<p>लेकिन अन्धक सभी प्रकार के भविष्य में ज्ञान मानते हैं। उन्हें सामने रखकर थेरवादी प्रश्न करता है और दूसरा पक्ष स्वीकार करता है।</p>
+<p>अब वह पूछता है: तुम्हारे मत में भविष्य का जो ज्ञान है, क्या उससे ठीक अगले भविष्य को मूल आदि रूप में जानता है? इसी आपत्ति के लिए ‘भविष्य को मूल से…’ आदि कहा गया है।</p>
+<h3 id="section-3">कारण के दस नाम</h3>
+<p>यहाँ मूल आदि सभी पद कारण के पर्याय हैं। उनकी व्युत्पत्ति इस प्रकार समझाई गई है:</p>
+<ul>
+<li><strong>मूल:</strong> कारण अपने फल को उत्पन्न करके उसमें उसकी जड़ जमाता, उसे प्रतिष्ठित करता है।</li>
+<li><strong>हेतु:</strong> उससे फल चलता है, प्रवृत्त होता है।</li>
+<li><strong>निदान:</strong> कारण मानो “लो, इसे ग्रहण करो” कहते हुए फल को रखता और सौंपता है।</li>
+<li><strong>सम्भव:</strong> उससे फल उत्पन्न होता है।</li>
+<li><strong>प्रभव:</strong> उससे फल प्रकट होता है।</li>
+<li><strong>समुत्थान:</strong> उसमें फल उठता है, अथवा वह उसे उठाता है।</li>
+<li><strong>आहार:</strong> वही उसे लाता है।</li>
+<li><strong>आलम्बन:</strong> उसके द्वारा छोड़ा न जा सकने वाला आधार होने के अर्थ में है।</li>
+<li><strong>प्रत्यय:</strong> उसी पर आश्रित होकर फल आता है।</li>
+<li><strong>समुदय:</strong> उससे फल उदित होता है।</li>
+</ul>
+<p>ठीक अगले चित्त को इन प्रकारों से नहीं जाना जा सकता, इसलिए प्रतिपक्ष “ऐसा नहीं” कहकर निषेध करता है।</p>
+<p>‘भविष्य को हेतुप्रत्ययता से जानता है’ वाले प्रश्न का अर्थ है: ठीक अगले भविष्य-चित्त में जो हेतुप्रत्ययता है, क्या उसे जानता है? अर्थात वहाँ जो धर्म हेतुप्रत्यय होते हैं, क्या उन्हें जानता है? शेष पदों में भी यही विधि है।</p>
+<p>गोत्रभू आदि के उदाहरण उस भविष्य को उसके अपने स्वरूप में दिखाने के लिए हैं जिसके विषय में ज्ञान उत्पन्न नहीं होता। ‘पाटलिपुत्र…’ वाला सुत्त उस भविष्य को दिखाने के लिए प्रस्तुत किया गया है जिसके विषय में ज्ञान उत्पन्न होता है। लेकिन वह सभी प्रकार के भविष्य के ज्ञान को सिद्ध नहीं करता; इसलिए उस व्यापक स्थापना के लिए प्रस्तुत न किए जाने जैसा ही है।</p>
+<p>भविष्य-ज्ञानकथा की व्याख्या।</p>
+<h3 id="section-4">९. वर्तमान-ज्ञानकथा की व्याख्या</h3>
+<p>अब वर्तमान के ज्ञान की चर्चा होती है। “सभी संस्कार अनित्य के रूप में देखे जाने पर वह ज्ञान भी अनित्य के रूप में देखा हुआ होता है”—इस कथन का आधार लेकर अन्धकों जैसे प्रतिपक्ष मानते हैं कि बिना किसी भेद के सभी वर्तमान में ज्ञान है। उन्हें सामने रखकर थेरवादी वर्तमान के विषय में पूछता है और दूसरा पक्ष स्वीकार करता है।</p>
+<p>तब थेरवादी ‘उसी से…’ पूछता है। आपत्ति का आशय है: यदि सभी वर्तमान का बिना भेद ज्ञान है, तो क्षण-वर्तमान का भी होना चाहिए। एक साथ दो ज्ञान न होने के कारण उसी ज्ञान से उसी ज्ञान को जानना पड़ेगा।</p>
+<p>पहले प्रश्न में प्रतिपक्ष निषेध करता है, क्योंकि उसी ज्ञान से उसी को नहीं जाना जा सकता। दूसरे प्रश्न में सन्तति को सामने रखकर स्वीकार करता है। उसका आशय है: क्रमशः भङ्ग को देखने वाला भङ्गानुपश्यना से ही भङ्गानुपश्यना-ज्ञान को देखता है।</p>
+<p>“क्या उस ज्ञान से उस ज्ञान को जानता है?” आदि प्रश्नों में भी यही विधि है। “क्या उस स्पर्श से उसी स्पर्श को…” आदि प्रश्न प्रतिपक्ष के दूसरे अर्थ का सहारा लेने की गुंजाइश रोकने के लिए हैं।</p>
+<p>प्रतिपक्ष अपना मत स्थापित करने के लिए “क्या सभी संस्कार…” आदि कहता है। थेरवादी स्वीकार करता है, लेकिन उसके अभिप्राय में वह ज्ञान नय के आधार पर देखा गया है, सीधे आलम्बन बनाकर नहीं। इसलिए इस प्रकार स्थापित किया गया प्रतिपक्ष का मत भी स्थापित नहीं हुआ है।</p>
+<p>वर्तमान-ज्ञानकथा की व्याख्या।</p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>भविष्य के किसी विषय का ज्ञान होना और हर प्रकार के भविष्य का, ठीक अगले चित्त सहित, ज्ञान होना अलग दावे हैं। पाटलिपुत्र की भविष्यवाणी वाला उदाहरण पहले दावे को दिखाता है; उसे दूसरे का प्रमाण नहीं बनाया गया है। कारण के दस पद इस प्रश्न का विस्तार हैं कि आने वाले धर्म को उसके कारण-सम्बन्धों सहित पहले से जाना जाता है या नहीं।</p>
+<p>वर्तमान के विवाद में क्षण और सन्तति अलग हैं। बाद का ज्ञान पहले ज्ञान के भङ्ग को देख सकता है; इसी से यह नहीं निकलता कि वही एक ज्ञान उसी क्षण स्वयं को अपना आलम्बन बनाता है। सभी संस्कारों की अनित्यता से ज्ञान की अनित्यता समझना भी उस ज्ञान को उसी क्षण सीधे आलम्बन बनाकर जानना नहीं है।</p>
+<h2 id="section-6">आवश्यक शब्द और टीका-संदर्भ</h2>
+<ul>
+<li><strong>अन्तर / अनन्तर भविष्य:</strong> बीच में अन्तर रखने वाला भविष्य / ठीक अगला। अट्ठकथा इसी भेद से सर्वसमावेशी दावे की परीक्षा करती है।</li>
+<li><strong>वीथि और जवन:</strong> चित्त की प्रवृत्ति के तकनीकी पद। इन्हें सामान्य दिन, जीवन या दीर्घ ऐतिहासिक काल का पर्याय नहीं बनाया गया है।</li>
+<li><strong>आलम्बन:</strong> कारणों की ऊपर की सूची में आधार के अर्थ में व्युत्पत्ति है। वर्तमान-ज्ञान की चर्चा में किसी ज्ञान के सीधे विषय होने का अर्थ है। दोनों प्रसंग अलग रखें।</li>
+<li><strong>नयतः:</strong> सम्बन्धित विधि या निष्कर्ष के आधार पर समझना; सीधे उसी ज्ञान का आलम्बन होना आवश्यक नहीं।</li>
+</ul>
+<p>कथावत्थु-मूलटीका §४३९–४४० बताती है कि पाटलिपुत्र आदि का भविष्य होने की सामान्यता से प्रतिपक्ष ठीक अगले भविष्य का भी ज्ञान मानता है। §४४१–४४२ में उद्धृत कथन को अर्थ से प्राप्त अथवा स्वीकार किए गए वचन के आधार पर समझाया गया है। वहाँ सन्तति का आशय भङ्गानुपश्यना के भङ्ग को देखने वाली अनुपश्यना की सन्तति है।</p>
+<p>हेतुप्रत्ययता आदि वाले वाक्य ऊपर प्रश्न का अर्थ समझाते हैं, उसकी स्वीकृति नहीं देते। उपलब्ध मूल कथावत्थु §४३९ में उस प्रश्न का उत्तर निषेध है; इसलिए व्याख्या के ‘जानता है’ रूप को स्वतंत्र सकारात्मक निष्कर्ष नहीं बनाया गया है।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/atta-ap-pp#p1000">Tipitaka.app — भविष्य और वर्तमान ज्ञान की व्याख्या</a>। पुस्तक <code>atta-ap-pp</code>, सुरक्षित snapshot के स्थान <code>p1000–p1005</code>। स्रोत SHA-256: <code>d271c7dff1a4b7e5d0bd3f0a525cb4d61528b8e2b0fd562b5f419d3c8c1c19d1</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="106-Kathavatthu-sammuti-cittarammana.html"><small>← पिछला पाठ</small><span>सम्मुति-सत्य का ज्ञान और चेतःपर्याय-ज्ञान का आलम्बन</span></a><a class="next" rel="next" href="108-Kathavatthu-phalajnana-mahapannasaka.html"><small>अगला पाठ →</small><span>दूसरे की फलप्राप्ति का ज्ञान — बुद्ध और श्रावक के सामर्थ्य की परीक्षा</span></a><a class="up" href="index.html">अट्ठकथा की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>अट्ठकथा का हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
