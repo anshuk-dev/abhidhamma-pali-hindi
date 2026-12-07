@@ -1,0 +1,27 @@
+# स्कन्धों की प्रवृत्ति — छह काल-सम्बन्ध और उत्पत्ति–निरोध के प्रश्न
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-1671"></span>
+## 2. Pavattivāravaṇṇanā
+
+<span class="unit-anchor" id="source-1672"></span>
+Idāni  **yassa rūpakkhandho**tiādinā nayena pavattivāro āraddho. Kasmā panettha uddesavāro na vuttoti? Heṭṭhā dassitanayattā. Paṇṇattivārasmiñhi uddesavāre nayo dassito. Tena pana nayena sakkā so idha avuttopi jānitunti taṃ avatvā niddesavārova āraddho. Imasmiṃ pana pavattivārasaṅkhāte mahāvāre uppādavāro, nirodhavāro, uppādanirodhavāroti tayo antaravārā honti. Tesu paṭhamo dhammānaṃ uppādalakkhaṇassa dīpitattā **uppādavāro**ti vuccati. Dutiyo tesaññeva nirodhalakkhaṇassa dīpitattā **nirodhavāro**ti vuccati. Tatiyo ubhinnampi lakkhaṇānaṃ dīpitattā **uppādanirodhavāro**ti vuccati. Uppādavārena cettha dhammānaṃ uppajjanākārova dīpito. Nirodhavārena ‘uppannaṃ nāma niccaṃ natthī’ti tesaññeva aniccatā dīpitā. Uppādanirodhavārena tadubhayaṃ.
+
+<span class="unit-anchor" id="source-1673"></span>
+Tattha uppādavāre tāva tiṇṇaṃ addhānaṃ vasena cha kālabhedā honti – paccuppanno, atīto, anāgato, paccuppannenātīto, paccuppannenānāgato, atītenānāgatoti. Tesu **‘yassa rūpakkhandho uppajjatī’**ti paccuppannābhidhānavasena paccuppanno veditabbo. So paccuppannānaṃ dhammānaṃ paccakkhato gahetabbattā ativiya suviññeyyoti paṭhamaṃ vutto. **Yassa rūpakkhandho uppajjitthā**ti atītābhidhānavasena atīto veditabbo. So paccakkhato anubhūtapubbānaṃ atītadhammānaṃ anumānena anāgatehi suviññeyyatarattā dutiyaṃ vutto. **Yassa rūpakkhandho uppajjissatī**ti anāgatābhidhānavasena anāgato veditabbo. So paccakkhato ca anubhūtapubbavasena ca gahitadhammānumānena ‘anāgatepi evarūpā dhammā uppajjissantī’ti gahetabbato  tatiyaṃ vutto.
+
+<span class="unit-anchor" id="source-1674"></span>
+**Yassa**  **rūpakkhandho uppajjati, tassa vedanākkhandho uppajjitthā**ti paccuppannena saddhiṃ atītābhidhānavasena paccuppannenātīto veditabbo. So missakesu tīsu suviññeyyatarattā catutthaṃ vutto. **Yassa rūpakkhandho uppajjati tassa vedanākkhandho uppajjissatī**ti paccuppannena saddhiṃ anāgatābhidhānavasena paccuppannenānāgato veditabbo. So paccakkhato gahetabbānaṃ dhammānaṃ atthitāya atthato suviññeyyataroti pañcamaṃ vutto. **Yassa rūpakkhandho uppajjittha, tassa vedanākkhandho uppajjissatī**ti atītena  saddhiṃ anāgatābhidhānavasena atītenānāgato veditabbo. So purimehi duviññeyyoti chaṭṭhaṃ vutto.
+
+<span class="unit-anchor" id="source-1675"></span>
+Evametesu chasu kālabhedesu yvāyaṃ paṭhamo paccuppanno, tattha puggalato, okāsato, puggalokāsatoti tayo vārā honti. Tesu **yassā**ti puggalavasena khandhānaṃ uppattidīpano **puggalavāro**. **Yatthā**ti okāsavasena khandhānaṃ uppattidīpano **okāsavāro**. **Yassa yatthā**ti puggalokāsavasena khandhānaṃ uppattidīpano **puggalokāsavāro**. Ime pana tayopi vārā paṭhamaṃ anulomanayena niddisitvā pacchā paṭilomanayena niddiṭṭhā. Tesu ‘uppajjati’ ‘uppajjittha,’ ‘uppajjissatī’ti vacanato uppattidīpano anulomanayo. ‘Nuppajjati’, ‘nuppajjittha,’ ‘nuppajjissatī’ti vacanato anuppattidīpano paṭilomanayo.
+
+<span class="unit-anchor" id="source-1676"></span>
+Tattha paccuppannakāle tāva puggalavārassa anulomanaye ‘‘yassa rūpakkhandho uppajjati, tassa vedanākkhandho uppajjati. Yassa vā pana vedanākkhandho uppajjati, tassa rūpakkhandho uppajjati. Yassa rūpakkhandho uppajjati, tassa saññākkhandho saṅkhārakkhandho, viññāṇakkhandho, uppajjati. Yassa vā pana viññāṇakkhandho uppajjati, tassa rūpakkhandho uppajjatī’’ti evaṃ rūpakkhandhamūlakāni cattāri yamakāni; ‘‘yassa vedanākkhandho uppajjati, tassa saññākkhandho uppajjatī’’tiādinā nayena vedanākkhandhamūlakāni tīṇi; saññākkhandhamūlakāni dve; saṅkhārakkhandhamūlakaṃ ekanti aggahitaggahaṇena dasa yamakāni honti.
+
+<span class="unit-anchor" id="source-1677"></span>
+Tattha  rūpakkhandhamūlakesu catūsu ādito ekameva vissajjitaṃ. Sesāni tena sadisavissajjanānīti tantiyā lahubhāvatthaṃ saṅkhittāni. Vedanākkhandhādimūlakesupi ‘āmantā’ti ekasadisameva vissajjanaṃ. Tasmā tānipi tantiyā lahubhāvatthaṃ saṅkhittānevāti evametāni paccuppannakāle puggalavāre anulomanaye ekayamakavissajjaneneva dasa yamakāni vissajjitāni  nāma hontīti veditabbāni. Yathā ca puggalavāre dasa, evaṃ okāsavāre dasa, puggalokāsavāre dasāti paccuppannakāle tīsu vāresu anulomanaye tiṃsa yamakāni honti. Yathā ca anulomanaye, evaṃ paṭilomanayepīti sabbānipi paccuppannakāle saṭṭhi  yamakāni honti. Tesu vīsapucchāsataṃ, cattārīsāni ca dve atthasatāni hontīti veditabbāni. Evaṃ sesesupi pañcasu kālabhedesu puggalādibhedato anulomapaṭilomanayavasena cha cha vārā. Ekekasmiṃ vāre dasa dasa katvā saṭṭhi saṭṭhi yamakānīti tīṇi yamakasatāni. Tāni purimehi saddhiṃ saṭṭhādhikāni tīṇi yamakasatāni, vīsādhikāni sattapucchāsatāni, cattārīsāni ca cuddasa atthasatāni honti. Idaṃ tāva uppādavāre pāḷivavatthānaṃ. Yathā ca uppādavāre, tathā nirodhavārepi, uppādanirodhavārepīti sabbasmimpi pavattimahāvāre asīti yamakasahassaṃ, saṭṭhisatādhikāni dve pucchāsahassāni, vīsaṃ tisatādhikāni ca cattāri atthasahassāni veditabbāni.
+
+<span class="unit-anchor" id="source-1678"></span>
+Pāḷi pana uppādavāre nirodhavāre ca tīsu asammissakakālabhedesu tasmiṃ tasmiṃ vāre ekekameva yamakaṃ vissajjetvā saṅkhittā. Tīsu missakakālabhedesu ‘yassa vedanākkhandho uppajjati, tassa saññākkhandho uppajjitthā’tiādinā nayena vedanākkhandhādimūlakesupi ekaṃ yamakaṃ vissajjitaṃ. Uppādanirodhavāre pana chasupi kālabhedesu taṃ vissajjitameva. Sesāni tena samānavissajjanattā saṅkhittānīti. Idaṃ sakalepi pavattimahāvāre pāḷivavatthānaṃ.

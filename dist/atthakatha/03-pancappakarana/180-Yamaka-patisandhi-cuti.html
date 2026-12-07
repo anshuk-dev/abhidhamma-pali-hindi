@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="hi" data-book="03-pancappakarana" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>सत्ताईस प्रसंग और प्रतिसन्धि–च्युति — उत्पत्ति–निरोध का निर्दिष्ट क्षेत्र · पञ्चप्रकरण-अट्ठकथा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">पञ्चप्रकरण-अट्ठकथा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>सत्ताईस प्रसंग और प्रतिसन्धि–च्युति — उत्पत्ति–निरोध का निर्दिष्ट क्षेत्र</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-180-Yamaka-patisandhi-cuti.html">मूल पाली अट्ठकथा</a><a href="documents/180-Yamaka-patisandhi-cuti.md" download>हिंदी Markdown</a></nav></div><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">उत्पत्ति और निरोध की सीमा निश्चित करने वाला नियम</a></li><li class="toc-h3"><a href="#section-3">प्रवृत्तिवार का समापन</a></li><li class="toc-h2"><a href="#section-4">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-5">आवश्यक टिप्पणी</a></li></ol></details><article class="reading"><span class="unit-anchor" id="unit-1684"></span><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>अब वे सत्ताईस स्थान समझने चाहिए जिनमें चार प्रकार के प्रश्न और पाँच प्रकार के उत्तर लागू किए जाते हैं। ये प्रसंग हैं:</p>
+<ol>
+<li>असंज्ञसत्त्व भव में जन्म ले रहे व्यक्ति।</li>
+<li>असंज्ञसत्त्व भव में ‘वहीं’ का स्थान-प्रसंग।</li>
+<li>असंज्ञसत्त्व प्राणी।</li>
+<li>असंज्ञसत्त्व भव से च्युत हो रहे व्यक्ति।</li>
+<li>अरूप भव में जन्म ले रहे व्यक्ति।</li>
+<li>अरूप भव में ‘वहीं’ का स्थान-प्रसंग।</li>
+<li>अरूप भव के प्राणी।</li>
+<li>अरूप भव से च्युत हो रहे व्यक्ति।</li>
+<li>अरूप भव में अन्तिम जन्म वाले व्यक्ति।</li>
+<li>अरूप भव में परिनिर्वाण प्राप्त कर रहे व्यक्ति।</li>
+<li>जो अरूप भव में जन्म लेकर परिनिर्वाण प्राप्त करेंगे।</li>
+<li>पाँच-स्कन्ध वाले भव में जन्म ले रहे व्यक्ति।</li>
+<li>पाँच-स्कन्ध वाले भव में ‘वहीं’ का स्थान-प्रसंग।</li>
+<li>पाँच-स्कन्ध वाले भव के प्राणी।</li>
+<li>पाँच-स्कन्ध वाले भव से च्युत हो रहे व्यक्ति।</li>
+<li>पाँच-स्कन्ध वाले भव में अन्तिम जन्म वाले व्यक्ति।</li>
+<li>पाँच-स्कन्ध वाले भव में परिनिर्वाण प्राप्त कर रहे व्यक्ति।</li>
+<li>शुद्धावास में जन्म ले रहे व्यक्ति।</li>
+<li>शुद्धावास में ‘वहीं’ का स्थान-प्रसंग।</li>
+<li>शुद्धावास के प्राणी।</li>
+<li>शुद्धावास में परिनिर्वाण प्राप्त कर रहे व्यक्ति।</li>
+<li>जन्म ले रहे सभी व्यक्ति।</li>
+<li>च्युत हो रहे सभी व्यक्ति।</li>
+<li>सामान्य रूप से अन्तिम जन्म वाले व्यक्ति।</li>
+<li>सामान्य रूप से परिनिर्वाण प्राप्त कर रहे व्यक्ति।</li>
+<li>चार-स्कन्ध अथवा पाँच-स्कन्ध वाले भव में जन्म ले रहे व्यक्ति।</li>
+<li>च्युत हो रहे व्यक्ति।</li>
+</ol>
+<p>इन सत्ताईस प्रसंगों में प्रश्नों के चार और उत्तरों के पाँच प्रकार लागू करके प्रवृत्तिमहावार का अर्थ तय करना चाहिए। इस प्रकार जानकर दिया गया उत्तर ठीक उत्तर होता है और किया गया अर्थ-निर्णय ठीक निर्णय होता है।</p>
+<p>इसकी विधि है: ‘जिसका रूपस्कन्ध उत्पन्न होता है’ से उस व्यक्ति का रूपस्कन्ध उसके उत्पत्तिक्षण में लिया गया है। ‘क्या उसका वेदनास्कन्ध उत्पन्न होता है?’ से पूछा गया है कि क्या वेदनास्कन्ध भी उसी क्षण उत्पन्न होता है।</p>
+<p>‘असंज्ञसत्त्व में जन्म ले रहे व्यक्तियों’ से चित्त-रहित प्रतिसन्धि के द्वारा उस भव में जन्म लेने वाले अभिप्रेत हैं। उनका रूपस्कन्ध निश्चित ही उत्पन्न होता है। जन्म के बाद जीवन-प्रवृत्ति में रूपस्कन्ध उत्पन्न भी होता है और निरुद्ध भी, इसलिए यहाँ केवल ‘असंज्ञसत्त्व प्राणी’ न कहकर ‘असंज्ञसत्त्व में जन्म ले रहे व्यक्ति’ कहा गया है। चित्त न होने से उनका वेदनास्कन्ध उत्पन्न नहीं होता। सत्ताईस में पहले प्रसंग पर, परिपूर्णप्रश्न के पहले भाग का, यह स्वरूप दिखाकर दिया गया उत्तर है।</p>
+<p>‘पाँच-स्कन्ध वाले भव में जन्म ले रहे व्यक्ति’ रूप और अरूप, दोनों से युक्त प्रतिसन्धि द्वारा उस भव में जन्म लेने वाले हैं। उनके रूप तथा वेदना, दोनों स्कन्ध निश्चित ही उत्पन्न होते हैं। लेकिन जन्म के बाद जीवन-प्रवृत्ति में वे स्कन्ध उत्पन्न भी होते हैं और निरुद्ध भी। इसलिए केवल ‘पाँच-स्कन्ध वाले भव के प्राणी’ न कहकर ‘उस भव में जन्म ले रहे व्यक्ति’ कहा गया है। उस प्रसंग में परिपूर्णप्रश्न के दूसरे भाग का यह स्वरूप दिखाकर उत्तर है। अन्य सभी उत्तर इसी उपाय से समझने चाहिए।</p>
+<h3 id="section-2">उत्पत्ति और निरोध की सीमा निश्चित करने वाला नियम</h3>
+<p>पूरे स्कन्धयमक में, अलग-अलग भवों में जन्मे व्यक्तियों के जीवन में मृत्यु तक स्कन्धों की असंख्य उत्पत्तियाँ और निरोध होते रहते हैं। तेजी से बदलने वाले धर्मों को अलग-अलग करके उनका प्रत्येक उत्पत्ति–निरोध दिखाना सुगम नहीं है। इसलिए यहाँ जीवन-प्रवृत्ति के उन क्षणों को न लेकर, विभिन्न कर्मों से नई विपाक-परम्परा के रूप में उत्पन्न प्रतिसन्धि-स्कन्धों की उत्पत्ति दिखाई गई है। इस प्रकार उत्पत्तिवार प्रतिसन्धि के समय की उत्पत्ति के अनुसार कहा गया है। उत्पन्न विपाक-परम्परा के अन्त से निरोध दिखाना सुगम है, इसलिए निरोधवार मृत्यु के समय के निरोध के अनुसार कहा गया है।</p>
+<p>इसका प्रमाण क्या है कि बीच की जीवन-प्रवृत्ति का उत्पत्ति–निरोध यहाँ नहीं लिया गया? मूल पाठ ही प्रमाण है। उत्पत्तिवार के भविष्य वाले विभाग में कहा गया है: ‘अन्तिम जन्म वाले व्यक्तियों का रूपस्कन्ध भी उत्पन्न नहीं होगा और वेदनास्कन्ध भी उत्पन्न नहीं होगा।’ उनके वर्तमान जीवन में आगे रूप और अरूप धर्मों का उत्पन्न होना सम्भव है, फिर भी दोनों की भविष्यगत अनुत्पत्ति निश्चित रूप से कही गई है। इससे समझना चाहिए कि यहाँ जीवन के बीच के उत्पत्तिक्षण नहीं लिए गए हैं।</p>
+<p>इसी प्रकार यह पाठ बीच के निरोधों को न लेने का प्रमाण है: ‘शुद्धावास में परिनिर्वाण प्राप्त कर रहे व्यक्तियों का वहाँ संज्ञास्कन्ध पहले निरुद्ध नहीं हुआ था; लेकिन ऐसा नहीं कि उनका वहाँ वेदनास्कन्ध अब निरुद्ध नहीं होता।’ अर्थात वेदनास्कन्ध अब निरुद्ध होता है।</p>
+<p>वे च्युति-चित्त के भंगक्षण में हैं। प्रतिसन्धि से लेकर तब तक जीवन में उठकर निरुद्ध हुए उनके संज्ञास्कन्धों की गिनती नहीं हो सकती। फिर भी ‘उनका वहाँ संज्ञास्कन्ध पहले निरुद्ध नहीं हुआ था’ निश्चित रूप से कहा गया है। इसलिए यहाँ जीवन-प्रवृत्ति के बीच के निरोध नहीं लिए गए हैं।</p>
+<p>इस नियम को समझकर उत्पत्ति में प्रतिसन्धि की उत्पत्ति और निरोध में च्युति का निरोध ही लेकर अलग-अलग स्थानों के उत्तरों का अर्थ तय करना चाहिए। पहले उत्तर में बताई विधि से अन्यत्र भी यह जाना जा सकता है, इसलिए प्रत्येक उत्तर को क्रम से फिर विस्तार नहीं दिया गया है। जिसे इस प्रकार दी गई विधि से भी अर्थ समझ में न आए, उसे आचार्यों के पास जाकर, ध्यानपूर्वक सुनकर समझना चाहिए।</p>
+<h3 id="section-3">प्रवृत्तिवार का समापन</h3>
+<blockquote>
+<p>उत्पत्ति, निरोध और उनके संयुक्त विवेचन में,
+अनुलोम तथा प्रतिलोम की विधि से,
+पाँचों स्कन्धों को लेकर जो प्रश्न-जोड़ियाँ कही गईं,
+उनमें व्यक्ति, स्थान और व्यक्ति–स्थान के प्रसंग आए।
+जिन ने जिन-जिन स्थितियों में उनकी देशना की,
+उनका पाठ-विन्यास यहाँ क्रम से दिखाया गया है।
+अर्थ के निर्णय के लिए प्रश्न, उत्तर
+और उत्तरों के सभी स्थान बताए गए;
+एक प्रश्न में उनकी योजना भी स्पष्ट की गई।
+प्रश्नोत्तर का यह क्रम पहले ही विस्तार से दिया गया है;
+उसका अर्थ बताने वाला इससे आगे और क्या करे?
+इसलिए पण्डितजन इसी विधि से अर्थ समझें।</p>
+</blockquote>
+<p>प्रवृत्तिमहावार की व्याख्या समाप्त।</p>
+<h2 id="section-4">संक्षिप्त भावार्थ</h2>
+<p>सबसे आवश्यक सीमा है: इस विभाग का ‘उत्पन्न होगा’ केवल अगले कुछ चित्त-क्षणों की बात नहीं है। अट्ठकथा उसे नई प्रतिसन्धि से जोड़ती है। इसलिए अन्तिम जन्म वाले व्यक्ति के लिए भविष्य की उत्पत्ति का निषेध, उसके जीवित रहते रूप और चित्त के आगे प्रवर्तित होने का निषेध नहीं बन जाता। निरोध की चर्चा में भी बीच के अनगिनत निरोध और अन्तिम च्युति अलग हैं।</p>
+<p>सत्ताईस प्रसंग उत्तर चुनने की परिस्थितियाँ हैं। वे सत्ताईस परस्पर अलग और कभी न मिलने वाले जीव-वर्गों की सूची नहीं हैं; व्यक्ति, स्थान, जन्म, च्युति और अन्तिम भव की अपेक्षाएँ उनमें साथ आती हैं।</p>
+<h2 id="section-5">आवश्यक टिप्पणी</h2>
+<p>यमक-मूलटीका, स्कन्धयमक प्रवृत्तिवार §५०–२०५, स्पष्ट करती है कि सत्ताईस स्थानों में चार प्रश्नों और पाँच उत्तरों का प्रयोग उनके प्रासंगिक अंशों के अनुसार है। विशेष रूप से परिपूर्णप्रश्न और स्वरूप दिखाकर उत्तर इन सत्ताईस प्रसंगों में लागू होते हैं। हर स्थान पर सभी चार गुणा पाँच संयोग जबरन रखने का निर्देश नहीं है।</p>
+<p>स्रोत की समापन-गाथा <code>p1689</code> में <code>uppannañcāpi ekato</code> पाठ है। ऊपर उसका आशय निकट गद्य में स्पष्ट किए गए उत्पत्तिवार, निरोधवार और उत्पत्ति–निरोधवार के संयुक्त विन्यास के अनुसार लिया गया है। इस प्रसंगगत चयन को अलग किया गया है; स्रोत-पद अपनी ओर से बदला नहीं गया है।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/atta-ap-pp#p1684">Tipitaka.app — प्रवृत्तिवार के प्रसंग और अर्थ-निर्णय</a>। पुस्तक <code>atta-ap-pp</code>, सुरक्षित snapshot के स्थान <code>p1684–p1701</code>। स्रोत SHA-256: <code>d271c7dff1a4b7e5d0bd3f0a525cb4d61528b8e2b0fd562b5f419d3c8c1c19d1</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="179-Yamaka-panha-vissajjana.html"><small>← पिछला पाठ</small><span>चार प्रकार के प्रश्न और पाँच उत्तर-विधियाँ</span></a><a class="next" rel="next" href="181-Yamaka-khandha-parinna.html"><small>अगला पाठ →</small><span>स्कन्धों की परिज्ञा — कार्य करते हुए जानना और उसका पूरा हो चुकना</span></a><a class="up" href="index.html">अट्ठकथा की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>अट्ठकथा का हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
