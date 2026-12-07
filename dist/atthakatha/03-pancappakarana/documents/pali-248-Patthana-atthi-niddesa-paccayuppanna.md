@@ -1,0 +1,15 @@
+# अत्थि का निर्देश — सहायता पाने वाले धर्म
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-2069"></span>
+Evaṃ bhinne panettha catubhūmakakusalopi sahajāto atthipaccayo pañcavokāre ‘‘eko khandho tiṇṇannaṃ khandhāna’’ntiādinā nayena aññamaññaṃ khandhānañceva cittasamuṭṭhānarūpassa ca ṭhapetvā pana rūpāvacarakusalaṃ avaseso āruppe sampayuttakkhandhānaññeva sahajātakusalo atthipaccayena paccayo hoti. Catubhūmako panesa pañcavokāre catusamuṭṭhānikatisamuṭṭhānikakāyassa pacchājāto kusalo atthipaccayena paccayo hoti. Akusalepi eseva nayo. Sopi hi pañcavokāre sampayuttakkhandhānañceva cittasamuṭṭhānarūpassa ca, catuvokāre sampayuttakkhandhānaññeva sahajātākusalo atthipaccayena paccayo. Pañcavokāre catusamuṭṭhānikatisamuṭṭhānikakāyassa pacchājātākusalo atthipaccayena paccayo.
+
+<span class="unit-anchor" id="source-2070"></span>
+Vipākato pana kāmāvacararūpāvacaro atthipaccayo niyameneva paṭisandhikkhaṇe khandhānañceva kaṭattārūpassa ca sahajātatthipaccayena paccayo. Pavatte  pana sampayuttakkhandhānañceva cittasamuṭṭhānarūpassa ca sahajātatthipaccayena paccayo, ṭhitippattassa catusamuṭṭhānikatisamuṭṭhānikakāyassa pacchājātatthipaccayena paccayo. Arūpāvacaravipāko pana āruppe uppannalokuttaravipāko ca attanā sampayuttakkhandhānaññeva sahajātatthipaccayena paccayo. Pañcavokāre lokuttaravipāko sampayuttakkhandhānañceva cittasamuṭṭhānarūpassa ca sahajātatthipaccayena paccayo, catusamuṭṭhānikatisamuṭṭhānikakāyassa pacchājātatthipaccayena paccayo. Kiriyato rūpāvacaro atthipaccayo sampayuttakkhandhānañceva cittasamuṭṭhānarūpassa ca sahajātatthipaccayena paccayo, catusamuṭṭhānikatisamuṭṭhānikakāyassa pacchājātatthipaccayena paccayo. Kāmāvacarārūpāvacaro pana āruppe sampayuttakkhandhānaññeva, pañcavokāre cittasamuṭṭhānarūpassāpi sahajātatthipaccayena paccayo, catusamuṭṭhānikatisamuṭṭhānikakāyassa pacchājātatthi paccayena paccayo.
+
+<span class="unit-anchor" id="source-2071"></span>
+Rūpasaṅkhāto pana atthipaccayo sahajāto, purejāto, āhāro, indriyanti catubbidho. Tattha sahajātarūpatthipaccayo catusamuṭṭhānavasena catudhā ṭhito. Tattha kammasamuṭṭhāno ekaṃ mahābhūtaṃ tiṇṇannaṃ mahābhūtānaṃ, tīṇi ekassa, dve dvinnaṃ, mahābhūtā upādārūpānanti evaṃ sahajātatthipaccayena paccayo hoti. Paṭisandhikkhaṇe vatthurūpaṃ kāmāvacararūpāvacaravipākakkhandhānaṃ sahajātatthipaccayena paccayo hoti. Tesampi tisamuṭṭhānikarūpaṃ ekaṃ mahābhūtaṃ tiṇṇannaṃ mahābhūtānaṃ, tīṇi ekassa, dve dvinnaṃ, mahābhūtā upādārūpānanti evaṃ sahajātatthipaccayena paccayo hoti. Purejātatthipaccayo pana vatthupurejātaārammaṇapurejātavasena duvidho hoti. So duvidhopi heṭṭhā purejātapaccaye vuttanayeneva yojetvā gahetabbo. Āhāratthipaccayopi heṭṭhā kabaḷīkārāhārapaccaye yojitanayeneva yojetabbo. Idha panesa attano aniruddhakkhaṇe paccayabhāvena atthipaccayoti vutto. Rūpajīvitindriyampi heṭṭhā indriyapaccaye rūpajīvitindriyayojanāyaṃ vuttanayeneva yojetabbaṃ. Idha panetampi attano aniruddhakkhaṇeyeva paccayabhāvena atthipaccayoti vuttanti evamettha paccayuppannatopi viññātabbo vinicchayoti.
+
+<span class="unit-anchor" id="source-2072"></span>
+Atthipaccayaniddesavaṇṇanā.
