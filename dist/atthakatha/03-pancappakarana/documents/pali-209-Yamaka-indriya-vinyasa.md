@@ -1,0 +1,9 @@
+# इन्द्रिययमक की व्यवस्था — कौन-से इन्द्रिय किस प्रश्न में जोड़े गए हैं
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-1852"></span>
+## 10. Indriyayamakaṃ
+
+<span class="unit-anchor" id="source-1853"></span>
+Idāni  tesaññeva mūlayamake desitānaṃ kusalādidhammānaṃ labbhamānavasena ekadesaṃ saṃgaṇhitvā dhammayamakānantaraṃ desitassa indriyayamakassa vaṇṇanā hoti. Tattha khandhayamakādīsu vuttanayeneva pāḷivavatthānaṃ veditabbaṃ. Idhāpi hi paṇṇattivārādayo tayo mahāvārā avasesā antaravārā ca saddhiṃ kālappabhedādīhi khandhayamakādīsu āgatasadisāva. Indriyānaṃ pana bahutāya dhātuyamakatopi bahutarāni yamakāni honti. Yathā pana heṭṭhā puggalavārādīsu cakkhāyatanacakkhudhātumūlake naye cakkhāyatanacakkhudhātūhi saddhiṃ jivhāyatanakāyāyatanāni na yojitāni. Jivhāyatanakāyāyatanamūlakāni ca yamakāneva na gahitāni, tathā idhāpi cakkhundriyamūlake naye jivhindriyakāyindriyāni na yojitāni, jivhindriyakāyindriyamūlakāni ca yamakāneva na gahitāni. Tesaṃ aggahaṇe kāraṇaṃ tattha vuttanayeneva veditabbaṃ. Manindriyaṃ pana yathā cakkhundriyādimūlakehi tatheva itthindriyādimūlakehipi saddhiṃ yasmā yojanaṃ gacchati, tasmā nikkhittapaṭipāṭiyā ayojetvā sabbehipi cakkhundriyamūlakādīhi saddhiṃ pariyosāne yojitanti veditabbaṃ. Cakkhundriyena saddhiṃ itthindriyapurisindriyajīvitindriyāni  yojitāni sukhindriyadukkhindriyadomanassindriyāni paṭisandhiyaṃ natthīti na gahitāni. Somanassindriyaupekkhindriyāni paṭisandhiyaṃ uppattisabbhāvato gahitāni. Tathā saddhindriyādīni pañca. Lokuttarāni tīṇi paṭisandhiyaṃ abhāveneva na gahitāni. Iti yāni gahitāni, tesaṃ  vasenettha cakkhundriyamūlake naye yamakagaṇanā veditabbā. Yathā cettha, evaṃ sabbattha. Yāni pana na gahitāni, tesaṃ vasena yamakāni na gaṇetabbāni. Gaṇentena vā moghapucchāvasena gaṇetabbānīti evaṃ tāva sabbavāresu pāḷivavatthānameva veditabbaṃ.
