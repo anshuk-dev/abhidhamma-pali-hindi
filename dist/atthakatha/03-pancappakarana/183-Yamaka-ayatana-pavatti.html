@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="hi" data-book="03-pancappakarana" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>आयतनों की प्रवृत्ति — प्रश्न-गणना और संक्षिप्त उत्तरों की विधि · पञ्चप्रकरण-अट्ठकथा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">पञ्चप्रकरण-अट्ठकथा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>आयतनों की प्रवृत्ति — प्रश्न-गणना और संक्षिप्त उत्तरों की विधि</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-183-Yamaka-ayatana-pavatti.html">मूल पाली अट्ठकथा</a><a href="documents/183-Yamaka-ayatana-pavatti.md" download>हिंदी Markdown</a></nav></div><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">२. प्रवृत्तिवार की व्याख्या</a></li><li class="toc-h2"><a href="#section-3">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-4">आवश्यक गणना और टीका-संदर्भ</a></li></ol></details><article class="reading"><span class="unit-anchor" id="unit-1718"></span><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">२. प्रवृत्तिवार की व्याख्या</h3>
+<p>यहाँ भी प्रवृत्तिवार के उत्पत्तिवार आदि तीनों अन्तरवारों में छह-छह कालभेद हैं। प्रत्येक कालभेद में व्यक्ति आदि तीन वार हैं और प्रत्येक के अनुलोम तथा प्रतिलोम, दो नय हैं।</p>
+<p>वर्तमान के व्यक्तिवार में अनुलोम की विधि स्कन्धयमक के समान है। वहाँ रूप के आधार पर चार, वेदना के तीन, संज्ञा के दो और संस्कार का एक, कुल दस यमक थे। यहाँ पहले पूछा जाता है: ‘जिसका चक्षु-आयतन उत्पन्न होता है, क्या उसका श्रोत्रायतन उत्पन्न होता है? और जिसका श्रोत्रायतन उत्पन्न होता है, क्या उसका चक्षु-आयतन उत्पन्न होता है?’</p>
+<p>इसी प्रकार चक्षु के साथ घ्राण, जिह्वा, काय, रूप, शब्द, गन्ध, रस, स्प्रष्टव्य, मन और धर्मायतन लेकर दोनों दिशाओं से पूछने पर ग्यारह यमक हैं। श्रोत्र के आधार पर दस, घ्राण के नौ, जिह्वा के आठ, काय के सात, रूप के छह, शब्द के पाँच, गन्ध के चार, रस के तीन, स्प्रष्टव्य के दो और मन के आधार पर एक है। पहले ली हुई जोड़ी को फिर न लेने से कुल छियासठ यमक हैं।</p>
+<p>चक्षु पर आधारित ग्यारह में केवल पाँच के उत्तर दिए गए हैं: श्रोत्र, घ्राण, रूप, मन और धर्मायतन के साथ। पहला उत्तर देना आवश्यक था, इसलिए दिया गया। दूसरा पहले के समान उत्तर वाला है; फिर भी जहाँ चक्षु और श्रोत्र मिलते हैं, वहाँ घ्राण का होना अनिवार्य नहीं है। इसलिए ‘इसका उत्तर कैसे दिया जाए?’ वाले संशय को हटाने के लिए उसे भी उत्तरित किया गया है। रूप, मन और धर्मायतन के साथ तीन जोड़ियाँ अलग उत्तर होने से कही गई हैं।</p>
+<p>शेष में जिह्वा और काय के साथ दो जोड़ियों के उत्तर पहले की दो जोड़ियों के समान हैं। प्रतिसन्धिक्षण में शब्दायतन उत्पन्न नहीं होता, इसलिए उसके साथ जोड़ी का उत्तर यहाँ उपलब्ध ही नहीं है। गन्ध, रस और स्प्रष्टव्य के साथ तीन जोड़ियों के उत्तर भी पहले की दो के समान हैं; पाठ हल्का रखने के लिए वे संक्षिप्त हैं।</p>
+<p>श्रोत्र पर आधारित जोड़ियों में जो उत्तर उपलब्ध है, वह पहले जैसा है, इसलिए एक भी अलग पाठ में नहीं आया। घ्राण पर आधारित जोड़ियों में रूप के साथ एक और मन तथा धर्मायतन के साथ दो, कुल तीन पाठ में आए हैं। शेष घ्राणायतन वाली जोड़ी के समान उत्तर होने से नहीं आए। जिह्वा और काय पर आधारित जोड़ियाँ भी इसी प्रकार संक्षिप्त हैं।</p>
+<p>रूप पर आधारित जोड़ियों में मन तथा धर्मायतन के साथ केवल दो उत्तरित हैं। गन्ध, रस और स्प्रष्टव्य के साथ तीन जोड़ियाँ रूप–मन के प्रसंग की तरह उत्तरित होती हैं। जैसे वहाँ ‘रूप वाले किन्तु चित्त-रहित…’ कहा गया है, वैसे यहाँ ‘रूप वाले किन्तु गन्ध-रहित, रस-रहित, स्प्रष्टव्य-रहित…’ की योजना करनी चाहिए। यहाँ गन्ध आदि से आयतन बने हुए गन्ध आदि ही अभिप्रेत हैं। इसलिए ‘रूप वाले तथा गन्धायतन वाले’ आदि अर्थ आयतनों की अपेक्षा से समझना चाहिए।</p>
+<p>शब्द पर आधारित जोड़ियाँ सम्बन्धित स्थिति उपलब्ध न होने से पाठ में नहीं आई हैं। गन्ध, रस और स्प्रष्टव्य पर आधारित क्रमशः चार, तीन और दो जोड़ियाँ पहले के समान उत्तर होने से संक्षिप्त हैं। मन पर आधारित जोड़ी उत्तरित है। इस प्रकार वर्तमान के व्यक्तिवार के अनुलोम में थोड़ी जोड़ियों के उत्तर देकर छियासठों उत्तरित समझी जाती हैं।</p>
+<p>व्यक्तिवार की तरह स्थानवार और व्यक्ति–स्थानवार में भी छियासठ हैं। इसलिए वर्तमान के तीन वारों के अनुलोम में एक सौ अट्ठानवे हैं। प्रतिलोम में भी इतने ही हैं। कुल तीन सौ छियानवे यमक, सात सौ बानवे प्रश्न और एक हजार पाँच सौ चौरासी अर्थ हैं। शेष पाँच कालभेदों को जोड़कर उत्पत्तिवार में दो हजार तीन सौ छिहत्तर यमक हैं। प्रश्न उनसे दुगुने और अर्थ प्रश्नों से दुगुने हैं। निरोधवार तथा उत्पत्ति–निरोधवार में भी यही विधि है। पूरे प्रवृत्तिवार में सात हजार एक सौ अट्ठाईस यमक हैं; प्रश्न उनसे दुगुने और अर्थ प्रश्नों से दुगुने।</p>
+<p>मूल पाठ में मनायतन और धर्मायतन वाले प्रसंग का ढंग समान है, भेद नहीं है। आगे ‘वार का संक्षेप होता है’ आदि कहकर अलग-अलग स्थानों में पाठ संक्षिप्त किया गया है। इसलिए जहाँ जो संक्षिप्त है, उसे बिना भ्रम के पहचानना चाहिए।</p>
+<h2 id="section-3">संक्षिप्त भावार्थ</h2>
+<p>छियासठ जोड़ियाँ प्रश्नों की पूरी सम्भव व्यवस्था बताती हैं। इसका अर्थ यह नहीं कि हर जोड़ी में प्रतिसन्धि के अनुसार उत्पत्ति का वास्तविक उत्तर मिलता है। शब्दायतन की उत्पत्ति उस क्षण नहीं ली गई है, इसलिए शब्द के साथ कुछ जोड़ियाँ प्रश्न-विन्यास में हैं, लेकिन उनके लिए वैसे उत्तर नहीं हैं।</p>
+<p>पाठ में संक्षेप होने के दो अलग कारण हैं: उत्तर पहले जैसा है, या प्रश्न में रखा गया प्रसंग उस सीमा में मिलता ही नहीं। इन्हें एक समझने से संक्षिप्त पाठ का विस्तार गलत हो सकता है। मनायतन और धर्मायतन के उत्तर का ढंग समान होने से दोनों आयतन स्वयं एक ही धर्म नहीं हो जाते।</p>
+<h2 id="section-4">आवश्यक गणना और टीका-संदर्भ</h2>
+<table>
+<thead>
+<tr>
+<th>क्षेत्र</th>
+<th style="text-align:right">यमक</th>
+<th style="text-align:right">प्रश्न</th>
+<th style="text-align:right">अर्थ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>वर्तमान: तीन अपेक्षाएँ, दो नय</td>
+<td style="text-align:right">३९६</td>
+<td style="text-align:right">७९२</td>
+<td style="text-align:right">१,५८४</td>
+</tr>
+<tr>
+<td>उत्पत्तिवार के छह कालभेद</td>
+<td style="text-align:right">२,३७६</td>
+<td style="text-align:right">४,७५२</td>
+<td style="text-align:right">९,५०४</td>
+</tr>
+<tr>
+<td>पूरे प्रवृत्तिवार के तीन अन्तरवार</td>
+<td style="text-align:right">७,१२८</td>
+<td style="text-align:right">१४,२५६</td>
+<td style="text-align:right">२८,५१२</td>
+</tr>
+</tbody>
+</table>
+<p>अन्तिम दो पंक्तियों में प्रश्न और अर्थ की संख्याएँ मूल के ‘दुगुने’ निर्देश को खोलकर लिखी गई हैं।</p>
+<p>यमक-मूलटीका, आयतनयमक §१८–२१, बताती है कि छियासठ में शब्दायतन से सम्बन्धित ग्यारह जोड़ियाँ केवल प्रश्न की उपलब्धता से गिनी गई हैं। वास्तविक उत्तर की अपेक्षा से वे घटती हैं। इस भेद को रखकर ही मूल की पूरी गणना और शब्द-सम्बन्धी उत्तर न मिलने की बात साथ समझी जाती हैं।</p>
+<p>इसी टीका में ‘समान उत्तर’ को हर प्रश्न और हर वार की पूर्ण समानता नहीं माना गया है। कहीं यह विशेष प्रश्न की समानता है, कहीं अधिकांश उत्तरों की, और कहीं नया उत्तर कहने की आवश्यकता न होने की। रूप–मन वाली जोड़ी के साथ समानता का विशेष आशय उसके पहले प्रश्न का उत्तर है। इसलिए संक्षिप्त पाठ को खोलते समय केवल शब्द-साम्य से एक पूरा उत्तर दूसरी जगह न लगा दें।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/atta-ap-pp#p1718">Tipitaka.app — आयतनयमक के प्रवृत्तिवार की व्यवस्था</a>। पुस्तक <code>atta-ap-pp</code>, सुरक्षित snapshot के स्थान <code>p1718–p1721</code>। स्रोत SHA-256: <code>d271c7dff1a4b7e5d0bd3f0a525cb4d61528b8e2b0fd562b5f419d3c8c1c19d1</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="182-Yamaka-ayatana-pannatti.html"><small>← पिछला पाठ</small><span>आयतनयमक की प्रज्ञप्ति — इन्द्रिय, विषय और उनके नामों का क्षेत्र</span></a><a class="next" rel="next" href="184-Yamaka-ayatana-upapatti.html"><small>अगला पाठ →</small><span>जन्म के समय आयतन — व्यक्ति और स्थान की अपेक्षा से उत्तरों का भेद</span></a><a class="up" href="index.html">अट्ठकथा की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>अट्ठकथा का हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
