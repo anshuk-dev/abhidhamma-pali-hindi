@@ -1,0 +1,15 @@
+# आलम्बन, अधिपति और अनन्तर — विषय, प्रधानता और अगले चित्त का क्रम
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-1919"></span>
+Tato  paresu ārammaṇavasena upakārako dhammo **ārammaṇapaccayo**. So ‘‘rūpāyatanaṃ cakkhuviññāṇadhātuyā’’ti ārabhitvāpi ‘‘yaṃ yaṃ dhammaṃ ārabbha ye ye dhammā uppajjanti cittacetasikā dhammā, te te dhammā tesaṃ tesaṃ dhammānaṃ ārammaṇapaccayena paccayo’’ti osāpitattā na koci dhammo na hoti. Yathā hi dubbalo puriso daṇḍaṃ vā rajjuṃ vā ālambitvāva uṭṭhahati ceva tiṭṭhati ca, evaṃ cittacetasikā dhammā rūpādiārammaṇaṃ ārabbheva uppajjanti ceva tiṭṭhanti ca. Tasmā sabbepi cittacetasikānaṃ dhammānaṃ ārammaṇabhūtā dhammā ārammaṇapaccayoti veditabbā.
+
+<span class="unit-anchor" id="source-1920"></span>
+Jeṭṭhakaṭṭhena upakārako dhammo **adhipatipaccayo**. So sahajātārammaṇavasena duvidho. Tattha ‘‘chandādhipati chandasampayuttakānaṃ dhammānaṃ taṃsamuṭṭhānānañca rūpānaṃ adhipatipaccayena paccayo’’tiādivacanato chandavīriyacittavīmaṃsasaṅkhātā cattāro dhammā sahajātādhipatipaccayoti veditabbā, no ca kho ekato. Yadā hi chandaṃ dhuraṃ jeṭṭhakaṃ katvā cittaṃ pavattati, tadā chandova adhipati, na itare. Esa nayo sesesupi. Yaṃ pana dhammaṃ garuṃ katvā arūpadhammā pavattanti, so nesaṃ ārammaṇādhipati. Tena  vuttaṃ – ‘‘yaṃ yaṃ dhammaṃ garuṃ katvā ye ye dhammā uppajjanti cittacetasikā dhammā, te te dhammā tesaṃ tesaṃ dhammānaṃ adhipatipaccayena paccayo’’ti.
+
+<span class="unit-anchor" id="source-1921"></span>
+Anantarabhāvena upakārako dhammo **anantarapaccayo**. Samanantarabhāvena upakārako dhammo **samanantarapaccayo**. Idañca paccayadvayaṃ bahudhā papañcayanti. Ayaṃ panettha sāro – yo hi esa cakkhuviññāṇānantarā manodhātu, manodhātuanantarā manoviññāṇadhātūtiādi cittaniyamo, so yasmā purimacittavaseneva ijjhati, na aññathā. Tasmā attano attano anantaraṃ anurūpassa cittuppādassa uppādanasamatthova dhammo anantarapaccayo. Tenevāha – ‘‘anantarapaccayoti cakkhuviññāṇadhātu taṃsampayuttakā ca dhammā manodhātuyā taṃsampayuttakānañca dhammānaṃ anantarapaccayena paccayo’’tiādi.
+
+<span class="unit-anchor" id="source-1922"></span>
+Yo anantarapaccayo, sveva samanantarapaccayo. Byañjanamattameva hettha nānaṃ, upacayasantatiādīsu viya, adhivacananiruttidukādīsu viya ca, atthato pana nānaṃ natthi. Yampi ‘‘addhānantaratāya anantarapaccayo, kālānantaratāya samanantarapaccayo’’ti ācariyānaṃ mataṃ, taṃ ‘‘nirodhā vuṭṭhahantassa nevasaññānāsaññāyatanakusalaṃ phalasamāpattiyā samanantarapaccayena paccayo’’tiādīhi virujjhati. Yampi tattha vadanti – ‘‘dhammānaṃ samuṭṭhāpanasamatthatā na parihāyati, bhāvanābalena pana vāritattā dhammā samanantaraṃ nuppajjantī’’ti, tampi kālānantaratāya abhāvameva sādheti. Bhāvanābalena hi tattha kālānantaratā natthīti, mayampi etadeva vadāma. Yasmā ca kālānantaratā natthi, tasmā samanantarapaccayatā na yujjati. Kālānantaratāya hi tesaṃ samanantarapaccayo hotīti laddhi. Tasmā abhinivesaṃ akatvā byañjanamattatovettha nānākaraṇaṃ paccetabbaṃ, na atthato. Kathaṃ? Natthi etesaṃ antaranti hi anantarā. Saṇṭhānābhāvato suṭṭhu anantarāti samanantarā.
