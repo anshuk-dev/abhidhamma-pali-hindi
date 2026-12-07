@@ -1,0 +1,12 @@
+# आलम्बन का निर्देश — सात विज्ञान-धातुएँ और विषयों के भेद
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-1968"></span>
+## 2. Ārammaṇapaccayaniddesavaṇṇanā
+
+<span class="unit-anchor" id="source-1969"></span>
+Ārammaṇapaccayaniddese  **rūpāyatana**nti rūpasaṅkhātaṃ āyatanaṃ. Sesesupi eseva nayo. **Cakkhuviññāṇadhātuyā**ti cakkhuviññāṇasaṅkhātāya dhātuyā. Sesapadesupi eseva nayo. **Taṃsampayuttakāna**nti tāya cakkhuviññāṇadhātuyā sampayuttakānaṃ tiṇṇaṃ khandhānaṃ, sabbesampi cakkhupasādavatthukānaṃ catunnaṃ khandhānaṃ rūpāyatanaṃ ārammaṇapaccayena paccayoti attho. Ito paresupi eseva nayo. **Manodhātuyā**ti sasampayuttadhammāya tividhāyapi manodhātuyā rūpāyatanādīni pañca ārammaṇapaccayena paccayo, no ca kho ekakkhaṇe. **Sabbe dhammā**ti etāni ca rūpāyatanādīni pañca avasesā ca sabbepi ñeyyadhammā imā cha dhātuyo ṭhapetvā sesāya sasampayuttadhammāya manoviññāṇadhātuyā ārammaṇapaccayena paccayoti attho. **Yaṃ yaṃ dhammaṃ ārabbhā**ti iminā ye ete etāsaṃ sattannaṃ viññāṇadhātūnaṃ ārammaṇadhammā vuttā, te tāsaṃ dhātūnaṃ ārammaṇaṃ katvā uppajjanakkhaṇeyeva ārammaṇapaccayo hontīti dīpeti. Evaṃ hontāpi ca na ekato honti, yaṃ yaṃ ārabbha ye ye uppajjanti, tesaṃ tesaṃ te te visuṃ visuṃ ārammaṇapaccayo hontītipi dīpeti. **Uppajjantī**ti idaṃ yathā najjo sandanti, pabbatā tiṭṭhantīti sabbakālasaṅgahavasena, evaṃ vuttanti veditabbaṃ. Tena yepi ārabbha ye uppajjiṃsu, yepi uppajjissanti, te sabbe ārammaṇapaccayeneva uppajjiṃsu ca uppajjissanti cāti siddhaṃ hoti. **Cittacetasikā dhammā**ti idaṃ ‘‘ye ye dhammā’’ti vuttānaṃ sarūpato nidassanaṃ. **Te te dhammā**ti te te ārammaṇadhammā. **Tesaṃ tesa**nti tesaṃ tesaṃ cittacetasikadhammānaṃ. Ayaṃ tāvettha pāḷivaṇṇanā.
+
+<span class="unit-anchor" id="source-1970"></span>
+Idaṃ pana ārammaṇaṃ nāma rūpārammaṇaṃ saddagandharasaphoṭṭhabbadhammārammaṇanti koṭṭhāsato chabbidhaṃ hoti. Tattha ṭhapetvā paññattiṃ avasesaṃ bhūmito  kāmāvacaraṃ…pe… apariyāpannanti catubbidhaṃ hoti. Tattha kāmāvacaraṃ kusalākusalavipākakiriyarūpabhedato pañcavidhaṃ; rūpāvacaraṃ kusalavipākakiriyato tividhaṃ, tathā arūpāvacaraṃ, apariyāpannaṃ kusalavipākanibbānavasena tividhaṃ hoti. Sabbameva vā etaṃ kusalākusalavipākakiriyarūpanibbānapaññattibhedato sattavidhaṃ hoti. Tattha kusalaṃ bhūmibhedato catubbidhaṃ hoti, akusalaṃ kāmāvacarameva, vipākaṃ catubhūmakaṃ, kiriyaṃ tibhūmakaṃ, rūpaṃ ekabhūmakaṃ kāmāvacarameva, nibbānampi ekabhūmakaṃ apariyāpannameva, paññatti bhūmivinimuttāti evamettha nānappakārabhedato viññātabbo vinicchayo.

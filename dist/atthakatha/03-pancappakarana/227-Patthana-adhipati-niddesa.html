@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="hi" data-book="03-pancappakarana" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>अधिपति का निर्देश — सहजात प्रधानता और महत्त्व दिया गया विषय · पञ्चप्रकरण-अट्ठकथा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">पञ्चप्रकरण-अट्ठकथा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>अधिपति का निर्देश — सहजात प्रधानता और महत्त्व दिया गया विषय</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-227-Patthana-adhipati-niddesa.html">मूल पाली अट्ठकथा</a><a href="documents/227-Patthana-adhipati-niddesa.md" download>हिंदी Markdown</a></nav></div><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">३. अधिपति-प्रत्यय का निर्देश</a></li><li class="toc-h3"><a href="#section-3">आलम्बन-अधिपति का आशय</a></li><li class="toc-h3"><a href="#section-4">अधिपति के भेद</a></li><li class="toc-h3"><a href="#section-5">सहजात अधिपति किन धर्मों का प्रत्यय है?</a></li><li class="toc-h3"><a href="#section-6">आलम्बन-अधिपति किन चित्तों का प्रत्यय है?</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">आवश्यक टीका-संदर्भ और व्याख्यात्मक सीमा</a></li></ol></details><article class="reading"><span class="unit-anchor" id="unit-1975"></span><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">३. अधिपति-प्रत्यय का निर्देश</h3>
+<p>‘छन्दाधिपति’ छन्द नामक अधिपति है। जब छन्द को अग्रणी और प्रधान बनाकर चित्त उत्पन्न होता है, तब साथ उत्पन्न कार्य करने की अभिलाषा का यह नाम है। वीर्य आदि में भी यही विधि है।</p>
+<p>हेतु के निर्देश की तरह ‘अधिपति अधिपति-सम्प्रयुक्त धर्मों के…’ कहने के बदले ‘छन्दाधिपति छन्द-सम्प्रयुक्त धर्मों के…’ आदि क्यों कहा गया? क्योंकि अनेक अधिपतियों का एक ही क्षण में अधिपति होना सम्भव नहीं।</p>
+<p>पहली विधि में दो या तीन हेतु एक ही क्षण हेतु-प्रत्यय होते हैं; वे मूल के रूप में सहायता करना नहीं छोड़ते। लेकिन अधिपति प्रधान होने से सहायता करता है और एक क्षण में अनेक प्रधान नहीं होते। साथ उत्पन्न होने पर भी वे सभी एक ही क्षण अधिपति-प्रत्यय नहीं हैं। इसलिए यहाँ इस ढंग से देशना की गई है।</p>
+<h3 id="section-3">आलम्बन-अधिपति का आशय</h3>
+<p>सहजात अधिपति दिखाने के बाद ‘जिस-जिस धर्म को महत्त्व देकर…’ से आलम्बन-अधिपति का वर्णन आरम्भ है। ‘धर्म’ यहाँ आलम्बन-धर्म है।</p>
+<p>‘महत्त्व देकर’ का अर्थ आदर–सत्कार की अपेक्षा से अथवा आस्वादन की अपेक्षा से उसे महत्त्वपूर्ण और वजनदार, प्राप्त करने योग्य, न छोड़ने योग्य और उपेक्षा न करने योग्य मानकर है। ‘वे-वे धर्म’ वे महत्त्व दिए जाने वाले विषय हैं; ‘उन-उनके’ उन चित्त–चैतसिकों के लिए है जो महत्त्व देते हैं। वे विषय उनके आलम्बन-अधिपति-प्रत्यय से प्रत्यय होते हैं।</p>
+<h3 id="section-4">अधिपति के भेद</h3>
+<p>सहजात और आलम्बन की अपेक्षा से अधिपति दो प्रकार का है। सहजात छन्द, वीर्य, चित्त और वीमंसा के अनुसार चार प्रकार का है। प्रत्येक भूमि की अपेक्षा से कामावचर आदि चार प्रकार का होता है।</p>
+<p>कामावचर कुशल, अकुशल और क्रिया के अनुसार तीन प्रकार का है। लेकिन अकुशल में वीमंसा-अधिपति नहीं मिलता। रूपावचर और अरूपावचर कुशल–क्रिया के अनुसार दो-दो प्रकार के हैं। अपरियापन्न कुशल–विपाक के अनुसार दो प्रकार का है।</p>
+<p>आलम्बन-अधिपति जाति के भेद से कुशल, अकुशल, विपाक, क्रिया, रूप और निर्वाण—छह प्रकार का है। इस प्रकार उसके अनेक भेद समझने चाहिए।</p>
+<h3 id="section-5">सहजात अधिपति किन धर्मों का प्रत्यय है?</h3>
+<p>कामावचर कुशल–क्रिया अधिपति द्विहेतुक और त्रिहेतुक चित्तोत्पादों में छन्द आदि में से किसी एक को प्रधान बनाकर उत्पन्न होने के समय अपने से सम्प्रयुक्त धर्मों और चित्तज रूप का अधिपति-प्रत्यय होता है।</p>
+<p>रूपावचर कुशल–क्रिया अधिपति में भी यही विधि है; लेकिन वहाँ यह निश्चित रूप से मिलता है। वे धर्म सहजात अधिपति के बिना उत्पन्न नहीं होते। अरूपावचर कुशल–क्रिया अधिपति पाँच-स्कन्ध वाले भव में रूपावचर जैसी सहायता देता है; चार-स्कन्ध वाले भव में केवल सम्प्रयुक्त धर्मों का अधिपति-प्रत्यय है। वहाँ उत्पन्न सभी कामावचर अधिपतियों में भी यही विधि है।</p>
+<p>अपरियापन्न कुशल और विपाक अधिपति पाँच-स्कन्ध वाले भव में निश्चित रूप से सम्प्रयुक्त धर्मों और चित्तज रूपों के अधिपति-प्रत्यय हैं; चार-स्कन्ध वाले भव में केवल अरूप धर्मों के।</p>
+<p>अकुशल अधिपति कामभव के मिथ्यात्व-नियत चित्तों में निश्चित रूप से सम्प्रयुक्त धर्मों और चित्तज रूपों का अधिपति-प्रत्यय है। अनियत अकुशल कामभव और रूपभव में, जब वह अधिपति हो, उन्हीं का अधिपति-प्रत्यय है। अरूपभव में वह केवल अरूप धर्मों का अधिपति-प्रत्यय है।</p>
+<h3 id="section-6">आलम्बन-अधिपति किन चित्तों का प्रत्यय है?</h3>
+<table>
+<thead>
+<tr>
+<th>महत्त्व दिया जाने वाला आलम्बन-अधिपति</th>
+<th>सहायता पाने वाले चित्त-वर्ग</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>कामावचर कुशल</td>
+<td>कामावचर कुशल और लोभसहगत अकुशल—दो वर्ग।</td>
+</tr>
+<tr>
+<td>रूपावचर या अरूपावचर कुशल</td>
+<td>ऊपर बताए वही दो वर्ग।</td>
+</tr>
+<tr>
+<td>अपरियापन्न कुशल</td>
+<td>केवल कामावचर के ज्ञानसम्प्रयुक्त कुशल और ज्ञानसम्प्रयुक्त क्रिया।</td>
+</tr>
+<tr>
+<td>अकुशल</td>
+<td>यहाँ लोभसहगत चित्तोत्पाद अभिप्रेत है; वह केवल लोभसहगत अकुशल का आलम्बन-अधिपति-प्रत्यय है।</td>
+</tr>
+<tr>
+<td>कामावचर, रूपावचर या अरूपावचर विपाक</td>
+<td>केवल लोभसहगत अकुशल।</td>
+</tr>
+<tr>
+<td>लोकोत्तर विपाक</td>
+<td>केवल कामावचर के ज्ञानसम्प्रयुक्त कुशल और ज्ञानसम्प्रयुक्त क्रिया।</td>
+</tr>
+<tr>
+<td>तीनों लौकिक भूमियों की क्रिया</td>
+<td>केवल लोभसहगत अकुशल।</td>
+</tr>
+<tr>
+<td>चार समुत्थानों वाला रूपस्कन्ध</td>
+<td>केवल लोभसहगत अकुशल।</td>
+</tr>
+<tr>
+<td>निर्वाण</td>
+<td>कामावचर ज्ञानसम्प्रयुक्त कुशल, कामावचर ज्ञानसम्प्रयुक्त क्रिया, लोकोत्तर कुशल और लोकोत्तर विपाक—चार वर्ग।</td>
+</tr>
+</tbody>
+</table>
+<p>इस प्रकार यहाँ प्रत्ययोत्पन्न धर्मों के अनुसार भी निर्णय समझना चाहिए।</p>
+<p>अधिपति-प्रत्यय के निर्देश की व्याख्या समाप्त।</p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>हेतु की जड़-जैसी सहायता अनेक हेतुओं से साथ मिल सकती है। अधिपति की प्रधानता में एक अग्रणी होता है। इसलिए चार सम्भव सहजात अधिपतियों की सूची को एक ही क्षण चार प्रधानों की सूची नहीं बना सकते।</p>
+<p>किसी विषय को महत्त्व देना केवल श्रद्धापूर्ण सम्मान नहीं है। आस्वादन और न छोड़ने की आसक्ति से भी विषय प्रधान बनता है। इसीलिए कुशल धर्म या विपाक भी लोभसहगत चित्त का आलम्बन-अधिपति हो सकता है। सामान्य आलम्बन-प्रत्यय की पिछली सूची इस अधिक विशिष्ट सम्बन्ध से व्यापक है।</p>
+<h2 id="section-8">आवश्यक टीका-संदर्भ और व्याख्यात्मक सीमा</h2>
+<p>स्थानीय पट्ठान-मूलटीका, अधिपति-प्रत्यय-निर्देश §३, ‘महत्त्व देकर’ में कुशल–अव्याकृत के सम्मान और आस्वादन के ढंग अलग खोलती है। ‘मिथ्यात्व-नियत’ चित्तों की विशेष प्रबलता भी बताती है; उसे सभी अकुशल चित्तों की अनिवार्य विशेषता न मानें।</p>
+<p>क्रिया-धर्मों का ‘केवल लोभसहगत अकुशल’ के लिए आलम्बन-अधिपति होना टीका में स्वयं विचार का विषय है। वह दूसरे सन्तान के क्रिया-धर्मों के आस्वादन तथा भविष्य के क्रिया-धर्मों की अपेक्षा जैसे स्पष्टीकरण देखती है, फिर आवर्जन-क्रिया की उपलब्धता के कारण इस कथन को और विचारणीय कहती है। इसलिए ऊपर अट्ठकथा की सीमा सुरक्षित है; टीका में उठे प्रश्न को हल हो चुका निष्कर्ष नहीं बनाया गया है।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/atta-ap-pp#p1975">Tipitaka.app — अधिपति-प्रत्यय का विस्तृत निर्देश</a>। पुस्तक <code>atta-ap-pp</code>, सुरक्षित snapshot के स्थान <code>p1975–p1981</code>। स्रोत SHA-256: <code>d271c7dff1a4b7e5d0bd3f0a525cb4d61528b8e2b0fd562b5f419d3c8c1c19d1</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="226-Patthana-arammana-citta-vibhaga.html"><small>← पिछला पाठ</small><span>आलम्बन और उसे ग्रहण करने वाला चित्त — वर्गों का अलग-अलग सम्बन्ध</span></a><a class="up" href="index.html">अट्ठकथा की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>अट्ठकथा का हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
