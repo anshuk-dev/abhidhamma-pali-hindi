@@ -1,6 +1,6 @@
 # पट्ठान की अट्ठकथा
 
-पट्ठान-अट्ठकथा · 101 हिंदी पाठ · जारी · स्रोत-कवरेज ७०.८% · शेष २९.२%।
+पट्ठान-अट्ठकथा · 111 हिंदी पाठ · जारी · स्रोत-कवरेज ७४.२% · शेष २५.८%।
 
 [सातों अट्ठकथाओं की सूची](../../README.md)
 
@@ -107,3 +107,13 @@
 | 99 | [पश्चाज्जात से अविगत तक — गणनाओं का समेकन](../../03-pancappakarana/hindi/311-Patthana-ganana-pacchajata-avigata.md) |
 | 100 | [हेतु के साथ प्रत्ययों का संयोजन — समान कार्य और विरोध की पहचान](../../03-pancappakarana/hindi/312-Patthana-hetu-ghatana-sabhaga.md) |
 | 101 | [हेतु-मूलक बहु-प्रत्यय संयोजन — कौन-से उत्तर बचते हैं?](../../03-pancappakarana/hindi/313-Patthana-hetu-ghatana-vibhaga.md) |
+| 102 | [आरम्मण-मूलक संयोजन — विषय और आधार का एक साथ कार्य करना](../../03-pancappakarana/hindi/314-Patthana-arammana-mulaka-ghatana.md) |
+| 103 | [अधिपति-मूलक संयोजन — सहजात प्रधानता और विषय की प्रधानता](../../03-pancappakarana/hindi/315-Patthana-adhipati-mulaka-ghatana.md) |
+| 104 | [अनन्तर, सहजात और अन्योन्य के संयोजन — रूप और अरूप का चयन](../../03-pancappakarana/hindi/316-Patthana-anantara-sahajata-ghatana.md) |
+| 105 | [निःश्रय-मूलक बीस संयोजन — सहजात और पूर्वजात आधार](../../03-pancappakarana/hindi/317-Patthana-nissaya-mulaka-ghatana.md) |
+| 106 | [उपनिःश्रय-मूलक संयोजन — विषय, क्रम और प्रभावी कारण](../../03-pancappakarana/hindi/318-Patthana-upanissaya-mulaka-ghatana.md) |
+| 107 | [पूर्वजात से विपाक तक — पहले, बाद और कर्म के संयोजन](../../03-pancappakarana/hindi/319-Patthana-purejata-kamma-ghatana.md) |
+| 108 | [आहार-मूलक चौंतीस संयोजन — चार आहारों के अलग कार्य](../../03-pancappakarana/hindi/320-Patthana-ahara-mulaka-ghatana.md) |
+| 109 | [इन्द्रिय, झान और मार्ग — अनेक कार्यों के अनुसार संयोजन](../../03-pancappakarana/hindi/321-Patthana-indriya-jhana-magga-ghatana.md) |
+| 110 | [सम्प्रयुक्त से अविगत तक — मिश्रित संयोजनों की अंतिम गणना](../../03-pancappakarana/hindi/322-Patthana-vippayutta-atthi-ghatana.md) |
+| 111 | [अनुलोम-गणना का समापन — १०३ प्रकीर्णक और ३१२ सहजात संयोजन](../../03-pancappakarana/hindi/323-Patthana-anuloma-ghatana-samapana.md) |

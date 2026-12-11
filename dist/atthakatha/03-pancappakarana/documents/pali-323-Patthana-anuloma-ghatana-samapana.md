@@ -1,0 +1,12 @@
+# अनुलोम-गणना का समापन — १०३ प्रकीर्णक और ३१२ सहजात संयोजन
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-2419"></span>
+Yāni panetāni imasmiṃ pañhāvāre ghaṭanāni vuttāni, tāni sabbānipi duvidhāniyeva – pakiṇṇakato sahajātato ca. Tattha sabbesampi ārammaṇamūlakādīnaṃ ādito sahajātaṃ aggahetvā vuttāni **pakiṇṇakāni** nāma. Tāni ārammaṇamūlake pañcapi, adhipatimūlake cha, anantaramūlake tīṇipi, tathā samanantaramūlake, nissayamūlake dasa, upanissayamūlake satta, purejātamūlake satta, pacchājātamūlake ekameva, tathā āsevanamūlake, kammamūlake dve, āhāramūlake ekaṃ, indriyamūlake cattāri, vippayuttamūlake nava, atthimūlake ekūnavīsati, natthimūlake tīṇipi, tathāvigatamūlake. Avigatamūlake ekūnavīsatīti sabbānipi satañceva tīṇi ca honti. Sahajātanissayabhāvena panetāni pakiṇṇakānīti vuttāni.
+
+<span class="unit-anchor" id="source-2420"></span>
+Yāni  pana sahajātaṃ labbhanti, tāni **sahajātaghaṭanāni** nāmāti vuccanti. Tāni ārammaṇamūlake anantarasamanantarapurejātapacchājātaāsevananatthivigatamūlakesu na labbhanti. Na hi te paccayā sahajātānaṃ paccayā honti. Yathā ca sahajātānaṃ na honti, tathā hetusahajātaaññamaññavipākajhānamaggasampayuttapaccayā. Asahajātānanti hetumūlake sabbāni catuvīsatipi ghaṭanāni sahajātaghaṭanāneva. Tathā adhipatimūlake catuvīsati, sahajātamūlake dasapi, aññamaññamūlake chapi, nissayamūlake dasa, kammamūlake nava, vipākamūlake pañcapi, āhāramūlake tettiṃsa, indriyamūlake dvāsattati jhānamūlake chattiṃsāpi, maggamūlake sattapaññāsampi, sampayuttamūlake dvepi, vippayuttamūlake cattāri, atthimūlake dasa, avigatamūlake dasāti sabbānipi tīṇi satāni dvādasa ca honti. Iti purimāni sataṃ tīṇi ca imāni ca dvādasuttarāni tīṇi satānīti sabbānipi pañcadasādhikāni cattāri ghaṭanasatāni pañhāvāre āgatāni. Tesu ye ye paccayadhammā nāmavasena na pākaṭā hutvā paññāyanti, tepi hetumūlakādīnaṃ nayānaṃ ādito vipākāvipākasāmaññato vuttesu ghaṭanesu dassetabbā. Dvādaseva hi hetū cha ārammaṇā cattāro adhipatayo cattāro āhārā vīsati indriyāni satta jhānaṅgāni dvādasa maggaṅgānīti ete paccayadhammā nāma. Tesu ye ye dhammā ekantena kusalā, ekanteneva akusalā, ekantena kusalavipākā, ekantenevākusalavipākā, ekanteneva  vipākā, ekanteneva avipākā te te sādhukaṃ sallakkhetvā ye tattha vipākā, te vipākaghaṭanesu, ye avipākā, te avipākaghaṭanesu yathāyogaṃ yojetabbāti.
+
+<span class="unit-anchor" id="source-2421"></span>
+Pañhāvārassa ghaṭane anulomagaṇanā.
