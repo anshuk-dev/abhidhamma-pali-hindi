@@ -1,6 +1,6 @@
 # पट्ठान की अट्ठकथा
 
-पट्ठान-अट्ठकथा · 94 हिंदी पाठ · जारी · स्रोत-कवरेज ६७.२% · शेष ३२.८%।
+पट्ठान-अट्ठकथा · 101 हिंदी पाठ · जारी · स्रोत-कवरेज ७०.८% · शेष २९.२%।
 
 [सातों अट्ठकथाओं की सूची](../../README.md)
 
@@ -100,3 +100,10 @@
 | 92 | [साधना की तैयारी और गुणों का अभिमान — उपनिःश्रय की अलग दिशाएँ](../../03-pancappakarana/hindi/304-Patthana-upanissaya-parikamma-mana.md) |
 | 93 | [गुणों के सहारे सुख–दुःख और कर्म का फल — उपनिःश्रय की सीमा](../../03-pancappakarana/hindi/305-Patthana-upanissaya-kayika-kamma.md) |
 | 94 | [अकुशल की आगे की कड़ियाँ — राग, हिंसा और बलवान कारण](../../03-pancappakarana/hindi/306-Patthana-upanissaya-akusala-parampara.md) |
+| 95 | [राग से कुशल का उपनिःश्रय — प्रयोजन और परिणाम का भेद](../../03-pancappakarana/hindi/307-Patthana-upanissaya-raga-kusala.md) |
+| 96 | [सुख-दुःख, ऋतु और जीवन-सुविधाएँ — उपनिःश्रय के तेईस विन्यास](../../03-pancappakarana/hindi/308-Patthana-upanissaya-sukha-dukkha.md) |
+| 97 | [पूर्वजात से आहार तक — आधार, सहारा और उत्पत्ति में भेद](../../03-pancappakarana/hindi/309-Patthana-purejata-ahara-paccaya.md) |
+| 98 | [प्रश्नवार की अनुलोम-गणना — हेतु से उपनिःश्रय तक](../../03-pancappakarana/hindi/310-Patthana-ganana-hetu-upanissaya.md) |
+| 99 | [पश्चाज्जात से अविगत तक — गणनाओं का समेकन](../../03-pancappakarana/hindi/311-Patthana-ganana-pacchajata-avigata.md) |
+| 100 | [हेतु के साथ प्रत्ययों का संयोजन — समान कार्य और विरोध की पहचान](../../03-pancappakarana/hindi/312-Patthana-hetu-ghatana-sabhaga.md) |
+| 101 | [हेतु-मूलक बहु-प्रत्यय संयोजन — कौन-से उत्तर बचते हैं?](../../03-pancappakarana/hindi/313-Patthana-hetu-ghatana-vibhaga.md) |

@@ -1,0 +1,12 @@
+# हेतु के साथ प्रत्ययों का संयोजन — समान कार्य और विरोध की पहचान
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-2389"></span>
+Ye pana paccayā yesaṃ paccayānaṃ visabhāgā vā viruddhā vā honti, te tehi saddhiṃ na yojetabbā. Seyyathidaṃ – hetupaccayassa tāva ārammaṇānantarasamanantarūpanissayapurejātapacchājātakammāsevanāhārajhānanatthivigatā  adhipatipaccaye ca ṭhapetvā vīmaṃsaṃ sesādhipatino visabhāgā, sahajātādayo sabhāgā. Kasmā? Tathā bhāvābhāvato. Hetupaccayo hi yesaṃ hetupaccayo hoti, tesaṃ sahajātādipaccayopi hoti, ārammaṇādipaccayo pana na hotīti ārammaṇādayo tassa visabhāgā nāma. Tasmā so tehi, te vā tena saddhiṃ, na yojetabbā. Purejātapacchājātasampayuttavippayuttaatthinatthivigatāvigatā ca aññamaññaviruddhā, tepi aññamaññaṃ na yojetabbā. Tattha ayojanīye vajjetvā yojanīyehi yoge ye vārā labbhanti, te saṅkhepato dassetuṃ **hetupaccayā adhipatiyā cattārī**tiādi vuttaṃ.
+
+<span class="unit-anchor" id="source-2390"></span>
+Tattha kiñcāpi hetupaccayassa adhipatinā saṃsandane ūnataragaṇanavasena sattahi vārehi bhavitabbaṃ, yasmā pana adhipatīsu vīmaṃsāva hetupaccayo, na itare, tasmā visabhāge vajjetvā sabhāgavasena ‘‘cattārī’’ti vuttaṃ. Tāni evaṃ veditabbāni – kusalo dhammo kusalassa dhammassa hetupaccayena paccayo adhipatipaccayena paccayo; kusalā vīmaṃsā sampayuttakānaṃ khandhānaṃ, kusalo dhammo abyākatassa dhammassa hetupaccayena paccayo adhipatipaccayena paccayo; kusalā vīmaṃsā cittasamuṭṭhānānaṃ rūpānaṃ, kusalo dhammo kusalassa ca abyākatassa ca dhammassa hetupaccayena paccayo adhipatipaccayena paccayo; kusalā vīmaṃsā sampayuttakānaṃ khandhānaṃ cittasamuṭṭhānānañca rūpānaṃ, abyākato dhammo abyākatassa dhammassa hetupaccayena paccayo adhipatipaccayena paccayo; vipākābyākatā kiriyābyākatā vīmaṃsā sampayuttakānaṃ khandhānaṃ cittasamuṭṭhānānañca rūpānanti. Ettha ca vipākābyākatā lokuttaratova gahetabbā. Ārammaṇapaccayaanantarapaccayādayo pana visabhāgattā na yojitā. Iminā upāyena sabbattha labbhamānañca alabbhamānañca ñatvā labbhamānavasena vārā uddharitabbā.
+
+<span class="unit-anchor" id="source-2391"></span>
+**Sahajāte**  **sattā**ti hetuyā laddhāneva. **Aññamaññe tīṇī**ti suddhikaaññamaññe laddhāneva. **Nissaye sattā**ti hetuyā laddhāneva. **Vipāke eka**nti suddhikavipāke laddhameva. **Indriyamaggesu cattārī**ti heṭṭhā vuttanayāneva. **Sampayutte tīṇī**ti suddhikasampayutte laddhāneva. **Vippayutte tīṇī**ti kusalādicittasamuṭṭhānaṃ rūpaṃ paccayuppannaṃ katvā veditabbāni. **Atthiavigatesu sattā**ti hetuyā laddhāneva.

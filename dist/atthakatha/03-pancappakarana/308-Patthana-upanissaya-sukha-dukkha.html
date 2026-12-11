@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="hi" data-book="03-pancappakarana" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>सुख-दुःख, ऋतु और जीवन-सुविधाएँ — उपनिःश्रय के तेईस विन्यास · पट्ठान — अट्ठकथा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="../books/07-patthana/style.css?v=4bbb13ee8fbb"><script src="../books/07-patthana/reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="../books/07-patthana/index.html">पट्ठान — अट्ठकथा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>सुख-दुःख, ऋतु और जीवन-सुविधाएँ — उपनिःश्रय के तेईस विन्यास</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="../books/07-patthana/index.html">पट्ठान की पाठ-सूची</a><a href="pali-308-Patthana-upanissaya-sukha-dukkha.html">मूल पाली अट्ठकथा</a><a href="documents/308-Patthana-upanissaya-sukha-dukkha.md" download>हिंदी Markdown</a></nav></div><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">पहले का अनुभव आगे किस तरह आधार बनता है?</a></li><li class="toc-h3"><a href="#section-3">सुख बनाए रखने और दुःख दूर करने से कुशल की ओर</a></li><li class="toc-h3"><a href="#section-4">तेईस प्रकार की गणना</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li></ol></details><article class="reading"><span class="unit-anchor" id="unit-2374"></span><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">पहले का अनुभव आगे किस तरह आधार बनता है?</h3>
+<p>‘शारीरिक सुख’ आदि में, सुख उत्पन्न होने पर कोई उसका आस्वाद लेता है और बार-बार वैसे ही कारणों से उसे उत्पन्न करता है। इस स्थिति में पहले का सुख बाद के सुख का उपनिःश्रय होता है।</p>
+<p>ठंड आदि के प्रसंग में आग तापने जैसी सुविधा का अत्यधिक सेवन किया जाए, तो आरम्भ का सुख बाद के दुःख का आधार बन जाता है। ‘इस युवा परिव्राजिका की रोमयुक्त बाँह का स्पर्श कितना सुखद है’—इस तरह कामभोगों में असंयत होकर डूबने वाले के लिए यहाँ का शारीरिक सुख नरक के शारीरिक दुःख का उपनिःश्रय होता है। स्वस्थ होने से सुखी व्यक्ति जब फलसमापत्ति में प्रवेश करता है, तो उसका शारीरिक सुख फलसमापत्ति का उपनिःश्रय होता है।</p>
+<p>दुःख दूर करने के लिए सुखद सुविधा लेने वाले के प्रसंग में शारीरिक दुःख शारीरिक सुख का उपनिःश्रय है। दुःख का प्रतिघात करने के लिए, भगवान की तरह रोग को दबाकर फलसमापत्ति में प्रवेश करने वाले के प्रसंग में वह फलसमापत्ति का भी उपनिःश्रय होता है।</p>
+<p>अनुकूल ऋतु शारीरिक सुख और फलसमापत्ति, दोनों का उपनिःश्रय है; प्रतिकूल ऋतु दुःख का। लेकिन कोई प्रतिकूल ऋतु का प्रभाव पार करके समापत्ति से उत्पन्न रूप के कारण होने वाला सुख अनुभव करना चाहता है, तो उसके लिए प्रतिकूल ऋतु भी फलसमापत्ति का प्रत्यय होती है। भोजन और शयनासन के सम्बन्ध में भी यही रीति है।</p>
+<p>फिर से आए ‘शारीरिक सुख’ आदि पद पहले कही स्थितियों को केवल एक साथ रखते हैं। उनका प्रत्यय होना पहले बताई रीति से ही समझना चाहिए।</p>
+<p>‘फलसमापत्ति शारीरिक सुख का’ में समापत्ति से उत्पन्न रूप के कारण होने वाला सुख अभिप्रेत है। व्यक्ति उस सुख का अनुभव समापत्ति से निकलने के बाद करता है।</p>
+<h3 id="section-3">सुख बनाए रखने और दुःख दूर करने से कुशल की ओर</h3>
+<p>‘शारीरिक सुख का आश्रय लेकर दान…’ आदि में कोई सोचता है, ‘काश, मेरा यह सुख घटे नहीं।’ यहाँ प्राप्त सुख को न खोने की इच्छा आधार है। दूसरा सोचता है, ‘काश, आगे मुझे ऐसा सुख मिले।’ यहाँ अभी अप्राप्त सुख को पाने की इच्छा आधार है।</p>
+<p>दुःख में भी दो स्थितियाँ हैं: ‘काश, मेरा यह दुःख घट जाए’—वर्तमान दुःख दूर करने की इच्छा; और ‘आगे ऐसा दुःख न उत्पन्न हो’—भविष्य में उसकी उत्पत्ति न होने की इच्छा। इस प्रकार सुख और दुःख का उपनिःश्रय होना समझना चाहिए। ऋतु, भोजन और शयनासन के विषय में वही पहले की रीति लागू है।</p>
+<p>आगे ‘शारीरिक सुख’ आदि फिर कहे गए हैं, क्योंकि सुख पाए हुए लोगों में भी श्रद्धा उत्पन्न होती है—‘मित्र मोग्गल्लान, बुद्ध की शरण जाना सचमुच अच्छा है।’ दुःख पाए हुए लोगों में भी श्रद्धा उत्पन्न होती है—‘वे भगवान निश्चय ही सम्यक्सम्बुद्ध हैं, जो ऐसे दुःख की पूर्ण परिज्ञा के लिए धर्म बताते हैं’ (उदान १८)।</p>
+<p>व्यक्ति सुख से जुड़ने और दुःख से अलग होने के लिए शील आदि की परिपूर्णता भी कर सकता है। इसलिए सुख और दुःख श्रद्धा आदि के उपनिःश्रय के रूप में दिखाए गए हैं। ऋतु आदि को भी जहाँ उचित हो, इसी तरह जोड़ना चाहिए।</p>
+<p>‘शारीरिक सुख का आश्रय लेकर प्राणघात करता है’ आदि में सुख आदि का उपनिःश्रय होना भी पहले बताई रीति के अनुसार समझना चाहिए।</p>
+<h3 id="section-4">तेईस प्रकार की गणना</h3>
+<p>इस उपनिःश्रय-विभाजन में कुशल, अकुशल और अव्याकृत का सम्बन्ध इस प्रकार है:</p>
+<table>
+<thead>
+<tr>
+<th>आधार बनने वाला धर्म</th>
+<th>जिसका आधार बनता है</th>
+<th>उपनिःश्रय के लागू प्रकारों की संख्या</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>कुशल</td>
+<td>कुशल</td>
+<td>३</td>
+</tr>
+<tr>
+<td>कुशल</td>
+<td>अकुशल</td>
+<td>२</td>
+</tr>
+<tr>
+<td>कुशल</td>
+<td>अव्याकृत</td>
+<td>३</td>
+</tr>
+<tr>
+<td>अकुशल</td>
+<td>अकुशल</td>
+<td>३</td>
+</tr>
+<tr>
+<td>अकुशल</td>
+<td>कुशल</td>
+<td>१</td>
+</tr>
+<tr>
+<td>अकुशल</td>
+<td>अव्याकृत</td>
+<td>२</td>
+</tr>
+<tr>
+<td>अव्याकृत</td>
+<td>अव्याकृत</td>
+<td>३</td>
+</tr>
+<tr>
+<td>अव्याकृत</td>
+<td>कुशल</td>
+<td>३</td>
+</tr>
+<tr>
+<td>अव्याकृत</td>
+<td>अकुशल</td>
+<td>३</td>
+</tr>
+</tbody>
+</table>
+<p>इस प्रकार कुशल के आठ, अकुशल के छह और अव्याकृत के नौ विन्यास होते हैं। कुल मिलाकर उपनिःश्रय का तेईस प्रकार से विभाजन किया गया है।</p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>सुख हमेशा आगे सुख ही नहीं लाता, और दुःख हमेशा आगे दुःख ही नहीं लाता। अनुभव के प्रति आस्वाद, संयम, अतिसेवन, उससे छुटकारा पाने की इच्छा और साधना की प्रवृत्ति—इनके अनुसार अगला सम्बन्ध बदलता है। इसी तरह अनुकूल परिस्थिति सीधे सुविधा देती है, जबकि प्रतिकूल परिस्थिति उससे पार जाने की प्रेरणा देकर समापत्ति का आधार बन सकती है।</p>
+<p>अन्त की तेईस की गणना तेईस अलग पदार्थ नहीं गिनती। वह कुशल आदि के बीच सम्बन्ध की दिशा और उस दिशा में लागू उपनिःश्रय-प्रकारों को जोड़ती है।</p>
+<h2 id="section-6">प्रमुख पारिभाषिक शब्द</h2>
+<p><strong>उपनिःश्रय के तीन प्रकार:</strong> पूर्ववर्ती व्याख्या के अनुसार आरम्मणोपनिःश्रय, अनन्तरोपनिःश्रय और प्रकृतोपनिःश्रय। तालिका में ‘तीन’ से इन तीनों का लागू होना अभिप्रेत है; ‘दो’ या ‘एक’ से उस सम्बन्ध में लागू प्रकारों की संख्या।</p>
+<p><strong>ऋतु, भोजन और शयनासन:</strong> यहाँ साधना तथा शारीरिक सुख-दुःख पर प्रभाव डालने वाली जलवायु, आहार और रहने-विश्राम करने की सुविधाएँ हैं। नरक-विपाक वाला उदाहरण ग्रंथ के कर्मफल-प्रतिपादन के अन्तर्गत है।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/atta-ap-pp#p2374">Tipitaka.app — शारीरिक सुख आदि का उपनिःश्रय</a>। पुस्तक <code>atta-ap-pp</code>, सुरक्षित snapshot के स्थान <code>p2374–p2376</code>। स्रोत SHA-256: <code>d271c7dff1a4b7e5d0bd3f0a525cb4d61528b8e2b0fd562b5f419d3c8c1c19d1</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="307-Patthana-upanissaya-raga-kusala.html"><small>← पिछला पाठ</small><span>राग से कुशल का उपनिःश्रय — प्रयोजन और परिणाम का भेद</span></a><a class="next" rel="next" href="309-Patthana-purejata-ahara-paccaya.html"><small>अगला पाठ →</small><span>पूर्वजात से आहार तक — आधार, सहारा और उत्पत्ति में भेद</span></a><a class="up" href="../books/07-patthana/index.html">पट्ठान की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>अट्ठकथा का हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
