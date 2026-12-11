@@ -1,6 +1,6 @@
 # पट्ठान की अट्ठकथा
 
-पट्ठान-अट्ठकथा · 111 हिंदी पाठ · जारी · स्रोत-कवरेज ७४.२% · शेष २५.८%।
+पट्ठान-अट्ठकथा · 123 हिंदी पाठ · जारी · स्रोत-कवरेज ७९.२% · शेष २०.८%।
 
 [सातों अट्ठकथाओं की सूची](../../README.md)
 
@@ -117,3 +117,15 @@
 | 109 | [इन्द्रिय, झान और मार्ग — अनेक कार्यों के अनुसार संयोजन](../../03-pancappakarana/hindi/321-Patthana-indriya-jhana-magga-ghatana.md) |
 | 110 | [सम्प्रयुक्त से अविगत तक — मिश्रित संयोजनों की अंतिम गणना](../../03-pancappakarana/hindi/322-Patthana-vippayutta-atthi-ghatana.md) |
 | 111 | [अनुलोम-गणना का समापन — १०३ प्रकीर्णक और ३१२ सहजात संयोजन](../../03-pancappakarana/hindi/323-Patthana-anuloma-ghatana-samapana.md) |
+| 112 | [प्रत्यनीक-उद्धार — चौबीस प्रत्ययों का आठ में संग्रह](../../03-pancappakarana/hindi/324-Patthana-paccaniya-attha-sangaha.md) |
+| 113 | [आठ संग्रह-प्रत्ययों का विभाजन — कौन-सा कार्य कहाँ आता है?](../../03-pancappakarana/hindi/325-Patthana-attha-paccaya-vibhaga.md) |
+| 114 | [पन्द्रह प्रश्न और निषेध का नियम — उत्तर कब बचता है?](../../03-pancappakarana/hindi/326-Patthana-pannarsa-panha-niyama.md) |
+| 115 | [कुशल से कुशल और अकुशल — संक्षिप्त उत्तर को खोलना](../../03-pancappakarana/hindi/327-Patthana-kusala-paccaniya-vibhaga.md) |
+| 116 | [कुशल से अव्याकृत और संयुक्त फल — अठारह और दस का विभाजन](../../03-pancappakarana/hindi/328-Patthana-kusala-abyakata-paccaniya.md) |
+| 117 | [अव्याकृत-मूलक तीन प्रश्न — तेईस और बारह प्रत्ययों का संग्रह](../../03-pancappakarana/hindi/329-Patthana-abyakata-paccaniya-vibhaga.md) |
+| 118 | [संयुक्त आधारों के प्रश्न — ‘सहजात’ कहने का अलग आशय](../../03-pancappakarana/hindi/330-Patthana-missaka-paccaniya-uddhara.md) |
+| 119 | [प्रत्यनीक-गणना का आरम्भ — सहजात के निषेध में चार उत्तर क्यों हटते हैं?](../../03-pancappakarana/hindi/331-Patthana-nahetu-nasahajata-ganana.md) |
+| 120 | [ग्यारह, तेरह, पन्द्रह और नौ — अलग निषेधों का अलग परिणाम](../../03-pancappakarana/hindi/332-Patthana-nisedha-ekadasa-nava.md) |
+| 121 | [न-हेतु-मूलक संयुक्त निषेध — पन्द्रह से एक तक](../../03-pancappakarana/hindi/333-Patthana-nahetu-bahumulaka.md) |
+| 122 | [दूसरे निषेधों को मूल बनाना — क्रम बदले, सम्बन्ध की शर्त वही रहे](../../03-pancappakarana/hindi/334-Patthana-arammana-ahara-nisedha.md) |
+| 123 | [प्रत्यनीक-गणना का समापन — बचे हुए कार्य से उत्तर बनाना](../../03-pancappakarana/hindi/335-Patthana-paccaniya-ganana-samapana.md) |
