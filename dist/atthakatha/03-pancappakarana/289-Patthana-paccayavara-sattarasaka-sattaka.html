@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="hi" data-book="03-pancappakarana" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>प्रत्ययवार की गणना — सत्रह, सात और एक · पञ्चप्रकरण-अट्ठकथा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">अट्ठकथा</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">पञ्चप्रकरण-अट्ठकथा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>प्रत्ययवार की गणना — सत्रह, सात और एक</h1></div>
+<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-289-Patthana-paccayavara-sattarasaka-sattaka.html">मूल पाली अट्ठकथा</a><a href="documents/289-Patthana-paccayavara-sattarasaka-sattaka.md" download>हिंदी Markdown</a></nav></div><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">हेतु के सत्रह उत्तर</a></li><li class="toc-h3"><a href="#section-3">आलम्बन के सात और विपाक का एक</a></li><li class="toc-h3"><a href="#section-4">प्रतिलोम का आरम्भ</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li></ol></details><article class="reading"><span class="unit-anchor" id="unit-2304"></span><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">हेतु के सत्रह उत्तर</h3>
+<p>उपलब्ध उत्तरों को संख्या से दिखाने के लिए ‘हेतु में सत्रह’ आदि कहा गया है। सत्रह इस प्रकार समझने चाहिए:</p>
+<table>
+<thead>
+<tr>
+<th>प्रत्यय के रूप में लिया गया विभाग</th>
+<th>प्रत्ययोत्पन्न विभाग</th>
+<th>उत्तर</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>कुशल</td>
+<td>कुशल; अव्याकृत; कुशल–अव्याकृत</td>
+<td>३</td>
+</tr>
+<tr>
+<td>अकुशल</td>
+<td>अकुशल; अव्याकृत; अकुशल–अव्याकृत</td>
+<td>३</td>
+</tr>
+<tr>
+<td>अव्याकृत</td>
+<td>अव्याकृत; कुशल; अकुशल; कुशल–अव्याकृत; अकुशल–अव्याकृत</td>
+<td>५</td>
+</tr>
+<tr>
+<td>कुशल–अव्याकृत</td>
+<td>कुशल; अव्याकृत; कुशल–अव्याकृत</td>
+<td>३</td>
+</tr>
+<tr>
+<td>अकुशल–अव्याकृत</td>
+<td>अकुशल; अव्याकृत; अकुशल–अव्याकृत</td>
+<td>३</td>
+</tr>
+</tbody>
+</table>
+<p>कुशल के पहले तीन में एक आधार और एक समाप्ति वाले दो उत्तर तथा एक आधार और दो समाप्तियों वाला एक उत्तर है। अकुशल में भी यही है। अन्य विभागों को मिलाकर कुल सत्रह होते हैं।</p>
+<h3 id="section-3">आलम्बन के सात और विपाक का एक</h3>
+<p>‘आलम्बन में सात’ इस प्रकार हैं:</p>
+<ol>
+<li>कुशल से कुशल।</li>
+<li>अकुशल से अकुशल।</li>
+<li>अव्याकृत से अव्याकृत।</li>
+<li>अव्याकृत से कुशल।</li>
+<li>अव्याकृत से अकुशल।</li>
+<li>कुशल–अव्याकृत से कुशल।</li>
+<li>अकुशल–अव्याकृत से अकुशल।</li>
+</ol>
+<p>‘विपाक में एक’ केवल अव्याकृत से अव्याकृत है। इस प्रकार सत्रह, सात और एक—तीन उत्तर-सीमाएँ हैं। बारह सत्रह-उत्तर समूह, दस सात-उत्तर समूह और एक एक-उत्तर समूह हैं। इन्हें भलीभाँति पहचानकर आगे युगल, त्रिक आदि में प्रत्ययों को मिलाते समय कम संख्या वाले के अनुसार गणना समझनी चाहिए।</p>
+<p>इन संख्याओं से द्विमूलक आदि की उत्तर-सीमाएँ जानी जा सकती हैं। इसलिए ‘कुशल धर्म को प्रत्यय बनाकर कुशल धर्म…’ को फिर विस्तार से कहे बिना ‘हेतु-प्रत्यय से, आलम्बन में सात’ आदि से संख्या दिखाई गई है।</p>
+<p>उसका विस्तार है: कुशल धर्म को प्रत्यय बनाकर कुशल धर्म हेतु और आलम्बन-प्रत्यय से उत्पन्न होता है; एक कुशल स्कन्ध को प्रत्यय बनाकर तीन स्कन्ध उत्पन्न होते हैं। इसी रीति से आलम्बन में उपलब्ध उत्तरों का विस्तार करना चाहिए। अनुलोम की रीति अभी इतनी है।</p>
+<h3 id="section-4">प्रतिलोम का आरम्भ</h3>
+<p>प्रतिलोम में आरम्भिक नहेतु-प्रसंग में कुशल नहीं मिलता। इसलिए अकुशल से आरम्भ करके उत्तर दिया गया है: ‘अकुशल धर्म को प्रत्यय बनाकर…’। वह मूल-पाठ के अनुसार आगे चलता है। यहाँ जो कहना आवश्यक था, वह प्रतीत्यवार के प्रतिलोम में कहा जा चुका है।</p>
+<p>प्रतिलोम में उपलब्ध उत्तरों की सीमा संख्या से दिखाने के लिए ‘नहेतु में चार’ आदि कहा गया है। चार, सत्रह, सात, पाँच, तीन और एक—छह सीमाएँ हैं। इनके अनुसार युगल, त्रिक आदि में मिलान की गणना समझनी चाहिए। सत्रह उत्तर पाने वाला प्रत्यय समान से मिले, तो सत्रह; कम संख्या वालों से मिले, तो शेष सीमाओं के अनुसार उत्तर मिलते हैं। अन्य में भी अधिक सीमा हटाकर समान या कम सीमाएँ समझनी चाहिए।</p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>पूर्वजात आधार जुड़ने से अव्याकृत को आधार बनाकर कुशल या अकुशल की उत्पत्ति भी उत्तरों में आती है। इसीलिए यहाँ हेतु में सत्रह और आलम्बन में सात हैं। सारणी के प्रत्येक खाने में वास्तविक धर्मों का अलग विस्तार हो सकता है; वह एक व्यक्ति या स्थायी सत्ता का सम्बन्ध नहीं है।</p>
+<p>अनुलोम के समूहों का जोड़ १२ × १७ + १० × ७ + १ = २७५ उत्तर-रचनाएँ है। प्रतिलोम की छह सीमाएँ आगे उपलब्ध और अनुपलब्ध धर्मों के साथ मिलाकर देखनी होंगी। केवल सबसे छोटी लिखी संख्या लेने से हर उत्तर निश्चित नहीं होता; अगला अंश यही सीमा समझाता है।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/atta-ap-pp#p2304">Tipitaka.app — प्रत्ययवार की उत्तर-संख्या</a>। पुस्तक <code>atta-ap-pp</code>, सुरक्षित snapshot के स्थान <code>p2304–p2309</code>। स्रोत SHA-256: <code>d271c7dff1a4b7e5d0bd3f0a525cb4d61528b8e2b0fd562b5f419d3c8c1c19d1</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="288-Patthana-paccayavara-paccaya-bheda.html"><small>← पिछला पाठ</small><span>प्रत्ययवार के विशेष भेद — रूप, विपाक और अलग-अलग उत्तर-क्षेत्र</span></a><a class="next" rel="next" href="290-Patthana-paccayavara-paccaniya-samapana.html"><small>अगला पाठ →</small><span>प्रत्ययवार का प्रतिलोम — असंगत उत्तर हटाकर गणना करना</span></a><a class="up" href="index.html">अट्ठकथा की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>अट्ठकथा का हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
