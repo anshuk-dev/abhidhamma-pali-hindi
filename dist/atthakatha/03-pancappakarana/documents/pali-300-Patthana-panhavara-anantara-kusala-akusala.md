@@ -1,0 +1,9 @@
+# चित्तों के अनुसार अनन्तर — कुशल और अकुशल के बाद के चित्त
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-2353"></span>
+Na kevalañca samasaṭṭhividheneva, bahuvidhenāpi labhateva. Kathaṃ? Kāmāvacarapaṭhamamahākusalacittaṃ tāva attano, catunnañca rūpāvacarakusalānaṃ pādakayogena soḷasannaṃ somanassalokuttarānanti ekavīsatiyā ca kusalānaṃ, javanapariyosāne tadārammaṇabhavaṅgavasena uppajjamānānaṃ ekādasannaṃ kāmāvacaravipākānaṃ, bhavaṅgavaseneva pavattānaṃ rūpāvacarārūpāvacaravipākānaṃ, phalasamāpattivasena pavattānaṃ dvādasannaṃ lokuttaravipākānanti  evaṃ ekavīsatiyā kusalānaṃ; dvattiṃsāya vipākānanti tepaññāsāya cittānaṃ anantarapaccayo hoti. Tathā dutiyakusalacittaṃ. Tatiyacatutthāni pana ṭhapetvā uparibhūmakakusalāni ca lokuttaravipākāni ca sesaekavīsaticittānaṃ. Pañcamachaṭṭhāni attano ca, navannañca uparibhūmakaupekkhākusalānaṃ, tevīsatiyā ca vipākānanti tettiṃsāya. Sattamaaṭṭhamāni ekavīsatiyāva.
+
+<span class="unit-anchor" id="source-2354"></span>
+Pañca rūpāvacarakusalāni attano attano pacchimānaṃ rūpāvacarakusalānaṃ, catunnampi ñāṇasampayuttamahāvipākānaṃ, pañcannaṃ rūpāvacaravipākānañcāti dasannaṃ. Eteneva ca nayena arūpāvacarakusalesu paṭhamaṃ attano vipākena saddhiṃ ekādasannaṃ, dutiyaṃ dvādasannaṃ, tatiyaṃ terasannaṃ, catutthaṃ cuddasannaṃ phalasamāpattiyā cāti pannarasannaṃ lokuttarakusalaṃ attano attano vipākasseva. Aṭṭhasu lobhasahagatesu ekekaṃ akusalaṃ ekādasannaṃ kāmāvacaravipākamanoviññāṇadhātūnaṃ navannaṃ, mahaggatavipākānaṃ attano attano pacchimassa cāti ekavīsatiyā. Dve domanassasahagatāni upekkhāsahagatānaṃ channaṃ kāmāvacaravipākamanoviññāṇadhātūnaṃ attano pacchimassa cāti sattannaṃ. Vicikicchuddhaccasahagatadvayaṃ somanassasahagatāhetukavipākena saddhiṃ ekādasannaṃ kāmāvacaravipākamanoviññāṇadhātūnaṃ navannaṃ rūpāvacarārūpāvacaravipākānaṃ attano pacchimassa cāti ekavīsatiyā.
