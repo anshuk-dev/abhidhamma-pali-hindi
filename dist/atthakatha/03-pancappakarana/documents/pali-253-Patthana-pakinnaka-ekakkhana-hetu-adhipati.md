@@ -1,0 +1,9 @@
+# एक ही क्षण में अनेक प्रत्यय — हेतु, आलम्बन और अधिपति
+
+पाली अट्ठकथा का संबंधित अंश।
+
+<span class="unit-anchor" id="source-2088"></span>
+**Ekapaccayassa anekapaccayabhāvato**ti hetupaccayādīsu yassa kassaci ekassa paccayassa yenākārena yenatthena yo paccayuppannānaṃ paccayo hoti, taṃ ākāraṃ taṃ atthaṃ avijahitvāva aññehipi yehākārehi yehi atthehi so tasmiññeva khaṇe tesaṃ dhammānaṃ anekapaccayabhāvaṃ gacchati, tato anekapaccayabhāvato tassa vinicchayo veditabboti attho. Seyyathidaṃ – amoho hetupaccayo, so hetupaccayattaṃ avijahantova adhipatisahajātaaññamaññanissayavipākaindriyamaggasampayuttavippayuttaatthiavigatānaṃ vasena aparehipi ekādasahākārehi anekapaccayabhāvaṃ gacchati. Alobhādosā tato adhipatiindriyamaggapaccaye tayo apanetvā sesānaṃ vasena anekapaccayabhāvaṃ gacchanti. Idaṃ vipākahetūsuyeva labbhati, kusalakiriyesu pana vipākapaccayatā parihāyati. Lobhadosamohā te tayo vipākañcāti cattāro apanetvā sesānaṃ vasena anekapaccayabhāvaṃ gacchanti.
+
+<span class="unit-anchor" id="source-2089"></span>
+Ārammaṇapaccayo taṃ ārammaṇapaccayattaṃ avijahantaṃyeva ārammaṇādhipatinissayaupanissayapurejātavippayuttaatthiavigatānaṃ vasena aparehipi sattahākārehi anekapaccayabhāvaṃ gacchati. Ayamettha ukkaṭṭhaparicchedo, arūpadhammānaṃ pana atītānāgatānaṃ vā rūpadhammānaṃ ārammaṇapaccayabhāve sati ārammaṇādhipatiārammaṇūpanissayamattaññeva uttari  labbhati. Adhipatipaccaye vīmaṃsā amohasadisā. Chando adhipatipaccayo adhipatipaccayattaṃ avijahantova sahajātaaññamaññanissayavipākasampayuttavippayuttaatthiavigatānaṃ vasena aparehipi aṭṭhahākārehi anekapaccayabhāvaṃ gacchati. Vīriyaṃ tesañceva indriyamaggapaccayānañcāti imesaṃ vasena aparehipi dasahākārehi anekapaccayabhāvaṃ gacchati. Cittaṃ tato maggapaccayaṃ apanetvā āhārapaccayaṃ pakkhipitvā imesaṃ vasena adhipatipaccayato uttari dasahākārehi anekapaccayabhāvaṃ gacchati. Ārammaṇādhipatino pana heṭṭhā ārammaṇapaccaye vuttanayeneva anekapaccayabhāvo veditabbo.
