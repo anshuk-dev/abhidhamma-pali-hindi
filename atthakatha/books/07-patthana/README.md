@@ -1,6 +1,6 @@
 # पट्ठान की अट्ठकथा
 
-पट्ठान-अट्ठकथा · 123 हिंदी पाठ · जारी · स्रोत-कवरेज ७९.२% · शेष २०.८%।
+पट्ठान-अट्ठकथा · 133 हिंदी पाठ · जारी · स्रोत-कवरेज ८४.०% · शेष १६.०%।
 
 [सातों अट्ठकथाओं की सूची](../../README.md)
 
@@ -129,3 +129,13 @@
 | 121 | [न-हेतु-मूलक संयुक्त निषेध — पन्द्रह से एक तक](../../03-pancappakarana/hindi/333-Patthana-nahetu-bahumulaka.md) |
 | 122 | [दूसरे निषेधों को मूल बनाना — क्रम बदले, सम्बन्ध की शर्त वही रहे](../../03-pancappakarana/hindi/334-Patthana-arammana-ahara-nisedha.md) |
 | 123 | [प्रत्यनीक-गणना का समापन — बचे हुए कार्य से उत्तर बनाना](../../03-pancappakarana/hindi/335-Patthana-paccaniya-ganana-samapana.md) |
+| 124 | [अनुलोम–प्रत्यनीक — स्वीकृत और निषिद्ध प्रत्ययों में समान उत्तर खोजना](../../03-pancappakarana/hindi/336-Patthana-anuloma-paccaniya-niyama.md) |
+| 125 | [अनुलोम–प्रत्यनीक के संयोजन — एक ही प्रत्यय स्वीकार और निषिद्ध नहीं](../../03-pancappakarana/hindi/337-Patthana-anuloma-paccaniya-ghatana.md) |
+| 126 | [प्रत्यनीक–अनुलोम — पहले निषेध, फिर स्वीकृत सम्बन्ध](../../03-pancappakarana/hindi/338-Patthana-paccaniya-anuloma-niyama.md) |
+| 127 | [निषेध के बाद कौन-से प्रत्यय स्वीकार किए जा सकते हैं?](../../03-pancappakarana/hindi/339-Patthana-paccaniya-anuloma-avirodha.md) |
+| 128 | [अन्योन्य और आहार के निषेध — बचे हुए सहायक धर्म](../../03-pancappakarana/hindi/340-Patthana-naannamanna-nahara-anuloma.md) |
+| 129 | [प्रत्यनीक–अनुलोम और कुशल-तिक का समापन](../../03-pancappakarana/hindi/341-Patthana-kusalattika-samapana.md) |
+| 130 | [वेदना-तिक का आरम्भ — वेदना से जुड़े धर्मों की उत्पत्ति](../../03-pancappakarana/hindi/342-Patthana-vedanattika-paticca.md) |
+| 131 | [पश्चात्ताप, भवङ्ग और व्युत्थान — प्रश्नवार के विशिष्ट पद](../../03-pancappakarana/hindi/343-Patthana-vedana-bhavanga-vutthana.md) |
+| 132 | [वेदना-तिक की गणना — नौ दिशाएँ, बीस उपनिःश्रय और ग्यारह कर्म-सम्बन्ध](../../03-pancappakarana/hindi/344-Patthana-vedana-upanissaya-kamma.md) |
+| 133 | [वेदना-तिक के संयोजन और निषेध — दुर्बल कर्म का शेष कार्य](../../03-pancappakarana/hindi/345-Patthana-vedanattika-samapana.md) |
