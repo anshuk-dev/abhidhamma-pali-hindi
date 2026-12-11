@@ -62,9 +62,10 @@ def generate(out):
   entries.append({'slug':slug,'title':title,'description':desc,'progress':progress,'complete':ready,'hindi_files':done,'reader':f'books/{slug}/index.html' if ready or reader_units.get(slug) else None})
  link_library(out)
  commentary=build_atthakatha(out)
- available_commentaries=' और '.join(e['title'] for e in commentary if e['hindi_files'])
- commentary_status=('तीनों अट्ठकथा-संग्रहों का अनुवाद पूरा है।' if all(e['complete'] for e in commentary)
-                    else f'अभी {available_commentaries} के हिंदी पाठ उपलब्ध हैं; आगे का अनुवाद जारी है।')
+ commentary_books=json.loads((out/'atthakatha/books.json').read_text())
+ completed_commentaries=sum(e['complete'] for e in commentary_books)
+ commentary_status=(f'{theme.devanagari(completed_commentaries)} अट्ठकथाओं का पूरा उपलब्ध पाठ अनूदित है। '
+                    + ('पट्ठान का अनुवाद जारी है।' if not commentary_books[-1]['complete'] else 'सातों अट्ठकथाएँ उपलब्ध हैं।'))
  rows=''
  for i,e in enumerate(entries,1):
   end=theme.badge('done','पूरा') if e['complete'] else theme.badge('progress','जारी') if e['reader'] else theme.badge('pending','अनुवाद शेष')
@@ -76,7 +77,7 @@ def generate(out):
   '<p id="search-count" aria-live="polite" data-noun="ग्रंथ">सात मूल ग्रंथ, पारम्परिक क्रम में</p>'
   f'<ol class="chapter-list book-list">{rows}</ol><p id="search-empty" hidden>इस नाम का ग्रंथ नहीं मिला।</p></section>'
   '<section class="introduction" id="atthakatha" aria-label="अट्ठकथा"><h2>अट्ठकथा</h2>'
-  '<p>मूल ग्रंथों की अर्थ-व्याख्या: अट्ठसालिनी, सम्मोहविनोदनी और पञ्चप्रकरण-अट्ठकथा। तैयार हिंदी पाठ और अध्याय-क्रम अलग विभाग में मिलेंगे।</p>'
+  '<p>धम्मसंगणी से पट्ठान तक सातों मूल ग्रंथों के अनुसार व्यवस्थित अट्ठकथाएँ। प्रत्येक पुस्तक की अलग पाठ-सूची और अनुवाद की स्थिति देखें।</p>'
   f'<p>{commentary_status}</p>'
   '<div class="start-reading"><a class="primary-link" href="atthakatha/index.html">अट्ठकथाएँ खोलें</a></div></section>'
   f'<p class="help">{HELP}</p>')
