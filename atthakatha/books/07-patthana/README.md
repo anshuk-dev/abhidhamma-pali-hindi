@@ -1,6 +1,6 @@
 # पट्ठान की अट्ठकथा
 
-पट्ठान-अट्ठकथा · 141 हिंदी पाठ · जारी · स्रोत-कवरेज ८७.८% · शेष १२.२%।
+पट्ठान-अट्ठकथा · 153 हिंदी पाठ · पूरा उपलब्ध पाठ अनूदित · स्रोत-कवरेज १००% · शेष ०।
 
 [सातों अट्ठकथाओं की सूची](../../README.md)
 
@@ -147,3 +147,15 @@
 | 139 | [सीमित और अपरिमित विषय, तथा मिथ्यात्व–सम्यक्त्व का नियाम](../../03-pancappakarana/hindi/351-Patthana-arammana-niyama-tika.md) |
 | 140 | [मार्ग को विषय बनाना, उत्पन्न धर्म और काल का तिक](../../03-pancappakarana/hindi/352-Patthana-magga-uppanna-kala.md) |
 | 141 | [आन्तरिक–बाह्य और दृश्यता — तिकपट्ठान का समापन](../../03-pancappakarana/hindi/353-Patthana-ajjhatta-tika-samapana.md) |
+| 142 | [दुकपट्ठान — किन द्विकों के उत्तर समान हैं?](../../03-pancappakarana/hindi/354-Patthana-duka-samana-vissajjana.md) |
+| 143 | [दुकपट्ठान — जहाँ प्रत्यय या उसका निषेध नहीं मिलता](../../03-pancappakarana/hindi/355-Patthana-duka-labha-alabha.md) |
+| 144 | [दुकतिकपट्ठान — सौ दुकों में बाईस तिकों का प्रवेश](../../03-pancappakarana/hindi/356-Patthana-dukatika-yojana.md) |
+| 145 | [तिकदुकपट्ठान — बाईस तिकों में सौ दुकों का प्रवेश](../../03-pancappakarana/hindi/357-Patthana-tikaduka-yojana.md) |
+| 146 | [तिकतिकपट्ठान — एक तिक को दूसरे तिक से सीमित करना](../../03-pancappakarana/hindi/358-Patthana-tikatika-yojana.md) |
+| 147 | [दुकदुकपट्ठान — द्विकों के भीतर द्विक](../../03-pancappakarana/hindi/359-Patthana-dukaduka-yojana.md) |
+| 148 | [धर्मानुलोम के छह नय — गाथा में पूरी रचना](../../03-pancappakarana/hindi/360-Patthana-dhammanuloma-cha-naya.md) |
+| 149 | [धर्मप्रत्यनीक के छह नय — ‘न कुशल’ का ठीक आशय](../../03-pancappakarana/hindi/361-Patthana-dhammapaccaniya-cha-naya.md) |
+| 150 | [धर्मानुलोम–प्रत्यनीक के छह नय — कुशल से न-कुशल की उत्पत्ति](../../03-pancappakarana/hindi/362-Patthana-dhammanuloma-paccaniya.md) |
+| 151 | [धर्मप्रत्यनीक–अनुलोम के छह नय — सहायक का निषेध, परिणाम का स्वीकार](../../03-pancappakarana/hindi/363-Patthana-dhammapaccaniya-anuloma.md) |
+| 152 | [समन्तपट्ठान महाप्रकरण — चौबीस और छियानवे की गणना](../../03-pancappakarana/hindi/364-Patthana-samanta-24-96.md) |
+| 153 | [अंतिम गाथाएँ और निगमन — पट्ठान तथा अभिधम्म-अट्ठकथा का समापन](../../03-pancappakarana/hindi/365-Patthana-nigamana-samapana.md) |
