@@ -1,6 +1,6 @@
 # पट्ठान की अट्ठकथा
 
-पट्ठान-अट्ठकथा · 133 हिंदी पाठ · जारी · स्रोत-कवरेज ८४.०% · शेष १६.०%।
+पट्ठान-अट्ठकथा · 141 हिंदी पाठ · जारी · स्रोत-कवरेज ८७.८% · शेष १२.२%।
 
 [सातों अट्ठकथाओं की सूची](../../README.md)
 
@@ -139,3 +139,11 @@
 | 131 | [पश्चात्ताप, भवङ्ग और व्युत्थान — प्रश्नवार के विशिष्ट पद](../../03-pancappakarana/hindi/343-Patthana-vedana-bhavanga-vutthana.md) |
 | 132 | [वेदना-तिक की गणना — नौ दिशाएँ, बीस उपनिःश्रय और ग्यारह कर्म-सम्बन्ध](../../03-pancappakarana/hindi/344-Patthana-vedana-upanissaya-kamma.md) |
 | 133 | [वेदना-तिक के संयोजन और निषेध — दुर्बल कर्म का शेष कार्य](../../03-pancappakarana/hindi/345-Patthana-vedanattika-samapana.md) |
+| 134 | [विपाक-तिक का आरम्भ — फल, फल देने वाला धर्म और उनसे अलग धर्म](../../03-pancappakarana/hindi/346-Patthana-vipakattika-arambha.md) |
+| 135 | [विपाक-तिक का प्रश्नवार — तदालम्बन और आगे की संक्षिप्त व्याख्या](../../03-pancappakarana/hindi/347-Patthana-vipakattika-panhavara.md) |
+| 136 | [उपादिन्न-तिक — कर्मजनित शरीर का पोषण और आहार पर मतभेद](../../03-pancappakarana/hindi/348-Patthana-upadinnattika-ahara.md) |
+| 137 | [संक्लिष्ट और वितर्क आदि तिक — पूर्ववर्ती नय और एक अपूर्ण वाक्य](../../03-pancappakarana/hindi/349-Patthana-sankilittha-vitakka.md) |
+| 138 | [दर्शन–भावना से प्रहाण, संचय और प्रशिक्षण के तिक](../../03-pancappakarana/hindi/350-Patthana-dassana-sekkha-tika.md) |
+| 139 | [सीमित और अपरिमित विषय, तथा मिथ्यात्व–सम्यक्त्व का नियाम](../../03-pancappakarana/hindi/351-Patthana-arammana-niyama-tika.md) |
+| 140 | [मार्ग को विषय बनाना, उत्पन्न धर्म और काल का तिक](../../03-pancappakarana/hindi/352-Patthana-magga-uppanna-kala.md) |
+| 141 | [आन्तरिक–बाह्य और दृश्यता — तिकपट्ठान का समापन](../../03-pancappakarana/hindi/353-Patthana-ajjhatta-tika-samapana.md) |
