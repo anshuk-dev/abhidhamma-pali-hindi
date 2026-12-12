@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 31 |
+| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 35 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā
 
-अगला स्रोत p215; शेष अनुवाद जारी।
+अगला स्रोत p244; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -161,3 +161,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 29. [आर्यसत्य का नाम और सत्य के विभिन्न अर्थ](hindi/tika-ap-vbh/029-ariyasacca-sacca-vinicchaya.md) — p195–p202।
 30. [एक अभिसमय, मार्गाङ्गों का संग्रह और कारण–फल](hindi/tika-ap-vbh/030-ekabhisamaya-hetuphala.md) — p203–p209।
 31. [निर्वाणधातु, मार्ग के अङ्ग और सत्यों की गम्भीरता](hindi/tika-ap-vbh/031-nibbana-magga-gambhirata.md) — p210–p214।
+32. [दुःख के भेद और जन्म के निर्देश का आशय](hindi/tika-ap-vbh/032-dukkhabheda-jati-niddesa.md) — p215–p222।
+33. [जन्म को दुःख का आधार कहने की उपमाएँ](hindi/tika-ap-vbh/033-jatidukkha-upama.md) — p223–p228।
+34. [जरा और मरण का निर्देश](hindi/tika-ap-vbh/034-jara-marana-niddesa.md) — p229–p238।
+35. [शोक, दौर्मनस्य और निष्पन्न–अनिष्पन्न का भेद](hindi/tika-ap-vbh/035-soka-nipphanna-vinicchaya.md) — p239–p243।
