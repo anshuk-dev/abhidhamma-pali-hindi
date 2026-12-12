@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>मोघवार, आसेवन और कर्ता के बिना चित्त का नियम · मोघवार, आसेवन और कर्ता के बिना चित्त का नियम</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">मोघवार, आसेवन और कर्ता के बिना चित्त का नियम</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>मोघवार, आसेवन और कर्ता के बिना चित्त का नियम</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-064-moghavara-asevana-niyama.html">संबंधित मूल पाली</a><a href="documents/064-moghavara-asevana-niyama.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">दूसरे मोघवार की परीक्षा</a></li><li class="toc-h3"><a href="#section-3">व्यवस्थान, आवर्जन और दूसरी सम्भावना</a></li><li class="toc-h3"><a href="#section-4">तदालम्बन के लिए भवङ्ग का प्रयोग</a></li><li class="toc-h3"><a href="#section-5">कर्ता न होने पर प्रवृत्ति कैसे</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">आवश्यक पारिभाषिक टिप्पणी</a></li><li class="toc-h2"><a href="#section-8">अनुवाद-संबंधी अनिश्चितता</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">दूसरे मोघवार की परीक्षा</h3>
+<p>इन 3 मोघवारों में दूसरे को जाँचकर ग्रहण करना चाहिए। यदि अनुलोम में वेदनात्रिक के प्रतीत्यवार आदि में “आसेवनप्रत्यय से, न मार्ग में—2” और “न मार्गप्रत्यय से, आसेवन में—2” कहा गया होता, तो वह मोघवार भी मिलता।</p>
+<p>यदि व्यवस्थान भी आसेवनप्रत्यय होता, तो वह कुशल और अकुशल का भी होता। आसेवनप्रत्यय पाने के योग्य धर्म के लिए आसेवनप्रत्यय होने वाला धर्म ऐसा नहीं है जिसे आसेवनप्रत्यय न कहा गया हो। लेकिन व्यवस्थान का कुशल और अकुशल के लिए आसेवनप्रत्ययभाव नहीं कहा गया है।</p>
+<p>“कुशल धर्म पर निर्भर करके कुशल धर्म उत्पन्न होता है, न आसेवनप्रत्यय से; अकुशल धर्म… न आसेवनप्रत्यय से”—इस वचन से उसका निषेध ही हुआ है। — पट्ठान 1.1.93।</p>
+<p>एक उत्तर यह हो सकता है: भिन्न वेदनाओं के अनुसार ऐसा कहा गया है। तब भी जैसे “आवर्जन कुशल स्कन्धों और अकुशल स्कन्धों का अनन्तरप्रत्यय है” कहा गया है, वैसे “आसेवनप्रत्यय है” भी कहना चाहिए होता। — पट्ठान 1.1.417।</p>
+<p>आपत्ति: जाति का भेद होने से नहीं कहा गया।</p>
+<p>उत्तर: भूमि से भिन्न कामावचर धर्म का रूपावचर आदि के लिए आसेवनप्रत्ययभाव है। उसी तरह जाति से भिन्न का भी होता, तो कहना चाहिए होता।</p>
+<p>और समान जाति के अनुसार जैसे “आवर्जन सहेतुक स्कन्धों का अनन्तरप्रत्यय है” कहा गया है, वैसे “आसेवनप्रत्यय है” भी कहना चाहिए होता, लेकिन नहीं कहा गया।</p>
+<p>इसलिए वेदनात्रिक की संक्षिप्त गणना का निर्धारण करते हुए “आसेवनप्रत्यय से, न मार्ग में—1; न मार्गप्रत्यय से, आसेवन में—1” ऐसा क्रम मिलता है। व्यवस्थान का आसेवनप्रत्ययभाव न होने से पूर्वोक्त प्रकार का दूसरा मोघवार जाँचना चाहिए।</p>
+<h3 id="section-3">व्यवस्थान, आवर्जन और दूसरी सम्भावना</h3>
+<p>व्यवस्थान चित्तवीथि के विपाक-सन्तान को मोड़ने से आवर्जन है। उससे भिन्न जवन का मन करने से मनसिकार भी है। इसी कारण पट्ठान में “व्यवस्थान कुशल स्कन्धों का अनन्तरप्रत्यय है” आदि न कहकर “आवर्जन” ही कहा गया है।</p>
+<p>इसलिए जो रूप आदि व्यवस्थान के बाद 4 या 5 जवनों के लिए आलम्बनपूर्वजात नहीं हो सकते, वे आवर्जन आदि के प्रत्यय भी नहीं हो सकते। यही उसका स्वभाव है।</p>
+<p>इस आधार पर जवनों की अपूर्णता से दूसरा मोघवार दिखाना उचित हो सकता है। लेकिन यह भी अट्ठकथा में नहीं आया है, इसलिए भली प्रकार विचारणीय है।</p>
+<h3 id="section-4">तदालम्बन के लिए भवङ्ग का प्रयोग</h3>
+<p>भवङ्ग जवन का अनुवर्तन करने वाला है; इसलिए “तदालम्बन भवङ्ग” कहा गया है। पट्ठान में भी कहा गया है: “सहेतुक भवङ्ग अहेतुक भवङ्ग का अनन्तरप्रत्यय है” और “अहेतुक भवङ्ग सहेतुक भवङ्ग का अनन्तरप्रत्यय है।” — पट्ठान 3.1.102।</p>
+<p>कुशल और अकुशल का विपाक केवल सुख-दुःख के विपाक तक है; वह इष्ट–अनिष्ट का विभाग नहीं करता। जवन रञ्जन, विरञ्जन आदि के अनुसार इष्ट–अनिष्ट का विभाग करता है। इसीलिए “आलम्बन के रस का अनुभव जवन ही करता है” कहा गया है।</p>
+<h3 id="section-5">कर्ता न होने पर प्रवृत्ति कैसे</h3>
+<p>कोई अलग कर्ता विद्यमान नहीं है, तो आवर्जन आदि रूप में प्रवृत्ति कैसे होती है? यह दिखाने के लिए 5 प्रकार के नियाम ग्रहण किए गए हैं। नियाम धर्मों के स्वभाव, कार्य और प्रत्ययभाव का विशेष ही है।</p>
+<p>“उस-उस के समान फल देना” का अर्थ अपने-अपने अनुरूप फल देना है। “सदृश विपाक देना” का अर्थ भी अनुरूप विपाक देना है।</p>
+<p>“यह वस्तु” का एकवचन निर्देश एक गाथा के प्रसंग के रूप में किया गया है। “जगतीप्रदेश” से पहले कहे स्थान से भिन्न कोई लोकप्रदेश भी अभिप्रेत है।</p>
+<p>काल, गति, उपधि और प्रयोग से बाधित पाप विपच न सके; केवल प्रदेश से बाधित होकर नहीं।</p>
+<p>सर्वज्ञताज्ञान का पदस्थान बनने वाली प्रतिसन्धि आदि धर्मों का नियाम, 10 सहस्र लोकधातुओं के कम्पन का प्रत्ययभाव, धर्मनियाम है।</p>
+<p>“यही यहाँ अभिप्रेत है”—इससे यह दिखाया जाता है कि आवर्जन आदि होना नियाम के अनुसार है, किसी अलग कर्ता के अनुसार नहीं।</p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>इस अंश का बड़ा भाग चित्तक्रम की एक व्याख्या की जाँच है। व्यवस्थान को आसेवनप्रत्यय मानकर बताई गई प्रवृत्ति के सामने पट्ठान की गणना और प्रत्यय-कथन की आपत्ति रखी जाती है। फिर दूसरी सम्भव व्याख्या दी जाती है, लेकिन उसे भी विचारणीय कहा जाता है। दोनों को अनुवाद में अन्तिम निर्विवाद निष्कर्ष नहीं बनाया गया है।</p>
+<p>अन्तिम प्रश्न क्रम के पीछे अलग संचालक की माँग करता है। उत्तर में धर्मों के स्वभाव, कार्य और प्रत्ययसम्बन्ध को नियाम कहा गया है। आवर्जन आदि भूमिका का होना इस प्रकार समझाया जाता है; कोई नया आत्मवत् कर्ता नहीं जोड़ा जाता।</p>
+<h2 id="section-7">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>मोघवार:</strong> निकट अट्ठसालिनी में कमजोर आलम्बन के कारण अपेक्षित पूर्ण चित्तवीथि न बनने के प्रसंग हैं। यहाँ दूसरे प्रकार की परीक्षा है; हर विफल साधना का सामान्य नाम नहीं।</li>
+<li><strong>आसेवन और अनन्तर:</strong> पूर्व धर्म का पुनरावृत्तिजन्य बल देना और अगले धर्म के लिए तत्काल अनन्तरप्रत्यय होना अलग सम्बन्ध हैं। एक का कथन होने से दूसरा स्वतः सिद्ध नहीं होता।</li>
+<li><strong>जाति और भूमि का भेद:</strong> यहाँ कुशल–अकुशल–क्रिया आदि का वर्गभेद और कामावचर–रूपावचर आदि का भूमिभेद है; सामाजिक जाति नहीं।</li>
+<li><strong>तदालम्बन भवङ्ग:</strong> यहाँ जवन का अनुवर्तन करने के स्थानीय प्रयोग में भवङ्ग कहा गया है। इसे हर जगह तदालम्बन और मूल भवङ्ग की भूमिका का पूर्ण अभेद न मानें।</li>
+<li><strong>5 नियाम:</strong> मूल यहाँ वर्ग की संख्या बताकर सम्बन्धित पद समझाता है। इस अंश में न दी गई पूरी सूची को मूल-अनुवाद में अपनी ओर से नहीं जोड़ा गया है।</li>
+</ul>
+<h2 id="section-8">अनुवाद-संबंधी अनिश्चितता</h2>
+<p>दूसरे मोघवार का मूल वर्णन और उसके विकल्प की सम्भावना—दोनों पर टीकाकार विचार करने को कहते हैं। यह मूल का दार्शनिक–पाठगत प्रश्न है। इस खण्ड में प्रस्तुत जाँच से आगे किसी एक विकल्प की स्वतंत्र पुष्टि का दावा नहीं किया गया है।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-dhs">Tipitaka.app</a>। मूल: <a href="../originals/01-tika-ap-dhs.md#p463">सहेजी गई पाली</a>। स्रोत-सीमा: p463–p465, अर्थात <code>[463,466)</code>।
+स्रोत SHA-256: <code>a263f767f8e6200f5636396ee485c51df101617d3a5ca7fc6cab327e021f37c7</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="063-vipakuddhara-hetu-patisandhi.html"><small>← पिछला पाठ</small><span>विपाकोद्धार: हेतु, प्रतिसन्धि और वेदना की गणना</span></a><a class="up" href="index.html">धम्मसंगणी-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
