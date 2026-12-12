@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 42 |
+| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 45 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā
 
-अगला स्रोत p310; शेष अनुवाद जारी।
+अगला स्रोत p325; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -172,3 +172,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 40. [मार्गाङ्गों के कार्य, विरति और ध्यानसमाधि](hindi/tika-ap-vbh/040-magganga-kicca-virati.md) — p281–p287।
 41. [प्रतिवेध, पादकध्यान और शमथ–विपश्यना](hindi/tika-ap-vbh/041-pativedha-padakajjhana.md) — p288–p299।
 42. [व्यापक सत्यदेशना और सत्यविभंग का समापन](hindi/tika-ap-vbh/042-saccavibhanga-samapana.md) — p300–p309।
+43. [इन्द्रिय का अर्थ और उसका आधिपत्य](hindi/tika-ap-vbh/043-indriya-adhipacca-attha.md) — p310–p315।
+44. [इन्द्रियों के लक्षण, देशनाक्रम और कार्य](hindi/tika-ap-vbh/044-indriya-lakkhana-kicca.md) — p316–p320।
+45. [जीवितेन्द्रिय का मिश्रवर्ग और आलम्बन का विभाग](hindi/tika-ap-vbh/045-jivitindriya-arammanavibhaga.md) — p321–p324।

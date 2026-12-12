@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>इन्द्रियों के लक्षण, देशनाक्रम और कार्य · इन्द्रियों के लक्षण, देशनाक्रम और कार्य</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">इन्द्रियों के लक्षण, देशनाक्रम और कार्य</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>इन्द्रियों के लक्षण, देशनाक्रम और कार्य</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-044-indriya-lakkhana-kicca.html">संबंधित मूल पाली</a><a href="documents/044-indriya-lakkhana-kicca.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">प्रज्ञा और सुख-दुःख की इन्द्रियों के लक्षण</a></li><li class="toc-h3"><a href="#section-3">जीवितेन्द्रिय कहाँ और क्यों कही गई</a></li><li class="toc-h3"><a href="#section-4">इन्द्रिय के रूप में अपना कार्य</a></li><li class="toc-h3"><a href="#section-5">‘सर्वसंग्राहक’ होने की सीमा</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">प्रज्ञा और सुख-दुःख की इन्द्रियों के लक्षण</h3>
+<p>‘नीचे’ का अर्थ अट्ठसालिनी में है। प्रज्ञेन्द्रिय आदि 4 अर्थ से अमोह ही हैं, 4 अलग धर्म नहीं। इसलिए अमोह के जो लक्षण आदि प्रज्ञेन्द्रिय पद में स्पष्ट किए गए हैं, वही इनके भी समझने चाहिए।</p>
+<p>‘बाकी अपने रूप में आए हैं’—अट्ठसालिनी में उनके लक्षण आदि उनके अपने नामों से आए हैं।</p>
+<p>प्रश्न: सुखेन्द्रिय और दुःखेन्द्रिय के लक्षण आदि तो वहाँ नहीं कहे गए हैं?</p>
+<p>उत्तर: यद्यपि नहीं कहे गए, फिर भी सौमनस्येन्द्रिय और दौर्मनस्येन्द्रिय के बताए लक्षण आदि से जानने योग्य होने के कारण इनके भी कहे ही गए समझना चाहिए। कैसे?</p>
+<p>सुखेन्द्रिय इष्ट स्प्रष्टव्य अनुभव करने के लक्षण वाली, उसके इष्ट प्रकार के उपभोग का कार्य करने वाली, शारीरिक आस्वाद के रूप में प्रकट होने वाली और कायेन्द्रिय को निकट आधार बनाने वाली है।</p>
+<p>दुःखेन्द्रिय अनिष्ट स्प्रष्टव्य अनुभव करने के लक्षण वाली, उसके अनिष्ट प्रकार के उपभोग का कार्य करने वाली, शारीरिक आबाध के रूप में प्रकट होने वाली और कायेन्द्रिय को निकट आधार बनाने वाली है।</p>
+<p>यहाँ विषयों के अपने इष्ट और अनिष्ट प्रकार के अनुसार उपभोग समझना चाहिए। ऐसा नहीं कि विपरीत प्रकार के विषय में भी उसे इष्ट अथवा अनिष्ट ढंग से उपभोग करने का वही कार्य हो।</p>
+<h3 id="section-3">जीवितेन्द्रिय कहाँ और क्यों कही गई</h3>
+<p>प्राणियों को आर्यभूमि की प्राप्ति भगवान् की देशना का सामान्य और प्रधान प्रयोजन है। इसलिए “आन्तरिक धर्म का परिज्ञान करके” आदि कहा गया है।</p>
+<p>अट्ठकथा में स्त्रीन्द्रिय और पुरुषेन्द्रिय के बाद जीवितेन्द्रिय की देशना का क्रम कहा गया है; वह इन्द्रिययमक की देशना से मेल खाता है। किन्तु यहाँ इन्द्रियविभंग में मनइन्द्रिय के बाद जीवितेन्द्रिय कही गई है।</p>
+<p>पहले और बाद के आन्तरिक तथा बाह्य धर्मों का अनुपालन करने के कारण उनके बीच में उसका कथन समझना चाहिए।</p>
+<p>जो कुछ अनुभव किया जाता है, वह सब दुःख है। रूप और अरूप—दो प्रकार के आत्मभाव का अनुपालन करने वाली जीवितेन्द्रिय जब तक प्रवृत्त है, तब तक दुःखस्वरूप इन अनुभवों की निवृत्ति नहीं होती। यह ज्ञात कराने के लिए उस क्रम में कथन है। इससे चक्षु आदि का दुःख से अनुगत होने के कारण परिज्ञेय होना बताया गया है।</p>
+<p>‘उसके बाद भावना करने योग्य होने से’—यह भावना-मार्ग से सम्प्रयुक्त आज्ञेन्द्रिय को ध्यान में रखकर है। दर्शन के बाद भावना होती है।</p>
+<h3 id="section-4">इन्द्रिय के रूप में अपना कार्य</h3>
+<p>पुरेजात आदि प्रत्यय होना भी सम्भव हो, फिर भी यहाँ ‘कार्य’ उसी को कहा गया है जिसे इन्द्रियप्रत्यय होने के अनुसार सिद्ध करना है। कारण यह है कि वह कार्य दूसरों का सामान्य कार्य नहीं और प्रसंग इन्द्रियों का है।</p>
+<p>मनइन्द्रिय अग्रणी होने से अपने अनुसार चलाती है; दूसरी इन्द्रियाँ उस प्रकार नहीं। उसके साथ सम्प्रयुक्त इन्द्रियाँ चैतसिक होने के कारण अपने-अपने इन्द्रियकार्य सिद्ध करती हैं; स्वयं भी सिद्ध किए जाने वाले सहवर्ती धर्म हैं।</p>
+<p>“हर जगह इन्द्रियप्रत्यय के रूप में सिद्ध करना” यह प्रसंग आगे भी चलता है, ऐसा समझना चाहिए।</p>
+<p>न उत्पन्न करने और न उपस्तम्भ देने पर भी अपने-अपने प्रत्ययों से उन अवस्थाओं की प्रवृत्ति में निमित्त होना ‘अनुविधान’ है।</p>
+<p>सुख और दुःख की वेदना छाकर, फैलकर उत्पन्न होती है। सहजातों पर प्रबल होकर स्वयं स्पष्ट होती है और सहजात धर्म भी मानो उसके अनुसार सुख-दुःखभाव को प्राप्त होते हैं। इसलिए “अपने-अपने स्थूल प्रकार को प्राप्त कराना” कहा गया है।</p>
+<p>उपेक्षा की मध्यस्थ प्रकार को प्राप्त कराने की भूमिका उस अकुशल या उसके विपाक आदि से सम्प्रयुक्त दशा में भी जोड़नी चाहिए जो शान्त और प्रणीत नहीं है। अथवा समान जाति में सुख और दुःख की अपेक्षा उसका शान्त और प्रणीत प्रकार प्राप्त कराना जोड़ना चाहिए।</p>
+<p>श्रद्धा आदि क्रम से सम्प्रयुक्त धर्मों को प्रसन्न, प्रगृहीत, उपस्थित, समाहित और दर्शन के प्रकार को प्राप्त कराते हैं।</p>
+<p>‘आदि’ से ऊर्ध्वभागीय संयोजन लिए गए हैं। यहाँ मार्गसम्प्रयुक्त इन्द्रिय का कार्य दिखाया गया है। उसी से फलसम्प्रयुक्त इन्द्रिय का उन्हीं-उन्हीं संयोजनों के प्रश्रब्धि-प्रहाण का कार्य भी दिखा दिया गया है।</p>
+<p>ज्ञातावीन्द्रिय का सारा कार्य पूरा है। दूसरा कुछ करने को शेष न होने से वह अमृत के अभिमुख ही है और अपने सम्प्रयुक्तों के उस भाव का प्रत्यय होती है। दूसरी इन्द्रियों की तरह किसी दूसरे कार्य में व्यस्त नहीं होती। इसीलिए “और अमृताभिमुखभाव की प्रत्ययता” कहा गया है।</p>
+<h3 id="section-5">‘सर्वसंग्राहक’ होने की सीमा</h3>
+<p>‘ऐसा होने पर भी’—सबको समेटते हुए भी वीर्येन्द्रिय आदि पद कुशल और अकुशल वीर्य आदि को ही समेटते हैं; चक्षुरिन्द्रिय आदि पद काल, व्यक्ति और प्रत्यय आदि से भिन्न चक्षु आदि को ही। इस अर्थ में वे सर्वसंग्राहक हैं।</p>
+<p>जिस भूमि में जो इन्द्रियाँ हैं ही नहीं, उन्हें समेटने के अर्थ में सर्वसंग्राहक नहीं हैं। पद को बिना विशेषण कहने से सभी इन्द्रियाँ सभी भूमियों की हैं—ऐसा ग्रहण होने की सम्भावना को रोककर स्पष्ट किया गया है कि सर्वसंग्राहक कहना अविद्यमान को समेटने का कथन नहीं है।</p>
+<p><strong>अभिधम्मभाजनीय की व्याख्या समाप्त।</strong></p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>एक धर्म के कई कार्य-नाम हो सकते हैं। प्रज्ञा और ज्ञान की इन्द्रियों के नाम अलग होने से 4 नए स्वतंत्र धर्म नहीं गिने जाते। फिर भी सुख और दुःख के विषय, अनुभव और निकट आधार का अपना भेद है।</p>
+<p>इन्द्रिय के कार्य को हर सम्भव प्रत्यय-सम्बन्ध से अलग करना भी जरूरी है। कुछ इन्द्रियाँ अपने सहजात धर्मों को विशेष प्रकार देती हैं; दूसरे प्रसंग में अनुविधान बिना स्वयं उत्पादन या उपस्तम्भ के समझाया गया है। इसीलिए सामान्य ‘नियन्त्रण’ शब्द से सब सम्बन्ध एक नहीं किए गए हैं।</p>
+<p>उपेक्षा को हर अवस्था में शुद्ध या प्रणीत कहना भी उचित नहीं। टीका अकुशल से जुड़ी मध्यस्थता और समान वर्ग में सुख-दुःख की अपेक्षा शान्तता के 2 विकल्प रखती है। अन्त में व्यापक वर्ग-नाम की सीमा साफ है: वह जो सम्भव है उसे समेटता है, असम्भव इन्द्रिय को नई भूमि में मौजूद नहीं कर देता।</p>
+<h2 id="section-7">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</h2>
+<ul>
+<li><strong>अमोह ही 4:</strong> प्रज्ञेन्द्रिय और 3 ज्ञानसम्बन्धी इन्द्रियों का स्वभावगत संग्रह। नामभेद और स्वतंत्र धर्मभेद एक नहीं।</li>
+<li><strong>आत्मभाव:</strong> यहाँ रूप-अरूप की जीवित सन्तति का तकनीकी व्यवहार; स्थायी आत्मा नहीं।</li>
+<li><strong>परिज्ञेय:</strong> यथार्थ जानने का विषय। केवल सुखद या दुःखद अनुभव का आकलन नहीं।</li>
+<li><strong>प्रश्रब्धि-प्रहाण:</strong> यहाँ फल से सम्प्रयुक्त इन्द्रियों के कार्य का निर्देश। मार्ग में काटना और फल में शान्त होना अलग कार्यपक्ष हैं।</li>
+<li><strong>सर्वसंग्राहक:</strong> वर्ग में सभी वास्तविक भेदों का संग्रह; सभी भूमियों में सभी इन्द्रियों की उपस्थिति नहीं।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p316">सहेजी गई पाली</a>। स्रोत-सीमा: p316–p320, अर्थात <code>[316,321)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="043-indriya-adhipacca-attha.html"><small>← पिछला पाठ</small><span>इन्द्रिय का अर्थ और उसका आधिपत्य</span></a><a class="next" rel="next" href="045-jivitindriya-arammanavibhaga.html"><small>अगला पाठ →</small><span>जीवितेन्द्रिय का मिश्रवर्ग और आलम्बन का विभाग</span></a><a class="up" href="index.html">विभंग-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

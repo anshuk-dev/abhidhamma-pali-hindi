@@ -1,0 +1,18 @@
+# मूल पाली — इन्द्रियों के लक्षण, देशनाक्रम और कार्य
+
+संबंधित टीका-अंश; रोमन पाली।
+
+<span class="unit-anchor" id="p316"></span>
+**Heṭṭhā**ti aṭṭhasāliniyaṃ. **Amoho eva,** na visuṃ cattāro dhammā, tasmā amohassa paññindriyapade vibhāvitāni lakkhaṇādīni tesañca veditabbānīti adhippāyo. **Sesāni** aṭṭhasāliniyaṃ lakkhaṇādīhi **sarūpeneva āgatāni**. Nanu ca sukhindriyadukkhindriyānaṃ tattha lakkhaṇādīni na vuttānīti? Kiñcāpi na vuttāni, somanassadomanassindriyānaṃ pana vuttalakkhaṇādivasena viññeyyato etesampi vuttāneva honti. Kathaṃ? Iṭṭhaphoṭṭhabbānubhavanalakkhaṇaṃ sukhindriyaṃ, iṭṭhākārasambhogarasaṃ, kāyikassādapaccupaṭṭhānaṃ, kāyindriyapadaṭṭhānaṃ. Aniṭṭhaphoṭṭhabbānubhavanalakkhaṇaṃ dukkhindriyaṃ, aniṭṭhākārasambhogarasaṃ, kāyikābādhapaccupaṭṭhānaṃ, kāyindriyapadaṭṭhānanti. Ettha ca iṭṭhāniṭṭhākārānameva ārammaṇānaṃ sambhogarasatā veditabbā, na viparītepi iṭṭhākārena aniṭṭhākārena ca sambhogarasatāti.
+
+<span class="unit-anchor" id="p317"></span>
+Sattānaṃ  ariyabhūmipaṭilābho bhagavato desanāya sādhāraṇaṃ padhānañca payojananti āha **‘‘ajjhattadhammaṃ pariññāyā’’**tiādi. Aṭṭhakathāyaṃ itthipurisindriyānantaraṃ jīvitindriyadesanakkamo vutto, so indriyayamakadesanāya sameti. Idha pana indriyavibhaṅge manindriyānantaraṃ jīvitindriyaṃ vuttaṃ, taṃ purimapacchimānaṃ ajjhattikabāhirānaṃ anupālakattena tesaṃ majjhe vuttanti veditabbaṃ. Yañca kiñci vedayitaṃ, sabbaṃ taṃ dukkhaṃ. Yāva ca duvidhattabhāvānupālakassa jīvitindriyassa pavatti, tāva dukkhabhūtānaṃ etesaṃ vedayitānaṃ anivattīti **ñāpanatthaṃ**. Tena ca cakkhādīnaṃ dukkhānubandhatāya pariññeyyataṃ ñāpeti. **Tato anantaraṃ bhāvetabbattā**ti bhāvanāmaggasampayuttaṃ aññindriyaṃ sandhāya vuttaṃ. Dassanānantarā hi bhāvanāti.
+
+<span class="unit-anchor" id="p318"></span>
+Satipi purejātādipaccayabhāve indriyapaccayabhāvena sādhetabbameva kiccaṃ **‘‘kicca’’**nti āha tassa anaññasādhāraṇattā indriyakathāya ca pavattattā. Pubbaṅgamabhāvena manindriyassa **vasavattāpanaṃ** hoti, nāññesaṃ. Taṃsampayuttānipi hi indriyāni sādhetabbabhūtāneva attano attano indriyakiccaṃ sādhenti cetasikattāti. ‘‘Sabbattha ca indriyapaccayabhāvena sādhetabba’’nti ayaṃ adhikāro anuvattatīti daṭṭhabbo. Anuppādane anupatthambhe ca tappaccayānaṃ tappavattane nimittabhāvo **anuvidhānaṃ**. Chādetvā pharitvā uppajjamānā sukhadukkhavedanā sahajāte abhibhavitvā sayameva pākaṭā hoti, sahajātā ca tabbasena sukhadukkhabhāvappattā viyāti āha **‘‘yathāsakaṃ oḷārikākārānupāpana’’**nti. Asantassa apaṇītassapi akusalatabbipākādisampayuttassa majjhattākārānupāpanaṃ yojetabbaṃ, samānajātiyaṃ vā sukhadukkhehi santapaṇītākārānupāpanañca. Pasannapaggahitaupaṭṭhitasamāhitadassanākārānupāpanaṃ yathākkamaṃ saddhādīnaṃ. **Ādi**-saddena uddhambhāgiyasaṃyojanāni gahitāni, maggasampayuttasseva ca indriyassa kiccaṃ dassitaṃ, teneva phalasampayuttassa taṃtaṃsaṃyojanānaṃyeva paṭippassaddhipahānakiccatā dassitā hotīti. Sabbakatakiccaṃ aññātāvindriyaṃ aññassa kātabbassa abhāvā amatābhimukhameva tabbhāvapaccayo ca hoti, na itarāni viya kiccantarapasutañca. Tenāha **‘‘amatābhimukhabhāvapaccayatā cā’’**ti.
+
+<span class="unit-anchor" id="p319"></span>
+**Evaṃ**  **santepī**ti satipi sabbasaṅgāhakatte vīriyindriyapadādīhi saṅgahetabbāni kusalākusalavīriyādīni, cakkhundriyapadādīhi saṅgahetabbāni kālapuggalapaccayādibhedena bhinnāni cakkhādīni saṅgaṇhanticceva **sabbasaṅgāhakāni,** na yassā bhūmiyā yāni na vijjanti, tesaṃ saṅgāhakattāti attho. Tena ca avisesitattā sabbesaṃ sabbabhūmikattagahaṇappasaṅge taṃnivattanena sabbasaṅgāhakavacanaṃ avijjamānassa saṅgāhakattadīpakaṃ na hotīti dasseti.
+
+<span class="unit-anchor" id="p320"></span>
+Abhidhammabhājanīyavaṇṇanā niṭṭhitā.
