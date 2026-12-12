@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>रूप की उत्पत्ति, सन्तति, जरा और पोषक ओजा · रूप की उत्पत्ति, सन्तति, जरा और पोषक ओजा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">रूप की उत्पत्ति, सन्तति, जरा और पोषक ओजा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>रूप की उत्पत्ति, सन्तति, जरा और पोषक ओजा</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-077-upacaya-santati-jara-oja.html">संबंधित मूल पाली</a><a href="documents/077-upacaya-santati-jara-oja.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">आचय, उपचय और सन्तति</a></li><li class="toc-h3"><a href="#section-3">आयतनों के द्वारा उनकी उत्पत्ति का निरूपण</a></li><li class="toc-h3"><a href="#section-4">जरा और उसके दिखाई देने वाले चिह्न</a></li><li class="toc-h3"><a href="#section-5">अपने क्षय-स्वभाव को प्राप्त होना</a></li><li class="toc-h3"><a href="#section-6">आहार की सूक्ष्मता और ओजा</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">प्रमुख पारिभाषिक शब्द</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">आचय, उपचय और सन्तति</h3>
+<p>आरम्भ का चय “आचय” है—पहली उत्पत्ति। उसके ऊपर होने वाला चय “उपचय” है। प्रवाह की निरन्तरता “सन्तति” है।</p>
+<p>उद्देश में आचय अलग से नहीं कहा गया है, फिर भी उपचय शब्द से वह समझ में आ जाता है। इसलिए अट्ठकथा कहती है: “बार-बार उत्पन्न होने वाले आयतनों का जो आचय है, वही रूप का उपचय है।”</p>
+<p>पाली में “उप” शब्द आरम्भ और उसके ऊपर होने वाले संचय, दोनों अर्थों में आता है। इसलिए वहाँ यह अर्थ समझना चाहिए: आरम्भ का चय उपचय है और उसके ऊपर आगे चलने वाला चय सन्तति है। अन्यथा आचय कही जाने वाली पहली उत्पत्ति का उल्लेख ही न हुआ माना जाएगा।</p>
+<h3 id="section-3">आयतनों के द्वारा उनकी उत्पत्ति का निरूपण</h3>
+<p>“इस प्रकार”—अर्थात “आयतनों का जो आचय है” आदि निर्देश से क्या कहा गया?</p>
+<p>आयतन के द्वारा आचय कहा गया है। आचय, उपचय और सन्तति उत्पत्ति होने के अर्थ में आचय ही हैं। आयतनों के माध्यम से आचय आदि स्पष्ट किए गए हैं; इस अर्थ में आयतनों से आचय कहा गया है।</p>
+<p>“आयतनों का आचय” आदि कहने से यह भी कहा जाता है कि आयतनों का स्वभाव उत्पन्न होना है; वे उत्पत्तिधर्मी हैं। इस तरह आचय के द्वारा उसी प्रकृति वाले आयतन कहे गए हैं। उत्पत्ति उनका लक्षण है, अलग कोई स्वरूपसिद्ध रूपधर्म नहीं।</p>
+<p>इसी अभिप्राय से “आयतन ही कहा गया है” कहा गया। आचय नाम के लक्षण को कहने से उस लक्षण वाले आयतन ही कहे जाते हैं।</p>
+<p>“इस तरह भी क्या कहा गया?”—इस प्रश्न का अभिप्राय यह है: आयतन के द्वारा आचय और आचय के द्वारा आयतन कहते हुए, उद्देश और निर्देश में केवल ‘आचय’ ही क्यों नहीं कहा गया? उपचय और सन्तति का उद्देश करके, और उनका विभाग करके, आयतन से आचय बताने आदि के द्वारा कौन-सी बात स्पष्ट की गई है?</p>
+<p>यहाँ “आचय” से उपचय और “उपचय” से सन्तति कही गई है। उन्हीं दोनों को क्रमशः खोलते हुए कहा है: “उत्पत्ति और वृद्धि कही गई है।”</p>
+<p>उपचय और सन्तति अर्थ की दृष्टि से एक होने के कारण आचय ही हैं। किन्तु उनका उद्देश और विभाग करके, आयतन के माध्यम से आचय कहने आदि के द्वारा, उसी आचय के उत्पत्ति और वृद्धि सम्बन्धी आकारों का भेद बताया गया है। इसी अर्थ को स्पष्ट करने के लिए “अर्थ की दृष्टि से तो” आदि कहा गया है।</p>
+<p>दोनों ही जातिरूप के नाम हैं। इसलिए जातिरूप के लक्षण आदि का भेद आचय आदि और प्रवृत्ति आदि के द्वारा समझना चाहिए: आचय आदि लक्षण वाला उपचय है; प्रवृत्ति आदि लक्षण वाली सन्तति है।</p>
+<h3 id="section-4">जरा और उसके दिखाई देने वाले चिह्न</h3>
+<p>“प्रकृतिनिर्देश”—परिणाम के परिपक्व होने की प्रकृति का निर्देश। अथवा जरा से प्राप्त होने वाला परिणाम ही यहाँ ‘प्रकृति’ है।</p>
+<p>“दाँत आदि का टूटना ही जरा नहीं है”—इसका अर्थ समझना चाहिए। कललावस्था से ही, जब पहले के रूप जरा को प्राप्त होते हैं, तब बाद में उत्पन्न होने वाले रूप उन परिपक्व रूपों के अनुरूप अधिकाधिक परिणत होकर उत्पन्न होते हैं। इस क्रम में, जब रूपों की परिपक्वता बहुत आगे बढ़ जाती है, तब उत्पन्न होने वाले रूप दाँत आदि के टूटने जैसे स्वभाव वाले उत्पन्न होते हैं।</p>
+<p>जल आदि के गुजरने के मार्ग में घास और वृक्षों के टूटने जैसे चिह्न दिखाई देते हैं। उसी प्रकार परिपक्व रूपों में उत्पन्न दाँत आदि का टूटना जरा के गुजरने का मार्ग या चिह्न कहा गया है, स्वयं जरा नहीं।</p>
+<p>जिस जरा के बीच के अन्तर पहचाने नहीं जाते, वह “अवीचिजरा” है। मृत्यु की ओर ले जाना जरा का कार्य है।</p>
+<h3 id="section-5">अपने क्षय-स्वभाव को प्राप्त होना</h3>
+<p>“उसे प्राप्त होकर”—अपने ही क्षय और व्यय कहे जाने वाले स्वभाव को प्राप्त होकर रूप क्षीण होता है, नष्ट होता है, टूटता है।</p>
+<p>जिसे प्रहार करके गिरा दिया गया हो वह दुर्बल, दूसरों पर आश्रित और पड़े रहने को विवश हो जाता है। जरा से अभिभूत व्यक्ति की भी ऐसी ही दशा होती है। इस दृष्टि से जरा गिरा देने वाले प्रहार के समान है।</p>
+<h3 id="section-6">आहार की सूक्ष्मता और ओजा</h3>
+<p>“कर्तव्य की दृष्टि से”—जिस प्रकार उसका व्यवहार किया जाना है, उस स्वभाव की दृष्टि से।</p>
+<p>लकड़बग्घे की लार से भीगे सींग आदि में पत्थरों जैसी कठोरता नहीं रहती। उनमें साँप और बिच्छू जैसा विष भी नहीं है। इसी आधार पर उनके आहार की सूक्ष्मता कही गई है।</p>
+<p>“ओजा जिसका लक्षण है”—यहाँ ओजा अंग-अंग में फैलने वाले रस का सार है: महाभूतों पर आश्रित वह विशेषता जो सहारा और बल देती है।</p>
+<p><strong>उपादाभाजनीयकथा की व्याख्या समाप्त।</strong></p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>पहली उत्पत्ति और आगे चलने वाली सन्तति अलग-अलग नामों से कही जाती हैं, लेकिन दोनों रूप की उत्पत्ति के ही आकार हैं। आयतन और उसका उत्पत्ति-लक्षण समझाने के लिए एक-दूसरे के माध्यम से बताए जा सकते हैं; इससे उत्पत्ति कोई अलग स्वरूपसिद्ध भौतिक वस्तु नहीं बन जाती।</p>
+<p>जरा के विषय में उसके लक्षण और उसके प्रभाव अलग हैं। दाँत टूटना आदि जरा के दिखाई देने वाले चिह्न हैं। टीका पहले और बाद के रूपों की उत्पत्ति का क्रम बताकर समझाती है कि ये चिह्न कैसे प्रकट होते हैं।</p>
+<p>अन्त में आहार का स्थूल या सूक्ष्म होना तुलना के अनुसार कहा गया है। ओजा उस आहार का पोषक सार है। इसके साथ उपादारूपों के विभाग की यह व्याख्या पूरी होती है।</p>
+<h2 id="section-8">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>आचय, उपचय, सन्तति:</strong> यहाँ रूप की उत्पत्ति और उसके प्रवाह को खोलने वाले पद हैं। पाठ पहले उनके शब्दार्थ बताता है, फिर उद्देश और निर्देश में उनके प्रसंगगत प्रयोग का अन्तर समझाता है। एक ही स्थिर हिन्दी पर्याय थोपने से वह अन्तर मिट जाएगा।</li>
+<li><strong>जातिरूप:</strong> रूप की उत्पत्ति का लक्षण। ‘जाति’ का सामाजिक अर्थ यहाँ नहीं है।</li>
+<li><strong>अवीचिजरा:</strong> बीच का अन्तर स्पष्ट न होने वाली जरा; यहाँ ‘अवीचि’ नरक का नाम नहीं है।</li>
+<li><strong>ओजा:</strong> महाभूताश्रित पोषक सार; सामान्य उत्साह अथवा केवल मानसिक बल नहीं। आहार के पशु-सम्बन्धी उदाहरण ग्रंथ की उपमा-परम्परा के अनुसार रखे गए हैं।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-dhs">Tipitaka.app</a>। मूल: <a href="../originals/01-tika-ap-dhs.md#p544">सहेजी गई पाली</a>। स्रोत-सीमा: p544–p549, अर्थात <code>[544,550)</code>।
+स्रोत SHA-256: <code>a263f767f8e6200f5636396ee485c51df101617d3a5ca7fc6cab327e021f37c7</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="076-rupayatana-bhava-vinnatti.html"><small>← पिछला पाठ</small><span>दृश्य रूप, भावेन्द्रिय, विज्ञप्ति और आकाश की सीमा</span></a><a class="up" href="index.html">धम्मसंगणी-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
