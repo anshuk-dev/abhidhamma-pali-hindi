@@ -1,11 +1,12 @@
 # Current checkpoint — 12 December 2026
-- Native Tika goal ACTIVE: full9sources naturalHindi/separate meaning/needednotes/SAMEprivateGitHub/protectedCloudflare. Fullscope TIKA_GOAL.md/TIKA_PLAN.md. Earlier7Mula/7Attha+Dhs101 COMPLETE;do not restart.
-- All9originals saved/24576sourcepositions immutable. Dhs101 [0,722)complete;Vbh12 [0,67)of2219;other7Hindi0.
-- कैनॉनिकल हिंदी 113 अंश complete:010[49,55)संज्ञास्कन्धसमाप्त;011[55,62)संस्कारस्कन्धसमाप्त/समुग्गम;012[62,67)रूपोत्पत्तिक्रम। Fulltranslation/separate meaning/needednotes;one actual source comparison each;notexpertcertified.
-- Catalog half-open coverage:Vbh[0,67)/2219=3.02%,2152remaining. All9=789/24576=3.21%,23787remaining. SourcepositionsNOTword/work/time/creditpercentage;Englishdigits0-9.
-- ठीक अगला: विभंग013 p67, packet67 76;utujarupa/lifespan interpretations. p67–72 already read, see source packet for writing. Completed work not to repeat.
-- Realuncertainties:p56upper/lower-bound compressedreason literalplusnote;no silent reversal. p65cuti-rupa/vattamula authoropenquestion retained. PriorDhsuncertainties unchanged.
-- Publication PENDING:113local/export/generated texts ready. Build+freshness26653EXIT0:7Mula/894Attha/113Tika/24927links. All113MD bytepairs/Englishdigits/continuouscatalog+9originalsnapshot pairs PASS. Remote private+HEADf09cf31 matched33255EXIT0. Nextcommit/push/exactCI/deploy/fullTikaliveverify;live still110.
-- Previous SAMEPRIVATE repo https://github.com/anshuk-dev/abhidhamma-pali-hindi ;checkoutpublish/abhidhamma-pali-hindi. HEADf09cf31f2e60b4337a71c74662563f38b9e80bdf;remote matched/clean;CI48993880467SUCCESS.
-- Previous SAMEWorker version96a9798b-b3a8-454d-bf04-3b7abdbb5b87;LIVE https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/tika/ ;110texts/ALL461Tikaroutes passed anonymous401+authenticatedexactbytes;log/tmp/tika-live-110.log.
-- No newrepo/Site/automation/agents/modelchange/creditpurchase. READMEURLonly neverpasscode;secretsignored. Existingproxy/systemCA network, no bypass. Save finalreceipts locally;mirror next coherentbatch, no metadata-only publicationloop.
+- Native Tika goal ACTIVE: full 9 sources, natural Hindi, separate meaning, necessary notes, same private GitHub and protected Cloudflare. Full scope in TIKA_GOAL.md/TIKA_PLAN.md. Completed 7 Mula/7 Attha/Dhs first Tika must not restart.
+- All 9 immutable originals saved: 24576 positions. Dhs101 [0,722) COMPLETE; Vbh15 [0,83)/2219; other7 Hindi0.
+- कैनॉनिकल हिंदी 116 अंश complete: new Vbh013[67,72)utu/lifespans,014[72,76)sahuppada/nirodha critique,015[76,83)cittathiti/Yamaka+Prakirnakatha ends. Full Hindi/separate meaning/needed notes; one actual source comparison each; not expert certification.
+- Catalog half-open coverage: Vbh[0,83)/2219=3.74%,2136 remaining. All9=805/24576=3.28%,23771 remaining. Source positions NOT words/work/time/credit percentage. English digits0-9.
+- ठीक अगला: Vbh016 p83, packet83 93, Kamadivinicchayakatha. Bounded local source; no repeated completed work/proofledger/perparagraph JSON.
+- Real open issues retained: p56 compressed upper/lower bound; p65 cuti/vattamula; new p67 all4 lifespan readings; p74 original commentary/writer distinguished; p75 17 vs16+1/3 vs16 challenged; p76 cittathiti question; p77 allYamaka negations/direct vspariyaya. Earlier Dhs issues unchanged.
+- Publication PENDING:116 canonical/export/generated texts ready; GitHub/live113 throughVbh67. Build/freshness16567EXIT0:7Mula/894Attha/116Tika/24990links. All116 canonical/export/generatedMD bytepairs/Englishdigits/continuouscatalog+9 original/snapshot pairs PASS.
+- Pre-push private repo remote MATCH21587EXIT0, clean HEAD15f474d6668495c45778245116bd629dd440fe65. Next commit/push exact CI/deploy same Worker/liveverify. No active process.
+- Repo https://github.com/anshuk-dev/abhidhamma-pali-hindi ; checkout publish/abhidhamma-pali-hindi. Previous CI49003530989SUCCESS. Worker abhidhamma-hindi-library previous versiond4ba0561-a913-440c-ae04-3305a1f69c1e; previous113 live ALL473 routesPASS anonymous401+exact authenticatedbytes;log/tmp/tika-live-113.log.
+- LIVE https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/tika/tika-ap-vbh/ . Same audience/auth/theme controls. No new repo/Site/automation/agents/modelchange/purchase; README URLonly NEVER passcode; secrets ignored.
+- Save checkpoints before long operations. Existing proxy/systemCA for valid network/TLS, no bypass. Final receipts mirror next coherent contentbatch; no metadata-only publicationloop.

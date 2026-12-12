@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 12 |
+| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 15 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā
 
-अगला स्रोत p67; शेष अनुवाद जारी।
+अगला स्रोत p83; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -142,3 +142,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 10. [संज्ञा, प्रतिघस्पर्श और अधिवचनस्पर्श](hindi/tika-ap-vbh/010-sanna-adhivacanasamphassa.md) — p49–p54।
 11. [संस्कारस्कन्ध और स्कन्धों का समुग्गम](hindi/tika-ap-vbh/011-sankhara-samuggama.md) — p55–p61।
 12. [चित्त और रूप से रूपोत्पत्ति का पूर्वापर क्रम](hindi/tika-ap-vbh/012-rupasamutthana-pubbapara.md) — p62–p66।
+13. [उतु, चित्त और रूप-अरूप की आयु](hindi/tika-ap-vbh/013-utu-citta-rupayukala.md) — p67–p71।
+14. [सहोत्पाद, निरोध और रूप की आयु पर आपत्ति](hindi/tika-ap-vbh/014-ekuppada-rupayu-vicara.md) — p72–p75।
+15. [चित्त के स्थितिक्षण और रूपोत्पत्ति की यमक से परीक्षा](hindi/tika-ap-vbh/015-cittatthiti-yamaka-parikkha.md) — p76–p82।
