@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 47 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 50 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p342; शेष अनुवाद जारी।
+अगला स्रोत p370; शेष अनुवाद जारी।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -71,3 +71,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 45. [कोट्ठासवार, शून्यतावार और कामावचर कुशल का समापन](hindi/tika-ap-dhs/045-kotthasa-sunnata-kamavacara-samapana.md) — p315–p326।
 46. [रूपावचर कुशल: चतुष्कनय में पहला झान](hindi/tika-ap-dhs/046-rupavacara-pathamajjhana.md) — p327–p334।
 47. [चतुष्कनय में दूसरा और तीसरा झान](hindi/tika-ap-dhs/047-dutiya-tatiyajjhana.md) — p335–p341।
+48. [चौथा झान, पञ्चकनय और प्रतिपदा के भेद](hindi/tika-ap-dhs/048-catutthajjhana-pancakanaya-patipada.md) — p342–p354।
+49. [अभिभायतन और विमोक्ष के वर्गीकरण](hindi/tika-ap-dhs/049-abhibhayatana-vimokkha.md) — p355–p362।
+50. [ब्रह्मविहार, अशुभ और रूपावचर कुशल का समापन](hindi/tika-ap-dhs/050-brahmavihara-asubha-rupavacara-samapana.md) — p363–p369।

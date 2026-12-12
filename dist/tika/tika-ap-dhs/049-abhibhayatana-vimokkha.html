@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>अभिभायतन और विमोक्ष के वर्गीकरण · अभिभायतन और विमोक्ष के वर्गीकरण</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">अभिभायतन और विमोक्ष के वर्गीकरण</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>अभिभायतन और विमोक्ष के वर्गीकरण</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-049-abhibhayatana-vimokkha.html">संबंधित मूल पाली</a><a href="documents/049-abhibhayatana-vimokkha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">अभिभायतनकथावण्णना — अभिभायतनकथा की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">आकार-सीमा और वर्ण के अनुसार विभाग</a></li><li class="toc-h3"><a href="#section-4">विमोक्ष और अभिभायतन को अलग रखने का कारण</a></li><li class="toc-h3"><a href="#section-5">भीतरी रूप और नीले आदि वर्ण</a></li><li class="toc-h3"><a href="#section-6">विमोक्खकथावण्णना — विमोक्षकथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">अभिभायतनकथावण्णना — अभिभायतनकथा की व्याख्या</h3>
+<p>“दूसरा भी”—अर्थात् केवल कसिणायतन के रूप में ही नहीं, अभिभायतन के रूप में भी प्रवृत्त होता है। अभिभायतनों का कसिणायतन होना स्वीकार करते हुए भी, कसिणायतनभाव से अलग अभिभायतनभाव दिखाया गया है। इसका आधार कसिणनिमित्त और उसे अभिभूत करने वाली भावना के निमित्त का भेद है।</p>
+<p>जो अभिभूत करता है वह अभिभू है—परिकर्म अथवा ज्ञान। जिसका अभिभू आयतन है, वह अभिभायतन है, अर्थात् झान। अथवा अभिभूत किया जाने वाला आलम्बनरूप आयतन जिसका है, वह अभिभायतन है, अर्थात् झान।</p>
+<p>एक अन्य अर्थ में संयुक्त धर्मों सहित झान अभिभू भी है और आयतन भी। आलम्बन का अभिभव करने से अभिभू है; योगी के विशिष्ट सुखों का अधिष्ठान होने तथा मनआयतन और धर्मआयतन होने से आयतन है।</p>
+<p>मार्ग से सम्बद्ध होने के कारण उस समय समापत्ति से उठे हुए व्यक्ति का आभोग कहा गया है। उसने पूर्वभाग की भावना के अनुसार झानक्षण में प्रवृत्त अभिभवनाकार को ग्रहण किया है—इस प्रकार समझना चाहिए।</p>
+<h3 id="section-3">आकार-सीमा और वर्ण के अनुसार विभाग</h3>
+<p>आगमों में ये 4 अभिभायतन आए हैं:</p>
+<ol>
+<li>भीतर रूपसंज्ञी होकर बाहर सीमित, सुवर्ण–दुर्वर्ण रूपों को देखता है।</li>
+<li>उसी प्रकार अपरिमित, सुवर्ण–दुर्वर्ण रूपों को देखता है।</li>
+<li>भीतर अरूपसंज्ञी होकर बाहर सीमित, सुवर्ण–दुर्वर्ण रूपों को देखता है।</li>
+<li>उसी प्रकार अपरिमित, सुवर्ण–दुर्वर्ण रूपों को देखता है।</li>
+</ol>
+<p>— दीघनिकाय 2.173; मज्झिमनिकाय 2.249; अङ्गुत्तरनिकाय 8.65।</p>
+<p>इसी कारण आगम-अट्ठकथाओं में कहा गया है: “वर्ण के अनुसार आभोग होने पर भी ये अभिभायतन सीमित और अपरिमित के अनुसार ही बताए गए हैं।” — दीघनिकाय-अट्ठकथा 2.173; मज्झिमनिकाय-अट्ठकथा 2.249–250; अङ्गुत्तरनिकाय-अट्ठकथा 3.8.65।</p>
+<p>सीमित या अपरिमित होना अभिभव का कारण है, चाहे वर्ण का आभोग हो या न हो। वहाँ वर्ण-आभोग से रहित और सहित सभी सीमित रूप “सुवर्ण–दुर्वर्ण” कहे गए हैं; अपरिमितों के विषय में भी ऐसा ही समझना चाहिए।</p>
+<p>यह पर्याय सम्भव है: सीमित रूपों को अभिभूत करके, यदि वे कभी वर्ण के अनुसार ग्रहण किए गए हों, तो सुवर्ण–दुर्वर्ण रूपों को अभिभूत करके। यहाँ अभिधम्म में निष्पर्यायदेशना होने से वर्ण-आभोग से रहित और सहित रूप अलग बताए गए हैं। दोनों में अभिभव की विशेषता है।</p>
+<h3 id="section-4">विमोक्ष और अभिभायतन को अलग रखने का कारण</h3>
+<p>आगम में पर्यायदेशना होने से विमोक्षों के लिए भी अभिभवन का पर्याय सम्भव है। इसलिए “भीतर रूपसंज्ञी” से अभिभायतन के 2 प्रकार कहे गए हैं। तीसरे और चौथे अभिभायतन में दूसरा विमोक्ष तथा वर्ण-अभिभायतनों में तीसरा विमोक्ष अभिभवन की प्रवृत्ति के अनुसार संगृहीत है।</p>
+<p>यहाँ निष्पर्यायदेशना होने से विमोक्ष और अभिभायतन को बिना मिश्रण के दिखाने के लिए विमोक्षों को अलग करके अभिभायतन कहे गए हैं। सभी विमोक्ष-कार्यों का कथन विमोक्षदेशना में किया गया है।</p>
+<p>यह व्यवस्था इन 2 बातों से समझ में आती है: “भीतर रूपसंज्ञी” से आए अभिभायतन के 2 प्रकार यहाँ अभिभायतनों में नहीं कहे गए हैं; और “रूपी रूपों को देखता है” आदि कथन सभी विमोक्ष-कार्यों के लिए सामान्य हैं।</p>
+<h3 id="section-5">भीतरी रूप और नीले आदि वर्ण</h3>
+<p>“भीतरी रूपों का अभिभव नहीं किया जा सकता”—यह इस बात का कारण है कि कहीं “भीतर रूपों को देखता है” न कहकर हर जगह “बाहर रूपों को देखता है” कहा गया है। जिस कथन का कोई दूसरा हेतु है, उसे उसी हेतु के अनुसार समझाया गया है।</p>
+<p>लेकिन यहाँ केवल भीतर अरूपसंज्ञिता कहने का जो कारण देशनाविलास है, उसके लिए कोई दूसरा कारण नहीं खोजना चाहिए—यह दिखाया गया है। भीतरी रूप बाहरी रूपों की तरह स्पष्ट नहीं होते, इसलिए उनका उस प्रकार अभिभव नहीं होता। देशनाविलास भी पहले बताई व्यवस्था के अनुसार समझना चाहिए।</p>
+<p>आपत्ति: “सुवर्ण–दुर्वर्ण” से ही बात सिद्ध है, तो नीले आदि अभिभायतन अलग नहीं कहने चाहिए।</p>
+<p>उत्तर: ऐसा नहीं है। जिन्होंने नीले आदि के विषय में पहले साधना की है, उनके लिए नील आदि होना ही अभिभव का कारण है। उनके लिए शुद्ध–अशुद्ध वर्ण वाले रूपों का सीमित या अपरिमित होना कारण नहीं है; नील आदि होना ही कारण है।</p>
+<p>अभिभायतनकथा की व्याख्या समाप्त।</p>
+<h3 id="section-6">विमोक्खकथावण्णना — विमोक्षकथा की व्याख्या</h3>
+<p>“रूपी”—जिस अपनी सन्तति में समाविष्ट रूप से व्यक्ति समन्वित है, वह रूप जिस झान का हेतु होने से विशिष्ट होता है, उसी विशिष्ट रूप के कारण उसे रूपी कहा जाएगा। अपनी सन्तति में समाविष्ट उस रूप को निमित्त बनाने वाला वह विशिष्ट रूप भी, झान की तरह, परमार्थतः रूपीभाव को साधने वाला समझना चाहिए।</p>
+<p>अभिधम्म में कसिणदेशना झानों के ही कसिणभाव के अनुसार प्रवृत्त होती है; सूत्र में आलम्बनों के अनुसार। इसीलिए “अभिधम्म के अनुसार” कहा गया है।</p>
+<p>विमोक्षकथा की व्याख्या समाप्त।</p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>एक ही साधना को अलग दृष्टियों से अलग नाम दिए जा सकते हैं। कसिण, अभिभायतन और विमोक्ष के कथनों में कुछ कार्यगत सम्बन्ध होते हुए भी, अभिधम्म की इस व्यवस्था में उनके विभाग मिलाए नहीं गए हैं। आगमों के कथन दूसरे पर्याय से उन्हीं सम्बन्धों को समेट सकते हैं।</p>
+<p>सीमित–अपरिमित और नीला आदि वर्ण भी वर्गीकरण के अलग आधार हैं। जहाँ किसी साधक का पूर्वाभ्यास नील आदि से जुड़ा है, वहाँ वही वर्ण उसके लिए अभिभव का आधार हो सकता है। इसलिए “सुवर्ण–दुर्वर्ण” कह देने से हर वर्णविभाग अनावश्यक नहीं हो जाता।</p>
+<h2 id="section-8">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>अभिभव:</strong> यहाँ आलम्बन के प्रति भावना का वशीभाव और उस पर नियन्त्रण का प्रसंग है; दूसरे व्यक्ति को दबाने का अर्थ नहीं है।</li>
+<li><strong>सुवर्ण–दुर्वर्ण:</strong> अच्छे और खराब वर्ण वाले रूप; यहाँ ‘सुवर्ण’ धातु सोने का नाम नहीं है।</li>
+<li><strong>आभोग:</strong> यहाँ आलम्बन की ओर मानसिक अभिमुखता और समापत्ति से उठकर पूर्वप्रवृत्त आकार को ग्रहण करने का प्रसंग है।</li>
+<li><strong>भीतर अरूपसंज्ञी:</strong> इस तकनीकी वर्गीकरण को व्यक्ति के भौतिक शरीर के न होने का दावा न समझें। विमोक्ष और अभिभायतन की सीमाएँ उन्हीं साधना-प्रसंगों के अनुसार पढ़नी चाहिए।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-dhs">Tipitaka.app</a>। मूल: <a href="../originals/01-tika-ap-dhs.md#p355">सहेजी गई पाली</a>। स्रोत-सीमा: p355–p362, अर्थात <code>[355,363)</code>।
+स्रोत SHA-256: <code>a263f767f8e6200f5636396ee485c51df101617d3a5ca7fc6cab327e021f37c7</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="048-catutthajjhana-pancakanaya-patipada.html"><small>← पिछला पाठ</small><span>चौथा झान, पञ्चकनय और प्रतिपदा के भेद</span></a><a class="next" rel="next" href="050-brahmavihara-asubha-rupavacara-samapana.html"><small>अगला पाठ →</small><span>ब्रह्मविहार, अशुभ और रूपावचर कुशल का समापन</span></a><a class="up" href="index.html">धम्मसंगणी-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
