@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 54 |
+| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 57 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā
 
-अगला स्रोत p390; शेष अनुवाद जारी।
+अगला स्रोत p409; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -184,3 +184,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 52. [अभिज्ञाचेतना, औद्धत्य और विपाक की परीक्षा](hindi/tika-ap-vbh/052-abhinna-uddhacca-vipaka.md) — p372–p377।
 53. [संस्कारों में अविद्या की भूमिका और उपमाओं की सीमा](hindi/tika-ap-vbh/053-avijja-sankhara-upama.md) — p378–p383।
 54. [प्रधान प्रत्यय और विरुद्ध स्वभावों का कारण-सम्बन्ध](hindi/tika-ap-vbh/054-paccaya-viruddha-sankhara-samapana.md) — p384–p389।
+55. [विज्ञानपदनिर्देश: विपाक-विज्ञान और तदारम्मण की सीमा](hindi/tika-ap-vbh/055-vinnana-vipaka-tadarammanam.md) — p390–p395।
+56. [इन्द्रिय-द्वार, मृत्यु के निकट चित्तप्रवाह और प्रतिसन्धि](hindi/tika-ap-vbh/056-dvara-marana-patisandhi.md) — p396–p401।
+57. [मृत्यु-आसन्न कर्म, विपाक का आलम्बन और अरूप प्रतिसन्धि](hindi/tika-ap-vbh/057-asanna-kamma-vipaka-aruppa.md) — p402–p408।
