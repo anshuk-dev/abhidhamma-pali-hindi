@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 56 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 59 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p403; शेष अनुवाद जारी।
+अगला स्रोत p433; शेष अनुवाद जारी।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -80,3 +80,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 54. [विरतियाँ, बोध्यङ्ग और सम्यगाजीव](hindi/tika-ap-dhs/054-virati-bojjhanga-ajiva.md) — p388–p392।
 55. [शून्यता, अप्रणिहित और अनिमित्त: नामकरण का आधार](hindi/tika-ap-dhs/055-sunnata-appanihita-animitta-nama.md) — p393–p396।
 56. [लोकोत्तर झान का नियमन: विपश्यना, आधार और अभिप्राय](hindi/tika-ap-dhs/056-lokuttara-jhana-vipassana-niyama.md) — p397–p402।
+57. [जवन, गोत्रभू और चारों मार्गों की व्याख्या का समापन](hindi/tika-ap-dhs/057-lokuttara-javana-magga-samapana.md) — p403–p415।
+58. [अकुशलपद: पहले चित्त में मोह, मिथ्यास्मृति और औद्धत्य](hindi/tika-ap-dhs/058-akusala-pathamacitta.md) — p416–p426।
+59. [दूसरे से चौथे अकुशल चित्त और मान की अनियतता](hindi/tika-ap-dhs/059-akusala-mana-aniyatata.md) — p427–p432।

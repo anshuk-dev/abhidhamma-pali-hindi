@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>जवन, गोत्रभू और चारों मार्गों की व्याख्या का समापन · जवन, गोत्रभू और चारों मार्गों की व्याख्या का समापन</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">जवन, गोत्रभू और चारों मार्गों की व्याख्या का समापन</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>जवन, गोत्रभू और चारों मार्गों की व्याख्या का समापन</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-057-lokuttara-javana-magga-samapana.html">संबंधित मूल पाली</a><a href="documents/057-lokuttara-javana-magga-samapana.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">गोत्रभू और जवन का प्रश्न</a></li><li class="toc-h3"><a href="#section-3">यदि गोत्रभू का आलम्बन संस्कार ही हों</a></li><li class="toc-h3"><a href="#section-4">विपाक-प्रवाह और प्रतिपदा का परिवर्तन</a></li><li class="toc-h3"><a href="#section-5">पठममग्गवीसतिमहानयवण्णना — पहले मार्ग के 20 महानयों की व्याख्या</a></li><li class="toc-h3"><a href="#section-6">दुतियमग्गवण्णना — दूसरे मार्ग की व्याख्या</a></li><li class="toc-h3"><a href="#section-7">ततियचतुत्थमग्गवण्णना — तीसरे और चौथे मार्ग की व्याख्या</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">गोत्रभू और जवन का प्रश्न</h3>
+<p>“काँपता है” का अर्थ है गोत्रभू का प्रत्यय बनने में समर्थ नहीं होता।</p>
+<p>प्रश्न: यदि 5वें चित्तक्षण में जवन पतित कहलाता है, तो उस समय गोत्रभू और उसके अनन्तर मार्ग जवन के पतित क्षण में कैसे उत्पन्न होते हैं?</p>
+<p>उत्तर: नए, दूसरे जवन की पतितता नहीं है। वही जवन अनेक बार प्रवृत्त होता रहे तो पतित होगा। गोत्रभू दूसरे आलम्बन में उत्पन्न नया जवन है। मार्ग भी दूसरी भूमि का होने से नया है।</p>
+<p>आपत्ति: 7वें जवन की चेतना बलवती होने के कारण उपपद्यवेदनीय होती है और आनन्तरिक भी होती है।</p>
+<p>इसमें आशय यह हो सकता है: प्रतिसन्धि के अनन्तरप्रत्यय बनने वाले विपाक-सन्तान का अनन्तरप्रत्यय होने से अन्तिम जवनचेतना भली प्रकार संस्कृत है। इसलिए वह 7वीं जवनचेतना उपपद्यवेदनीय और आनन्तरिक होती है; अपतित जवनचेतना के समान बलवती होने से नहीं।</p>
+<h3 id="section-3">यदि गोत्रभू का आलम्बन संस्कार ही हों</h3>
+<p>“फिर अनुलोम उसका अनुसरण करेगा”—यदि गोत्रभू संस्कारालम्बन हो, तो वह भी अनुलोम ही होगा। पहले अनुलोम की तरह उसके बाद भी दूसरा अनुलोम आएगा, मार्ग नहीं। मार्ग के रूप में व्युत्थान ही नहीं होगा, क्योंकि उसे अपने समान आलम्बन वाले, आवर्जन के स्थान में स्थित प्रत्यय की प्राप्ति नहीं होगी।</p>
+<p>अप्रहीण होने के कारण 5 उपादानस्कन्धों में अनुशयित क्लेशों ने वह भूमि पाई है—इस अर्थ में वे भूमिलब्ध हैं। वे वट्ट को बाँधते हैं, इसलिए वट्टसेतु हैं। उन्हीं के समुद्धात को इस ज्ञान का लोभस्कन्ध आदि को विदीर्ण करना भी कहा जाता है।</p>
+<p>“उस” से प्रवृत्ति अभिप्रेत है। “एक भव” अनागामी के विषय में कहा गया है। वहीं अनेक बार उपपन्न होने पर भी नीचे वापस न आने की दृष्टि से उसे एक भव ग्रहण किया गया है।</p>
+<h3 id="section-4">विपाक-प्रवाह और प्रतिपदा का परिवर्तन</h3>
+<p>“इस अर्थ का” से पूर्वोक्त उपादिन्न प्रवृत्ति से व्युत्थान अभिप्रेत है। अपायों में और 7वें भव से आगे सुगति में विपाक देने वाले अभिसंस्कारविज्ञान के प्रत्यय का नाश ही स्रोतापत्तिमार्गज्ञान से उस अभिसंस्कारविज्ञान का निरोध समझना चाहिए।</p>
+<p>“2 भवों में” का अर्थ है: अनागामिमार्ग की भावना न होने पर सकृदागामी के कामधातु में जो 2 भव उत्पन्न होते, उनमें।</p>
+<p>“बदलती है” से प्रतिपदा का परिवर्तनशील स्वभाव दिखाया गया है। इसका अर्थ न बदलने की स्थिति का अभाव नहीं है। इसलिए पहले न बदलना दिखाकर फिर बदलना दिखाने के लिए “तथागत का…” आदि कहा गया है।</p>
+<p>अथवा कुछ लोग कहीं चारों मार्गों की समान प्रतिपदा देखकर स्वभाव से अपरिवर्तन ही मान लेते। उनका वह ग्रहण रोकने के लिए “बदलती है” कहा गया है, परिवर्तन का ही एकान्त नियम बनाने के लिए नहीं। इस प्रकार दोनों दिखाना उचित है।</p>
+<p>एक और अर्थ यह है: कुछ लोगों में चारों मार्गों की समान प्रतिपदा हो, तब भी क्लेशों और इन्द्रियों से सिद्ध होने वाली प्रतिपदा उनके अनुसार परिवर्तनशील स्वभाव की ही है। इसीलिए “बदलती है” कहा गया है, “नहीं बदलती” नहीं।</p>
+<p>लोकोत्तर कुशल की प्रकीर्णक चर्चा की व्याख्या समाप्त।</p>
+<h3 id="section-5">पठममग्गवीसतिमहानयवण्णना — पहले मार्ग के 20 महानयों की व्याख्या</h3>
+<p>जिसके पूर्वभाग में “मैं मार्ग की भावना करता हूँ” यह अभिप्राय प्रवृत्त हुआ है, वह मार्ग की भावना करता है। इसी प्रकार सब जगह अभिप्रायविशेष से उस-उस भावना का विशेष समझना चाहिए।</p>
+<p>प्रश्न: छन्दाधिपत्य आदि में धर्म एक चित्तक्षण में प्रवृत्त होते हैं। फिर उनके साथ उत्पन्न छन्द अथवा वीर्य आदि का अधिपति होना कैसे सम्भव है?</p>
+<p>उत्तर: उपनिश्रय के अनुसार। जिसका यह भाव था, “यदि छन्दयुक्त व्यक्ति का कुशल सिद्ध होता है, तो मैं सिद्ध करूँगा,” और उस प्रकार प्रवृत्त होते हुए उसका कुशल सिद्ध हुआ, उसके साथ उत्पन्न छन्द उस पूर्व उपनिश्रय से विशिष्ट होता है। वह सहजात धर्मों को अपने वश में प्रवृत्त करता है।</p>
+<p>उसके प्रवृत्त होने पर वे प्रवृत्त होते हैं, निवृत्त होने पर निवृत्त होते हैं। उनका बल भी उसके अनुरूप होता है, जैसे राजपुरुषों का। वीर्य आदि में भी इसी तरह समझना चाहिए।</p>
+<p>शेष धर्मों में कहीं इस प्रकार की प्रवृत्ति होने पर भी, उनका वह स्वभाव न होने से अधिपतिभाव नहीं है।</p>
+<h3 id="section-6">दुतियमग्गवण्णना — दूसरे मार्ग की व्याख्या</h3>
+<p>‘आ’कार को ह्रस्व करके अञ्ञिन्द्रिय कहा गया है। ‘आ’कार धर्म की मर्यादा का अर्थ रखता है।</p>
+<h3 id="section-7">ततियचतुत्थमग्गवण्णना — तीसरे और चौथे मार्ग की व्याख्या</h3>
+<p>“मार्गाङ्ग पूरे नहीं होते”—इसका आशय सम्यग्दृष्टि के उस कार्य को न करने से है। जो मारता हुआ जाता है वह मार्ग है, और इसके द्वारा मारने योग्य वह विषय यहाँ नहीं है।</p>
+<p>“मैं हूँ” इस प्रकार प्रवृत्त मान का दृष्टि के स्थान में स्थित होना, मान की दृष्टि-सदृश प्रवृत्ति है।</p>
+<p>“केवल प्रकाश की प्रवृत्ति का समय होने की तरह” लम्बे समय की प्रवृत्ति को ध्यान में रखकर कहा गया है। उपमा अभिप्रेत किसी एक अंश के साम्य से भी होती है।</p>
+<p>“क्षार में” का अर्थ लकड़ी आदि की क्षार-राख में है। “भली तरह मर्दन करके” का अर्थ भिगोकर है। “छन्द” से तृष्णा और “अनुशय” से तृष्णा तथा मानानुशय अभिप्रेत हैं।</p>
+<p>इस सूत्र में अभी न हटाई गई गन्ध के समुद्धात की तरह अभी न हटे मान आदि का समुद्धात दिखाते हुए यह स्पष्ट होता है कि अलग-अलग क्लेशों का प्रहाण होता है। इसलिए वह सूत्र यहाँ लाया गया है; इसलिए नहीं कि उसमें उपमा ठीक पहले बताए नय से कही गई है।</p>
+<p>निरन्तर प्रवृत्त चित्त में उसके संक्लेश या व्यवदान का कारण बनने वाले सावद्य और अनवद्य चैतसिक उत्पन्न होते हुए उसके अङ्गभूत अवयवों की तरह होते हैं। इसीलिए “चित्ताङ्गों के अनुसार” कहा गया है।</p>
+<p>लोकोत्तर कुशल की व्याख्या समाप्त। कुशलकथा की व्याख्या समाप्त।</p>
+<h2 id="section-8">संक्षिप्त भावार्थ</h2>
+<p>गोत्रभू और मार्ग को पहले के उसी जवन की पुनरावृत्ति मान लेने से प्रश्न उठता है। टीका आलम्बन और भूमि के बदलने का भेद रखकर उसका उत्तर देती है। गोत्रभू को संस्कारालम्बन मानने पर मार्ग के बजाय अनुलोम का ही क्रम बने रहने की आपत्ति भी इसी से जुड़ी है।</p>
+<p>प्रतिपदा के परिवर्तनशील होने का अर्थ यह नहीं कि हर व्यक्ति के चारों मार्गों में अनिवार्यतः परिवर्तन होगा। क्लेश और इन्द्रियों का सम्बन्ध उसकी सम्भावित भिन्नता समझाता है।</p>
+<p>अन्तिम भाग में सहजात छन्द का आधिपत्य पूर्व उपनिश्रय से समझाया गया है। साथ उत्पन्न होना और भूमिका में समान होना एक बात नहीं है। तीसरे–चौथे मार्ग की पदव्याख्याएँ पूर्ण होकर कुशलकथा समाप्त होती है।</p>
+<h2 id="section-9">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>गोत्रभू:</strong> यहाँ मार्ग के ठीक पहले के चित्त का तकनीकी प्रसंग है। उसकी चर्चा को सामाजिक गोत्र-परिवर्तन का कथन न मानें।</li>
+<li><strong>पतित जवन और अन्तिम जवन का फल:</strong> अन्तिम चेतना की विपाकगत भूमिका और पहले जैसी बलवत्ता को टीका अलग करती है; उत्तर में “यह आशय हो सकता है” की सम्भावनात्मक भाषा सुरक्षित है।</li>
+<li><strong>‘मार्गाङ्ग पूरे नहीं होते’:</strong> यह उस आपत्ति का पद है जो मिथ्यादृष्टि के पहले मार्ग से प्रहीण हो जाने के बाद ऊपर के मार्गों में सम्यग्दृष्टि के कार्य पर उठती है। निकट अट्ठसालिनी शेष मान का प्रहाण बताकर उसके कार्य को स्पष्ट करती है। इसे ऐसा सिद्धान्त न मानें कि ऊपर के आर्यमार्गों में सम्यग्दृष्टि नहीं होती।</li>
+<li><strong>अञ्ञिन्द्रिय:</strong> ज्ञान-इन्द्रिय की पारिभाषिक संज्ञा। मूल की स्वर-दीर्घता और ह्रस्वता की छोटी व्याकरणिक टिप्पणी भी अनुवाद में रखी गई है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-dhs">Tipitaka.app</a>। मूल: <a href="../originals/01-tika-ap-dhs.md#p403">सहेजी गई पाली</a>। स्रोत-सीमा: p403–p415, अर्थात <code>[403,416)</code>।
+स्रोत SHA-256: <code>a263f767f8e6200f5636396ee485c51df101617d3a5ca7fc6cab327e021f37c7</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="056-lokuttara-jhana-vipassana-niyama.html"><small>← पिछला पाठ</small><span>लोकोत्तर झान का नियमन: विपश्यना, आधार और अभिप्राय</span></a><a class="next" rel="next" href="058-akusala-pathamacitta.html"><small>अगला पाठ →</small><span>अकुशलपद: पहले चित्त में मोह, मिथ्यास्मृति और औद्धत्य</span></a><a class="up" href="index.html">धम्मसंगणी-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
