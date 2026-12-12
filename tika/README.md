@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 59 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 62 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p433; शेष अनुवाद जारी।
+अगला स्रोत p458; शेष अनुवाद जारी।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -83,3 +83,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 57. [जवन, गोत्रभू और चारों मार्गों की व्याख्या का समापन](hindi/tika-ap-dhs/057-lokuttara-javana-magga-samapana.md) — p403–p415।
 58. [अकुशलपद: पहले चित्त में मोह, मिथ्यास्मृति और औद्धत्य](hindi/tika-ap-dhs/058-akusala-pathamacitta.md) — p416–p426।
 59. [दूसरे से चौथे अकुशल चित्त और मान की अनियतता](hindi/tika-ap-dhs/059-akusala-mana-aniyatata.md) — p427–p432।
+60. [द्वेष, संशय, औद्धत्य और अकुशल विपाक पर विचार](hindi/tika-ap-dhs/060-akusala-uddhacca-vipaka-samapana.md) — p433–p445।
+61. [अव्याकृत: अहेतुक कुशल-विपाक और इन्द्रियविज्ञान](hindi/tika-ap-dhs/061-ahetuka-kusalavipaka.md) — p446–p454।
+62. [8 महाविपाक चित्त: मूल, उत्पत्ति और प्रत्यय](hindi/tika-ap-dhs/062-attha-mahavipaka.md) — p455–p457।
