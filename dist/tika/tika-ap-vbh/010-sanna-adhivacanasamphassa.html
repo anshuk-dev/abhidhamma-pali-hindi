@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>संज्ञा, प्रतिघस्पर्श और अधिवचनस्पर्श · संज्ञा, प्रतिघस्पर्श और अधिवचनस्पर्श</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">संज्ञा, प्रतिघस्पर्श और अधिवचनस्पर्श</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>संज्ञा, प्रतिघस्पर्श और अधिवचनस्पर्श</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-010-sanna-adhivacanasamphassa.html">संबंधित मूल पाली</a><a href="documents/010-sanna-adhivacanasamphassa.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">3. संज्ञास्कन्धनिर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">अधिवचनस्पर्श के विभिन्न विग्रह</a></li><li class="toc-h3"><a href="#section-4">यह नाम केवल संज्ञा के लिए क्यों</a></li><li class="toc-h3"><a href="#section-5">पाँचद्वार की संज्ञा को देखकर जानने का अर्थ</a></li><li class="toc-h3"><a href="#section-6">जवन की संज्ञा से उसका भेद</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">3. संज्ञास्कन्धनिर्देश की व्याख्या</h3>
+<p>‘चक्षुस्पर्शज संज्ञा’—यद्यपि स्पर्श का नाम उसके आधार से और संज्ञा का नाम उस स्पर्श से होता है, फिर भी आधार से विशिष्ट स्पर्श द्वारा विशिष्ट हुई संज्ञा उस आधार से भी विशिष्ट होती है। स्पर्श की तरह संज्ञा का भी वही आधार है। इसलिए “आधार से नाम है” कहा गया है।</p>
+<p>‘प्रतिघस्पर्शज संज्ञा’ में भी ऐसा ही है। जैसे स्पर्श आधार और विषय के अभिघात से उत्पन्न है, वैसे उससे उत्पन्न संज्ञा भी। इसलिए “आधार और आलम्बन से नाम है” कहा गया है।</p>
+<p>प्रतिघ से उत्पन्न स्पर्श अथवा प्रतिघ के द्वारा ज्ञेय स्पर्श ‘प्रतिघस्पर्श’ है। बीच का उत्तरपद छोड़कर इस प्रकार कहा गया समझना चाहिए।</p>
+<h3 id="section-3">अधिवचनस्पर्श के विभिन्न विग्रह</h3>
+<p>अरूपस्कन्ध अपने ज्ञेय होने में वचन को प्रधान बनाकर चलते हैं; अथवा वचन पर निर्भर हैं; अथवा उनका प्रकाशक अधिवचन है। इन अर्थों से वे ‘अधिवचन’ कहे जाते हैं। उनसे उत्पन्न स्पर्श ‘अधिवचनस्पर्श’ है।</p>
+<p>अथवा स्पर्श स्वयं ही ऊपर के अर्थों से अधिवचन भी और स्पर्श भी है, इसलिए अधिवचनस्पर्श है। अथवा अधिवचन से ज्ञेय स्पर्श अधिवचनस्पर्श है।</p>
+<p>उससे अथवा उसमें उत्पन्न संज्ञा ‘अधिवचनस्पर्शजा’ है।</p>
+<p>पाँचद्वार के स्पर्श में भी ऊपर बताए अर्थ सम्भव हैं। इसलिए उस अपेक्षा से उससे उत्पन्न संज्ञा भी अधिवचनस्पर्शजा कही गई है।</p>
+<p>किन्तु मनःस्पर्शजा संज्ञा में दूसरा प्रकार सम्भव न होने से उसे सीधे अर्थ में अधिवचनस्पर्शजा कहा जाता है। प्रतिघस्पर्शजा संज्ञा में ऐसा नहीं है; उसमें उसका अपना विशेष दूसरा प्रकार भी सम्भव है—यह अभिप्राय है।</p>
+<h3 id="section-4">यह नाम केवल संज्ञा के लिए क्यों</h3>
+<p>प्रश्न: ऐसा हो, तो चारों नामस्कन्ध भी ऊपर बताए स्पर्श से उत्पन्न होने के कारण ‘अधिवचनस्पर्शज’ कहे जाने योग्य हैं। केवल संज्ञा को ऐसा क्यों कहा गया?</p>
+<p>उत्तर: अन्य 3 स्कन्धों को भी अर्थ की दृष्टि से यह नाम प्राप्त है। किन्तु जिस संज्ञा में यह शब्द रूढ़ होकर धर्म का नाम बना है, उसी पर वे अपना नाम रखकर स्वयं पीछे हट जाते हैं। इसी अभिप्राय से “3 अरूपस्कन्ध तो” आदि कहा गया है।</p>
+<p>अथवा संज्ञा का ‘प्रतिघस्पर्शजा’ ऐसा दूसरा विशिष्ट नाम भी है। इस कारण ‘अधिवचनस्पर्शज’ नाम केवल उन दूसरे 3 स्कन्धों का होना चाहिए। फिर भी वे अपना नाम संज्ञा को देकर पीछे हट गए—इस अर्थ को ध्यान में रखकर “3 अरूपस्कन्ध तो” आदि कहा गया है।</p>
+<h3 id="section-5">पाँचद्वार की संज्ञा को देखकर जानने का अर्थ</h3>
+<p>“पाँचद्वार की संज्ञा को देखकर भी जान सकते हैं”—यह कथन इस अभिप्राय से है।</p>
+<p>किसी अभिप्राय से हाथ आदि का विशेष चलन करने पर उस अभिप्राय को जानने का निमित्त विज्ञप्ति होती है। वैसे ही राग से देखना आदि रागयुक्त होने को जानने का निमित्त है। चक्षुर्विज्ञान के विषय से सम्पर्क होने पर ऐसा देखना प्रकट होता है।</p>
+<p>उससे सम्प्रयुक्त संज्ञा भी उसी तरह प्रकट होती है, इसे ध्यान में रखकर वह कथन किया गया है।</p>
+<h3 id="section-6">जवन की संज्ञा से उसका भेद</h3>
+<p>राग से देखने आदि के रूप में जो संज्ञा प्रकट है, वह जवन में प्रवृत्त होने वाली हो सकती है—इस शङ्का को रोकने के लिए “प्रसाद को ही आधार बनाने वाली” कहा गया है।</p>
+<p>“दूसरा सोचते हुए”—जो उसने पहले सोचा और जाना था, उससे दूसरा विचार करते हुए—यह अर्थ है।</p>
+<p><strong>संज्ञास्कन्धनिर्देश की व्याख्या समाप्त।</strong></p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>संज्ञा का नामकरण उसके स्पर्श, आधार और विषय से जुड़ सकता है। प्रतिघस्पर्श और अधिवचनस्पर्श के पद इस सम्बन्ध के अलग पक्ष खोलते हैं। एक अपेक्षा से पाँचद्वार की संज्ञा को भी अधिवचनस्पर्शजा कह सकते हैं; सीधे विशेष निर्देश में मनःस्पर्शजा का नाम वही है।</p>
+<p>नाम का किसी धर्म में रूढ़ होना और उसका अर्थ दूसरे धर्मों पर भी लागू होना अलग बातें हैं। अन्य स्कन्धों का ‘नाम दे देना’ इसी नामकरण का रूपक है; वे सचमुच कोई निर्णय करके नाम नहीं सौंपते।</p>
+<p>देखने के ढंग से मनोभाव का संकेत मिलना और संज्ञा को सीधे आँख से देख लेना एक नहीं है। आखिरी व्याख्या में प्रसाद-आश्रित संज्ञा और जवन में प्रवृत्त संज्ञा की शङ्का अलग रखी गई है।</p>
+<h2 id="section-8">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</h2>
+<ul>
+<li><strong>प्रतिघ:</strong> यहाँ इन्द्रियाधार और विषय के अभिघात का अर्थ है; द्वेष का सामान्य पर्याय नहीं।</li>
+<li><strong>अधिवचन:</strong> नाम या अभिधान। ऊपर के विग्रह अरूपधर्मों के ज्ञेय होने और उन्हें प्रकाशित करने के प्रसंग में हैं।</li>
+<li><strong>3 अन्य अरूपस्कन्ध:</strong> संज्ञा के अतिरिक्त वेदना, संस्कार और विज्ञान। उनका स्पर्श से सम्बन्ध नाम की रूढ़ि के कारण नकारा नहीं गया है।</li>
+<li><strong>विज्ञप्ति:</strong> अभिप्राय प्रकट करने वाला शारीरिक चलन आदि। उपमा उसी से संकेत लेकर अभिप्राय जानने की है।</li>
+<li><strong>प्रसाद-आधार और जवन:</strong> एक इन्द्रियविज्ञान का आधार, दूसरा चित्तवीथि का अलग चरण। केवल बाहर से दिखने वाला व्यवहार देखकर दोनों को एक नहीं कर देना चाहिए।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p49">सहेजी गई पाली</a>। स्रोत-सीमा: p49–p54, अर्थात <code>[49,55)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="009-vedana-upadaya-durasantika.html"><small>← पिछला पाठ</small><span>अपेक्षा के अनुसार स्थूल–सूक्ष्म और दूर–समीप; वेदनास्कन्ध का समापन</span></a><a class="next" rel="next" href="011-sankhara-samuggama.html"><small>अगला पाठ →</small><span>संस्कारस्कन्ध और स्कन्धों का समुग्गम</span></a><a class="up" href="index.html">विभंग-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
