@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>देशना का क्रम और पाँच स्कन्धों में संग्रह · देशना का क्रम और पाँच स्कन्धों में संग्रह</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">देशना का क्रम और पाँच स्कन्धों में संग्रह</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>देशना का क्रम और पाँच स्कन्धों में संग्रह</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-016-kama-khandha-sangaha.html">संबंधित मूल पाली</a><a href="documents/016-kama-khandha-sangaha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">क्रम आदि के विनिश्चय की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">रूपस्कन्ध और अनासव धर्म</a></li><li class="toc-h3"><a href="#section-4">सभी संस्कृत धर्मों का पाँच स्कन्धों में संग्रह</a></li><li class="toc-h3"><a href="#section-5">स्कन्धों को रोग आदि के समान देखने का आशय</a></li><li class="toc-h3"><a href="#section-6">गाथा के 2 छोटे पद</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">क्रम आदि के विनिश्चय की व्याख्या</h3>
+<p>‘दर्शन से प्रहातव्य’ आदि में पहले त्यागे जाने वाले धर्म पहले कहे गए हैं और दूसरे चरण में त्यागे जाने वाले दूसरे। यह प्रहाणक्रम है।</p>
+<p>भूमियाँ क्रमशः अधिक प्रणीत हैं और उसी क्रम से व्यवस्थित हैं। उनके अनुसार देशना में जो क्रम है, वह भूमिक्रम है।</p>
+<p>“4 सतिपट्ठान” आदि का क्रम केवल देशनाक्रम है—संयुक्तनिकाय 5.372, 382, 383; विभंग 355। कारण यह है कि सतिपट्ठान आदि एक ही क्षण में भी सम्भव हैं।</p>
+<p>दानकथा आदि उत्तरोत्तर उन्नति के अनुसार कही गई हैं। फिर भी यहाँ दान आदि को देशनाक्रम कहा गया है, क्योंकि उनमें उत्पत्ति आदि का वैसा नियत क्रम नहीं है।</p>
+<p>‘देशनाक्रम’ का अर्थ यह है: ऊपर बताए प्रकार का निश्चित पूर्वापर-सम्बन्ध न होने पर भी अनेक वचन एक साथ नहीं कहे जा सकते। इसलिए किसी-न-किसी आगे-पीछे के क्रम में देशना करनी होती है। अलग-अलग अभिप्राय से केवल देशना में रखा गया वह क्रम देशनाक्रम है।</p>
+<p>‘अभेद से’ का अर्थ रूप आदि के अलग भेद किए बिना उन्हें समग्र रूप में लेना है। “चक्षु आदि का भी विषय”—यहाँ रूपस्कन्ध रूपी पूरे समुदाय की बात उसके एक भाग के द्वारा कही गई है। ‘इस प्रकार’ का अभिप्राय यहाँ बताई गई पद्धति से है।</p>
+<p>विज्ञान को ‘अधिपति’ कहा गया है, क्योंकि “6 द्वारों का अधिपति राजा” और “धर्मों का अग्रगामी मन है” कहा गया है—धम्मपद-अट्ठकथा, एरकपत्तनागराजवस्तु; धम्मपद 1–2।</p>
+<h3 id="section-3">रूपस्कन्ध और अनासव धर्म</h3>
+<p>रूपस्कन्ध में “सासव, उपादानीय” कहना इसलिए है कि अनासव धर्म भी विद्यमान हैं; अतः रूपस्कन्ध में अनासव स्वभाव की सम्भावना का निराकरण किया जाए। यह किसी ‘अनासव रूप’ को अलग करके बाहर करने के लिए नहीं है।</p>
+<p>“अनासव ही स्कन्धों में कहे गए हैं”—इस वाक्य में ‘ही’ अपने ठीक सम्बन्ध-स्थान से अलग लगा है। अर्थ है: “अनासव धर्म स्कन्धों में ही कहे गए हैं।”</p>
+<h3 id="section-4">सभी संस्कृत धर्मों का पाँच स्कन्धों में संग्रह</h3>
+<p>‘सर्वसंस्कृतसभागैकसंग्रह’ का अर्थ है सभी संस्कृत धर्मों का समान वर्ग के अनुसार एकत्र संग्रह। स्पर्श आदि सभी संस्कृत धर्म अपने-अपने समान वर्ग में रखे जाने पर पाँच स्कन्ध होते हैं। रूपान्तरित होने आदि की समानता से जिनका विभाग एक है, वे ‘सभाग’ समझने चाहिए।</p>
+<p>इनमें संस्कृत धर्मों को अभिसंस्कृत करने का काम उस चेतना में प्रबल है जिसका कार्य आयूहन—संचय या प्रवर्तन—है। इसलिए उसे ‘संस्कारस्कन्ध’ कहा गया है। रूपान्तरित होने आदि के विशेष लक्षण से रहित दूसरे स्पर्श आदि भी संस्कृत धर्मों के अभिसंस्करण की सामान्यता से उसी में समझने चाहिए।</p>
+<p>किन्तु स्पर्श करना आदि स्वभाव अलग-अलग ‘स्कन्ध’ शब्द से कहे जाने योग्य वर्ग नहीं हैं। इसलिए धर्मों के स्वभाव को जानने वाले तथागत ने अलग स्पर्शस्कन्ध आदि नहीं कहे हैं।</p>
+<p>इन सुत्तों से भी समझना चाहिए कि आत्मा और आत्मीय मानकर ग्रहण करने का आधार इन्हीं तक सीमित है: “भिक्षुओ, जो भी श्रमण या ब्राह्मण शाश्वतवादी होकर शाश्वत लोक और आत्मा की स्थापना करते हैं, वे सभी इन्हीं पाँच उपादानस्कन्धों पर, अथवा इनमें से किसी एक पर, आश्रित होकर ऐसा करते हैं” आदि।</p>
+<p>इस वचन और आगे बताए जाने वाले सुत्त के अनुसार, सीमित आलम्बन आदि के रूप में जिसे नहीं कहा जा सकता, ऐसी दृष्टि भी स्कन्धों को ही आश्रित करके उत्पन्न होती है। इससे यह कहा गया कि स्कन्ध और निर्वाण को छोड़कर कोई दूसरा स्वभावधर्म नहीं है।</p>
+<p>आक्षेप हो सकता है: शीलस्कन्ध आदि दूसरे वर्ग भी तो ‘स्कन्ध’ शब्द से कहे जाते हैं; फिर केवल पाँच ही कैसे?</p>
+<p>इसे रोकने के लिए “और अन्य का भी इन्हीं में समावेश होने से” कहा गया है।</p>
+<h3 id="section-5">स्कन्धों को रोग आदि के समान देखने का आशय</h3>
+<p>वेदना का बाधक होना दुःख-दुःखता, विपरिणाम-दुःखता और संस्कार-दुःखता के अनुसार समझना चाहिए। स्त्री, पुरुष आदि का आकार ग्रहण करने वाली और अलग-अलग संकल्पों की जड़ बनने वाली संज्ञा राग आदि से जुड़े विपरिणाम आदि दुःख का समुत्थान है।</p>
+<p>जैसे रोग में पित्त आदि निकट कारण ‘समुत्थान’ हैं और ऋतु, भोजन आदि की विषमता जैसे मूल कारण ‘निदान’ हैं, वैसे यहाँ भी भेद है।</p>
+<p>“चैतसिक चित्त के अङ्ग बने हैं”—इस आधार पर चित्त को रोगी के समान कहा गया है। संज्ञा को अपराध के समान और व्यञ्जन के समान कहा गया है: सुख की संज्ञा आदि से वह वेदना के कारण का हेतु बनती है और वेदना रूपी भोजन को रुचिकर बनाती है।</p>
+<p>आशीविषोपम सुत्त में उन्हें वधक कहा गया है: “भिक्षुओ, 5 वधक शत्रु—यह पाँच उपादानस्कन्धों का नाम है”—संयुक्तनिकाय 4.238।</p>
+<p>भारसुत्त में उन्हें भार कहा गया है: “भिक्षुओ, भार—यह पाँच उपादानस्कन्धों का नाम है”—संयुक्तनिकाय 3.22।</p>
+<p>खज्जनीयपर्याय में उन्हें खाने वाला कहा गया है: “अतीत काल में भी मैं रूप से खाया गया, जैसे अब वर्तमान रूप से खाया जा रहा हूँ। यदि मैं भविष्य के रूप का अभिनन्दन करूँ, तो भविष्य के रूप से भी खाया जाऊँगा, जैसे इस समय खाया जा रहा हूँ” आदि—संयुक्तनिकाय 3.79।</p>
+<p>यमकसुत्त में उन्हें अनित्य आदि कहा गया है: “वह अनित्य रूप को ‘अनित्य रूप’ के रूप में यथार्थ नहीं जानता” आदि—संयुक्तनिकाय 3.85।</p>
+<p>यद्यपि इस विभंग में बिना विशेष भेद किए स्कन्ध कहे गए हैं, फिर भी उनमें समाविष्ट उपादानस्कन्धों को किस प्रकार देखना चाहिए, इसका कथन मुख्य रूप से किया गया है—ऐसा समझना चाहिए।</p>
+<h3 id="section-6">गाथा के 2 छोटे पद</h3>
+<p>‘देसितादिच्चबन्धुना’ का अर्थ है “आदित्यबन्धु के द्वारा देशित”—एकवचन अथवा बहुवचन। गाथा की सुगमता के लिए अनुस्वार का अथवा ‘नि’ का लोप किया गया है।</p>
+<p>“ग्रहण नहीं कर सकते” का अर्थ है: नित्य आदि के रूप में ग्रहण करना उचित नहीं है।</p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>किसी सूची में पहले और बाद में कहा जाना हमेशा घटनाओं के पहले और बाद में होने का प्रमाण नहीं है। प्रहाण का अपना क्रम है, भूमियों की श्रेष्ठता का अपना; पर कई जगह एक साथ सम्भव धर्मों को भी वाणी में क्रम से ही कहना पड़ता है। टीका इन आधारों को अलग करती है।</p>
+<p>पाँच स्कन्धों का संग्रह भी केवल नामों की सूची नहीं है। वह सभी संस्कृत धर्मों को समान लक्षणों के वर्गों में समेटने की विधि है। शीलस्कन्ध जैसे दूसरे प्रयोग मिलने से इस संग्रह के बाहर नए स्वभावधर्म जोड़ना आवश्यक नहीं होता।</p>
+<p>रोग, भार, वधक और खाने वाले की उपमाएँ उपादानस्कन्धों को अनित्य और बाधक रूप में देखने के लिए हैं। यहाँ ‘ग्रहण नहीं कर सकते’ का मतलब हाथ से कुछ पकड़ न पाना नहीं, बल्कि उसे स्थायी आत्मा या स्थायी सुख के रूप में मान लेना अनुचित होना है।</p>
+<h2 id="section-8">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</h2>
+<ul>
+<li><strong>देशनाक्रम:</strong> प्रस्तुति का क्रम; आवश्यक नहीं कि उत्पत्ति का भी वही क्रम हो।</li>
+<li><strong>सासव / उपादानीय:</strong> आसव और उपादान के विषय बन सकने का तकनीकी निर्देश। रूपस्कन्ध के सामने किसी वास्तविक अनासव-रूप वर्ग की स्थापना करके फिर उसे हटाने की बात नहीं है।</li>
+<li><strong>समुत्थान / निदान:</strong> इस उपमा में क्रमशः निकट और मूल कारण। दूसरे प्रसंगों में इन पदों की हर जगह यही सीमित परिभाषा न थोपें।</li>
+<li><strong>व्यञ्जन:</strong> यहाँ भोजन को रुचिकर बनाने वाला पदार्थ; वर्णमाला का व्यञ्जन नहीं।</li>
+<li><strong>आदित्यबन्धु:</strong> बुद्ध का सम्बोधन। गाथा का लोप व्याकरण-सम्बन्धी है; अनुवाद में एकवचन और बहुवचन की दोनों सम्भावनाएँ रखी गई हैं।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p83">सहेजी गई पाली</a>। स्रोत-सीमा: p83–p89, अर्थात <code>[83,90)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="015-cittatthiti-yamaka-parikkha.html"><small>← पिछला पाठ</small><span>चित्त के स्थितिक्षण और रूपोत्पत्ति की यमक से परीक्षा</span></a><a class="next" rel="next" href="017-khandhopama-parinna.html"><small>अगला पाठ →</small><span>स्कन्धों की उपमाएँ और परिज्ञान के फल</span></a><a class="up" href="index.html">विभंग-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
