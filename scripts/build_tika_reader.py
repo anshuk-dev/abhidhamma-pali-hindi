@@ -66,7 +66,10 @@ def build_tika(out):
         theme.install(folder)
         docs = folder / 'documents'
         docs.mkdir(exist_ok=True)
-        mapping = {'../../' + b['original']: '../originals/' + original.name}
+        mapping = {
+            '../../' + other['original']: '../originals/' + Path(other['original']).name
+            for other in config['books']
+        }
         rows, chapters, cursor = [], [], 0
         for index, ch in enumerate(b['hindi']):
             start, end = ch['source_from'], ch['source_to']
