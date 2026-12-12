@@ -1,0 +1,15 @@
+# मूल पाली — महाभूत और उपादारूप के अर्थ
+
+संबंधित टीका-अंश; रोमन पाली।
+
+<span class="unit-anchor" id="p501"></span>
+**Sabba**nti sakalaṃ cakkavāḷaṃ. **Parimaṇḍalaṃ** parimaṇḍalasaṇṭhānaṃ, parikkhepato chattiṃsa satasahassāni dasa ceva sahassāni aḍḍhacatutthāni ca yojanasatāni hontīti attho. Ettha ca vaṭṭaṃ ‘‘parimaṇḍala’’nti vuttaṃ. **Cattāri nahutānī**ti cattālīsa sahassāni. **Nagavhayā**ti nagāti avhātabbā nagasaddanāmāti attho.
+
+<span class="unit-anchor" id="p502"></span>
+Devadānavādīnaṃ tigāvutādisarīravasena mahantāni pātubhūtāni. Tatthāyaṃ vacanattho – bhūtāni jātāni nibbattāni mahantāni **mahābhūtānī**ti. Anekacchariyadassanena anekābhūtavisesadassanavasena ca māyākāro mahanto bhūtoti **mahābhūto**. Yakkhādayo jātivaseneva mahantā bhūtāti **mahābhūtā**. Niruḷho vā ayaṃ mahābhūtasaddo tesu daṭṭhabbo. Pathaviyādayo pana mahābhūtā viya **mahābhūtā**. Bhūtasaddassa ubhayaliṅgattā napuṃsakatā katā. **Mahāparihārato**ti  ettha vacanatthaṃ vadanto āha **‘‘mahantehi bhūtāni, mahāparihārāni**  **vā bhūtānī’’**ti. Tattha pacchimatthe purimapade uttarapadassa parihārasaddassa lopaṃ katvā **‘‘mahābhūtānī’’**ti vuccanti.
+
+<span class="unit-anchor" id="p503"></span>
+**Accimato**ti aggissa. Koṭisatasahassaṃ ekaṃ **koṭisatasahassekaṃ**. **Cakkavāḷa**nti taṃ sabbaṃ āṇākkhettavasena ekaṃ katvā voharanti. **Vilīyati** khārodakena. **Vikīratī**ti viddhaṃsati. Upādinnakesu vikāraṃ dassento **‘‘patthaddho’’**tiādimāha. **Kaṭṭhamukhena vā**ti **vā**-saddo upamattho. Yathā kaṭṭhamukhasappena daṭṭho patthaddho hoti, evaṃ pathavīdhātuppakopena so kāyo kaṭṭhamukheva hoti, kaṭṭhamukhamukhagato viya patthaddho hotīti attho. Atha vā **vā**-saddo evasaddassatthe. ‘‘Pathavīdhātuppakopenā’’ti etassa ca parato āharitvā veditabbo. Tatrāyamattho – ‘‘kaṭṭhamukhena daṭṭhopi kāyo pathavīdhātuppakopeneva patthaddho hoti, tasmā pathavīdhātuyā aviyutto so kāyo sabbadā kaṭṭhamukhamukhagato viya hotī’’ti. Atha vā aniyamattho **vā**-saddo. Tatrāyamattho – ‘‘kaṭṭhamukhena daṭṭho kāyo patthaddho hoti vā na vā hoti mantāgadavasena, pathavīdhātuppakopena pana mantāgadarahito so kāyo kaṭṭhamukhamukhagato viya hoti ekantapatthaddho’’ti. **Pūtiyo**ti kuthito. **Mahāvikārāni bhūtānī**ti mahāvikārāni jātāni, vijjamānānīti vā attho. Ettha ca purimapade uttarapadassa vikārasaddassa lopaṃ katvā **‘‘mahābhūtānī’’**ti vuttāni.
+
+<span class="unit-anchor" id="p504"></span>
+Pathavītiādinā sabbalokassa pākaṭānipi vipallāsaṃ muñcitvā yathāsabhāvato pariggayhamānāni mahantena vāyāmena vinā na pariggayhantīti pākaṭānipi duviññeyyasabhāvattā **‘‘mahantānī’’**ti vuccanti. Tāni hi suviññeyyāni amahantānīti gahetvā ṭhito tesaṃ duppariggahitataṃ disvā ‘‘aho mahantāni etānī’’ti pajānāti. **Upādāyā**ti etena viññāyamānā pacchimakālakiriyā pavattīti katvā **‘‘pavattarūpa’’**nti vuttaṃ. Evañhi ‘‘upādāyā’’ti etena paṭiccasamuppannatā vuttā hotīti. Atha vā upādāyati nissayatīti upādāyaṃ, upādāyameva rūpaṃ **upādāyarūpaṃ,** aññanissayassa ekantanissitassa rūpassetaṃ adhivacanaṃ. Taṃ pana na sattassa, nāpi vedanādino tadabhāvepi bhāvatoti dassetuṃ **‘‘catunnaṃ mahābhūtāna’’**ntiādimāha. Bhavati hi nissayarūpānaṃ sāmibhāvoti.
