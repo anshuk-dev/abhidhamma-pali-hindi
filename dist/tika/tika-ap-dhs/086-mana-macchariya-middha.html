@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>मान, मात्सर्य, आसवगणना और मिद्ध के प्रभाव · मान, मात्सर्य, आसवगणना और मिद्ध के प्रभाव</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">मान, मात्सर्य, आसवगणना और मिद्ध के प्रभाव</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>मान, मात्सर्य, आसवगणना और मिद्ध के प्रभाव</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-086-mana-macchariya-middha.html">संबंधित मूल पाली</a><a href="documents/086-mana-macchariya-middha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">एक मान 3 प्रकार के व्यक्तियों में</a></li><li class="toc-h3"><a href="#section-3">ईर्ष्या और धर्म के विषय में मात्सर्य</a></li><li class="toc-h3"><a href="#section-4">मात्सर्य का सिकुड़ना और अपनी सम्पत्ति को छिपाना</a></li><li class="toc-h3"><a href="#section-5">आसव और अनासव लोभ का प्रश्न</a></li><li class="toc-h3"><a href="#section-6">कामच्छन्दनीवरण की व्यापकता</a></li><li class="toc-h3"><a href="#section-7">ईर्यापथ का सहारा और मिद्ध</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">एक मान 3 प्रकार के व्यक्तियों में</h3>
+<p>“पहले मानभाजनीय में”—“मैं श्रेष्ठ हूँ” इस मान के निर्देश में। वहाँ कहा गया है:</p>
+<p>“कोई जन्म, गोत्र, कुलीनता, वर्ण-सौन्दर्य, धन, अध्ययन, कर्मक्षेत्र, शिल्पक्षेत्र, विद्या के स्थान, श्रुत, प्रतिभा अथवा किसी अन्य आधार से मान की चाह करता है। ऐसा मान, मानना … चित्त की केतुकाम्यता है।” सन्दर्भ: विभंग 866।</p>
+<p>इसमें श्रेष्ठ, समान और हीन व्यक्ति में प्रवृत्त होने वाला श्रेष्ठता का मान, व्यक्ति-विशेष को अलग से निर्दिष्ट किए बिना, विभाजित किया गया है। इसी अभिप्राय से कहा गया: “एक मान 3 प्रकार के व्यक्तियों में उत्पन्न होता है।”</p>
+<p>केवल पहले मानभाजनीय में ही ऐसा नहीं कहा गया है; दूसरे और तीसरे में भी कहा गया है। इसलिए पहले का उल्लेख उदाहरणमात्र समझना चाहिए।</p>
+<p>अथवा व्यक्ति को आधार बनाकर न कहे गए तीनों मानों का विभाग ‘पहला मानभाजनीय’ कहा गया है। व्यक्ति को निर्दिष्ट करके—जैसे “श्रेष्ठ व्यक्ति का ‘मैं श्रेष्ठ हूँ’ ऐसा मान”—कहे गए 9 मानों का विभाग दूसरा मानभाजनीय होता है। व्यक्ति को निर्दिष्ट किए बिना कही गई मानराशि की अपेक्षा वह मानराशि दूसरे अथवा तीसरे क्रम में आती है।</p>
+<p>इसके अतिरिक्त, ऊपर बताए दूसरे मानभाजनीय में “हर एक के 3-3 मान उत्पन्न होते हैं” कहा गया है। यहाँ की अर्थव्याख्या को उसके समान दिखाने के लिए भी ‘पहले मानभाजनीय में’ कहा गया है। वही मान यहाँ आया है, इसलिए वहाँ कहा गया अर्थ ही यहाँ उचित है—यह अभिप्राय है।</p>
+<p>“मान करने की दृष्टि से”—‘श्रेष्ठ’ आदि के रूप में कार्य करने की दृष्टि से। “बाद-बाद वालों के आश्रय से”—पहले-पहले के मान बाद-बाद के मानों का उपनिश्रय बनकर उन्हें उत्पन्न करते हुए और ऊँचे उठते हैं, इस अर्थ से कहा गया है।</p>
+<p>केतुकाम्यता में चित्त ऊँचा उठा हुआ होने को प्राप्त होता है; इसलिए उसे चित्त के द्वारा ही विशेषित किया गया है।</p>
+<h3 id="section-3">ईर्ष्या और धर्म के विषय में मात्सर्य</h3>
+<p>असहनशीलता प्रकट करना ‘खिय्यन’ है। “मन से प्रिय करना”—इस प्रकार का पूजन ‘मानन’ कहलाता है। “ईर्ष्या करने की दृष्टि से”—लाभ आदि को सह न सकने के कार्य की दृष्टि से।</p>
+<p>‘आर्यश्रावक’ कहना धर्म के प्रतिवेध के विषय में मात्सर्य का अभाव दिखाने के लिए है: प्रतिवेध आर्यश्रावकों को ही होता है और वे उसका मात्सर्य नहीं करते।</p>
+<p>‘ग्रन्थ’ पाली है। ‘कथामार्ग’ अट्ठकथा का प्रबन्ध है।</p>
+<p>‘धर्मान्तर’—वह कुशल आदि धर्म को तोड़-मरोड़कर अकुशल आदि बनाता है और अपनी चपलता से तथागतवचन तथा तीर्थ्यवचन की पहचान भी उलट-पलट देता है; इस प्रकार धर्मों को उलट-पलट करेगा।</p>
+<p>“अपने को प्रकट करके”—वास्तव में जैसा है उससे भिन्न रूप में अपने को बताकर। “किन्तु जो”—तीर्थ्य अथवा गृहस्थ, जो अज्ञान या अभिनिवेश के कारण अपने मत में दोष देखना नहीं चाहता।</p>
+<h3 id="section-4">मात्सर्य का सिकुड़ना और अपनी सम्पत्ति को छिपाना</h3>
+<p>जो व्याप्त करना नहीं चाहता वह ‘विविच्छ’ है; उसका भाव ‘वेविच्छ’ है। ‘अनादर’—मात्सर्य के कारण दान में आदर न होना।</p>
+<p>करछी से भात का ग्रहण ‘कटच्छुग्गाह’ है। उसी के समान होने से मात्सर्य के लिए भी यह पद कहा गया है। जैसे पहले बताए भात में करछी से ग्रहण सिमटा रहता है, फैलता नहीं, वैसे ही मात्सर्य आवास आदि के विषय में है।</p>
+<p>अथवा जिसके द्वारा ग्रहण होता है वह ‘गाह’ है; करछी स्वयं ग्रहण का साधन है, इसलिए ‘कटच्छुग्गाह’। उसका अग्रभाग संकुचित होने से वह नहीं फैलती; मात्सर्य भी ऐसा ही है।</p>
+<p>ढँककर ग्रहण किया हुआ ‘अग्गहित’ है; उसका भाव ‘अग्गहितत्व’, अर्थात मात्सर्य, है।</p>
+<p>“आवास आदि दूसरे के साथ साझे हों या साझे न हों, केवल मेरे ही हों”—इस प्रकार प्रवृत्ति होने से अपनी सम्पत्ति को पकड़ना इसका लक्षण है। “दूसरे के न हों”—इस प्रकार प्रवृत्ति होने से अपनी सम्पत्ति को छिपाना इसका लक्षण है। इन दोनों को इसी तरह लगाना चाहिए।</p>
+<p>“दूसरे की वस्तु लेना चाहता है”—यह कथन दिखाता है कि मात्सर्य दूसरे की वस्तु के लोभ का उपनिश्रय हो सकता है। यदि वह मात्सर्य की अपनी प्रवृत्ति दिखाता, तो ‘दूसरे की सम्पत्ति को ग्रहण करना’ भी उसका लक्षण कहना पड़ता।</p>
+<h3 id="section-5">आसव और अनासव लोभ का प्रश्न</h3>
+<p>अभिध्या और कामराग में यह भेद हो सकता है कि पहला 2 आसवों और दूसरा 1 आसव के अन्तर्गत आता है। किन्तु अभिध्या का अनासव होना भेद नहीं होगा। इसलिए आसव न होने वाले लोभ का अस्तित्व विचारणीय है।</p>
+<p>पट्ठान में निम्न प्रकार के 7वें और 9वें प्रश्न नहीं मिलते:</p>
+<ul>
+<li>“आसव और अनासव धर्म, आसव धर्म के लिए हेतुप्रत्यय हैं।”</li>
+<li>“आसव और अनासव धर्म, आसव और अनासव धर्मों के लिए हेतुप्रत्यय हैं।”</li>
+</ul>
+<p>गणना में भी “हेतु से 7” कहा गया है, “9” नहीं। यदि दृष्टिसम्प्रयुक्त लोभ में अनासव लोभ विद्यमान हो, तो 7वें और 9वें प्रश्न का भी उत्तर मिलना चाहिए। गणना भी “हेतु से 9” कहनी चाहिए।</p>
+<p>और यदि दृष्टिविप्रयुक्त लोभ में अनासव लोभ विद्यमान हो, तो पहले दिखाया गया दोष आएगा।</p>
+<h3 id="section-6">कामच्छन्दनीवरण की व्यापकता</h3>
+<p>कामच्छन्दनीवरण के निर्देश में ‘कामों में’ का अर्थ है—तीनों भूमियों के सभी सास्रव वस्तुकामों में। सारा लोभ कामच्छन्दनीवरण है। इसीलिए अरूप में भी उसकी उत्पत्ति कही गई है:</p>
+<p>“नीवरण धर्म के प्रत्यय से नीवरण धर्म उत्पन्न होता है, पूर्वजातप्रत्यय के बिना। अरूप में कामच्छन्दनीवरण के प्रत्यय से औद्धत्यनीवरण और अविद्यानीवरण। अरूप में कामच्छन्दनीवरण के प्रत्यय से स्त्यान-मिद्धनीवरण, औद्धत्यनीवरण और अविद्यानीवरण।” सन्दर्भ: पट्ठान 3.8.1।</p>
+<h3 id="section-7">ईर्यापथ का सहारा और मिद्ध</h3>
+<p>‘ईर्यापथिक चित्त’—ईर्यापथ का उपस्तम्भ करने वाले 58 प्रकार के चित्त। उनमें बलवान् स्त्यान-मिद्ध से सहगत चित्त को “ईर्यापथ धारण करने में असमर्थ” कहा गया है।</p>
+<p>‘ओलीयति’—लटक जाता है। ‘ओनय्हति’—ढकता है अथवा आच्छादित करता है।</p>
+<p>अलग-अलग आलम्बनों में प्रवृत्ति रोकने से, अथवा केवल चित्त की फैलकर सक्रिय होने की स्थिति रोकने से, ‘भीतर संकुचित कर रखना’ होता है। “कुछ का”—शिरीष आदि वृक्षों का।</p>
+<p>“रूपकाय से ही होंगे”—इसका अभिप्राय है कि ऐसा मानने पर सुख के अनुभव और निर्वाण के साक्षात्कार का भी रूप होना आ पड़ेगा।</p>
+<p>“इसलिए”—क्योंकि ‘काय का’ ऐसा कह देना किसी धर्म के रूप होने को सिद्ध नहीं करता।</p>
+<p>“नामकाय नहीं सोता”—यहाँ ‘सोना’ उस दशा के लिए कहा गया है जिसमें स्त्यान-मिद्ध से समुत्थित रूपों के कारण रूपकाय भारी हो जाता है और अंग-प्रत्यंग ढलकते हैं। यह कथन जागरण-चित्त से रहित भवंगसन्तति को लेकर नहीं है।</p>
+<p>“उसका फल होने से”—फल के उपचार से मिद्ध को दिखाने के लिए है। जैसे इन्द्रिय के निर्देश में उसके फलभूत लिङ्ग आदि कहे गए हैं, वैसे ही मिद्ध के निर्देश में उसके फलभूत सोना आदि कहे गए हैं—यह अर्थ है।</p>
+<h2 id="section-8">संक्षिप्त भावार्थ</h2>
+<p>‘मैं श्रेष्ठ हूँ’, ‘मैं समान हूँ’ और ‘मैं हीन हूँ’—इन मानों का प्रकार और व्यक्ति की वास्तविक तुलनात्मक स्थिति अलग हैं। इसलिए एक ही प्रकार का मान श्रेष्ठ, समान या हीन—तीनों प्रकार के व्यक्तियों में हो सकता है। व्यक्ति को साथ लेकर विभाग करने पर 9 भेद बनते हैं।</p>
+<p>मात्सर्य की अपनी प्रवृत्ति अपनी सम्पत्ति को दूसरों से बचाकर केवल अपना रखना है। दूसरे की सम्पत्ति का लोभ उससे समर्थित हो सकता है, लेकिन इस कारण दोनों का लक्षण एक नहीं हो जाता। करछी की उपमा मन के इसी संकुचन को खोलती है।</p>
+<p>आसव-वर्गीकरण के प्रश्न में टीका पट्ठान के प्रश्नों और उनकी गणना का सहारा लेती है। आगे कामच्छन्द को केवल स्थूल इन्द्रियभोग की सीमा में न रखकर अरूप में भी प्रवृत्त होने वाला दिखाया गया है।</p>
+<p>मिद्ध के प्रसंग में ‘काय’ शब्द का अर्थ निर्णायक है। मानसिक धर्म के शारीरिक फल बताए जाने से वह धर्म स्वयं भौतिक नहीं हो जाता। साथ ही, अंगों का ढलकना और जागरण-चित्त के स्थान पर भवंगसन्तति का चलना अलग अपेक्षाएँ हैं।</p>
+<h2 id="section-9">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</h2>
+<ul>
+<li><strong>मान और केतुकाम्यता:</strong> मान केवल अपनी श्रेष्ठता की घोषणा नहीं; समानता और हीनता के रूप में भी आत्म-तुलना करता है। केतुकाम्यता ध्वजा की तरह ऊँचा उठने की चाह का पद है।</li>
+<li><strong>धर्ममात्सर्य:</strong> यहाँ प्रतिवेध, पाली-ग्रन्थ और अट्ठकथा के प्रसंग अलग हैं। आर्यश्रावकों के प्रतिवेध में मात्सर्य न होने के कथन को सभी व्यक्तियों के हर ज्ञान-व्यवहार का कथन न बनाएँ।</li>
+<li><strong>अनासव लोभ:</strong> इसका अस्तित्व यहाँ परीक्षा का विषय है। गणना के ‘7’ और ‘9’ उसी तकनीकी तर्क के अंश हैं; वे सामान्य क्लेश-संख्या नहीं हैं।</li>
+<li><strong>काय और मिद्ध:</strong> ‘काय’ नामधर्मों का समूह भी कह सकता है। मिद्ध की चर्चा में मानसिक अकर्मण्यता और उसके फलस्वरूप होने वाले शारीरिक लक्षणों का भेद सुरक्षित है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-dhs">Tipitaka.app</a>। मूल: <a href="../originals/01-tika-ap-dhs.md#p609">सहेजी गई पाली</a>। स्रोत-सीमा: p609–p616, अर्थात <code>[609,617)</code>।
+स्रोत SHA-256: <code>a263f767f8e6200f5636396ee485c51df101617d3a5ca7fc6cab327e021f37c7</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="085-kopa-manovinneyya-asava.html"><small>← पिछला पाठ</small><span>क्रोध, मनोविज्ञेय और कामासव–भवासव की परीक्षा</span></a><a class="up" href="index.html">धम्मसंगणी-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

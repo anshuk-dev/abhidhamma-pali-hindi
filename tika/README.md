@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 83 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 86 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p596; शेष अनुवाद जारी।
+अगला स्रोत p617; शेष अनुवाद जारी।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -107,3 +107,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 81. [सक्कायदृष्टि, पृथग्जन और संवर के अर्थ](hindi/tika-ap-dhs/081-sakkayaditthi-puthujjana-samvara.md) — p578–p581।
 82. [प्रहाण, प्रहातव्य हेतु और आनन्तर्य के अर्थ](hindi/tika-ap-dhs/082-pahana-hetuka-anantariya.md) — p582–p589।
 83. [मार्गहेतु, अधिपति और कर्मविपाक की शर्तें](hindi/tika-ap-dhs/083-maggahetu-adhipati-vipaka.md) — p590–p595।
+84. [दुक-निक्षेप: मैत्री, दुःखज्ञान और तृष्णा के पद](hindi/tika-ap-dhs/084-dukanikkhepa-metta-tanha.md) — p596–p601।
+85. [क्रोध, मनोविज्ञेय और कामासव–भवासव की परीक्षा](hindi/tika-ap-dhs/085-kopa-manovinneyya-asava.md) — p602–p608।
+86. [मान, मात्सर्य, आसवगणना और मिद्ध के प्रभाव](hindi/tika-ap-dhs/086-mana-macchariya-middha.md) — p609–p616।
