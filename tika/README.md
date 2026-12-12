@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 64 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 66 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p466; शेष अनुवाद जारी।
+अगला स्रोत p477; शेष अनुवाद जारी।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -88,3 +88,5 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 62. [8 महाविपाक चित्त: मूल, उत्पत्ति और प्रत्यय](hindi/tika-ap-dhs/062-attha-mahavipaka.md) — p455–p457।
 63. [विपाकोद्धार: हेतु, प्रतिसन्धि और वेदना की गणना](hindi/tika-ap-dhs/063-vipakuddhara-hetu-patisandhi.md) — p458–p462।
 64. [मोघवार, आसेवन और कर्ता के बिना चित्त का नियम](hindi/tika-ap-dhs/064-moghavara-asevana-niyama.md) — p463–p465।
+65. [तदालम्बन का नियमन और आवर्जन के बिना उत्पत्ति](hindi/tika-ap-dhs/065-tadarammananiyama-avajjana.md) — p466–p469।
+66. [विपाक की उपमाएँ और आचार्यमतों का समापन](hindi/tika-ap-dhs/066-vipaka-upama-theravada-samapana.md) — p470–p476।
