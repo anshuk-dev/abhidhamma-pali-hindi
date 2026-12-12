@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>धातुज्ञान, मनस्कार, नम्रता और वाणी · धातुज्ञान, मनस्कार, नम्रता और वाणी</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">धातुज्ञान, मनस्कार, नम्रता और वाणी</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>धातुज्ञान, मनस्कार, नम्रता और वाणी</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-093-dhatu-manasikara-maddava.html">संबंधित मूल पाली</a><a href="documents/093-dhatu-manasikara-maddava.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">धातुकुशलता और मनस्कारकुशलता</a></li><li class="toc-h3"><a href="#section-3">सम्मर्शन और प्रतीत्यसमुत्पाद का ज्ञान</a></li><li class="toc-h3"><a href="#section-4">अनुपयुक्त प्रत्यय के नाम की 2 व्याख्याएँ</a></li><li class="toc-h3"><a href="#section-5">सीधापन और नम्रता</a></li><li class="toc-h3"><a href="#section-6">सहना और चित्त की प्रसन्नता</a></li><li class="toc-h3"><a href="#section-7">मन से आचरण कैसे होता है</a></li><li class="toc-h3"><a href="#section-8">कठोर और कोमल वाणी के पद</a></li><li class="toc-h3"><a href="#section-9">सहायता की कमी और संग्रह की भावना</a></li><li class="toc-h2"><a href="#section-10">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-11">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">धातुकुशलता और मनस्कारकुशलता</h3>
+<p>धातुओं को विषय बनाने वाली सारी प्रज्ञा धातुकुशलता है; मनस्कारकुशलता उसका एक अंश है। इस अभिप्राय से पहले पद में भी सीखने, मनस्कार करने और जानने वाली प्रज्ञा कही गई है।</p>
+<p>अथवा पहले पद में कण्ठस्थ किए हुए धातु-पाठ को मन में लाना ‘मनस्कार’ कहा गया है। उसमें सीखती, मनस्कार करती, धातु-पाठ का अर्थ सुनती, पाठ और अर्थ दोनों को धारण करती, तथा स्वभाव और संख्या से सीमा जानती प्रज्ञा अभिप्रेत है।</p>
+<p>“यह चक्षुधातु है” आदि से स्वभाव जानना और “ये 18 ही हैं” इससे संख्या जानना—इस प्रकार परिच्छेद जानने वाली प्रज्ञा भी उग्गहप्रज्ञा आदि कही गई है।</p>
+<p>बाद वाले पद में 5 प्रकारों की वह सारी प्रज्ञा ‘उग्गह’ है। उससे आगे प्रवृत्त अनित्य आदि का मनस्कार ‘उग्गह और मनस्कार’ कहा गया है। उसका जानना उसे प्रवृत्त करना ही है।</p>
+<p>अथवा जैसा उग्गह हुआ है, “उग्गह इस प्रकार चला है” ऐसा जानना उग्गहज्ञान है। “मनस्कार इस प्रकार करना चाहिए और इस प्रकार किया गया है” ऐसा जानना मनस्कारज्ञान है।</p>
+<p>इन दोनों को मनस्कार का कौशल कहा गया है। उग्गह भी मनस्कार से सम्प्रयुक्त होने के कारण ‘मनस्कार’ नाम पाने योग्य है। जिसका मनस्कार किया जाना है और जो मनस्कार करने का उपाय है, उस सबको भी मनस्कार कहना उचित है। उसमें कुशलता मनस्कारकुशलता है।</p>
+<h3 id="section-3">सम्मर्शन और प्रतीत्यसमुत्पाद का ज्ञान</h3>
+<p>“अथवा तीनों में … उचित है”—उस प्रज्ञा का भी उग्गह आदि होना कहा गया है।</p>
+<p>सम्मर्शन प्रज्ञा है। मार्ग से सम्प्रयुक्त होने पर वह नित्यसंज्ञा आदि का प्रहाण करके अनित्य आदि के सम्मर्शन का कार्य सिद्ध करती है। वैसे ही सम्मर्शन से सम्प्रयुक्त मनस्कार, मार्ग से सम्प्रयुक्त होकर, अनित्य आदि के मनस्कार का कार्य सिद्ध करता है। इसीलिए कहा गया: “सम्मर्शन और मनस्कार लौकिक–लोकोत्तर मिश्रित हैं।”</p>
+<p>“इस प्रत्यय से यह होता है”—इस तरह अविद्या आदि का संस्कार आदि प्रत्ययोत्पन्न धर्मों के लिए प्रत्यय होना जानना प्रतीत्यसमुत्पादकुशलता है।</p>
+<h3 id="section-4">अनुपयुक्त प्रत्यय के नाम की 2 व्याख्याएँ</h3>
+<p>आम के बीज आदि अनुपादिन्न का उदाहरण दिखाने के लिए कहे गए हैं।</p>
+<p>श्रोत्रविज्ञान आदि के लिए चक्षु आदि विजातीय, अनुपयुक्त और उन्हें उत्पन्न न करने वाले ही हैं; इसलिए उन्हें ‘विसभागप्रत्यय’ कहा गया है। उनसे उत्पन्न न होने वाले श्रोत्रविज्ञान आदि को ही ‘विसभागप्रत्ययसमुत्पन्न धर्म’ कहा गया है।</p>
+<p>अथवा श्रोत्रविज्ञान से भिन्न चक्षुर्विज्ञान का प्रत्यय होने से वह ‘विसभागप्रत्यय’ है। चक्षु-आयतन से भिन्न श्रोत्र-आयतन को प्रत्यय बनाकर उत्पन्न हुआ ‘विसभागप्रत्ययसमुत्पन्न’ है।</p>
+<h3 id="section-5">सीधापन और नम्रता</h3>
+<p>आर्जव के निर्देश में ‘आर्जव’ और ‘आर्जवता’ कहने से सीधापन और सीधे होने का भाव ही कहा गया है। इसलिए आर्जव और मार्दव के निर्देशों में, चित्त की उजुता और मृदुता के पहले निर्देशों से जो विशेष है, वह मार्दव के निर्देश में आया ‘नीचचित्तता’ पद है।</p>
+<p>“नीचचित्तता, मृदुता”—इसमें मृदुता फिर से कहने का प्रयोजन नीचचित्तता को विशेषित करना है। हीनता का मान भी चित्त को नीचा करता है, किन्तु वह मृदुता नहीं है।</p>
+<h3 id="section-6">सहना और चित्त की प्रसन्नता</h3>
+<p>दूसरों के दुष्कृत और दुर्वचन का प्रतिविरोध न करके उन्हें अपने ऊपर लेकर सहते हैं।</p>
+<p>“चित्त का स्वमन होना”—चित्त का अव्यापन्न, अपना मनभाव है। अथवा चित्त के प्रवाह को एक मानकर, उसके बीच उत्पन्न प्रीतिसहगत मन से चित्त की प्रसन्नता कही गई है।</p>
+<p>अथवा व्यक्ति प्रसन्नमन है; उसका भाव प्रसन्नमनता है। किन्तु वह किसी स्वतंत्र सत्त्व का भाव नहीं है। व्यक्तिदृष्टि रोकने के लिए ‘चित्त की’ ऐसा कहा गया है।</p>
+<h3 id="section-7">मन से आचरण कैसे होता है</h3>
+<p>काय और वाणी से जो करना चाहिए उसे न करके, और जिसे स्वीकार नहीं करना चाहिए उसे स्वीकार करके, मन से भी आचरण करता ही है। अथवा इन्द्रियसंवर आदि को भंग करने की दृष्टि से यह कहा गया समझना चाहिए।</p>
+<h3 id="section-8">कठोर और कोमल वाणी के पद</h3>
+<p>दोषयुक्त घाव वाले वृक्ष में निकली गोंद की गाँठों अथवा कुकुरमुत्तों को ‘अण्डक’ कहते हैं। किन्तु सड़े हुए असार वृक्ष में अण्डों की तरह उभरी चूर्ण-पिण्डियों या गाँठों को अण्डक समझना चाहिए।</p>
+<p>कर्कश वाणी ऐसी समझनी चाहिए मानो कमलनाल की तरह कान को रगड़ती हुई भीतर जाती हो। क्रोध से उत्पन्न और उसका परिवार बनी हुई वाणी ‘क्रोधसामन्ता’ है।</p>
+<p>नगर में पली हुई स्त्री ‘पोरी’ है। उसकी तरह सुकुमार और मृदु वाणी भी ‘पोरी’ कही जाती है।</p>
+<p>‘वहाँ’—“बोली जाती है” में कही गई क्रिया से सम्बन्ध लग सकता है; अथवा उस वाणी में, यह अर्थ है। ‘कोमल वाणी का भाव’ आदि पदों से उस वाणी को प्रवृत्त करने वाली चेतना दिखाई गई है।</p>
+<h3 id="section-9">सहायता की कमी और संग्रह की भावना</h3>
+<p>आमिष न मिलने से जो कमी होती है, उसे उसी आमिष के अलाभ की दृष्टि से ‘छिद्र’ कहा गया है। “2 ही”—ऊपर बताए आमिष और धर्म के न मिलने से होने वाले 2 छिद्र हैं।</p>
+<p>“गमन के अनुरूप भाग से”—चलने के मार्ग की अनुकूल दिशा की ओर।</p>
+<p>“संग्रह के पक्ष में स्थित होकर”—“मैं सहायता या संग्रह कर रहा हूँ” इसी भाव से कहना चाहिए; लाभ-सत्कार की कामना आदि से नहीं।</p>
+<p>अवश्य किया जाने वाला ‘किच्च’ है, दूसरा ‘करणीय’। अब्भान के अतिरिक्त अन्य आपत्ति-व्युत्थान को यहाँ ‘व्युत्थान’ कहा गया है।</p>
+<h2 id="section-10">संक्षिप्त भावार्थ</h2>
+<p>धातुज्ञान केवल नाम गिनना नहीं है। पाठ सीखने, उस पर मनस्कार करने, अर्थ सुनने, धारण करने और स्वभाव–संख्या से सीमा जानने को साथ रखता है। मनस्कारकुशलता में सीखने की स्थिति और उसे प्रवृत्त करने के उपाय को पहचानना भी आता है।</p>
+<p>प्रत्ययों की कुशलता में अनुकूल कारण और अनुपयुक्त कारण का भेद आवश्यक है। ‘विसभागप्रत्ययसमुत्पन्न’ के पहले अर्थ में नामकरण वास्तविक अनुत्पत्ति की अपेक्षा से है; बाद की व्याख्या अलग कारण–फल सम्बन्धों की तुलना से है।</p>
+<p>नम्रता और अपने को हीन मानना एक नहीं हैं। इसी प्रकार प्रसन्नता का व्यवहार व्यक्ति के विषय में हो सकता है, किन्तु उसके विश्लेषण में चित्त और उसका प्रवाह बताया गया है। अन्त में वाणी और सहायता के प्रसंग में उन शब्दों के पीछे काम करने वाली चेतना और उद्देश्य पहचाने गए हैं।</p>
+<h2 id="section-11">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</h2>
+<ul>
+<li><strong>तीनों कुशलताएँ:</strong> संबंधित अट्ठकथा में धातुकुशलता, मनस्कारकुशलता और आयतनकुशलता का प्रसंग है। इसलिए सम्मर्शन की चर्चा इन ज्ञान-विधियों से जुड़ी है।</li>
+<li><strong>मार्गगत सम्मर्शन:</strong> यहाँ नित्यसंज्ञा आदि के प्रहाण से सम्मर्शन का कार्य सिद्ध होने की बात है। इसे मार्ग का आलम्बन संस्कारों के अनित्य आकार होना न समझें।</li>
+<li><strong>विसभागप्रत्यय:</strong> पहला अर्थ वास्तव में उत्पन्न न करने वाले, अनुपयुक्त कारण का है। दूसरे में सम्बन्धों की परस्पर भिन्नता आधार है; दोनों व्याख्याएँ अलग रखी गई हैं।</li>
+<li><strong>नीचचित्तता:</strong> इस प्रसंग में मानरहित नम्रता; हीनता का मान उसकी जगह नहीं लेता।</li>
+<li><strong>आमिष और धर्म का छिद्र:</strong> भौतिक सहायता और धर्म-सहायता की कमी। ‘छिद्र’ को यहाँ केवल नैतिक दोष न समझें।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-dhs">Tipitaka.app</a>। मूल: <a href="../originals/01-tika-ap-dhs.md#p652">सहेजी गई पाली</a>। स्रोत-सीमा: p652–p659, अर्थात <code>[652,660)</code>।
+स्रोत SHA-256: <code>a263f767f8e6200f5636396ee485c51df101617d3a5ca7fc6cab327e021f37c7</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="092-nama-dovacassata-kusalata.html"><small>← पिछला पाठ</small><span>नाम के अर्थ, दुर्वचता और विनय–समापत्ति कौशल</span></a><a class="next" rel="next" href="094-indriyasamvara-bhojanamatta.html"><small>अगला पाठ →</small><span>इन्द्रियसंवर और भोजन में मात्रा का ज्ञान</span></a><a class="up" href="index.html">धम्मसंगणी-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

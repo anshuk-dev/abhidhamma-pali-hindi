@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>इन्द्रियसंवर और भोजन में मात्रा का ज्ञान · इन्द्रियसंवर और भोजन में मात्रा का ज्ञान</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">इन्द्रियसंवर और भोजन में मात्रा का ज्ञान</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>इन्द्रियसंवर और भोजन में मात्रा का ज्ञान</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-094-indriyasamvara-bhojanamatta.html">संबंधित मूल पाली</a><a href="documents/094-indriyasamvara-bhojanamatta.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">इन्द्रिय को स्मृति के किवाड़ से बन्द करना</a></li><li class="toc-h3"><a href="#section-3">नगरद्वार की उपमा की सीमा</a></li><li class="toc-h3"><a href="#section-4">भोजन का प्रयोजन और अमात्रज्ञता</a></li><li class="toc-h3"><a href="#section-5">मद, भोजन के प्रकार और शरीर की स्थिति</a></li><li class="toc-h3"><a href="#section-6">पुरानी और आगे न उत्पन्न होने वाली वेदना</a></li><li class="toc-h3"><a href="#section-7">यात्रा, धर्मपूर्वक ग्रहण और परिभोग</a></li><li class="toc-h3"><a href="#section-8">सुखपूर्वक रहना और अल्प में पर्याप्तता</a></li><li class="toc-h3"><a href="#section-9">भोजन का आनिसंस और उचित मात्रा</a></li><li class="toc-h2"><a href="#section-10">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-11">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">इन्द्रिय को स्मृति के किवाड़ से बन्द करना</h3>
+<p>‘ससम्भारकथा’—दर्शन के कारणों सहित चर्चा; अथवा कारण-सम्भार सहित दर्शन की चर्चा।</p>
+<p>“जिस चक्षुरिन्द्रिय-असंवर के कारण” कहने के बाद फिर “उस चक्षुरिन्द्रिय को स्मृति के किवाड़ से बन्द करने के लिए” कहा गया है; ‘उस असंवर को बन्द करने के लिए’ नहीं कहा गया है।</p>
+<p>इसे ऐसे समझना चाहिए: चक्षुरिन्द्रिय के असंवर के कारण अभिध्या आदि का अन्वास्रवण दिखाया गया है। वह असंवृत चक्षुरिन्द्रिय के ही कारण प्रवृत्त होना दिखाया गया मानकर बाद का कथन किया गया है।</p>
+<p>‘यत्वाधिकारण’ का अर्थ है—जिस चक्षुरिन्द्रिय के कारण। किस प्रकार के चक्षुरिन्द्रिय के कारण? असंवृत के। असंवृत कौन-सा है? जिसके असंवर के कारण अभिध्या आदि प्रवाहित होते हैं, उससे चिह्नित चक्षुरिन्द्रिय। उसी के संवर के लिए—यह सम्बन्ध है।</p>
+<h3 id="section-3">नगरद्वार की उपमा की सीमा</h3>
+<p>“किन्तु जवन के क्षण में दुःशीलता अथवा” आदि सब बातें यहीं कह दी गई हैं, ताकि फिर न कहना पड़े। उन्हें 6 द्वारों में जहाँ जैसा सम्भव हो, लगाना चाहिए। पाँचद्वार में काय और वाणी के दुश्चरितरूप दुःशीलता नहीं होती।</p>
+<p>“जैसे क्या?” आदि उपमा केवल यह समानता दिखाती है: नगरद्वार असंवृत हो तो उससे सम्बन्धित घर आदि भी असंवृत होते हैं; उसी तरह जवन में असंवर हो तो उससे सम्बन्धित द्वार आदि भी असंवृत कहलाते हैं। यह पहले और बाद होने की, अथवा भीतर और बाहर होने की समानता नहीं दिखाती।</p>
+<p>अथवा द्वार, भवंग आदि होने पर फिर उत्पन्न जवन को बाहरी स्थान की तरह मानकर नगरद्वार के समान कहा गया है; बाकी को नगरद्वार के भीतर के समान।</p>
+<p>अथवा जवन में असंवर उत्पन्न हो जाए, तो वह आगे द्वार और भवंग आदि के असंवर का हेतु बनता है। इस दृष्टि से नगरद्वार के समान जवन से प्रवेश करके दुःशीलता आदि चोर द्वार और भवंग आदि को लूटते और कुशलरूप सामान नष्ट करते हैं—इस प्रकार उपमा कही गई समझनी चाहिए।</p>
+<h3 id="section-4">भोजन का प्रयोजन और अमात्रज्ञता</h3>
+<p>इसी आहार से निर्वाह करके पार उतरने का प्रयोजन रखने का भाव ‘इदमत्थिकता’ है।</p>
+<p>“आहार के परिभोग में असन्तोष”—आहार लेने के क्षण में प्रवृत्त असन्तोष, अर्थात खेल आदि के प्रयोजन की अभिलाषा।</p>
+<p>यहाँ असन्तुष्टि लोभ है। मात्रा न जानना और प्रत्यवेक्षण न करना मोह हैं। इन 2 धर्मों को ‘भोजन में अमात्रज्ञता’ समझना चाहिए।</p>
+<h3 id="section-5">मद, भोजन के प्रकार और शरीर की स्थिति</h3>
+<p>“मैं श्रेष्ठ हूँ” आदि रूप में चलने वाला मान ही ‘मानमद’ है। असद्धर्म-सेवन में समर्थ होने को आधार बनाकर चलने वाला मान, अथवा राग ही, ‘पुरुषमद’ है।</p>
+<p>शर्करा, घी, दूध आदि मिलाकर गाढ़ा पकाया हुआ भोजन ‘पिण्डरसभोजन’ है। अथवा गाढ़ा पकाया हुआ मांसरस आदि भोजन। ‘मन्द’—थोड़ा।</p>
+<p>“स्थिति के लिए”—स्थित रहने के लिए। उस प्रयोजन से भोजन करने वाला “मैं काय को स्थापित रखूँगा” इस विचार से भोजन करता है; इसलिए ‘स्थापन के लिए’ कहा गया है।</p>
+<p>“न खाने के कारण उत्पन्न होने वाली”—यह भूख का विशेषण है। भोजन से जिस भूख को प्रवृत्त न होने देना है, उसे दिखाने के लिए कहा गया है। ‘सम्पूर्ण शासन’ में पालीधर्म और सारे कुशल धर्म भी आते हैं।</p>
+<h3 id="section-6">पुरानी और आगे न उत्पन्न होने वाली वेदना</h3>
+<p>प्रश्न: न खाने के कारण उत्पन्न होने वाली वेदना और भोजन के प्रत्यय से उत्पन्न न होने वाली वेदना में क्या भेद है?</p>
+<p>उत्तर: पहली पहले से प्रवृत्त भूख-निमित्त वेदना है। भोजन न करने वाले में और अधिक चलने के रूप में वह उत्पन्न होती है।</p>
+<p>बाद वाली भी भूख-निमित्त ही है, किन्तु अभी प्रवृत्त न हुई अंगदाह और शूल आदि वेदना है। भोजन के प्रत्यय से वह पहले अनुत्पन्न रहते हुए आगे उत्पन्न नहीं होगी।</p>
+<p>इन वेदनाओं का निमित्त विहिंसा होना, विहिंसा से उनका भेद है।</p>
+<h3 id="section-7">यात्रा, धर्मपूर्वक ग्रहण और परिभोग</h3>
+<p>‘यात्रा’ से यापन कहा गया है। पहले भी ‘यापन के लिए’ कहा गया था; यहाँ क्या अन्तर है?</p>
+<p>पहले जीवितेन्द्रिय के यापन के लिए कहा गया था। यहाँ 4 ईर्यापथों के अविच्छेद के अर्थ में यापन ‘यात्रा’ है। यही अन्तर है।</p>
+<p>दाता, देयधर्म और अपने परिमाण को न जानकर ग्रहण करना अधर्मपूर्वक ग्रहण है। श्रद्धा से दिए गए का विनिपात करने के लिए ग्रहण करना भी वैसा है; अथवा ऐसा ग्रहण जिससे आपत्ति हो जाए।</p>
+<p>प्रत्यवेक्षण किए बिना परिभोग अधर्म से परिभोग है। दोषरहित और अनिन्द्य प्रत्यय होते हुए भी, अपने परिभोग से व्यक्ति अपने को दोषयुक्त और निन्दनीय बना लेता है।</p>
+<p>“अनवद्यता भी होगी”—अपनी पाचनाग्नि की स्वाभाविक शक्ति आदि जानकर, “इस तरह मैं निन्दा योग्य नहीं होऊँगा” इस विचार से उचित मात्रा में आहार लेता है—यह अर्थ है।</p>
+<h3 id="section-8">सुखपूर्वक रहना और अल्प में पर्याप्तता</h3>
+<p>ईर्यापथ का सुखपूर्वक चलना ‘फासुविहार’ है।</p>
+<p>“इतना भोजन करके … प्रवृत्त होते हैं”—भोजन और पानी पीना ईर्यापथों के सुखपूर्वक चलने का कारण हैं। ईर्यापथों के साथ उनका कारणभाव लेकर ऐसा कहा गया है मानो भोजन और पानी पीना उनके द्वारा सिद्ध किया गया हो।</p>
+<p>कुछ ‘अभुत्वा उदकं पिवे’ लिखते हैं; किन्तु पाठ ‘भुत्वाना’ है। आगे भी थोड़े को ही पर्याप्त मानने की दृष्टि से कहा गया है:</p>
+<blockquote>
+<p>कल्प्य चीवर यदि ढक देता है,
+तो वह इसी प्रयोजन के लिए है;
+सुखपूर्वक रहने के लिए पर्याप्त है।</p>
+</blockquote>
+<blockquote>
+<p>पालथी मारकर बैठे हुए के
+घुटनों पर वर्षा न पड़े—
+सुखपूर्वक रहने के लिए इतना पर्याप्त है।</p>
+</blockquote>
+<p>सन्दर्भ: थेरगाथा 984–985।</p>
+<h3 id="section-9">भोजन का आनिसंस और उचित मात्रा</h3>
+<p>‘भोजन का आनिसंस’—ऊपर बताए 8 अङ्गों से युक्त भोजन की अनिन्द्यता और सुखपूर्वक रहना उसके लाभ हैं।</p>
+<p>उचित, निर्दोष भोजन और उसके परिमाण की दृष्टि से जानना ‘युक्तप्रमाणज्ञान’ है।</p>
+<h2 id="section-10">संक्षिप्त भावार्थ</h2>
+<p>इन्द्रियसंवर की नगरद्वार-उपमा का प्रयोजन सम्बन्धित चरणों के संवर-असंवर का सम्बन्ध दिखाना है। हर विवरण को बाहर–भीतर या पहले–बाद के एक निश्चित नक्शे की तरह नहीं लेना चाहिए। टीका उपमा के एक से अधिक सम्भव सम्बन्ध अलग रखती है।</p>
+<p>भोजन में मात्रा का ज्ञान केवल कम या अधिक खाने की संख्या नहीं है। लोभ, मोह, प्रयोजन, ग्रहण और प्रत्यवेक्षण सहित परिभोग का प्रश्न है। जीवितेन्द्रिय का यापन और ईर्यापथों की अविच्छिन्न प्रवृत्ति भी अलग अपेक्षाएँ हैं।</p>
+<p>पुरानी और आगे न उत्पन्न होने वाली वेदना की यहाँ दी गई व्याख्या दोनों को भूख से जोड़ती है—एक पहले से चल रही है, दूसरी अभी नहीं चली। अन्त की गाथाएँ इस प्रसंग में अल्प साधन की पर्याप्तता दिखाती हैं।</p>
+<h2 id="section-11">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</h2>
+<ul>
+<li><strong>पाँचद्वार और जवन:</strong> यहाँ चित्तवीथि का प्रसंग है। नगरद्वार की उपमा से जवन को अनिवार्यतः सबसे पहले घटने वाला चरण न मानें।</li>
+<li><strong>विहिंसा:</strong> संबंधित अट्ठकथा में न खाने से उत्पन्न भूख कही गई है। यहाँ दोनों वेदनाओं का कारण भूख है; इसी सम्बन्ध से उन्हें भूख से अलग समझाया गया है।</li>
+<li><strong>पुरुषमद:</strong> असद्धर्म-सेवन की सामर्थ्य पर मान अथवा राग। इस प्रयोग में असद्धर्म-सेवन कामाचार का प्रसंगगत पद है।</li>
+<li><strong>अभुत्वा / भुत्वाना:</strong> पहला ‘न खाकर’, दूसरा ‘खाकर’ का अर्थ देता है। ऊपर का पाठ-निर्णय मूलटीका में स्वयं कहा गया है; उसे चुपचाप किसी दूसरे पाठ में नहीं बदला गया है।</li>
+<li><strong>8 अङ्ग और आनिसंस:</strong> अङ्गों से युक्त परिभोग और उसके लाभ अलग हैं। आनिसंस के रूप में यहाँ अनिन्द्यता तथा सुखविहार कहे गए हैं।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-dhs">Tipitaka.app</a>। मूल: <a href="../originals/01-tika-ap-dhs.md#p660">सहेजी गई पाली</a>। स्रोत-सीमा: p660–p671, अर्थात <code>[660,672)</code>।
+स्रोत SHA-256: <code>a263f767f8e6200f5636396ee485c51df101617d3a5ca7fc6cab327e021f37c7</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="093-dhatu-manasikara-maddava.html"><small>← पिछला पाठ</small><span>धातुज्ञान, मनस्कार, नम्रता और वाणी</span></a><a class="next" rel="next" href="095-nikkhepa-samapana-atthuddhara.html"><small>अगला पाठ →</small><span>निक्षेपकाण्ड का समापन और अर्थोद्धार का आरम्भ</span></a><a class="up" href="index.html">धम्मसंगणी-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
