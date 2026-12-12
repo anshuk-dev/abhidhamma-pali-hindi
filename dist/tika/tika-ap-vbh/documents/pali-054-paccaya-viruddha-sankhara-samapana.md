@@ -1,0 +1,21 @@
+# मूल पाली — प्रधान प्रत्यय और विरुद्ध स्वभावों का कारण-सम्बन्ध
+
+संबंधित टीका-अंश; रोमन पाली।
+
+<span class="unit-anchor" id="p384"></span>
+**Yathāphassaṃ vedanāvavatthānato**ti ‘‘sukhavedanīyaṃ, bhikkhave, phassaṃ paṭicca uppajjati sukhā vedanā’’tiādinā (saṃ. ni. 2.62), ‘‘cakkhuñca paṭicca…pe… tiṇṇaṃ saṅgati phasso, phassapaccayā vedanā’’tiādinā (saṃ. ni. 2.43) ca sukhavedanīyādicakkhusamphassādianurūpena sukhavedanādicakkhusamphassajāvedanādīnaṃ vavatthānato, samānesu cakkhurūpādīsu phassavasena sukhādivipariyāyābhāvato, samānesu ca rūpamanasikārādīsu cakkhādisaṅghaṭṭanavasena cakkhusamphassajādivipariyāyābhāvato, aññapaccayasāmaññepi phassavasena sukhādicakkhusamphassajādīnaṃ oḷārikasukhumādisaṅkarābhāvato cāti attho. Sukhādīnaṃ yathāvuttasamphassassa aviparīto paccayabhāvo  eva **yathāvedanaṃ phassavavatthānaṃ,** kāraṇaphalavisesena vā phalakāraṇavisesanicchayo hotīti ubhayatthāpi nicchayo vavatthānanti vutto. **Kammādayo**ti kammāhārautuādayo apākaṭā semhapaṭikārena rogavūpasamato.
+
+<span class="unit-anchor" id="p385"></span>
+**‘‘Assādānupassino taṇhā pavaḍḍhatī’’ti vacanato**ti ‘‘saṃyojanīyesu, bhikkhave, dhammesu assādānupassino viharato taṇhā pavaḍḍhati, taṇhāpaccayā upādānaṃ, upādānapaccayā bhavo’’ti (saṃ. ni. 2.53-54) iminā suttena taṇhāya saṅkhārakāraṇabhāvassa vuttattāti attho. Puna tassāpi avijjā kāraṇanti dassanatthaṃ **‘‘avijjāsamudayā āsavasamudayoti vacanato’’**ti āha. Taṇhā vā caturupādānabhūtā kāmabhavadiṭṭhāsavā ca saṅkhārassa kāraṇanti pākaṭāti suttadvayenapi avijjāya saṅkhārakāraṇabhāvameva dasseti. **Assādānupassino**ti hi vacanena ādīnavapaṭicchādanakiccā avijjā taṇhāya kāraṇanti dassitā hotīti. Yasmā avidvā, tasmā puññābhisaṅkhārādike abhisaṅkharotīti avijjāya saṅkhārakāraṇabhāvassa **pākaṭattā** aviddasubhāvo saṅkhārakāraṇabhāvena vutto khīṇāsavassa saṅkhārābhāvato **asādhāraṇattā** ca. Puññābhisaṅkhārādīnaṃ sādhāraṇāni vatthārammaṇādīnīti puññabhavādiādīnavapaṭicchādikā avijjā puññābhisaṅkhārādīnaṃ asādhāraṇaṃ kāraṇanti vā attho daṭṭhabbo. **Ṭhānaviruddho**ti atthitāviruddho. Keci pana ‘‘paṭisandhiādīni ṭhānānī’’ti vadanti, evaṃ sati purimacittaṃ pacchimacittassa ṭhānaviruddho paccayoti na idaṃ ekantikaṃ siyā. Bhavaṅgampi  hi bhavaṅgassa anantarapaccayo, javanaṃ javanassāti, na ca sippādīnaṃ paṭisandhiādiṭhānaṃ atthīti na taṃ idha adhippetaṃ. Kammaṃ rūpassa namanaruppanavirodhā sārammaṇānārammaṇavirodhā ca **sabhāvaviruddho paccayo, khīrādīni dadhiādīnaṃ** madhurambilarasādisabhāvavirodhā. Avijānanakicco **āloko** vijānanakiccassa **viññāṇassa,** amadanakiccā ca **guḷādayo** madanakiccassa **āsavassa**.
+
+<span class="unit-anchor" id="p386"></span>
+**Golomāvilomāni dabbāya** paccayo, **dadhi**ādīni **bhūtiṇakassa**. Ettha ca **avī**ti rattā eḷakā vuccanti. Vipākāyeva te ca na, tasmā dukkhavipākāyapi  avijjāya tadavipākānaṃ puññāneñjābhisaṅkhārānaṃ paccayattaṃ na na yujjatīti attho. Tadavipākattepi sāvajjatāya tadaviruddhānaṃ taṃsadisānañca apuññābhisaṅkhārānameva paccayo, na itaresanti etassa pasaṅgassa nivāraṇatthaṃ ‘‘viruddho cāviruddho ca, sadisāsadiso tathā. Dhammānaṃ paccayo siddho’’ti vuttaṃ, tasmā tamatthaṃ pākaṭaṃ karonto **‘‘iti ayaṃ avijjā’’**tiādimāha.
+
+<span class="unit-anchor" id="p387"></span>
+Acchejjasuttāvutābhejjamaṇīnaṃ viya pubbāpariyavavatthānaṃ niyati, niyatiyā, niyati eva vā saṅgati samāgamo niyatisaṅgati, tāya bhāvesu pariṇatā manussadevavihaṅgādibhāvaṃ pattā **niyatisaṅgatibhāvapariṇatā**. Niyatiyā saṅgatiyā bhāvena ca pariṇatā nānappakārataṃ pattā **niyatisaṅgatibhāvapariṇatā**ti ca atthaṃ vadanti. Etehi ca vikappanehi avijjā akusalaṃ cittaṃ katvā puññādīsu yattha katthaci pavattatīti imamatthaṃ dassento āha **‘‘so evaṃ avijjāyā’’**tiādi.
+
+<span class="unit-anchor" id="p388"></span>
+**Apariṇāyako bālo**ti arahattamaggasampaṭipādakakalyāṇamittarahitoti attho. Arahattamaggāvasānaṃ vā ñāṇaṃ samavisamaṃ dassetvā nibbānaṃ nayatīti pariṇāyakanti vuttaṃ, tena rahito **apariṇāyako. Dhammaṃ ñatvā**ti sappurisūpanissayena catusaccappakāsakasuttādidhammaṃ ñatvā, maggañāṇeneva vā sabbadhammapavaraṃ nibbānaṃ ñatvā, taṃjānanāyattattā pana sesasaccābhisamayassa samānakālampi taṃ purimakālaṃ viya katvā vuttaṃ.
+
+<span class="unit-anchor" id="p389"></span>
+Saṅkhārapadaniddesavaṇṇanā niṭṭhitā.
