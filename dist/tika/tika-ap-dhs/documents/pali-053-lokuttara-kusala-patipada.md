@@ -1,0 +1,18 @@
+# मूल पाली — लोकोत्तर कुशल: मार्ग, फलभूमि और प्रतिपदा
+
+संबंधित टीका-अंश; रोमन पाली।
+
+<span class="unit-anchor" id="p383"></span>
+## Lokuttarakusalavaṇṇanā
+
+<span class="unit-anchor" id="p384"></span>
+**Lokaṃ**  **taratī**ti etena lokasamatikkamapaṭipattimāha. **Uttaratī**ti etena lokassantagamanaṃ phale patiṭṭhānaṃ phalaṃ. **Samatikkammā**tiādinā nibbānaṃ. **Samatikkammā**ti hi nissaritvā. **Abhibhuyyā**ti visaṃyuttaṃ hutvāti attho. Tividhopi cattho maggādīsu ekekasmiṃ yojetabbo, maggeyeva vā idha tassa adhippetattā. **Ekacittakkhaṇika**nti ekamaggassa dve vāre anuppattiṃ sandhāyāha. Aññamaññaṃ dhammānaṃ anativattanādisādhikāya paññāya vaḍḍheti. ‘‘Niyyātīti niyyānīya’’nti vattabbe ī-kārassa rassattaṃ ya-kārassa ca ka-kāraṃ katvā **‘‘niyyānika’’**nti vuttaṃ. Niyyāti etenāti niyyānaṃ, niyyānameva **niyyānikaṃ** venayiko viya. Ettha ‘‘neyyānika’’nti vattabbe i-kārassa e-kārattaṃ akatvā vuttaṃ.
+
+<span class="unit-anchor" id="p385"></span>
+**Phala**nti cittacetasikarāsi vuccati, taṃ aññamaññaṃ sampayuttānaṃ dhammānaṃ attano avayavabhūtānaṃ nissayo hoti. Phalañāṇaṃ vā **phalaṃ,** sammādiṭṭhiādayo aṅgāni vā. **Lokuttarabhāve**ti lokaṃ uttiṇṇabhāve. Tena phalanibbānāni saṅgaṇhāti. Tesu yaṃ bhavati phalaṃ, taṃ **‘‘bhūmī’’**ti vuccati. Yathā vā kammanibbattā kāmabhavādayo taṃsamaṅgino nissayabhāvena ‘‘bhūmī’’ti vuccanti, evaṃ maggena nibbattaṃ phalaṃ ariyasāvakassa kālena kālaṃ samāpajjitabbatāya nissayabhāvato ‘‘bhūmī’’ti vuccati, tatoyeva ariyā cirataraṃ tiṭṭhanti. **Samucchedavivekavasenā**ti ettha apāyagamanīyānaṃ accantasamucchedo itaresañca vijjutobhāsena viya tamassa samucchedo daṭṭhabbo. Lokiyajjhānampi puthujjanassa ariyassa ca akatādhikārassa na vinā paṭipadāya ijjhati, katādhikārassa pana ariyassa maggeneva samijjhanato vipākānaṃ viya kusalena tathā samiddhassa ariyamaggena sadisatāya abhāvato atabbipākattā ca na maggapaṭipadā tassa jhānassa paṭipadāti sakkā vattunti tattha tathā garuṃ katvā paṭipadāhi eva desanā na katā, yathāvuttajjhānasaṅgahatthaṃ suddhikadesanāpi katā.
+
+<span class="unit-anchor" id="p386"></span>
+Idha pana kassaci vinā paṭipadāya asiddhito garuṃ katvā dassetuṃ **‘‘dukkhapaṭipada’’**ntiādi vuttaṃ. **Yo koci vāro**ti sakiṃ dvikkhattuṃ tikkhattuṃ catukkhattuṃ anekakkhattunti evamādīsu vikkhambhanavāresu yo koci. Sakiṃ dvikkhattuñca vikkhambhanavārā sukhā paṭipadā eva, na ca tato uddhaṃ sukhā paṭipadā  hotīti tikkhattuṃ vikkhambhanavāraṃ dukkhā  paṭipadāti rocesuṃ aṭṭhakathācariyā. Tasmiṃ tathārocite tato paresu catukkhattuṃ vikkhambhanavārādīsu vattabbameva natthīti. Rūpārūpānaṃ lakkhaṇādīhi paricchinditvā gahaṇaṃ rūpārūpapariggaho, nāmarūpamattametaṃ, na añño koci sattādikoti vavatthāpanaṃ nāmarūpavavatthāpanaṃ. Pariggahitarūpārūpassa maggapātubhāvadandhatā ca nāmarūpavavatthāpanādīnaṃ kicchasiddhito siyāti na rūpārūpapariggahakicchatāya eva dukkhapaṭipadatā vattabbāti ce? Taṃ na, nāmarūpavavatthāpanādīnaṃ paccanīkakilesamandatāya sukhasiddhiyampi tathāsiddhavipassanāsahagatānaṃ indriyānaṃ mandatāya maggapātubhāvadandhabhāvato.
+
+<span class="unit-anchor" id="p387"></span>
+**Rūpārūpaṃ pariggahetvā**ti akicchenapi pariggahetvā. Kicchena pariggahite vattabbameva natthi. Evaṃ sesesupi. **Imaṃ vāraṃ rocesu**nti kalāpasammasanāvasāne udayabbayānupassanāya vattamānāya uppannassa vipassanupakkilesassa tikkhattuṃ vikkhambhanena kicchatāvāraṃ dukkhā paṭipadāti rocesuṃ etadantattā paṭipadāya. Etassa akicchattepi purimānaṃ kicchatte dukkhapaṭipadatā vuttanayāvāti na paṭisiddhāti daṭṭhabbaṃ. Yathāvuttaṃ vā sabbaṃ rūpārūpapariggahādikicchataṃ tikkhattuṃ vikkhambhanavāratāvasena **‘‘imaṃ vāra’’**nti āha. Yassa pana sabbattha akicchatā, tassa sukhā paṭipadā veditabbā.

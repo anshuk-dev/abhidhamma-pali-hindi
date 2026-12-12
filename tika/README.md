@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 50 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 53 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p370; शेष अनुवाद जारी।
+अगला स्रोत p388; शेष अनुवाद जारी।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -74,3 +74,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 48. [चौथा झान, पञ्चकनय और प्रतिपदा के भेद](hindi/tika-ap-dhs/048-catutthajjhana-pancakanaya-patipada.md) — p342–p354।
 49. [अभिभायतन और विमोक्ष के वर्गीकरण](hindi/tika-ap-dhs/049-abhibhayatana-vimokkha.md) — p355–p362।
 50. [ब्रह्मविहार, अशुभ और रूपावचर कुशल का समापन](hindi/tika-ap-dhs/050-brahmavihara-asubha-rupavacara-samapana.md) — p363–p369।
+51. [अरूपावचर कुशल और संज्ञाओं का अतिक्रमण](hindi/tika-ap-dhs/051-arupavacara-kusala.md) — p370–p378।
+52. [त्रैभूमिक कुशल और 18 कर्मद्वारों की गणना](hindi/tika-ap-dhs/052-tebhumaka-kusala-kammadvara.md) — p379–p382।
+53. [लोकोत्तर कुशल: मार्ग, फलभूमि और प्रतिपदा](hindi/tika-ap-dhs/053-lokuttara-kusala-patipada.md) — p383–p387।
