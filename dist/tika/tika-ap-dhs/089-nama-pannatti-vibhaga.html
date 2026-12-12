@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>नाम, प्रज्ञप्ति और उनके विभाग की परीक्षा · नाम, प्रज्ञप्ति और उनके विभाग की परीक्षा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">नाम, प्रज्ञप्ति और उनके विभाग की परीक्षा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>नाम, प्रज्ञप्ति और उनके विभाग की परीक्षा</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-089-nama-pannatti-vibhaga.html">संबंधित मूल पाली</a><a href="documents/089-nama-pannatti-vibhaga.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">सुत्तान्तिक दुक-निक्षेपकथा की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">‘अहं’ शब्द और उसके अर्थ का कथन</a></li><li class="toc-h3"><a href="#section-4">नामकर्म, नामधेय और नाम का अभिलाप</a></li><li class="toc-h3"><a href="#section-5">कुछ आचार्यों का उपादाप्रज्ञप्ति और नामप्रज्ञप्ति वाला मत</a></li><li class="toc-h3"><a href="#section-6">अट्ठकथा की 6 प्रज्ञप्तियाँ</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">सुत्तान्तिक दुक-निक्षेपकथा की व्याख्या</h3>
+<p>“विवेचित होने से”—अलग किए जाने और प्रकाशित किए जाने से।</p>
+<p>“कुछ शेष रखे बिना क्षय करता है”—वज्र जिस स्थान पर गिरता है, उसे फिर पहले जैसा न बन सकने की दशा में पहुँचाकर पूरी तरह नष्ट करता है।</p>
+<p>‘तपता है’—पश्चात्ताप करता है अथवा शोक करता है।</p>
+<h3 id="section-3">‘अहं’ शब्द और उसके अर्थ का कथन</h3>
+<p>‘अहं’—जिस ‘अहं’ शब्द के बाद ‘इति’ आता है, उस शब्द के कारण जो अर्थ समझ में आता है उसका संकथन, उच्चारण होता है—यह अर्थ है।</p>
+<p>अन्यथा यदि वचन से प्रकाशित किए जा रहे पद के अर्थ को ही ‘सङ्खा’ आदि माना जाए, तो सभी कुशल आदि धर्म अधिवचन आदि हो जाएँगे।</p>
+<p>कुछ कहते हैं कि ‘भाव’ सत्त्व का पर्याय है। अथवा यह धातु का अधिवचन है। ‘दत्त’ इतना कहकर सत्त्वप्रज्ञप्ति दिखाई गई है। दूसरे प्रकार की उपादाप्रज्ञप्ति दिखाने के लिए आगे ‘खाट’ आदि कहा गया है।</p>
+<p>‘अहं’ रूप में चलने वाले अधिवचन को बोलने और सुनने वाले पहले ग्रहण किए हुए संकेत के आधार पर अर्थ प्रकाशित करने वाला समझते हैं। उस अधिवचन को न जानते हों, तो उसका अर्थ भी नहीं समझा जाता। इसलिए विशेष रूप से अधिवचन के लिए कहा गया है: “जानी जाती है, इसलिए समञ्ञा है।”</p>
+<p>अथवा “इस अर्थ का ‘अहं’ यह अधिवचन है”—इस तरह संज्ञा का ग्रहण होने से वह जानी, पहचानी और प्रकट होती है; इसलिए ‘समञ्ञा’ है।</p>
+<p>“प्रज्ञापित की जाती है”—‘अहं’ इस अर्थ का यह अधिवचन है, इस प्रकार स्थापित की जाती है। “व्यवहृत होती है”—कही जाती है। “उद्धेय्य”—उद्धृत किया जाने वाला। “हजार नामों से भी”—अनेक हजार नामों से भी।</p>
+<p>जो नाम अपने आप उत्पन्न होने का स्वभाव रखता है उसे ‘औपपातिक नाम’ कहा जाता है।</p>
+<h3 id="section-4">नामकर्म, नामधेय और नाम का अभिलाप</h3>
+<p>जो किया जाता है वह कर्म है; नाम ही वह किया हुआ है, इसलिए ‘नामकर्म’ है। उसी तरह ‘नामधेय’ है। करने और रखने वाले शब्द कर्मार्थक भी होते हैं।</p>
+<p>अथवा वे करणार्थक हैं: जिसके द्वारा अर्थ के विषय में “यह इसका नाम है” ऐसा ज्ञापन किया जाता है, वह नाम करण और स्थापन है।</p>
+<p>अथवा वे भावार्थक हैं: केवल ज्ञापन को ही ‘करना’ और ‘रखना’ कहा गया है।</p>
+<p>‘नामनिरुक्ति’ और ‘नामव्यञ्जन’ कहने से नाम ही कहा जाता है। केवल पृथ्वी कहे जाने वाले अर्थ का प्रकार नहीं बोला या व्यक्त किया जाता; ‘पृथ्वी’ यह नाम बोला और व्यक्त किया जाता है। इसलिए जो नाम नहीं है उसे निरुक्ति और व्यञ्जन मानने से रोकने के लिए ‘नामनिरुक्ति, नामव्यञ्जन’ कहा गया है। ‘नामाभिलाप’ में भी यही नय है।</p>
+<p>यहाँ ‘सङ्खा, समञ्ञा, प्रज्ञप्ति, व्यवहार’—इन 4 पदों से प्रज्ञप्ति इस दृष्टि से कही गई है कि वह ज्ञापित की जाती है। शेष पदों से उस दृष्टि से कही गई है कि उसके द्वारा ज्ञापन होता है।</p>
+<h3 id="section-5">कुछ आचार्यों का उपादाप्रज्ञप्ति और नामप्रज्ञप्ति वाला मत</h3>
+<p>इस विषय में आचार्य कहते हैं:</p>
+<p>“पहली उपादाप्रज्ञप्ति है। वह उत्पत्ति और व्यय के कार्य से रहित तथा लोकसंकेत से सिद्ध है। बाद की नामप्रज्ञप्ति है। श्रोत्रद्वार-विज्ञान की सन्तति के ठीक बाद उत्पन्न, पहले ग्रहण किए हुए संकेत को जानने वाली मनोद्वार-विज्ञान की सन्तति उसे ग्रहण करती है। उस ग्रहण की गई नामप्रज्ञप्ति के द्वारा पहली प्रज्ञप्ति और रूप आदि ज्ञापित किए जाते हैं।”</p>
+<p>किन्तु यदि इस पाली और अट्ठकथा का ऐसा अर्थ हो, तो मातिका में कहे गए वचन से विरोध होगा:</p>
+<p>“केवल वचन को अधिकार बनाकर प्रवृत्त होने वाले अधिवचन हैं। कारण सहित कहे जाने वाले अभिलाप निरुक्ति हैं। किसी प्रकार से ज्ञापन करने के कारण प्रज्ञप्ति है।” सन्दर्भ: धम्मसंगणी-अट्ठकथा 101–108।</p>
+<p>उत्पत्ति और व्यय के कार्य से रहित की, वचनमात्र को अधिकार बनाकर प्रवृत्ति नहीं होती; प्रवृत्ति तो उत्पत्ति आदि वाले की ही सम्भव है।</p>
+<p>वचन और वचनार्थ से अलग नाम को निश्चित करके कारण सहित कहना भी सम्भव नहीं है। न जिस पदार्थ का स्वभाव निर्धारित ही नहीं हुआ है, उसे उस-उस प्रकार से ज्ञापित करना सम्भव है।</p>
+<h3 id="section-6">अट्ठकथा की 6 प्रज्ञप्तियाँ</h3>
+<p>“प्रज्ञप्ति ऊपर बताए ढंग से 2 प्रकार की है”—ऐसा अट्ठकथा-वचन भी नहीं मिलता। अट्ठकथा में तो विद्यमानप्रज्ञप्ति आदि 6 प्रज्ञप्तियाँ कही गई हैं:</p>
+<table>
+<thead>
+<tr>
+<th>क्रम</th>
+<th>प्रज्ञप्ति का प्रकार</th>
+<th>उदाहरण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>विद्यमान की प्रज्ञप्ति</td>
+<td>रूप, वेदना आदि।</td>
+</tr>
+<tr>
+<td>2</td>
+<td>अविद्यमान की प्रज्ञप्ति</td>
+<td>स्त्री, पुरुष आदि।</td>
+</tr>
+<tr>
+<td>3</td>
+<td>विद्यमान के द्वारा अविद्यमान की प्रज्ञप्ति</td>
+<td>त्रिविद्य, षडभिज्ञ आदि।</td>
+</tr>
+<tr>
+<td>4</td>
+<td>अविद्यमान के द्वारा विद्यमान की प्रज्ञप्ति</td>
+<td>स्त्री की ध्वनि, पुरुष की ध्वनि आदि।</td>
+</tr>
+<tr>
+<td>5</td>
+<td>विद्यमान के द्वारा विद्यमान की प्रज्ञप्ति</td>
+<td>चक्षुर्विज्ञान, श्रोत्रविज्ञान आदि।</td>
+</tr>
+<tr>
+<td>6</td>
+<td>अविद्यमान के द्वारा अविद्यमान की प्रज्ञप्ति</td>
+<td>क्षत्रियकुमार, ब्राह्मणकुमार आदि।</td>
+</tr>
+</tbody>
+</table>
+<p>इससे ऊपर बताए ढंग की 2 प्रज्ञप्तियाँ कही गई हैं, ऐसा नहीं समझा जा सकता। विद्यमान की सङ्खा, समञ्ञा आदि से लेकर अभिलाप विद्यमानप्रज्ञप्ति है। अविद्यमान की सङ्खा आदि अविद्यमानप्रज्ञप्ति है। उन्हीं के विशेषण और विशेष्य होने के रूप में चलने वाली सङ्खा आदि शेष प्रकार हैं।</p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>नाम को समझने में पहले सीखा हुआ भाषिक संकेत महत्त्वपूर्ण है। ‘अहं’ या ‘पृथ्वी’ जैसे शब्द अर्थ का ज्ञापन करते हैं। शब्द और शब्दार्थ से अलग किसी तीसरी स्वतंत्र नाम-सत्ता को मान लेना पाठ का स्वीकार किया हुआ निष्कर्ष नहीं है।</p>
+<p>कुछ आचार्य पहली प्रज्ञप्ति को लोकसंकेत से सिद्ध, उत्पत्ति-व्ययरहित विषय और दूसरी को उसका ज्ञापन करने वाली नामप्रज्ञप्ति मानते हैं। मूलटीका इस व्याख्या की पाली और अट्ठकथा से संगति जाँचती है। इसलिए इस मत को केवल उद्धृत होना उसके स्वीकार का प्रमाण नहीं है।</p>
+<p>6 प्रज्ञप्तियों की सूची में मुख्य प्रश्न है कि किस प्रकार के विषय का नाम किस विशेषण के द्वारा कहा जाता है। केवल इन 6 भेदों से ऊपर प्रस्तुत 2 स्वतंत्र प्रकार उसी अर्थ में सिद्ध हो जाते हैं—यह टीका नहीं मानती। इस मत की आगे की परीक्षा अगले अंश में जारी है।</p>
+<h2 id="section-8">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</h2>
+<ul>
+<li><strong>सङ्खा और समञ्ञा:</strong> यहाँ नाम, संज्ञा और व्यवहार के पद हैं। ‘सङ्खा’ को केवल अंकों की गिनती न समझें।</li>
+<li><strong>दत्त:</strong> व्यक्ति का नाम है; इस अनुच्छेद में दान दिए जाने का अर्थ नहीं।</li>
+<li><strong>औपपातिक नाम:</strong> अपने आप उठने वाला नाम। यहाँ जन्म के किसी प्रकार का प्रसंग नहीं है।</li>
+<li><strong>नामकर्म:</strong> इस व्याकरणिक विवेचन में ‘कर्म’ किया या बनाया हुआ है; कुशल–अकुशल कर्म का वर्गीकरण नहीं। ‘करणार्थक’ साधन और ‘भावार्थक’ क्रिया-भाव को दर्शाते हैं।</li>
+<li><strong>विद्यमान / अविद्यमान:</strong> सूची का परमार्थ-विश्लेषण सम्बन्धी भेद है। स्त्री और पुरुष को अविद्यमानप्रज्ञप्ति कहना व्यवहार के निषेध का कथन नहीं है।</li>
+<li><strong>त्रिविद्य और षडभिज्ञ:</strong> 3 विद्याओं अथवा 6 अभिज्ञाओं से युक्त व्यक्ति का व्यवहार। सूची में ज्ञात गुण और उनसे विशेषित व्यक्ति का स्तर अलग रखा गया है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-dhs">Tipitaka.app</a>। मूल: <a href="../originals/01-tika-ap-dhs.md#p629">सहेजी गई पाली</a>। स्रोत-सीमा: p629–p635, अर्थात <code>[629,636)</code>।
+स्रोत SHA-256: <code>a263f767f8e6200f5636396ee485c51df101617d3a5ca7fc6cab327e021f37c7</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="088-kukkucca-upadana-sarana.html"><small>← पिछला पाठ</small><span>कौकृत्य, उपादान, दृष्टियाँ और रणसहित धर्म</span></a><a class="up" href="index.html">धम्मसंगणी-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

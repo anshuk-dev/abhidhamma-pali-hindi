@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>कौकृत्य, उपादान, दृष्टियाँ और रणसहित धर्म · कौकृत्य, उपादान, दृष्टियाँ और रणसहित धर्म</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">कौकृत्य, उपादान, दृष्टियाँ और रणसहित धर्म</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>कौकृत्य, उपादान, दृष्टियाँ और रणसहित धर्म</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-088-kukkucca-upadana-sarana.html">संबंधित मूल पाली</a><a href="documents/088-kukkucca-upadana-sarana.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">पश्चात्ताप के आधार और विनयकौकृत्य</a></li><li class="toc-h3"><a href="#section-3">कामच्छन्द का प्रहाण किस मार्ग से</a></li><li class="toc-h3"><a href="#section-4">पहले की दृष्टि को बाद की दृष्टि पकड़ती है</a></li><li class="toc-h3"><a href="#section-5">दान और लोकों के निषेध वाली दृष्टि</a></li><li class="toc-h3"><a href="#section-6">पूरे लोभ का ग्रहण और चारों मार्गों की भूमिका</a></li><li class="toc-h3"><a href="#section-7">दुःखवेदना, ‘अव’ और रणसहित धर्म</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">पश्चात्ताप के आधार और विनयकौकृत्य</h3>
+<p>कोई गणभोजन आदि अकल्प्य भोजन को कल्प्य समझकर खा लेता है। बाद में जानने पर उसे पश्चात्ताप होता है। कोई श्रद्धारहित व्यक्ति भिक्षुदर्शन, चैत्यवन्दन आदि निर्दोष कार्य को दोषयुक्त समझता है; उसे न करने पर अथवा कर लेने पर भी पश्चात्ताप होता है।</p>
+<p>‘वस्तु’—मूल। “इस प्रकार का”—मूल की दृष्टि से इस प्रकार का। ‘कौकृत्य’ पद का अर्थ येवापनकों में बताया जा चुका है: निन्दित किया हुआ ‘कुकृत’ है; उसका भाव कौकृत्य है।</p>
+<p>“कौकृत्य करने का आकार”—कौकृत्य को उत्पन्न करने, करने अथवा उसकी अवस्था में जाने का आकार। इससे कौकृत्य को क्रिया के रूप में दिखाया गया है।</p>
+<p>“कल्प्य है या नहीं?”—इस तरह प्रवृत्त चित्तोत्पाद ही ‘विनयकौकृत्य’ है।</p>
+<h3 id="section-3">कामच्छन्द का प्रहाण किस मार्ग से</h3>
+<p>चित्त को विक्षिप्त करने का समान कार्य होने से औद्धत्य और कौकृत्य साथ कहे गए हैं।</p>
+<p>कामच्छन्द का अनागामिमार्ग से प्रहाण, उत्कट नीवरण की दृष्टि से कहा गया समझना चाहिए। यदि कोई लोभ नीवरण न होता, तो “नीवरण न होने वाला धर्म, नीवरण धर्म के लिए हेतुप्रत्यय है” आदि कहना चाहिए था। किन्तु यह नहीं कहा गया है।</p>
+<p>गणना में भी “हेतु से 4” कहा गया है, “9” नहीं। इसलिए सारा लोभ कामच्छन्दनीवरण है; इस व्यापक अर्थ में अर्हत्तमार्ग से उसका प्रहाण कहना उचित है।</p>
+<h3 id="section-4">पहले की दृष्टि को बाद की दृष्टि पकड़ती है</h3>
+<p>“काम भी”—क्लेशकाम भी।</p>
+<p>“पहली दृष्टि को बाद की दृष्टि उपादान करती है”—बाद की दृष्टि पहली को ‘शाश्वत’ रूप में ग्रहण करके पकड़ती है। अथवा पहली दृष्टि के उसी आकार से बाद की दृष्टि उत्पन्न होती हुई उसे और दृढ़ करती है। इस अर्थ में कहा गया है कि वह पहली दृष्टि का उपादान करती है।</p>
+<p>“गोशील और गोव्रत आदि”—उस प्रकार की दृष्टि कही गई है। “अभिनिवेश से”—अभिनिवेश का भाव होने से अथवा अभिनिविष्ट होने से।</p>
+<p>“आत्मवादमात्र ही”—आत्मा न होने से ‘आत्मा’ इतना कथनमात्र। ‘उपादान करते हैं’—दृढ़ ग्रहण करते हैं। कैसे? ‘आत्मा’ के रूप में।</p>
+<p>वे ‘आत्मा’ रूप में अभिनिवेश करते हुए कथन को ही दृढ़ करके पकड़ते हैं—यह अर्थ है। इसीलिए कहा गया कि वे आत्मवादमात्र का ही उपादान करते हैं।</p>
+<p>अथवा ‘आत्मवादमात्र’ से वाणी का विषयमात्र कहा गया है। अर्थ-वस्तु न होने से वे वाणी के विषयमात्र को ही ‘आत्मा’ रूप में पकड़ते हैं।</p>
+<h3 id="section-5">दान और लोकों के निषेध वाली दृष्टि</h3>
+<p>‘दिन्न’ से दान कहा गया है। उसे फलहीन मानकर, “रूपमात्र की तरह यह दान कहलाने योग्य नहीं” इस रूप में वह दृष्टि उसका निषेध करती है।</p>
+<p>महाविजित के यज्ञ जैसा यज्ञ ‘महायाग’ है। आमन्त्रित करके किया गया दान ‘आहुन’ है। आगन्तुक अतिथियों का आतिथ्य ‘पाहुन’ है। विवाह आदि में मंगल के लिए दान ‘मंगलक्रिया’ है।</p>
+<p>“परलोक में स्थित होकर इस लोक को ‘नहीं है’ ग्रहण करता है”—इसे ऐसे समझना चाहिए। इस लोक की अपेक्षा से परलोक और परलोक की अपेक्षा से यह लोक होता है, क्योंकि वहाँ जाना और वहाँ से आना अभिप्रेत है।</p>
+<p>उस दृष्टि में परलोक से यहाँ आना नहीं है; वहीं उच्छेद हो जाता है। इसलिए चित्त से परलोक में स्थित होकर वह इस लोक को ‘नहीं है’ ग्रहण करता है। ऐसा नहीं कि यह दृष्टि केवल परलोक में जन्म ले चुके व्यक्ति को ही होती है। “इस लोक में स्थित होकर” के विषय में भी यही नय है।</p>
+<p>अथवा यहाँ यह अर्थ है: “संसरण नहीं है; जहाँ है वहीं उच्छेद हो जाता है। इसलिए संसरण के प्रदेशरूप इस लोक और परलोक नाम की कोई चीज नहीं है।”</p>
+<p>पहले भव से बाद के भव में उपपन्न होना ‘उपपात’ है। जिनका वह स्वभाव है वे ‘औपपातिक’ हैं। वे च्युत होने और उपपन्न होने वाले होते हैं; इस दृष्टि से कहा गया: “वह च्युत होकर उपपन्न होने वाले सत्त्वों को नहीं मानता।”</p>
+<p>‘अनुलोम प्रतिपदा’—निर्वाण के अनुकूल शील आदि प्रतिपदा।</p>
+<h3 id="section-6">पूरे लोभ का ग्रहण और चारों मार्गों की भूमिका</h3>
+<p>“बिना कुछ छोड़े ग्रहण किया गया”—इससे पहले कही गई सीमितता का निवारण होता है। आसवगुच्छक में ब्रह्माओं के कल्पवृक्ष आदि के राग और दृष्टिराग को न लेने से तथा नीवरणगुच्छक में कामच्छन्द का अनागामिमार्ग से प्रहाण दिखाने से सीमित ग्रहण कहा गया था। यहाँ वैसी सीमा नहीं है।</p>
+<p>“अर्हत्तमार्ग से”—इस वचन से चारों मार्गों के द्वारा प्रहातव्य होना कहा गया समझना चाहिए। अर्हत्तमार्ग से जिन मोह आदि का प्रहाण होता है, उनका पहले मार्गों से तनुकरण न हुआ हो—ऐसा नहीं है।</p>
+<h3 id="section-7">दुःखवेदना, ‘अव’ और रणसहित धर्म</h3>
+<p>“निरति के अर्थ से”—प्रीति के अभाव से अथवा प्रबल निकान्ति के अभाव से। दुःखवेदना में राग से रँगना नहीं होता। ‘अव’ शब्द के 2 अर्थ कहे गए हैं: भीतर उतरना और नीचे होना।</p>
+<p>विचिकित्सासहगत मोह-रण, दृष्टिसम्प्रयुक्त राग-रण के साथ प्रहाणेकट्ठ होने से ‘सरण’—रणसहित—है। उद्धच्चसहगत मोह-रण, रूपराग और अरूपराग कहे जाने वाले राग-रण के साथ उसी सम्बन्ध से रणसहित है।</p>
+<p>किन्तु अरणविभंगसुत्त में कहा गया है:</p>
+<p>“काम से सम्बद्ध सुख की प्रसन्नता में लगे रहना हीन, ग्राम्य, पृथग्जनोचित, अनार्य और अनर्थ से जुड़ा है। यह धर्म दुःख, उपघात, खेद और परिदाह सहित है; मिथ्या प्रतिपदा है। इसलिए यह धर्म रणसहित है”—इत्यादि। सन्दर्भ: मज्झिमनिकाय 3.333।</p>
+<p>इससे समझ में आता है कि फलभूत दुःख, उपघात, खेद और परिदाह के स्वभाव वाली मिथ्या प्रतिपदा होना ही ‘रणसहित’ है। इनके आधार पर सभी अकुशल धर्मों का रणसहित होना सिद्ध होता है।</p>
+<h2 id="section-8">संक्षिप्त भावार्थ</h2>
+<p>पश्चात्ताप का आधार केवल वस्तुनिष्ठ दोष नहीं होता; व्यक्ति निर्दोष कार्य को दोषयुक्त समझकर भी पश्चात्ताप कर सकता है। दूसरी ओर “यह विनय के अनुसार ठीक है या नहीं?” ऐसा विचार विनयकौकृत्य कहलाता है। दोनों का प्रसंग पहचानना आवश्यक है।</p>
+<p>कामच्छन्द की सीमा बदलने पर प्रहाण के कथन की अपेक्षा भी बदलती है। प्रमुख कामराग के प्रहाण और सारे लोभ के अन्तिम प्रहाण को अलग रखकर अनागामिमार्ग तथा अर्हत्तमार्ग के वचन समझाए गए हैं। अन्तिम प्रहाण कहने से पहले के मार्गों का तनुकरण मिट नहीं जाता।</p>
+<p>उपादान किसी पहले ग्रहण को और दृढ़ कर सकता है। लोक और आत्मा सम्बन्धी दृष्टियों में केवल शब्द नहीं, शब्द से माने गए अर्थ का प्रश्न भी है। पाठ खास तौर पर स्पष्ट करता है कि ‘परलोक में स्थित’ होना यहाँ मानसिक दृष्टिकोण हो सकता है, वास्तविक परलोक-जन्म की शर्त नहीं।</p>
+<p>अन्त में ‘सरण’ का सम्बन्ध एक ही प्रहाण से जुड़े क्लेशों के आधार पर और दुःखद फल वाली मिथ्या प्रतिपदा के आधार पर समझाया गया है।</p>
+<h2 id="section-9">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</h2>
+<ul>
+<li><strong>कौकृत्य / विनयकौकृत्य:</strong> किया या न किया ठीक था—इस विषय का पश्चात्ताप / विनय की कल्प्यता को लेकर चलने वाला विचार। हर नियम-विचार को पश्चात्तापरूप अकुशल मान लेना उचित नहीं है।</li>
+<li><strong>आत्मवादमात्र:</strong> यहाँ कल्पित आत्मा के अनुरूप अर्थ-वस्तु का अभाव है। इससे सभी उपादानस्कन्धों का अभाव नहीं कहा गया है।</li>
+<li><strong>औपपातिक:</strong> ऊपर इसी स्थल का विग्रह है—पहले भव से दूसरे भव में उपपत्ति। इस प्रसंगगत व्याख्या को शब्द के हर प्रयोग का एकमात्र अर्थ न मानें।</li>
+<li><strong>प्रहाणेकट्ठ:</strong> एक ही प्रहाण के अन्तर्गत सम्बन्ध; अनिवार्यतः एक ही चित्त में साथ उत्पन्न होना नहीं। मोह और राग के ऊपर के सम्बन्ध में यह भेद निर्णायक है।</li>
+<li><strong>सरण / अरण:</strong> रणसहित / रणरहित। यहाँ ‘सरण’ का अर्थ शरण या आश्रय नहीं है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-dhs">Tipitaka.app</a>। मूल: <a href="../originals/01-tika-ap-dhs.md#p622">सहेजी गई पाली</a>। स्रोत-सीमा: p622–p628, अर्थात <code>[622,629)</code>।
+स्रोत SHA-256: <code>a263f767f8e6200f5636396ee485c51df101617d3a5ca7fc6cab327e021f37c7</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="087-middha-arupa-upakkilesa.html"><small>← पिछला पाठ</small><span>मिद्ध का अरूपभाव और उपक्लेश की भाषा</span></a><a class="next" rel="next" href="089-nama-pannatti-vibhaga.html"><small>अगला पाठ →</small><span>नाम, प्रज्ञप्ति और उनके विभाग की परीक्षा</span></a><a class="up" href="index.html">धम्मसंगणी-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
