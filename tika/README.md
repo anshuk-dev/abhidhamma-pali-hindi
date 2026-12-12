@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 38 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 41 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p241; शेष अनुवाद जारी।
+अगला स्रोत p274; शेष अनुवाद जारी।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -62,3 +62,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 36. [वचीकर्मद्वार और मनोकर्मद्वार](hindi/tika-ap-dhs/036-vaci-manokammadvara.md) — p216–p223।
 37. [कर्मकथा: चेतना, कर्मपथ और द्वार](hindi/tika-ap-dhs/037-kammakatha-cetana-kammapatha.md) — p224–p232।
 38. [संवर के द्वार और अकुशल कर्मपथ](hindi/tika-ap-dhs/038-samvara-akusalakammapatha.md) — p233–p240।
+39. [कुशल कर्मपथ और कर्मपथों का परस्पर मिलान](hindi/tika-ap-dhs/039-kusala-kammapathasamsandana.md) — p241–p250।
+40. [आलम्बन-वाक्यों का सम्बन्ध और स्पर्शपञ्चमक](hindi/tika-ap-dhs/040-alambana-phassapancamaka.md) — p251–p260।
+41. [झानाङ्ग और इन्द्रियों का विवेचन](hindi/tika-ap-dhs/041-jhananga-indriya.md) — p261–p273।
