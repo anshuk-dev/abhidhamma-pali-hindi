@@ -29,3 +29,7 @@
 - हर महत्वपूर्ण बैच पर `TIKA_LAST_SESSION.md` और `LAST_SESSION.md`, फिर वैश्विक recovery memory। मूल-पाठ बचा होना और हिंदी अनुवाद पूरा होना अलग बताएँ।
 - सुसंगत बड़े बैच पर उसी private repo `publish/abhidhamma-pali-hindi` और उसी सुरक्षित Cloudflare Worker में अलग टीका विभाग प्रकाशित/सत्यापित करें। प्रति छोटे अनुच्छेद पूरा reader न बनाएँ। GitHub पर passcode नहीं। नया repo/Site/automation नहीं।
 - पुराने पूरे सात मूल और सात अट्ठकथा कार्य न चलाएँ। पूरा उपलब्ध हिंदी पाठ और अंतिम GitHub/live प्रकाशन सत्यापित होने पर ही goal complete; स्वतंत्र विशेषज्ञ-प्रमाण का दावा नहीं। Usage/network सीमा पर checkpoint, सीमा bypass/credits खरीदना नहीं।
+
+## प्रगति दर्ज करने का पुनः उपयोग
+
+मूल से अर्थ-मिलान और कैनॉनिकल हिंदी सहेजने के बाद `python3 scripts/tika_progress.py KEY FILE FROM TO TITLE NEXT_HINT` चलाएँ। `FILE` पुस्तक के हिंदी फ़ोल्डर का basename है; सीमा `[FROM,TO)` है। यह निरन्तरता और स्रोत-पहचान देखकर catalog, हिंदी-सूची तथा अगला checkpoint लिखता है। प्रकाशन की वास्तविक स्थिति जाँचने के बाद checkpoint में अलग अपडेट करें।
