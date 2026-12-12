@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 95 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 98 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p687; शेष अनुवाद जारी।
+अगला स्रोत p698; शेष अनुवाद जारी।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -119,3 +119,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 93. [धातुज्ञान, मनस्कार, नम्रता और वाणी](hindi/tika-ap-dhs/093-dhatu-manasikara-maddava.md) — p652–p659।
 94. [इन्द्रियसंवर और भोजन में मात्रा का ज्ञान](hindi/tika-ap-dhs/094-indriyasamvara-bhojanamatta.md) — p660–p671।
 95. [निक्षेपकाण्ड का समापन और अर्थोद्धार का आरम्भ](hindi/tika-ap-dhs/095-nikkhepa-samapana-atthuddhara.md) — p672–p686।
+96. [तदालम्बन, विपाक और प्रज्ञप्ति के आलम्बन](hindi/tika-ap-dhs/096-tadarammana-vipaka-pannatti.md) — p687–p689।
+97. [पादकध्यान, प्रत्यवेक्षण और काल के अनुसार आलम्बन](hindi/tika-ap-dhs/097-padakajjhana-kalaarammana.md) — p690–p695।
+98. [परचित्तज्ञान का क्षण-वर्तमान विषय: आपत्ति और सम्भव अभिप्राय](hindi/tika-ap-dhs/098-cetopariya-khanapaccuppanna.md) — p696–p697।
