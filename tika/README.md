@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 16 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 20 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p115; शेष अनुवाद जारी।
+अगला स्रोत p135; शेष अनुवाद जारी।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -40,3 +40,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 14. [कुशल धर्म में विशेषण और विशेष्य का सम्बन्ध](hindi/tika-ap-dhs/014-kusala-dhamma-visesana-samanadhikarana.md) — p101–p107।
 15. [सुख-दुःख के अर्थ, सम्प्रयोग और विपाक](hindi/tika-ap-dhs/015-vedana-sampayoga-vipaka.md) — p108–p111।
 16. [उपादिन्न, उपादानीय और संक्लेश का अन्तर](hindi/tika-ap-dhs/016-upadinna-upadaniya-sankilesa.md) — p112–p114।
+17. [वितर्क-विचार, प्रीति-सुख और दर्शनप्रहाण](hindi/tika-ap-dhs/017-vitakka-vicara-piti-dassana.md) — p115–p118।
+18. [प्रहातव्य हेतु, अपचयगामी और शैक्ष-अशैक्ष](hindi/tika-ap-dhs/018-pahettabbahetuka-apacaya-sekkha.md) — p119–p122।
+19. [अशैक्ष, परित्त और नियत कर्म का स्वभाव](hindi/tika-ap-dhs/019-asekkha-paritta-niyata-kamma.md) — p123–p128।
+20. [मार्ग, उत्पत्ति और अध्यात्म के विभिन्न अर्थ](hindi/tika-ap-dhs/020-magga-uppada-ajjhatta.md) — p129–p134।
