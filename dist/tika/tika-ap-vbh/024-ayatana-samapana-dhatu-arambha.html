@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>आयतनविभंग का समापन और धातुविभंग का आरम्भ · आयतनविभंग का समापन और धातुविभंग का आरम्भ</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">आयतनविभंग का समापन और धातुविभंग का आरम्भ</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>आयतनविभंग का समापन और धातुविभंग का आरम्भ</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-024-ayatana-samapana-dhatu-arambha.html">संबंधित मूल पाली</a><a href="documents/024-ayatana-samapana-dhatu-arambha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">3. प्रश्नपृच्छक की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">3. धातुविभंग — 1. सुत्तान्तभाजनीय की व्याख्या</a></li><li class="toc-h3"><a href="#section-4">पृथिवीधातु के 2 विभाग और पाठ का भेद</a></li><li class="toc-h3"><a href="#section-5">यहाँ आन्तरिक और बाह्य का अर्थ</a></li><li class="toc-h3"><a href="#section-6">केश आदि को पृथिवीधातु कहना</a></li><li class="toc-h3"><a href="#section-7">धातुमनसिकार में कारण और फल</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">3. प्रश्नपृच्छक की व्याख्या</h3>
+<p>‘परित्त आदि के रूप में न कहे जाने योग्य धर्म को आलम्बन बनाने के कारण नहीं’—अर्थ यह है: आलम्बन वाले धर्म किसी ऐसे विषय को ग्रहण कर सकते हैं जिसे परित्त आदि नहीं कहा जा सकता। पर यहाँ उस प्रकार कोई विषय ग्रहण करने के कारण ‘न-वक्तव्य’ विभाग में आना नहीं है।</p>
+<p><strong>प्रश्नपृच्छक की व्याख्या समाप्त।</strong></p>
+<p><strong>आयतनविभंग की व्याख्या समाप्त।</strong></p>
+<h3 id="section-3">3. धातुविभंग — 1. सुत्तान्तभाजनीय की व्याख्या</h3>
+<p>यद्यपि धातुसंयुक्त आदि में “भिक्षुओ, मैं तुम्हें धातुओं की विविधता बताऊँगा। धातुओं की विविधता क्या है? चक्षुधातु … मनोविज्ञानधातु” आदि से 18 धातुएँ आई हैं—संयुक्तनिकाय 2.85—वे अभिधम्म में भी आई हैं। दोनों के लिए सामान्य होने से उन्हें यहाँ न लेकर केवल सुत्तान्तों में आए धातुओं के 3 षट्क लेकर सुत्तान्तभाजनीय विभक्त किया गया है, ऐसा समझना चाहिए।</p>
+<p>‘सभी धातुएँ’ से सभी 18 धातुएँ अभिप्रेत हैं। धातु शब्द शून्य, स्वभावमात्र के अर्थ में रूढ़ समझना चाहिए।</p>
+<p>‘असंस्पृष्ट धातु’ का अर्थ 4 महाभूतों से व्याप्त न होने की अवस्था है।</p>
+<h3 id="section-4">पृथिवीधातु के 2 विभाग और पाठ का भेद</h3>
+<p>अट्ठकथा में ‘पथवीधातुद्वयं’ पद का उद्धार किया गया है, किन्तु पाली में ‘द्वेयं’ पाठ आता है। अर्थ ऊपर बताए अनुसार ही है।</p>
+<p>यदि ‘द्वयं’ पाठ हो, तो यह अर्थ भी सम्भव है: जिसके 2 अवयव हैं वह द्वय है। पृथिवीधातुओं का द्वय ‘पृथिवीधातुद्वय’ है—2 पृथिवीधातुओं का समुदाय। अथवा 2 अवयव एकत्र हुए ही द्वय हैं; इस अर्थ में भी ‘पृथिवीधातुद्वय’ है।</p>
+<p>“वहाँ पृथिवीधातु क्या है? पृथिवीधातुद्वय—यह पृथिवीधातु है”—इस प्रकार संक्षेप में उत्तर दिया गया है।</p>
+<h3 id="section-5">यहाँ आन्तरिक और बाह्य का अर्थ</h3>
+<p>“कुछ आन्तरिक है, कुछ बाह्य”—यहाँ आन्तरिक और बाह्य शब्द, आन्तरिक-दुक की तरह आन्तरिक और बाह्य आयतनों के नाम नहीं हैं। न ही इनका अर्थ अध्यात्म-त्रिक में कहे गए ‘अध्यात्म’ और ‘बहिर्धा’ के समान है।</p>
+<p>यहाँ इन्द्रियबद्ध और अनिन्द्रियबद्ध का बोध होता है। इसलिए “प्राणियों की सन्तति में समाविष्ट” आदि कहा गया है।</p>
+<p>‘निज अध्यात्म’ कहना केवल अलग-अलग अपने ही भीतर जन्मे होने को ध्यान में रखकर नहीं है। सभी प्राणियों की सन्ततियों में उत्पन्न होना अभिप्रेत है। ‘अध्यात्म, प्रत्यात्म’ कहने से प्राणी-सन्तति में समाविष्ट होने के कारण उसका आन्तरिक होना दिखाया गया है; केवल एक व्यक्ति का निजी होना नहीं।</p>
+<p>‘स्वभावाकार से’ का अर्थ आप आदि से भिन्न उस अपने ही स्वभाव के अनुसार ग्रहण करने योग्य आकार से है।</p>
+<h3 id="section-6">केश आदि को पृथिवीधातु कहना</h3>
+<p>‘केश कठोरता के लक्षण वाले हैं’—यह कठोरता की अधिकता के कारण कहा गया है। ‘पृथक् कोट्ठास’ का अर्थ केवल पृथिवी का विभाग, शून्य है।</p>
+<p>मस्तिष्क अस्थिमज्जा के ग्रहण में ले लिया गया है; इसलिए यहाँ अलग नहीं कहा गया—ऐसा समझना चाहिए।</p>
+<p>‘इसके द्वारा’ का सम्बन्ध “जैसे केश” आदि से है। ‘काम करके’ का अर्थ प्रयत्न, वीर्य अथवा आयूहन करके है। जैसे भोग चाहने वाले को खेती आदि में काम करना होता है, वैसे अरहत्त्व चाहने वाले को इस मनसिकार में काम करना चाहिए।</p>
+<p>‘पूर्व पलिबोध’ आवास आदि हैं। लम्बे केश आदि छोटे पलिबोधों को बाद वाले मानकर उनकी अपेक्षा में पहले वालों को ऐसा कहा गया है।</p>
+<h3 id="section-7">धातुमनसिकार में कारण और फल</h3>
+<p>वर्ण आदि 5 आधारों से मनसिकार करना धातु, प्रतिकूल और वर्ण के मनसिकारों का साझा पूर्वभाग है। इसलिए धातुमनसिकार का निष्पन्न रूप दिखाने के लिए कहा गया है: “अन्त में इस तरह मनसिकार प्रवृत्त करना चाहिए।”</p>
+<p>‘परस्पर ध्यान देने और प्रत्यवेक्षण से रहित’—इससे कारण और फल दोनों के योजनारहित होने के अनुसार केवल धातु होना दिखाया गया है। ध्यान देना और प्रत्यवेक्षण आदि में भी इसी तरह व्यापार का अभाव समझना चाहिए।</p>
+<p>वे धर्म और उनके कारण ऐसा नहीं करते कि पहले सोचकर और जाँचकर फिर उत्पन्न हों या काम करें। ‘लक्षण के अनुसार’ कहना “कठोर, खरगत” आदि वचन को ध्यान में रखकर है।</p>
+<h2 id="section-8">संक्षिप्त भावार्थ</h2>
+<p>आयतनविभंग के अन्त में ‘न-वक्तव्य’ का कारण साफ किया गया है। किसी वस्तु का आलम्बन ऐसा हो जिसे परित्त आदि न कहा जा सके, यह एक स्थिति है। सूक्ष्म रूप वाले यहाँ के उदाहरण में स्वयं आलम्बन न होना दूसरी स्थिति है। दोनों को एक कर देने से वर्गीकरण का कारण बदल जाएगा।</p>
+<p>धातुविभंग में भी हर तकनीकी शब्द का अर्थ उसी प्रसंग से लेना है। ‘आन्तरिक’ हमेशा केवल अपना शरीर या 6 आन्तरिक आयतन नहीं है। यहाँ प्राणियों की सन्तति से बँधा और उससे बाहर का विभाग है; दूसरे प्राणी का शरीर भी उस पहले अर्थ की सीमा में आ सकता है।</p>
+<p>केश को कठोरता के अनुसार पृथिवीधातु कहना उसे केवल एक ही धातु का पदार्थ घोषित करना नहीं है; प्रधान लक्षण के अनुसार मनसिकार है। कारण और फल में व्यापार न होने का आशय भी कारणता का अभाव नहीं, पहले सोचकर उसे चलाने वाले स्वामी का न होना है।</p>
+<h2 id="section-9">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</h2>
+<ul>
+<li><strong>न-वक्तव्य:</strong> उद्धृत वर्गों में जिस तरह कथन लागू न हो। यहाँ सटी अट्ठकथा के अनुसार सूक्ष्म रूप के स्वयं निरालम्बन होने और किसी अवर्गीकृत विषय को आलम्बन बनाने का भेद है।</li>
+<li><strong>धातुओं के 3 षट्क:</strong> सुत्तान्तभाजनीय के चयन का आधार। 18 धातुओं की सूची अन्य सुत्तों में नहीं है—ऐसा निषेध मूल ने नहीं किया है।</li>
+<li><strong>द्वेयं / द्वयं:</strong> पाली और अट्ठकथा के उद्धार में बताए गए पाठरूप। मूल स्रोत को बदलकर दोनों एक नहीं किए गए हैं।</li>
+<li><strong>इन्द्रियबद्ध:</strong> प्राणी-सन्तति से सम्बद्ध। इसे केवल आधुनिक शरीर-विज्ञान के संवेदी तन्तु से बँधा होना न समझें।</li>
+<li><strong>पलिबोध:</strong> अभ्यास में बाधा या उलझन। इस स्थान पर आवास आदि और केश आदि के पहले-बाद वाले समूहों की तुलना है।</li>
+<li><strong>आभोग और प्रत्यवेक्षण का व्यापार:</strong> पहले सोचकर किसी बाहरी कार्य को जान-बूझकर करना अभिप्रेत है। मन के इन धर्मों के भी प्रत्ययाधीन होने को टीका इसी पद्धति से देखती है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p146">सहेजी गई पाली</a>। स्रोत-सीमा: p146–p156, अर्थात <code>[146,157)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="023-nibbana-ragakkhaya-vivada.html"><small>← पिछला पाठ</small><span>निर्वाण और रागक्षय के अर्थ पर विवाद</span></a><a class="up" href="index.html">विभंग-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
