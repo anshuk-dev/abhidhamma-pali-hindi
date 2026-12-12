@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 6 |
+| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 9 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā
 
-अगला स्रोत p34; शेष अनुवाद जारी।
+अगला स्रोत p49; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -136,3 +136,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 4. [काल की अपेक्षाएँ और हेतु–प्रत्यय का कार्य](hindi/tika-ap-vbh/004-kala-hetu-paccaya-kicca.md) — p22–p24।
 5. [अनिष्ट विषय, कर्मजन्य रूप और हीन–प्रणीत का विभाग](hindi/tika-ap-vbh/005-anittha-kammaja-hinapanita.md) — p25–p28।
 6. [मनाप की सीमा, संज्ञाविपर्यास और विपाक से विषय-निर्धारण](hindi/tika-ap-vbh/006-manapa-vipallasa-vipaka.md) — p29–p33।
+7. [सम्मत मनाप तथा लक्षण और स्थान से दूर–समीप](hindi/tika-ap-vbh/007-rupa-dura-santika.md) — p34–p37।
+8. [वेदना का काल-विभाग और स्थूल–सूक्ष्म की अलग अपेक्षाएँ](hindi/tika-ap-vbh/008-vedana-kala-olarikasukhuma.md) — p38–p43।
+9. [अपेक्षा के अनुसार स्थूल–सूक्ष्म और दूर–समीप; वेदनास्कन्ध का समापन](hindi/tika-ap-vbh/009-vedana-upadaya-durasantika.md) — p44–p48।
