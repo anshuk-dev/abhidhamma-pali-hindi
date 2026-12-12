@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>निर्वाणधातु, मार्ग के अङ्ग और सत्यों की गम्भीरता · निर्वाणधातु, मार्ग के अङ्ग और सत्यों की गम्भीरता</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">निर्वाणधातु, मार्ग के अङ्ग और सत्यों की गम्भीरता</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>निर्वाणधातु, मार्ग के अङ्ग और सत्यों की गम्भीरता</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-031-nibbana-magga-gambhirata.html">संबंधित मूल पाली</a><a href="documents/031-nibbana-magga-gambhirata.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">निर्वाणधातु के 2 निर्देश</a></li><li class="toc-h3"><a href="#section-3">शमथ, विपश्यना और मार्ग का शीलादि में समावेश</a></li><li class="toc-h3"><a href="#section-4">व्यायाम और सति समाधि के सहायक कैसे</a></li><li class="toc-h3"><a href="#section-5">संकल्प और प्रज्ञा का सहकार्य</a></li><li class="toc-h3"><a href="#section-6">गम्भीर होना और कठिनाई से समझ में आना</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">निर्वाणधातु के 2 निर्देश</h3>
+<p>‘प्रवृत्तिभाव से’ का अर्थ संसार की प्रवृत्ति होने से है। ‘4 आहारों के भेद से’ कहने में आहार के चारों भेद और उनके अनुसार भिन्न प्रत्ययाधीन धर्मों के भेद, दोनों समेटे गए हैं।</p>
+<p>‘रूप का अभिनन्दन आदि’ का भेद रूप आदि स्कन्धों के अनुसार अथवा विषयों के अनुसार है।</p>
+<p>उपादानों द्वारा ग्रहण किया जाता है, इसलिए ‘उपादि’ है—पाँच उपादानस्कन्ध। निर्वाण उनका निस्सरण है, उनका उपशम और शान्ति है। अन्तिम चित्त तक उनका शेष रहना और उसके बाद उनका अशेष होना—इनके अनुसार 2 व्यवहार होते हैं: ‘सोपादिशेष निर्वाणधातु’ और ‘अनुपादिशेष निर्वाणधातु’।</p>
+<h3 id="section-3">शमथ, विपश्यना और मार्ग का शीलादि में समावेश</h3>
+<p>कुछ लोग कहते हैं: “सम्यग्दृष्टि और सम्यक्संकल्प विपश्यना हैं, बाकी शमथ।” उनका अभिप्राय है कि शील भी शमथ का सहायक होने से शमथ के ग्रहण में आ जाता है।</p>
+<p>अथवा 2 यानों के अनुसार प्राप्त मार्ग को उसके आगमन के अनुसार शमथ और विपश्यना कहा गया है, ऐसा समझना चाहिए।</p>
+<p>‘सप्रदेश होने से’ का अर्थ शीलस्कन्ध आदि का एक भाग होने से है। शीलस्कन्ध आदि सभी लौकिक और लोकोत्तर शील आदि को समेटते हैं। आर्यमार्ग केवल लोकोत्तर है; इसलिए उनका एक भाग है।</p>
+<h3 id="section-4">व्यायाम और सति समाधि के सहायक कैसे</h3>
+<p>‘झुककर सहारा देने वाले साथी जैसा व्यायाम’—उठाने के कार्य की समानता से है। ‘कन्धा देकर खड़े साथी जैसी सति’—विषय को डूबने न देकर निश्चल रखने की समानता से है।</p>
+<p>‘सजाति से’ का अर्थ सवितर्क-सविचार आदि भेदों में समाधि की समान जाति से है। ‘क्रिया से’ का अर्थ समाधि के अनुकूल कार्य से है।</p>
+<p>इसी कारण “4 सतिपट्ठान समाधि के निमित्त हैं और 4 सम्यक्प्रधान समाधि के परिष्कार हैं” कहा गया है—मज्झिमनिकाय 1.462। इससे सति और व्यायाम का समाधि के निमित्त तथा परिष्कार होना बताया गया है।</p>
+<h3 id="section-5">संकल्प और प्रज्ञा का सहकार्य</h3>
+<p>‘मानो आघात करता हुआ’—“अनित्य, अनित्य” आदि से प्रज्ञा के समान कार्य करते हुए चारों ओर से मानो ठोकता है। “क्षय के अर्थ में अनित्य, भय के अर्थ में दुःख” आदि से मानो घुमाकर प्रस्तुत करता है। इस तरह उठाकर दिया गया ही प्रज्ञा प्रतिवेध करती है।</p>
+<p>दोनों एक ही समय के हों, फिर भी प्रत्यय होने के कारण संकल्प का निर्देश पहले समय वाले जैसा किया गया है।</p>
+<p>‘सजाति से’ का अर्थ “दुःख में ज्ञान” आदि में प्रज्ञा की समान जाति से है। यहाँ ‘क्रिया’ प्रज्ञा के समान कार्य को कहती है। पहले समाधि के प्रसंग में उसके सहायक, उसके अनुकूल कार्य को कहा गया था। यह भेद है।</p>
+<p>“भिक्षुओ, सब अभिज्ञेय है”—संयुक्तनिकाय 4.46। इस वचन से चारों सत्य सामने, प्रत्यक्ष जानने योग्य अथवा विशेष ज्ञान से जानने योग्य हैं; इसलिए अभिज्ञेय हैं।</p>
+<h3 id="section-6">गम्भीर होना और कठिनाई से समझ में आना</h3>
+<p>‘दुरभिसम्भवतर’ का अर्थ सिद्ध करना और भी कठिन है—शक्ति के विघात से कठिनाई से अधिगत होने वाला। बाधक, प्रभव, शान्ति और निर्याण लक्षणों से व्यवस्था करना ‘स्वलक्षणव्यवस्थान’ है।</p>
+<p>‘कठिनाई से अवगाहन होने के कारण गम्भीर’—दुःख और समुदय स्थूल हैं। तिर्यक् प्राणियों को भी दुःख और आहार आदि में अभिलाषा स्पष्ट हैं। फिर भी पीड़न आदि और आयूहन आदि के अनुसार “यह दुःख है, यह इसका कारण है” यथार्थ रूप में प्रवेश करके जानना कठिन होने से वे गम्भीर हैं।</p>
+<p>निरोध और मार्ग सूक्ष्म धर्म होने के कारण स्वभाव से ही गम्भीर हैं, इसलिए उनका अवगाहन कठिन है। इसी कारण मार्ग उत्पन्न होने पर निरोध और मार्ग का यथार्थ अवगाहन न होना नहीं रहता।</p>
+<p>निर्वाण मार्ग से अधिगत होता है, इसलिए उसका फल कहकर निर्देश किया जाता है। इसीलिए ‘फल के निर्देश से’ कहा गया है। “दुःखनिरोध में ज्ञान अर्थप्रतिसम्भिदा है”—विभंग 719—यह वचन भी है।</p>
+<p>मार्ग निरोध तक पहुँचाने वाला है, इसलिए हेतु कहकर निर्देश किया जाता है। इसीलिए ‘हेतु के निर्देश से’ कहा गया है। “दुःखनिरोधगामिनी प्रतिपदा में ज्ञान धर्मप्रतिसम्भिदा है”—विभंग 719—यह भी कहा गया है।</p>
+<p>‘इति विजञ्ञा’ में ‘इति’ जानने का क्रम बताता है। ‘इन प्रकारों से’ में ‘इस प्रकार’ जानने के कारण बने नयों को दिखाता है।</p>
+<p><strong>उद्देश की व्याख्या समाप्त।</strong></p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>निर्वाणधातु के 2 नाम पाँच उपादानस्कन्धों का शेष रहना या अशेष होना लेकर कहे गए हैं। इस व्याख्या ने 2 अलग निर्वाण-पदार्थ नहीं गढ़े हैं। मार्ग का शीलस्कन्ध आदि में एक भाग होना भी उनकी व्यापक लौकिक-लोकोत्तर सीमा और मार्ग की लोकोत्तर सीमा का भेद है।</p>
+<p>सति, व्यायाम, संकल्प और प्रज्ञा की उपमाएँ परस्पर सहकार्य समझाती हैं। संकल्प को मानो पहले उठाकर देने वाला कहना वास्तविक समयभेद नहीं है; टीका दोनों का एक समय होना स्पष्ट कहती है।</p>
+<p>दुःख सबको दिखना और दुःख आर्यसत्य का यथार्थ अवगाहन होना अलग हैं। पहले 2 सत्य स्थूल होकर भी समझना कठिन हैं। निरोध और मार्ग का सूक्ष्म स्वभाव उनकी गम्भीरता का दूसरा आधार है।</p>
+<h2 id="section-8">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</h2>
+<ul>
+<li><strong>उपादि:</strong> यहाँ पाँच उपादानस्कन्ध। उसे केवल बचा हुआ क्लेश मानने से सोपादिशेष का आशय बदल जाएगा।</li>
+<li><strong>शमथ-विपश्यना:</strong> पहले व्याख्यात्मक मत के बाद दूसरा विकल्प भी है—मार्ग को उस साधना के आगमन के अनुसार नाम देना जिससे वह प्राप्त हुआ। दोनों कथन रखे गए हैं।</li>
+<li><strong>सजाति और क्रिया:</strong> समान वर्ग तथा समान या अनुकूल कार्य। समाधि और प्रज्ञा के प्रसंगों में कार्य-समानता का ठीक सम्बन्ध अलग बताया गया है।</li>
+<li><strong>निर्वाण को फल कहना:</strong> यहाँ मार्ग द्वारा अधिगत होने के आधार पर उपचार है; निर्वाण मार्ग से उत्पादित संस्कृत फल है—ऐसा नहीं कहा गया है।</li>
+<li><strong>अर्थ- और धर्मप्रतिसम्भिदा:</strong> उद्धृत विभंग में क्रमशः निरोध और उसे पहुँचाने वाली प्रतिपदा के ज्ञान का सम्बन्ध।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p210">सहेजी गई पाली</a>। स्रोत-सीमा: p210–p214, अर्थात <code>[210,215)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="030-ekabhisamaya-hetuphala.html"><small>← पिछला पाठ</small><span>एक अभिसमय, मार्गाङ्गों का संग्रह और कारण–फल</span></a><a class="up" href="index.html">विभंग-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
