@@ -1,0 +1,12 @@
+# मूल पाली — दान का आरम्भ और आलम्बन-द्वार का भेद
+
+संबंधित टीका-अंश; रोमन पाली।
+
+<span class="unit-anchor" id="p200"></span>
+**Vaṃso**ti anukkamo. **Tantī**ti santati. **Paveṇī**ti sambandho. Sabbametaṃ cārittakiriyāpabandhassa vacanaṃ. Cārittasīlattā **sīlamayaṃ**. ‘‘Dassāmī’’ti vacībhedena vatthussa pariṇatattā tato paṭṭhāya dānaṃ āraddhaṃ nāma hoti, yato tassa attano pariṇāmanādīsu āpatti hoti. Vijjamānavatthusmiṃ cintanakālato paṭṭhāya dānaṃ āraddhanti tattha dānamayaṃ kusalaṃ hotīti adhippāyo. Na hi dānavatthuṃ avijjamānakampi saṅkharontassa kusalaṃ na hotīti. Taṃ pana dānamayassa pubbabhāgoti tadeva bhajeyya, vuttaṃ aṭṭhakathāyaṃ. **Kulavaṃsādivasenā**ti udāharaṇamattamevetaṃ. Attanā samādinnavattavasena sappurisavattagāmajanapadavattādivasena ca cārittasīlatā veditabbā.
+
+<span class="unit-anchor" id="p201"></span>
+**Savatthuka**nti bheriādivatthusahitaṃ katvā. **Vijjamānakavatthu**nti bheriādivatthuṃ. Dhammassavanaghosanādīsu ca savatthukaṃ katvā saddassa dānaṃ saddavatthūnaṃ ṭhānakaraṇānaṃ sasaddappavattikaraṇamevāti tassa cintanaṃ vijjamānavatthupariccāgo veditabbo. Bhājetvā dassesi dhammarājā idha ca rūpārammaṇādibhāvaṃ, aññattha ca ‘‘tīṇimāni, bhikkhave, puññakiriyavatthūnī’’ti (dī. ni. 3.305) dānamayādibhāvaṃ, aparattha ca ‘‘katame dhammā kusalā? Tīṇi…pe… taṃsamuṭṭhānaṃ kāyakamma’’ntiādinā kāyakammādibhāvañca vadanto. **Apariyāpannā cā**ti paramatthato avijjamānattā aññāyatanattā ca asaṅgahitā.
+
+<span class="unit-anchor" id="p202"></span>
+**Paribhogaraso** paribhogapaccayaṃ pītisomanassaṃ. Ayaṃ pana rasasamānatāvasena gahaṇaṃ upādāya rasārammaṇanti vutto, na sabhāvato. Sabhāvena pana gahaṇaṃ upādāya pītisomanassaṃ dhammārammaṇameva hotīti ‘‘sukhā vedanā dhammārammaṇa’’nti vuttaṃ. **Ārammaṇameva nibaddha**nti rūpārammaṇaṃ…pe… dhammārammaṇanti evaṃ niyametvā vuttaṃ. **Kammassa anibaddhattā**ti kammassa aniyatattā. Yathā hi rūpādīsu ekārammaṇaṃ cittaṃ anaññārammaṇaṃ hoti, na evaṃ kāyadvārādīsu ekadvārikakammaṃ aññasmiṃ dvāre nuppajjati, tasmā kammassa dvāraniyamarahitattā dvārampi kammaniyamarahitanti idha ārammaṇaṃ viya niyametvā na vuttaṃ. **Vinā ārammaṇena anuppajjanato**ti etassapi cattho ‘‘yathā kāyakammādīsu ekaṃ kammaṃ tena dvārena vinā aññasmiṃ  dvāre carati, na evaṃ rūpādīsu ekārammaṇaṃ cittaṃ tenārammaṇena vinā ārammaṇantare uppajjatī’’ti veditabbo. Na hi yathā vacīdvāre uppajjamānampi ‘‘kāyakamma’’nti vuccati, evaṃ saddārammaṇe uppajjamānaṃ ‘‘rūpārammaṇa’’nti vuccati.

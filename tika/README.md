@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 32 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 35 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p200; शेष अनुवाद जारी।
+अगला स्रोत p216; शेष अनुवाद जारी।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -56,3 +56,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 30. [चित्त, कर्म और जीवन की विविधता](hindi/tika-ap-dhs/030-citta-kamma-vicittata.md) — p181–p188।
 31. [उत्पन्न धर्म, मन की प्रधानता और सहगत के अर्थ](hindi/tika-ap-dhs/031-uppanna-manopubbangama-sahagata.md) — p189–p194।
 32. [मनोविज्ञान का विषय और ग्रहण के भेद](hindi/tika-ap-dhs/032-manovinnana-apatha-saddha.md) — p195–p199।
+33. [दान का आरम्भ और आलम्बन-द्वार का भेद](hindi/tika-ap-dhs/033-dana-arambha-arammanadvara.md) — p200–p202।
+34. [कायकर्मद्वार: गति, विज्ञप्ति और अभिप्राय](hindi/tika-ap-dhs/034-kayakammadvara-vinnatti-adhippaya.md) — p203–p209।
+35. [कर्म और द्वार की पहचान तथा कायकर्मद्वार का समापन](hindi/tika-ap-dhs/035-kamma-dvara-vavatthana-samapana.md) — p210–p215।
