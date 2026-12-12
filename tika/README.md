@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 26 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 29 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p164; शेष अनुवाद जारी।
+अगला स्रोत p181; शेष अनुवाद जारी।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -50,3 +50,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 24. [आसव का क्षेत्र और सासव का अर्थ](hindi/tika-ap-dhs/024-asava-sasava-gocchaka.md) — p143–p145।
 25. [बन्धन, चेतसिक, भूमि और सरण-अरण](hindi/tika-ap-dhs/025-samyojana-cetasika-bhumi-sarana.md) — p146–p153।
 26. [सुत्तन्तिक दुक: नाम, साधना और विमुक्ति](hindi/tika-ap-dhs/026-suttantika-nama-sikkha-vimutti.md) — p154–p163।
+27. [कुशल धर्मों का प्रश्न और चित्त से निर्धारित समय](hindi/tika-ap-dhs/027-kusala-puccha-dhamma-citta-samaya.md) — p164–p168।
+28. [समय: अवसर, काल और प्रत्यय-सामग्री](hindi/tika-ap-dhs/028-samaya-khana-kala-paccaya.md) — p169–p174।
+29. [चित्तकाल, कामावचर और कुशल की रूढ़ि](hindi/tika-ap-dhs/029-cittakala-kamavacara-kusala.md) — p175–p180।
