@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>रूपावचर कुशल: चतुष्कनय में पहला झान · रूपावचर कुशल: चतुष्कनय में पहला झान</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">रूपावचर कुशल: चतुष्कनय में पहला झान</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>रूपावचर कुशल: चतुष्कनय में पहला झान</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-046-rupavacara-pathamajjhana.html">संबंधित मूल पाली</a><a href="documents/046-rupavacara-pathamajjhana.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">रूपावचरकुसलं — रूपावचर कुशल</a></li><li class="toc-h3"><a href="#section-3">यहाँ ‘मार्ग’ शब्द का प्रयोजन</a></li><li class="toc-h3"><a href="#section-4">भावना-पद और झानों की सिद्धि</a></li><li class="toc-h3"><a href="#section-5">कामों का निःसरण और विवेक</a></li><li class="toc-h3"><a href="#section-6">नीवरणों और अन्य अकुशलों से विविक्तता</a></li><li class="toc-h3"><a href="#section-7">वितर्क और अप्पना का सम्बन्ध</a></li><li class="toc-h3"><a href="#section-8">‘विवेकज प्रीतिसुख’ के 2 अन्वय</a></li><li class="toc-h2"><a href="#section-9">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-10">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">रूपावचरकुसलं — रूपावचर कुशल</h3>
+<h4>चतुक्कनयो — 4 झानों वाला नय</h4>
+<h4>पठमज्झानकथावण्णना — पहले झान की व्याख्या</h4>
+<h3 id="section-3">यहाँ ‘मार्ग’ शब्द का प्रयोजन</h3>
+<p>समास के उत्तरपद का लोप करके रूपभव को “रूप” कहा गया है।</p>
+<p>“झान के मार्ग न होने पर भी, दूसरे प्रकार का मार्ग होना रोकने के लिए मार्ग कहा गया है”—इस अर्थ में केवल मार्ग-पद ग्रहण करने का प्रयोजन बताया गया है। इससे सभी कुशल झानों का मार्गभाव नहीं बताया जाता।</p>
+<p>लेकिन यहाँ मार्ग की भावना के द्वारा समय का निर्धारण किया गया है। यदि यही व्याख्या ली जाए, तो जो झान मार्ग की भूमिका न निभा रहा हो उसकी भावना के समय प्रवृत्त स्पर्श आदि का कुशल होना नहीं दिखाया जाएगा। इसलिए यहाँ सभी सम्बन्धित कुशल झानों का मार्गभाव दिखाना चाहिए।</p>
+<p>“इससे भिन्न कोई मार्ग नहीं है”—इससे यह समझना चाहिए कि दूसरी भूमि के मार्ग से अलग, दूसरे प्रत्यय मिलने पर रूपभव में उपपत्ति उत्पन्न करने का स्वभाव मार्ग शब्द से कहा गया है। जैसे विपाकधर्म का स्वभाव विपाक देने की धर्मता के अनुसार सभी सम्बन्धित धर्मों में सामान्य है, वैसे ही यह स्वभाव सभी सम्बन्धित झानों में सामान्य है।</p>
+<p>“कुशल दान” से अलोभ देखना चाहिए। अथवा चेतना दान है। तब उसे छोड़कर अन्य 2 को चेतना से संयुक्त धर्म कहा गया है।</p>
+<p>“उचित हैं” का अर्थ है: उनका मार्गभाव होने से झान-वचन में संग्रह करके उन्हें मार्ग कहना उचित है।</p>
+<h3 id="section-4">भावना-पद और झानों की सिद्धि</h3>
+<p>“ओकप्पना” का अर्थ श्रद्धा करना है।</p>
+<p>प्रश्न है: दूसरे स्थानों में देखा हुआ अर्थ छोड़कर यहाँ “उत्पन्न करता है, बढ़ाता है” यह अर्थ क्यों लिया गया?</p>
+<p>उत्तर: बिना उपसर्ग वाले पद का दूसरे स्थानों में भी ऐसा ही अर्थ देखा गया है। इसी बात को स्पष्ट करने के लिए “फिर, उदायी…” यह सूत्र लाया गया है। — मज्झिमनिकाय 2.246 आदि।</p>
+<p>कुछ आर्यों के झान आर्यमार्ग से ही सिद्ध होते हैं। वे झान और दूसरे झान भी भावना-स्वभाव वाले ही हैं। इसलिए उनमें भी “भावना करते हुए” से समय का निर्धारण सिद्ध होता है।</p>
+<h3 id="section-5">कामों का निःसरण और विवेक</h3>
+<p>जिसके द्वारा, अथवा जिसमें, बाहर निकलते हैं, वह निःसरण है।</p>
+<p>प्रश्न: कौन बाहर निकलते हैं?</p>
+<p>उत्तर: काम। उन कामों का निःसरण उनका प्रहाण है। इस प्रकार “कामों का” में कर्ता के अर्थ में षष्ठी उचित होती है।</p>
+<p>“वस्तुकामों से भी” में ‘भी’ का प्रयोजन एक अन्य सम्भव अर्थ का समुच्चय है: “वस्तुकामों से विविक्त होकर ही” यह अर्थ भी उचित है। वह क्लेशकामों को साथ जोड़ने के लिए नहीं है। क्यों? क्योंकि इस अर्थ में दूसरे पद से क्लेशकामों से विवेक कहा जा चुका है।</p>
+<p>“अकुशल” शब्द से क्लेशकाम लिए जाएँ अथवा सभी अकुशल लिए जाएँ, दोनों ही स्थितियों में क्लेशकामों से विवेक कहा जाता है। इसलिए “दूसरे पद से क्लेशकामों से विवेक कहे जाने के कारण” कहा गया है।</p>
+<p>कामगुणों की प्राप्ति के लिए भी प्राणातिपात आदि अशुद्ध प्रयोग होता है। इसलिए उनसे विवेक द्वारा प्रयोग की शुद्धि दिखाई गई है। तृष्णा के संक्लेश को शुद्ध करना आशय का पोषण है।</p>
+<h3 id="section-6">नीवरणों और अन्य अकुशलों से विविक्तता</h3>
+<p>“और दूसरों का भी” से दृष्टि, मान आदि तथा स्पर्श आदि अभिप्रेत हैं।</p>
+<p>आगे कहे जाने वाले झानाङ्ग ही “आगे के झानाङ्ग” हैं। उनके अपने विरोधी धर्मों का प्रतिपक्ष होना दिखाने के लिए उनके विरोधी नीवरण कहे गए हैं।</p>
+<p>व्यापाद से विवेक कहने पर “उसने मेरा अनर्थ किया” आदि आघातवस्तुओं के भेद को विषय बनाने वाले द्वेष का विक्षम्भन-विवेक कहा गया है। मोहप्रधान स्त्यान-मिद्ध आदि से विवेक कहने पर दुःख आदि तथा पूर्वान्त आदि भेदों को ढकने के रूप में विषय बनाने वाले मोह का विक्षम्भन-विवेक कहा गया है।</p>
+<p>यह कामराग, व्यापाद और उनके साथ एक ही स्थान में आने वाले स्त्यान-मिद्ध आदि का विक्षम्भन करने वाला है। सभी कुशल धर्मों के सभी अकुशलों का प्रतिपक्ष होने के स्वभाव के अनुसार, उस स्वभाव से सभी अकुशलों का प्रहाण होते हुए भी, यह विशेष रूप में कामराग आदि को दबाने का स्वभाव वाला ही है।</p>
+<p>इसी स्वभाव के कारण यहाँ अलग-अलग सीमित किए बिना नीवरण, अकुशलमूल आदि का विक्षम्भन-विवेक कहा गया है—यह अभिप्राय है।</p>
+<h3 id="section-7">वितर्क और अप्पना का सम्बन्ध</h3>
+<p>पहले झान की समाधि वितर्क के विशिष्ट कार्य से दृढ़ता पाती है। वितर्करहित दूसरे आदि झानों की समाधियाँ भी, प्रतिपक्ष के दूर हो जाने से आई दृढ़ता के कारण, उसके समान होती हैं। इन समाधियों के लिए अट्ठकथा में “अप्पना” व्यवहार होता है। इसी कारण वितर्क का अप्पना से योग कहा गया है। अन्यथा यदि वितर्क ही अप्पना होता, तो उसका अपने ही साथ सम्प्रयोग नहीं होता।</p>
+<p>“अर्थ इस प्रकार देखना चाहिए”—क्योंकि झान से समन्वित व्यक्ति का वितर्क-विचार से समन्वित होना दिखाकर झान का ही सवितर्क-सविचार होना कहा गया है।</p>
+<h3 id="section-8">‘विवेकज प्रीतिसुख’ के 2 अन्वय</h3>
+<p>“विवेकज प्रीतिसुख” में पहले अर्थ के अनुसार विवेकज झान है। प्रीतिसुख शब्द से “उसके हैं” अथवा “उसमें हैं” इस अस्तित्वविशिष्ट अर्थ में ‘अ’कार कहा गया है। दूसरे अर्थ में प्रीति और सुख ही विवेकज हैं।</p>
+<p>“विवेकजंपीतिसुख” अन्यपदार्थ में समास है और प्रथमा के निर्देश का लोप नहीं किया गया है। अथवा लोप होने पर पाठ “विवेकजपीतिसुख” होता है। यही अन्तर है।</p>
+<p>“गणना के आनुपूर्व्य” का अर्थ गणना के क्रम के अनुसार है। अथवा “पहला” कहना केवल गणना का क्रम बताता है।</p>
+<p>नित्य आदि विपर्यासों के प्रहाण से मार्ग असम्मोह के द्वारा अनित्य आदि लक्षणों का प्रतिवेध करता है, इसलिए वह लक्षणोपनिध्यान है। असम्मोषधर्मी—जिसका स्वभाव लुप्त नहीं होता—निर्वाण का लक्षण अविपरीत है और वह अन्यथा नहीं होता; इसलिए वह तथलक्षण है।</p>
+<h2 id="section-9">संक्षिप्त भावार्थ</h2>
+<p>इस खण्ड में “मार्ग” को केवल आर्य अष्टाङ्गिक मार्ग का नाम मान लेने से अर्थ बिगड़ता है। रूपावचर झान को यहाँ उपयुक्त अन्य प्रत्यय मिलने पर रूपभव की उपपत्ति का उपाय होने की दृष्टि से मार्ग कहा गया है। किसी विशेष अवसर पर वह उपपत्ति वास्तव में उत्पन्न हुई या नहीं, उसके स्वभाव की चर्चा उससे अलग है।</p>
+<p>विवेक के पदों का अन्वय भी महत्त्वपूर्ण है। वस्तुकाम और क्लेशकाम के प्रसंग को अलग रखकर पढ़ना चाहिए। यहाँ नीवरणों को दबाकर होने वाली विविक्तता बताई गई है; उसे सभी क्लेशों के स्थायी उच्छेद का दावा नहीं बनाया गया है।</p>
+<p>अप्पना के प्रयोग में दृढ़ समाधि का व्यवहार ग्रहण किया गया है। इसीलिए वितर्क उससे संयुक्त कहा जा सकता है; दूसरे झानों में वितर्क न रहने पर भी दृढ़ समाधि के लिए वही व्यवहार बना रहता है।</p>
+<h2 id="section-10">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>वस्तुकाम और क्लेशकाम:</strong> कामना के विषय और कामना के क्लेशगत पक्ष के प्रसंग हैं। ‘भी’ के समुच्चय को गलत स्थान पर लगाने से दोनों पदों का अन्वय बदल सकता है।</li>
+<li><strong>विक्षम्भन-विवेक:</strong> प्रतिपक्ष के दब जाने से विविक्तता। यहाँ इसका आर्यमार्ग के समुच्छेद-प्रहाण से भेद रखना आवश्यक है।</li>
+<li><strong>कुशल दान के अन्य 2 धर्म:</strong> निकट अनुटीका इनसे श्रद्धा और ह्री स्पष्ट करती है। मूलटीका में केवल “अन्य 2” कहा गया है, इसलिए उनके नाम यहाँ टिप्पणी में दिए गए हैं।</li>
+<li><strong>प्रीतिसुख वाला समास:</strong> 2 अर्थ-विकल्प और पाठ में विभक्ति-लोप का अन्तर मूल में हैं। हिंदी में सहज अर्थ देते हुए भी यह व्याकरणिक चर्चा छोड़ी नहीं गई है।</li>
+<li><strong>तथलक्षण:</strong> यहाँ निर्वाण का अविपरीत और अन्यथा न होने वाला लक्षण अभिप्रेत है। इसे झान के सुख अथवा किसी क्षणिक अनुभव की स्थायिता का वर्णन न मानें।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-dhs">Tipitaka.app</a>। मूल: <a href="../originals/01-tika-ap-dhs.md#p327">सहेजी गई पाली</a>। स्रोत-सीमा: p327–p334, अर्थात <code>[327,335)</code>।
+स्रोत SHA-256: <code>a263f767f8e6200f5636396ee485c51df101617d3a5ca7fc6cab327e021f37c7</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="045-kotthasa-sunnata-kamavacara-samapana.html"><small>← पिछला पाठ</small><span>कोट्ठासवार, शून्यतावार और कामावचर कुशल का समापन</span></a><a class="next" rel="next" href="047-dutiya-tatiyajjhana.html"><small>अगला पाठ →</small><span>चतुष्कनय में दूसरा और तीसरा झान</span></a><a class="up" href="index.html">धम्मसंगणी-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
