@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 80 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 83 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p578; शेष अनुवाद जारी।
+अगला स्रोत p596; शेष अनुवाद जारी।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -104,3 +104,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 78. [महाभूतों का परस्पर आश्रय और लक्षण का अविपरिवर्तन](hindi/tika-ap-dhs/078-noupada-bhuta-lakkhana.md) — p550–p557।
 79. [रूप की उत्पत्ति और उसके लक्षण; रूपकाण्ड का समापन](hindi/tika-ap-dhs/079-jati-jara-utu-rupakanda.md) — p558–p567।
 80. [निक्षेपकाण्ड: मूल, स्कन्ध और कर्म से धर्मों का संग्रह](hindi/tika-ap-dhs/080-nikkhepa-mula-khandha-kamma.md) — p568–p577।
+81. [सक्कायदृष्टि, पृथग्जन और संवर के अर्थ](hindi/tika-ap-dhs/081-sakkayaditthi-puthujjana-samvara.md) — p578–p581।
+82. [प्रहाण, प्रहातव्य हेतु और आनन्तर्य के अर्थ](hindi/tika-ap-dhs/082-pahana-hetuka-anantariya.md) — p582–p589।
+83. [मार्गहेतु, अधिपति और कर्मविपाक की शर्तें](hindi/tika-ap-dhs/083-maggahetu-adhipati-vipaka.md) — p590–p595।
