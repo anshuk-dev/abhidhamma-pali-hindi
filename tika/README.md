@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 98 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p698; शेष अनुवाद जारी।
+पूरा उपलब्ध पाठ अनूदित।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -122,3 +122,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 96. [तदालम्बन, विपाक और प्रज्ञप्ति के आलम्बन](hindi/tika-ap-dhs/096-tadarammana-vipaka-pannatti.md) — p687–p689।
 97. [पादकध्यान, प्रत्यवेक्षण और काल के अनुसार आलम्बन](hindi/tika-ap-dhs/097-padakajjhana-kalaarammana.md) — p690–p695।
 98. [परचित्तज्ञान का क्षण-वर्तमान विषय: आपत्ति और सम्भव अभिप्राय](hindi/tika-ap-dhs/098-cetopariya-khanapaccuppanna.md) — p696–p697।
+99. [परचित्तज्ञान के काल-विषय पर पट्ठान से परीक्षा](hindi/tika-ap-dhs/099-cetopariya-patthana-parikkha.md) — p698–p701।
+100. [आन्तरिक–बाह्य आलम्बन और आकिञ्चञ्ञायतन का विशेष ग्रहण](hindi/tika-ap-dhs/100-ajjhatta-akincanna-vipaka.md) — p702–p706।
+101. [दुक-अर्थोद्धार: सहोत्पत्ति की गणना और ग्रंथ का समापन](hindi/tika-ap-dhs/101-dukatthuddhara-samapana.md) — p707–p721।
