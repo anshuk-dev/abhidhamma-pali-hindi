@@ -30,11 +30,11 @@ def name(path):
 
 
 def number(value):
-    return str(value).translate(HINDI_DIGITS)
+    return theme.devanagari(value)
 
 
 def first_unit(path):
-    return int(re.search(r'^#### मूल अनुच्छेद ([०-९]+)', path.read_text(), re.M)[1].translate(DIGITS))
+    return int(re.search(r'^#### मूल अनुच्छेद ([0-9०-९]+)', path.read_text(), re.M)[1].translate(DIGITS))
 
 
 def render(text, original=False):
@@ -42,7 +42,7 @@ def render(text, original=False):
         text = re.sub(r'(?m)^(\*\*(\d+)\.\*\*)',
                       lambda m: f'<span class="unit-anchor" id="unit-{m[2]}"></span>\n\n{m[1]}', text)
     else:
-        text = re.sub(r'(?m)^(#### मूल अनुच्छेद ([०-९]+)[^\n]*)',
+        text = re.sub(r'(?m)^(#### मूल अनुच्छेद ([0-9०-९]+)[^\n]*)',
                       lambda m: f'<span class="unit-anchor" id="unit-{m[2].translate(DIGITS)}"></span>\n\n{m[1]}', text)
     tokens = MD.parse(text)
     section = 0
@@ -85,7 +85,7 @@ def generate(output):
         assert f'`{digest}`' in text, f'Original changed: {path}'
         root = source_text.split('## Mūla (root text)', 1)[1].split('## Aṭṭhakathā', 1)[0]
         source_ids = [int(x) for x in re.findall(r'^\*\*(\d+)\.\*\*', root, re.M)]
-        ids = [int(x.translate(DIGITS)) for x in re.findall(r'^#### मूल अनुच्छेद ([०-९]+)', text, re.M)]
+        ids = [int(x.translate(DIGITS)) for x in re.findall(r'^#### मूल अनुच्छेद ([0-9०-९]+)', text, re.M)]
         assert ids and ids == source_ids[:len(ids)], f'Ordinal gap: {path}'
         title = text.splitlines()[0].lstrip('# ')
         complete = len(ids) == len(source_ids)

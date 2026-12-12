@@ -27,7 +27,7 @@ MD = MarkdownIt('commonmark', {'html': True}).enable('table').use(footnote_plugi
 
 
 def number(n):
-    return str(n).translate(HI)
+    return theme.devanagari(n)
 
 
 def filename(name):
@@ -44,7 +44,7 @@ def original_ids(root, matika):
 
 def hindi_ids(text):
     kinds = {'तिक': 'tika', 'द्विक': 'duka', 'अनुच्छेद': 'unit'}
-    return [kinds[m[1]] + '-' + m[2].translate(DIGITS) for m in re.finditer(r'^#### मूल (तिक|द्विक|अनुच्छेद) ([०-९]+)', text, re.M)]
+    return [kinds[m[1]] + '-' + m[2].translate(DIGITS) for m in re.finditer(r'^#### मूल (तिक|द्विक|अनुच्छेद) ([0-9०-९]+)', text, re.M)]
 
 
 def render(text, matika=False, original=False):
@@ -55,7 +55,7 @@ def render(text, matika=False, original=False):
         text = re.sub(r'(?m)^(\*\*(\d+)\.\*\*)', anchor, text)
     else:
         kinds = {'तिक': 'tika', 'द्विक': 'duka', 'अनुच्छेद': 'unit'}
-        text = re.sub(r'(?m)^(#### मूल (तिक|द्विक|अनुच्छेद) ([०-९]+)[^\n]*)',
+        text = re.sub(r'(?m)^(#### मूल (तिक|द्विक|अनुच्छेद) ([0-9०-९]+)[^\n]*)',
                       lambda m: f'<span class="unit-anchor" id="{kinds[m[2]]}-{m[3].translate(DIGITS)}"></span>\n\n{m[1]}', text)
     tokens = MD.parse(text)
     section = 0

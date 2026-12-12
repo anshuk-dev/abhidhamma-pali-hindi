@@ -9,7 +9,7 @@
   const read = key => { try { return localStorage.getItem(key); } catch { return null; } };
   const save = (key, value) => { try { localStorage.setItem(key, String(value)); } catch { /* Reading works without storage. */ } };
   const digits = value => value.replace(/[०-९]/g, digit => String(digit.charCodeAt(0) - 0x0966));
-  const devanagari = value => String(value).replace(/[0-9]/g, digit => '०१२३४५६७८९'[Number(digit)]);
+  const devanagari = value => digits(String(value));
   const smooth = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
   const page = location.pathname.split('/').pop();
 

@@ -96,3 +96,5 @@ description: "Translate Pali into natural, contextual, philosophically precise H
 6. GitHub/वेबसाइट केवल उपयोगकर्ता द्वारा अधिकृत क्रम में अपडेट करें। उसी repo/Site और audience को बचाएँ; यह skill स्वयं नया प्रकाशन या अतिरिक्त खर्च अधिकृत नहीं करती।
 7. सक्रिय native goal को उपयोगकर्ता की अनुमति के बिना नए cron/heartbeat से न बदलें। Usage/network सीमा पर झूठा “loop चल रहा है” न कहें; state सहेजें और वास्तविक स्थिति बताएँ। सीमा को bypass न करें।
 8. पूरे अधिकृत scope और उसके प्रकाशन पूरे होने पर ही goal पूर्ण मानें। एक बैच, skill की स्थापना या उपलब्ध सीमा का अन्त पूरे अनुवाद की पूर्णता नहीं है।
+
+- अंक-शैली: हिंदी अनुवाद, शीर्षक, सन्दर्भ तथा वेबसाइट में English digits 0–9 रखें। मूल पाली source snapshots अपरिवर्तित रहें।

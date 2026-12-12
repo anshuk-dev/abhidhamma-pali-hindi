@@ -13,7 +13,7 @@
 | 5 | [पुग्गलवादी का प्रत्युत्तर — स्वीकार और निषेध के अर्थ की परीक्षा](../../03-pancappakarana/hindi/054-Kathavatthu-puggala-patikamma.md) |
 | 6 | [पच्चनीक-अनुलोम — प्रश्नकर्ता बदलने पर निग्रह और प्रत्युत्तर](../../03-pancappakarana/hindi/055-Kathavatthu-paccanikanuloma.md) |
 | 7 | [स्थान, काल और अवयव — व्यक्ति की वास्तविकता की आठमुखी परीक्षा](../../03-pancappakarana/hindi/056-Kathavatthu-okasa-kala-avayava.md) |
-| 8 | [रूप आदि से तुलना — भिन्नता का प्रश्न और उपमा के ९२० क्रम](../../03-pancappakarana/hindi/057-Kathavatthu-samsandana-upama.md) |
+| 8 | [रूप आदि से तुलना — भिन्नता का प्रश्न और उपमा के 920 क्रम](../../03-pancappakarana/hindi/057-Kathavatthu-samsandana-upama.md) |
 | 9 | [चार विधियों से तुलना — व्यक्ति धर्म है, आश्रित है, अलग है या आधार है?](../../03-pancappakarana/hindi/058-Kathavatthu-catukka-samsandana.md) |
 | 10 | [लक्षणयुक्ति — सप्रत्यय, संस्कृत, अशाश्वत और सनिमित्त का प्रश्न](../../03-pancappakarana/hindi/059-Kathavatthu-lakkhana-yutti.md) |
 | 11 | [वचनशोधन — ‘व्यक्ति’ और ‘उपलब्ध है’ क्या एक ही अर्थ कहते हैं?](../../03-pancappakarana/hindi/060-Kathavatthu-vacana-sodhana.md) |

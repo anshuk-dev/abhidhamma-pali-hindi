@@ -56,7 +56,8 @@ THEME_INIT = ("<script>try{var d=document.documentElement,s=localStorage,"
 
 
 def devanagari(value):
-    return str(value).translate(HINDI_DIGITS)
+    # Keep the historic helper name for existing builders; display 0-9 everywhere.
+    return str(value).translate(str.maketrans('०१२३४५६७८९', '0123456789'))
 
 
 def version(name):

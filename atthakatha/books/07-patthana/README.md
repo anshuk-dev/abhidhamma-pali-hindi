@@ -1,6 +1,6 @@
 # पट्ठान की अट्ठकथा
 
-पट्ठान-अट्ठकथा · 153 हिंदी पाठ · पूरा उपलब्ध पाठ अनूदित · स्रोत-कवरेज १००% · शेष ०।
+पट्ठान-अट्ठकथा · 153 हिंदी पाठ · पूरा उपलब्ध पाठ अनूदित · स्रोत-कवरेज 100% · शेष 0।
 
 [सातों अट्ठकथाओं की सूची](../../README.md)
 
@@ -53,7 +53,7 @@
 | 45 | [सभी संस्कृत धर्मों के आधार और सीमित क्षेत्र वाले प्रत्यय](../../03-pancappakarana/hindi/257-Patthana-pakinnaka-sabbatthanika.md) |
 | 46 | [रूप–अरूप की दिशाएँ, भवों की सीमा और निर्देश का समापन](../../03-pancappakarana/hindi/258-Patthana-pakinnaka-rupa-bhava-samapana.md) |
 | 47 | [प्रश्नवार का आरम्भ — सात महावार और प्रश्न की व्यवस्था](../../03-pancappakarana/hindi/259-Patthana-pucchavara-satta-mahavara.md) |
-| 48 | [प्रश्न का आशय — सहजातता और एक-प्रत्यय की १,१७६ प्रश्न-रचनाएँ](../../03-pancappakarana/hindi/260-Patthana-pucchavara-artha-ekamulaka.md) |
+| 48 | [प्रश्न का आशय — सहजातता और एक-प्रत्यय की 1,176 प्रश्न-रचनाएँ](../../03-pancappakarana/hindi/260-Patthana-pucchavara-artha-ekamulaka.md) |
 | 49 | [दो, तीन और चार प्रत्यय लेकर प्रश्नों की गणना](../../03-pancappakarana/hindi/261-Patthana-pucchavara-du-ti-catumulaka.md) |
 | 50 | [पाँच से चौदह प्रत्ययों तक — क्रमिक प्रश्न-समूह](../../03-pancappakarana/hindi/262-Patthana-pucchavara-panca-cuddasa.md) |
 | 51 | [पन्द्रह से चौबीस प्रत्ययों तक — सर्वमूलक तक पहुँचना](../../03-pancappakarana/hindi/263-Patthana-pucchavara-pannarasa-sabbamulaka.md) |
@@ -116,7 +116,7 @@
 | 108 | [आहार-मूलक चौंतीस संयोजन — चार आहारों के अलग कार्य](../../03-pancappakarana/hindi/320-Patthana-ahara-mulaka-ghatana.md) |
 | 109 | [इन्द्रिय, झान और मार्ग — अनेक कार्यों के अनुसार संयोजन](../../03-pancappakarana/hindi/321-Patthana-indriya-jhana-magga-ghatana.md) |
 | 110 | [सम्प्रयुक्त से अविगत तक — मिश्रित संयोजनों की अंतिम गणना](../../03-pancappakarana/hindi/322-Patthana-vippayutta-atthi-ghatana.md) |
-| 111 | [अनुलोम-गणना का समापन — १०३ प्रकीर्णक और ३१२ सहजात संयोजन](../../03-pancappakarana/hindi/323-Patthana-anuloma-ghatana-samapana.md) |
+| 111 | [अनुलोम-गणना का समापन — 103 प्रकीर्णक और 312 सहजात संयोजन](../../03-pancappakarana/hindi/323-Patthana-anuloma-ghatana-samapana.md) |
 | 112 | [प्रत्यनीक-उद्धार — चौबीस प्रत्ययों का आठ में संग्रह](../../03-pancappakarana/hindi/324-Patthana-paccaniya-attha-sangaha.md) |
 | 113 | [आठ संग्रह-प्रत्ययों का विभाजन — कौन-सा कार्य कहाँ आता है?](../../03-pancappakarana/hindi/325-Patthana-attha-paccaya-vibhaga.md) |
 | 114 | [पन्द्रह प्रश्न और निषेध का नियम — उत्तर कब बचता है?](../../03-pancappakarana/hindi/326-Patthana-pannarsa-panha-niyama.md) |

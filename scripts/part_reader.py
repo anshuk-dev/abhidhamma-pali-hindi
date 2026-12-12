@@ -74,7 +74,7 @@ def render(book, text, original=False, headings=None):
     if original:
         text = re.sub(r'(?m)^(\*\*(\d+)\.\*\*)', lambda m: f'<span class="unit-anchor" id="unit-{m[2]}"></span>\n\n{m[1]}', text)
     else:
-        text = re.sub(r'(?m)^(#### मूल अनुच्छेद ([०-९]+)[^\n]*)',
+        text = re.sub(r'(?m)^(#### मूल अनुच्छेद ([0-9०-९]+)[^\n]*)',
                       lambda m: f'<span class="unit-anchor" id="unit-{m[2].translate(DIG)}"></span>\n\n{m[1]}', text)
     tokens = MD.parse(text)
     for i, t in enumerate(tokens):
@@ -116,7 +116,7 @@ def build(out, book):
         digest = hashlib.sha256(p.read_bytes()).hexdigest()
         h = book.hindi / p.name
         t = h.read_text() if h.exists() else ''
-        done = [m.translate(DIG) for m in re.findall(r'^#### मूल अनुच्छेद ([०-९]+)', t, re.M)]
+        done = [m.translate(DIG) for m in re.findall(r'^#### मूल अनुच्छेद ([0-9०-९]+)', t, re.M)]
         if book.strict_ids:
             assert ids == [str(n) for n in range(1, len(ids) + 1)], (p, 'source IDs differ')
         assert len(done) == len(set(done)) and done == ids[:len(done)], (h, 'ID order differs')

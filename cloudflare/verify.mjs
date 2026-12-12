@@ -42,7 +42,7 @@ for (const path of ["/", chapterPath, "/books/06-yamaka/10-Indriyayamakaṃ.html
   }
 }
 const index = await get(`/atthakatha/${collection.slug}/`);
-const devanagari = String(collection.chapters.length).replace(/\d/g, digit => "०१२३४५६७८९"[Number(digit)]);
+const devanagari = String(collection.chapters.length);
 assert.match(await index.text(), new RegExp(`${devanagari} पाठ`));
 const document = await get(mdPath);
 assert.equal(await document.text(), fs.readFileSync(`dist${mdPath}`, "utf8"));

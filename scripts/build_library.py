@@ -3,6 +3,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 import argparse, hashlib, html, json, os, re, shutil, tempfile
 import site_theme as theme
+from number_style import visible_numbers, english_numbers
 from build_vibhanga_reader import build_vibhanga
 from build_dhatukatha_reader import build_dhatukatha
 from build_puggalapannatti_reader import build_puggalapannatti
@@ -92,6 +93,14 @@ def generate(out):
  (out/'index.html').write_text(body);theme.install(out)
  (out/'library.json').write_text(json.dumps(entries,ensure_ascii=False,indent=2)+'\n')
  # All static href/src paths, including Pali and MD downloads, must resolve.
+ for page in out.rglob('*.html'):
+  content=page.read_text()
+  normalized=visible_numbers(content)
+  if content!=normalized:page.write_text(normalized)
+ for metadata in out.rglob('*.json'):
+  content=metadata.read_text()
+  normalized=english_numbers(content)
+  if content!=normalized:metadata.write_text(normalized)
  checked=0
  for p in out.rglob('*.html'):
   content=p.read_text()
