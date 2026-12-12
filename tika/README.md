@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 72 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 74 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p515; शेष अनुवाद जारी।
+अगला स्रोत p528; शेष अनुवाद जारी।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -96,3 +96,5 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 70. [महाभूत और उपादारूप के अर्थ](hindi/tika-ap-dhs/070-mahabhuta-upadarupa.md) — p501–p504।
 71. [रूप का त्रिक और चतुष्क के अनुसार संग्रह](hindi/tika-ap-dhs/071-rupa-tika-catukka.md) — p505–p509।
 72. [रूप का एककनिर्देश: हेतु और विज्ञेयता](hindi/tika-ap-dhs/072-rupa-ekaka-hetu-vinneyya.md) — p510–p514।
+73. [संग्रह के अर्थ और चक्षु-प्रसाद का विवेचन](hindi/tika-ap-dhs/073-sangaha-cakkhupasada.md) — p515–p523।
+74. [इन्द्रियों के लक्षण और महाभूतों के विशेष गुणों की परीक्षा](hindi/tika-ap-dhs/074-indriyalakkhana-bhutavisesa.md) — p524–p527।

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>इन्द्रियों के लक्षण और महाभूतों के विशेष गुणों की परीक्षा · इन्द्रियों के लक्षण और महाभूतों के विशेष गुणों की परीक्षा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">इन्द्रियों के लक्षण और महाभूतों के विशेष गुणों की परीक्षा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>इन्द्रियों के लक्षण और महाभूतों के विशेष गुणों की परीक्षा</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-074-indriyalakkhana-bhutavisesa.html">संबंधित मूल पाली</a><a href="documents/074-indriyalakkhana-bhutavisesa.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">सुनना, स्वाद लेना और काय</a></li><li class="toc-h3"><a href="#section-3">चक्षु का लक्षण और कर्मसमुत्थान</a></li><li class="toc-h3"><a href="#section-4">क्या अलग भूतों की प्रधानता इन्द्रियों का कारण है</a></li><li class="toc-h3"><a href="#section-5">कणाद के मत का विकल्प और उदाहरणों की जाँच</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">सुनना, स्वाद लेना और काय</h3>
+<p>“सुनता है”—श्रोत्रविज्ञान का आश्रय होने से सुनता है। जिह्वा शब्द से समझी जाने वाली क्रिया स्वाद लेना है; इसलिए “स्वादन के अर्थ में” कहा गया है।</p>
+<p>निन्दित दुःखसम्प्रयुक्त स्पर्श आदि का आय होने से काय है। अथवा दुःखदुःखता और विपरिणामदुःखता का आय है।</p>
+<p>कायायतन व्याप्त है, इसलिए चक्षु-प्रसाद के स्थान में काय-प्रसाद भी है। काय-प्रसाद से चक्षु-प्रसाद अनुविद्ध है। ऐसा न मानें तो उसकी कही हुई व्याप्ति नहीं होगी।</p>
+<p>इससे आपत्ति होती है: तब चक्षु-प्रसाद स्पर्श-विषय और काय-प्रसाद दृश्य रूप प्रकाशित करने लगेंगे; दोनों के लक्षण मिल जाएँगे।</p>
+<p>उत्तर में “दूसरे का दूसरे में अभाव होने से” कहा गया है, क्योंकि चक्षु और काय अलग आश्रयों तथा अलग कलापों में हैं। रूप, रस आदि की उपमा यह दिखाने के लिए है कि समान आश्रय वाले भी एक-दूसरे का स्वभाव नहीं बनते और एक-दूसरे में उस रूप में नहीं होते। असमान आश्रय वालों के विषय में तो कहना ही क्या है।</p>
+<h3 id="section-3">चक्षु का लक्षण और कर्मसमुत्थान</h3>
+<p>रूप के अभिघात के योग्य तथा भूतों का प्रसाद—यह रूपाभिघातार्ह भूतप्रसाद है। चक्षु का ऐसा लक्षण है। रूपाभिघात का अर्थ रूप में अथवा रूप का अभिघात है।</p>
+<p>पूर्ण अथवा अपूर्ण आयतनों वाले आत्मभाव को उत्पन्न करने वाले कर्म का निदान कामतृष्णा और रूपतृष्णा हैं। उस-उस आयतन वाले भव की अभिलाषा होने से उनके लिए “देखने की इच्छा” आदि व्यवहार उचित है। इसी कारण दूसरा नय सभी इन्द्रियों में कहा गया है।</p>
+<p>उसमें देखने की इच्छा निदान हो, ऐसे कर्म से जिनकी उत्पत्ति है, वे द्रष्टुकामतानिदानकर्मसमुत्थान हैं। ऐसे महाभूतों के प्रसाद का लक्षण चक्षु है; अथवा ऐसे भूतों का प्रसाद ही उस पूरे पद से कहा गया है। दोनों प्रकार से चक्षु का लक्षण समझना चाहिए।</p>
+<p>रूपों की ओर व्यक्ति अथवा विज्ञान को खींचना इसका कार्य है।</p>
+<h3 id="section-4">क्या अलग भूतों की प्रधानता इन्द्रियों का कारण है</h3>
+<p>“काय सभी का”—इसमें कौन-सा विशेष है? तेज आदि की प्रधानता वाले महाभूतों के प्रसाद भी तो सभी महाभूतों के ही हैं।</p>
+<p>उत्तर: यह सत्य है। लेकिन यहाँ “सभी” शब्द “समान” अर्थ दिखाता है। पहले चले आ रहे किसी एक अंश की प्रधानता को हटाने के लिए यह कथन है।</p>
+<p>“तेज आदि के”—पहले और दूसरे मत में जहाँ जो उचित हो, इस प्रकार अर्थ है: दीपकरूप तेज का प्रकाश, वायु का शब्द, पृथ्वी की गन्ध और लाररूप जल का रस। उस-उस भूत के गुण से अनुगृहीत होने के कारण वे रूप आदि के ग्रहण में सहायक होने चाहिए।</p>
+<p>“रूप आदि की अधिकता दिखने से”—अग्नि में तेजस्वी वर्ण, वायु में स्वभाव से सुनाई देने वाला शब्द, पृथ्वी में सुगन्ध आदि गन्ध और जल में मधुर रस की विशेषता देखकर पहला मत कहता है: “रूप आदि उनके गुण हैं।”</p>
+<p>उसी के उत्तर में “हम स्वीकार करते…” आदि कहा गया है। इसी नय से दूसरे मत का भी निग्रह होता है।</p>
+<h3 id="section-5">कणाद के मत का विकल्प और उदाहरणों की जाँच</h3>
+<p>अथवा तेज, आकाश, पृथ्वी, जल और वायु के रूप आदि विशिष्ट गुणों से चक्षु आदि बने हैं—ऐसा कहने वाले कणाद का मत तीसरे रूप में उठाकर उसका निग्रह करने के लिए “अथवा वे कहें…” आदि कहा गया है—ऐसा समझना चाहिए।</p>
+<p>आपत्ति हो सकती है: आसव में मिलने वाली गन्ध जल से संयुक्त पृथ्वी की है, जो कपास से भिन्न है। इसलिए कपास की गन्ध अधिक होने का परिणाम नहीं आता।</p>
+<p>उत्तर: नहीं, क्योंकि कपास वाली पृथ्वी अभिभूत नहीं है। आसव में जल से संयुक्त पृथ्वी जल से अभिभूत है, कपास की पृथ्वी नहीं। इसलिए उसी की गन्ध अधिक होनी चाहिए होती।</p>
+<p>गरम जल से संयुक्त अग्नि उपलब्ध होने योग्य बड़ी है। उसका स्पर्श जैसे मिलता है, वैसे तेजस्वी वर्ण भी मिलना चाहिए। तब अग्नि से असम्बद्ध शीतल जल का वर्ण गरम जल के वर्ण से कम होना चाहिए होता।</p>
+<p>“इसलिए”—इन दोनों बातों का अभाव होने से। इनके अभाव से रूप आदि का तेज आदि के विशिष्ट गुण होना हटता है। उसके हटने से “तेज आदि के गुणरूप रूप आदि से अनुगृहीत होने के कारण” यह हेतु हट जाता है।</p>
+<p>इस तरह परम्परा से दोनों परिणामों का अभाव विशेष की कल्पना छोड़ने का कारण होता है। इसीलिए “इसलिए इसे छोड़ देना चाहिए…” आदि कहा गया है।</p>
+<p>एक कलाप में भी रूप, रस आदि भिन्न हैं। फिर अलग कलापों में चक्षु आदि, किसी विशेष महाभूत की प्रधानता के बिना भी भिन्न हों—इसमें कहना ही क्या है। यह दिखाने के लिए रूप, रस आदि की उपमा कही गई है।</p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>किसी प्रदेश में काय-प्रसाद और चक्षु-प्रसाद दोनों होने का अर्थ उनके कार्यों का मिल जाना नहीं है। अलग कलाप और अलग स्वभाव का भेद इस आपत्ति का उत्तर है।</p>
+<p>इसके बाद तर्क का लक्ष्य बदलता है। एक भूत के विशेष गुण से एक इन्द्रिय बनती है—यह मान्यता उदाहरणों से जाँची जाती है। टीका पहले दो मतों तथा एक अन्य अन्वय में कणाद के मत को लक्ष्य बताती है। उन मतों के कथन को स्वयं ग्रन्थ का सिद्धान्त नहीं बनाया गया है।</p>
+<p>कपास, आसव और गरम–ठण्डे जल के उदाहरण उस कारण-कल्पना के अपेक्षित परिणाम जाँचते हैं। अन्तिम निष्कर्ष यह है कि अलग इन्द्रिय-स्वभाव समझाने के लिए महाभूतों के ऐसे विशेष गुण की कल्पना आवश्यक नहीं है। उसका सकारात्मक कारण अगले अंश में आएगा।</p>
+<h2 id="section-7">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>काय:</strong> इस प्रसंग में काय-प्रसाद और उसके आयतन की चर्चा है। स्थूल शरीर और काय-प्रसाद को हर वाक्य में एक अर्थ में न लें।</li>
+<li><strong>देखने की इच्छा:</strong> यहाँ सम्बन्धित आयतनों वाले भव की तृष्णा और उससे उत्पन्न कर्म का परम्परागत अन्वय है; आँख बनने से पहले किसी वर्तमान देखने की क्रिया का दावा नहीं।</li>
+<li><strong>आसव:</strong> कपास के साथ गन्ध की उपमा में द्रव-पेय का प्रसंग है। इसे मानसिक आस्रवों वाला तकनीकी अर्थ न दें।</li>
+<li><strong>कणाद का मत:</strong> मूलटीका का एक वैकल्पिक मत-सन्दर्भ है। वर्णित गुण-सिद्धान्त को अभिधम्म और उस दर्शन का साझा मत नहीं माना गया है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-dhs">Tipitaka.app</a>। मूल: <a href="../originals/01-tika-ap-dhs.md#p524">सहेजी गई पाली</a>। स्रोत-सीमा: p524–p527, अर्थात <code>[524,528)</code>।
+स्रोत SHA-256: <code>a263f767f8e6200f5636396ee485c51df101617d3a5ca7fc6cab327e021f37c7</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="073-sangaha-cakkhupasada.html"><small>← पिछला पाठ</small><span>संग्रह के अर्थ और चक्षु-प्रसाद का विवेचन</span></a><a class="up" href="index.html">धम्मसंगणी-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
