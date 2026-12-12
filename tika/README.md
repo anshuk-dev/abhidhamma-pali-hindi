@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 35 |
+| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 38 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā
 
-अगला स्रोत p244; शेष अनुवाद जारी।
+अगला स्रोत p276; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -165,3 +165,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 33. [जन्म को दुःख का आधार कहने की उपमाएँ](hindi/tika-ap-vbh/033-jatidukkha-upama.md) — p223–p228।
 34. [जरा और मरण का निर्देश](hindi/tika-ap-vbh/034-jara-marana-niddesa.md) — p229–p238।
 35. [शोक, दौर्मनस्य और निष्पन्न–अनिष्पन्न का भेद](hindi/tika-ap-vbh/035-soka-nipphanna-vinicchaya.md) — p239–p243।
+36. [परिदेव, शारीरिक दुःख और उपायास](hindi/tika-ap-vbh/036-parideva-dukkha-upayasa.md) — p244–p254।
+37. [अप्रियसंयोग, प्रियवियोग और दुःख का संक्षेप](hindi/tika-ap-vbh/037-sampayoga-iccha-upadanakkhandha.md) — p255–p271।
+38. [पुनर्भवकारी तृष्णा और उसके विषय](hindi/tika-ap-vbh/038-ponobbhavika-tanha.md) — p272–p275।
