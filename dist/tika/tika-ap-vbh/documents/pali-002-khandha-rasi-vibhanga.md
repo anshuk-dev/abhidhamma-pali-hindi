@@ -1,0 +1,18 @@
+# मूल पाली — विभंग का प्रयोजन और स्कन्ध का राश्यर्थ
+
+संबंधित टीका-अंश; रोमन पाली।
+
+<span class="unit-anchor" id="p9"></span>
+Dhammasaṅgahe dhamme kusalādike tikadukehi saṅgahetvā te eva dhamme suttante khandhādivasena vutte vibhajituṃ vibhaṅgappakaraṇaṃ vuttaṃ. Tattha  saṅkhepena vuttānaṃ khandhādīnaṃ vibhajanaṃ vibhaṅgo. So so vibhaṅgo pakato adhikato yassā pāḷiyā, sā **‘‘vibhaṅgappakaraṇa’’**nti vuccati. **Adhikato**ti ca vattabbabhāvena pariggahitoti attho. Tattha vibhaṅgappakaraṇassa ādibhūte khandhavibhaṅge ‘‘pañcakkhandhā rūpakkhandho…pe… viññāṇakkhandho’’ti idaṃ suttantabhājanīyaṃ nāma. Nanu na ettakameva suttantabhājanīyanti? Saccaṃ, **iti**-saddena pana ādi-saddatthajotakena pakāratthajotakena vā sabbaṃ suttantabhājanīyaṃ saṅgahetvā viññāṇakkhandhoti evamādi evaṃpakāraṃ vā idaṃ **suttantabhājanīya**nti veditabbaṃ. Atha vā ekadesena samudāyaṃ nidasseti pabbatasamuddādinidassako viya. Tattha nibbānavajjānaṃ sabbadhammānaṃ saṅgāhakattā sabbasaṅgāhakehi ca āyatanādīhi appakatarapadattā khandhānaṃ khandhavibhaṅgo ādimhi vutto.
+
+<span class="unit-anchor" id="p10"></span>
+**Na tato heṭṭhā**ti rūpādīnaṃ vedayitādisabhāvattābhāvā yasmiṃ sabhāve atītādayo rāsī katvā vattabbā, tassa ruppanādito aññassābhāvā ca heṭṭhā gaṇanesu saṅkhatadhammānaṃ aniṭṭhānaṃ sāvasesabhāvaṃ, na heṭṭhā gaṇanamattābhāvaṃ sandhāya vuttaṃ. Chaṭṭhassa pana khandhassa abhāvā **‘‘na uddha’’**nti āha. Na hi savibhāgadhammehi nissaṭassa atītādibhāvarahitassa ekassa nibbānassa rāsaṭṭho atthīti. **‘‘Rāsimhī’’**ti saddatthasahitaṃ khandha-saddassa visayaṃ dasseti. **‘‘Guṇe paṇṇattiyaṃ ruḷhiya’’**nti visayameva khandha-saddassa dasseti, na saddatthaṃ. Lokiyalokuttarabhedañhi sīlādiguṇaṃ nippadesena gahetvā pavattamāno khandha-saddo sīlādiguṇavisiṭṭhaṃ rāsaṭṭhaṃ dīpetīti. Keci pana ‘‘guṇaṭṭho ettha khandhaṭṭho’’ti vadanti. **Dārukkhandho**ti ettha pana na **khandha**-saddo paññatti-saddassa atthe vattati, tādise pana puthulāyate dārumhi dārukkhandhoti paññatti hotīti paññattiyaṃ nipatatīti vuttaṃ. Tathā ekasmimpi viññāṇe  pavatto viññāṇakkhandhoti khandha-saddo na ruḷhī-saddassa atthaṃ vadati, samudāye pana niruḷho khandha-saddo tadekadese pavattamāno tāya eva ruḷhiyā pavattatīti khandha-saddo ruḷhiyaṃ nipatatīti vuttaṃ.
+
+<span class="unit-anchor" id="p11"></span>
+**Rāsito guṇato**ti sabbattha nissakkavacanaṃ visayasseva khandha-saddappavattiyā kāraṇabhāvaṃ sandhāya katanti veditabbaṃ. ‘‘Rāsito’’ti imamatthaṃ saddatthavasenapi  niyametvā dassetuṃ **‘‘ayañhi khandhaṭṭho nāma piṇḍaṭṭho’’**tiādimāha. Koṭṭhāsaṭṭhe khandhaṭṭhe chaṭṭhenapi khandhena bhavitabbaṃ. Nibbānampi hi chaṭṭho koṭṭhāsoti. Tasmā ‘‘khandhaṭṭho nāma rāsaṭṭho’’ti yuttaṃ. Yesaṃ vā atītādivasena bhedo atthi, tesaṃ ruppanādilakkhaṇavasena taṃtaṃkoṭṭhāsatā vuccatīti bhedarahitassa nibbānassa koṭṭhāsaṭṭhena ca khandhabhāvo na vuttoti veditabbo.
+
+<span class="unit-anchor" id="p12"></span>
+**Ettāvatā**ti uddesamattenāti attho. **Cattāro ca mahābhūtā…pe… rūpa**nti evaṃ vibhatto. Katthāti ce? Ekādasasu okāsesu. Iti-saddena nidassanatthena sabbo vibhajananayo dassito. Idañca vibhajanaṃ oḷārikādīsu cakkhāyatanantiādivibhajanañca yathāsambhavaṃ ekādasasu okāsesu yojetabbaṃ, evaṃ vedanākkhandhādīsupi. Viññāṇakkhandho pana ekādasokāsesu purime okāsapañcake ‘‘cakkhuviññāṇaṃ…pe… manoviññāṇa’’nti chaviññāṇakāyavisesena vibhatto, na tattha manodhātu manoviññāṇadhātūti vibhajanaṃ atthi. Taṃ pana dvayaṃ manoviññāṇanti vuttanti imamatthaṃ dassetuṃ aṭṭhakathāyaṃ **‘‘manodhātu manoviññāṇadhātū’’**ti vuttanti daṭṭhabbaṃ.
+
+<span class="unit-anchor" id="p13"></span>
+Evaṃ pāḷinayena pañcasu khandhesu dhammaparicchedaṃ dassetvā puna aññena pakārena dassetuṃ **‘‘apicā’’**tiādimāha. **Etthā**ti etasmiṃ khandhaniddese.

@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
+| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 3 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -125,3 +125,11 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 99. [परचित्तज्ञान के काल-विषय पर पट्ठान से परीक्षा](hindi/tika-ap-dhs/099-cetopariya-patthana-parikkha.md) — p698–p701।
 100. [आन्तरिक–बाह्य आलम्बन और आकिञ्चञ्ञायतन का विशेष ग्रहण](hindi/tika-ap-dhs/100-ajjhatta-akincanna-vipaka.md) — p702–p706।
 101. [दुक-अर्थोद्धार: सहोत्पत्ति की गणना और ग्रंथ का समापन](hindi/tika-ap-dhs/101-dukatthuddhara-samapana.md) — p707–p721।
+
+### Vibhaṅga-mūlaṭīkā
+
+अगला स्रोत p22; शेष अनुवाद जारी।
+
+1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
+2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
+3. [रूपान्तरित होना, रूपस्कन्ध और अतीत में गणना](hindi/tika-ap-vbh/003-rupa-ruppana-atita-ganana.md) — p14–p21।
