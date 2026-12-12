@@ -46,3 +46,9 @@ Private repository; GitHub Pages बंद। Sites का owner-private प्�
 [सक्रिय अट्ठकथा goal](ATTHAKATHA_GOAL.md) · [अनुवाद-पद्धति](ATTHAKATHA_PLAN.md)
 
 [अट्ठकथाएँ: सात ग्रंथों की अलग पाठ-सूचियाँ](atthakatha/README.md#सात-मूल-ग्रंथों-के-अनुसार-अट्ठकथाएँ)
+
+## अभिधम्म टीका — नया विभाग
+
+[टीका के नौ मूल संग्रह और हिंदी पाठ](tika/README.md) · [लक्ष्य](TIKA_GOAL.md) · [क्रम और अनुवाद-पद्धति](TIKA_PLAN.md)
+
+सभी नौ मूल स्रोत Markdown में सुरक्षित हैं। धम्मसंगणी-मूलटीका की आरम्भिक बीस गाथाओं की पूरी व्याख्या चार हिंदी पाठों में उपलब्ध है; आगे का अनुवाद जारी है। [सुरक्षित वेबसाइट पर टीका पढ़ें](https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/tika/)।
