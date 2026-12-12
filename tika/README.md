@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 24 |
+| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 27 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā
 
-अगला स्रोत p157; शेष अनुवाद जारी।
+अगला स्रोत p187; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -154,3 +154,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 22. [अनात्मलक्षण और लक्षणों का स्पष्ट होना](hindi/tika-ap-vbh/022-anattalakkhana-upatthana.md) — p134–p137।
 23. [निर्वाण और रागक्षय के अर्थ पर विवाद](hindi/tika-ap-vbh/023-nibbana-ragakkhaya-vivada.md) — p138–p145।
 24. [आयतनविभंग का समापन और धातुविभंग का आरम्भ](hindi/tika-ap-vbh/024-ayatana-samapana-dhatu-arambha.md) — p146–p156।
+25. [आप, तेज, वायु और कामधातु की व्याख्या](hindi/tika-ap-vbh/025-apo-tejo-vayo-kamadhatu.md) — p157–p166।
+26. [धातु का अर्थ और 18 धातुओं में संग्रह](hindi/tika-ap-vbh/026-dhatu-attha-sangaha.md) — p167–p174।
+27. [धातुओं की उपमाएँ और मनोधातु–मनोविज्ञानधातु का भेद](hindi/tika-ap-vbh/027-dhatupama-manodhatu-vibhaga.md) — p175–p186।
