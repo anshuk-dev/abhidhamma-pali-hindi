@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 48 |
+| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 51 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā
 
-अगला स्रोत p350; शेष अनुवाद जारी।
+अगला स्रोत p372; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -178,3 +178,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 46. [प्रतीत्यसमुत्पाद की व्याख्या की पद्धति](hindi/tika-ap-vbh/046-paticcasamuppada-vannana-vidhi.md) — p325–p333।
 47. [देशना की दिशाएँ, आहार और काल का सम्बन्ध](hindi/tika-ap-vbh/047-desananaya-ahara-kala.md) — p334–p343।
 48. [अविद्या–तृष्णा के 2 मूल और आन्तरिक–बाह्य महाद्वय](hindi/tika-ap-vbh/048-avijja-tanha-mahadvaya.md) — p344–p349।
+49. [अविद्या का अर्थ और 12 अङ्गों की सीमा](hindi/tika-ap-vbh/049-avijja-sankhara-uddesa.md) — p350–p356।
+50. [अविद्या का लक्षण और विषय को ढकने का अर्थ](hindi/tika-ap-vbh/050-avijja-janana-chadana.md) — p357–p364।
+51. [पुण्य, आनेञ्ज्य और कायसंस्कार](hindi/tika-ap-vbh/051-punna-anenja-kayasankhara.md) — p365–p371।
