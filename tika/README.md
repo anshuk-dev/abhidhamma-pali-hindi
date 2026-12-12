@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 10 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 13 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p87; शेष अनुवाद जारी।
+अगला स्रोत p101; शेष अनुवाद जारी।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -34,3 +34,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 8. [सुत्त का प्रयोजन और चार प्रकार की गम्भीरता](hindi/tika-ap-dhs/008-sutta-attha-gambhirata.md) — p60–p68।
 9. [अध्ययन का प्रयोजन और अभिधम्म के दो निदान](hindi/tika-ap-dhs/009-pariyatti-buddhavacana-nidana.md) — p69–p76।
 10. [सुमेधकथा, पारमियाँ और निदानकथा का समापन](hindi/tika-ap-dhs/010-sumedha-parami-nidana-samapana.md) — p77–p86।
+11. [तिकमातिका के पद और कुशल–धर्म का अर्थ](hindi/tika-ap-dhs/011-tikamatika-pada-kusala-dhamma.md) — p87–p94।
+12. [अकुशल और अव्याकृत के बीच का निर्णायक भेद](hindi/tika-ap-dhs/012-akusala-abyakata-bheda.md) — p95–p97।
+13. [कुशल का लक्षण और विपाक देने की सामर्थ्य](hindi/tika-ap-dhs/013-kusala-lakkhana-vipaka-samatthya.md) — p98–p100।
