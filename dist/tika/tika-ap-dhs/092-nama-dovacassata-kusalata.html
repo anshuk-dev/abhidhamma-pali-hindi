@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>नाम के अर्थ, दुर्वचता और विनय–समापत्ति कौशल · नाम के अर्थ, दुर्वचता और विनय–समापत्ति कौशल</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">नाम के अर्थ, दुर्वचता और विनय–समापत्ति कौशल</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>नाम के अर्थ, दुर्वचता और विनय–समापत्ति कौशल</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-092-nama-dovacassata-kusalata.html">संबंधित मूल पाली</a><a href="documents/092-nama-dovacassata-kusalata.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">नाम करने के स्वभाव से ‘नाम’</a></li><li class="toc-h3"><a href="#section-3">प्रकाशक और प्रकाशित होने के भेद से दूसरा अर्थ</a></li><li class="toc-h3"><a href="#section-4">संसार के मूल की प्रवृत्ति</a></li><li class="toc-h3"><a href="#section-5">‘आत्मा और लोक’ के ग्रहण के प्रकार</a></li><li class="toc-h3"><a href="#section-6">सहधर्म, दुर्वचता और आदर</a></li><li class="toc-h3"><a href="#section-7">साथ जाना और अनुसरण करना</a></li><li class="toc-h3"><a href="#section-8">विनय में आपत्ति और उससे निकलने की कुशलता</a></li><li class="toc-h3"><a href="#section-9">समापत्ति के प्रसंग में परिकर्म और व्युत्थान</a></li><li class="toc-h2"><a href="#section-10">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-11">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">नाम करने के स्वभाव से ‘नाम’</h3>
+<p>“नाम करने के अर्थ से”—दूसरे की अपेक्षा किए बिना स्वयं अपना नाम करने के स्वभाव से—यह अर्थ है।</p>
+<p>जो दूसरे का नाम करता है, उसका नामकरण उस दूसरे पर निर्भर है। इसलिए वह दूसरे की अपेक्षा वाला नामकरण है, स्वयं नामकरण का स्वभाव नहीं। इस कारण सामान्य नाम आदि देने वाली जनता, सम्बन्धियों और गुणों का ‘नाम’ होना नहीं आ पड़ता।</p>
+<p>जिसका नाम दूसरे करते हैं, उसमें भी स्वयं नामकरण का स्वभाव नहीं होता; इसलिए इस अर्थ में उसका नामभाव नहीं है। किन्तु वेदना आदि स्वभाव से सिद्ध हैं। उनमें वेदना आदि नाम के नामकरण-स्वभाव के आधार पर ‘नाम’ होना कहा गया है।</p>
+<p>पृथ्वी आदि का उदाहरण नाम के स्वभाव से सिद्ध होने को ही दिखाता है, समान नामभाव को नहीं। ‘नाम’ शब्द अरूपधर्मों में ही रूढ़ है, पृथ्वी आदि में नहीं; इसलिए पृथ्वी आदि का नामभाव नहीं होता। मातिका में भी पृथ्वी आदि पर नामता न आने की बात कही जा चुकी है।</p>
+<p>रूपधर्मों का व्यवहार पृथ्वी आदि नाम छोड़कर केश आदि नामों से होता है। उसकी तरह अरूपधर्मों की किसी स्थूल पिण्डाकार में ऐसी प्रवृत्ति नहीं है कि वेदना आदि नाम छोड़कर किसी और नाम से उनका व्यवहार करना पड़े।</p>
+<h3 id="section-3">प्रकाशक और प्रकाशित होने के भेद से दूसरा अर्थ</h3>
+<p>अथवा चक्षु आदि और रूप आदि भौतिक धर्म क्रमशः प्रकाशक और प्रकाशित होने के कारण नाम के बिना भी प्रकट होते हैं। अरूपधर्मों में उस प्रकार की प्रकटता नहीं है। इसलिए अधिवचनस्पर्श की तरह नाम पर निर्भर होकर ग्रहण किए जाने से वे ‘नाम’ कहे गए हैं।</p>
+<p>प्रतिघस्पर्श भी चक्षु आदि की तरह नाम के बिना प्रकट नहीं है, इसलिए उसे ‘नाम’ कहा गया है। अथवा अरूप होने से दूसरे नामधर्मों के समान वर्ग में होने के कारण उसका संग्रह है; अथवा अन्य स्पर्शों के समान होने के कारण।</p>
+<p>यहाँ “रूपयति, इसलिए रूप” और “नामयति, इसलिए नाम”—ये शब्दार्थ भी सम्भव हैं। ‘रूपयति’ का अर्थ है: नाम के बिना भी अपने को प्रकाशित करता है। ‘नामयति’ का अर्थ है: नाम के बिना अप्रकट होने से अपने को प्रकाशित करने वाला नाम बनाता है।</p>
+<p>“आलम्बनाधिपतिप्रत्यय होने से”—रूप में भी आलम्बनाधिपतिप्रत्यय होने का भाव है। किन्तु परम आश्वासभूत निर्वाण की तरह वह उत्कृष्ट रूप से चित्त को अपनी ओर झुकाने के स्वभाव से प्रत्यय नहीं है। इसलिए इस अर्थ में निर्वाण को ही ‘नाम’ कहा गया है।</p>
+<h3 id="section-4">संसार के मूल की प्रवृत्ति</h3>
+<p>“वट्टमूल के समुदाचार को दिखाने के लिए”—सत्त्वों के संसारचक्र के मूल की प्रवृत्ति अविद्या और भवतृष्णा है; उसे दिखाने के लिए, यह अर्थ है।</p>
+<p>जो प्रवृत्त होता है वह ‘समुदाचार’ है। इस पद में वट्टमूल स्वयं समुदाचार है। अथवा वट्टमूल दिखाने से संसार के मूलों की प्रवृत्ति दिखाई जाती है; इस अर्थ में ‘वट्टमूलों के समुदाचार का दर्शन’ भी अर्थ है।</p>
+<h3 id="section-5">‘आत्मा और लोक’ के ग्रहण के प्रकार</h3>
+<p>एक-एक में ‘आत्मा’ और ‘लोक’ रूप में ग्रहण का भेद लेकर “आत्मा और लोक” कहा गया है।</p>
+<p>अथवा कोई एक स्कन्ध को आत्मा के रूप में पकड़कर दूसरे को अपने उपभोग का लोक मानता है। अथवा अपने को ‘आत्मा’ और दूसरे के आत्मा को ‘लोक’ मानता है। इन ग्रहणों की दृष्टि से भी “आत्मा और लोक” कहा गया है।</p>
+<p>“वह होगा”—‘आत्मा’ और ‘लोक’, इन 2 रूपों में ग्रहण किया गया स्कन्धपञ्चक आगे भी होगा, इस प्रकार अभिनिवेश करके पकड़ते हैं—यह अर्थ है।</p>
+<h3 id="section-6">सहधर्म, दुर्वचता और आदर</h3>
+<p>साथ सीखा जाने वाला धर्म ‘सहधर्म’ है। उसमें होने वाला ‘सहधार्मिक’ है।</p>
+<p>कर्मार्थ में चलने वाले ‘दोवचस्स’ शब्द में अर्थ को अलग न करने वाला ‘आय’ जोड़कर ‘दोवचस्साय’ कहा गया है—इस अभिप्राय से “जिसे समझाना कठिन है, उसकी प्रवृत्ति” कहा गया है। अथवा दोवचस्स का अयन, अर्थात प्रवृत्ति, ‘दोवचस्साय’ है।</p>
+<p>कहे गए वचन के विरुद्ध वचन पकड़ना ‘पटाणिकग्रहण’ है। गुणों से गुरु व्यक्तियों के प्रति आदर के साथ रहना ‘गरुवास’ है। जन्म आदि से वरिष्ठ, जिनकी बात सुननी चाहिए, उनके साथ रहना ‘सज्येष्ठकवास’ है।</p>
+<p>अथवा जिनके प्रति ओत्तप्प होना चाहिए वे ‘गुरु’, और जिनके प्रति हिरि होनी चाहिए वे ‘ज्येष्ठ’ हैं।</p>
+<p>जिस चेतना से व्यक्ति दुर्वच होता है, वह चेतना दुर्वचता कहलाने योग्य है। इसलिए कहा गया है: “संस्कारस्कन्ध ही।”</p>
+<h3 id="section-7">साथ जाना और अनुसरण करना</h3>
+<p>‘दुस्’ शब्द से युक्त नाम ‘दुर्नाम’ है। पास जाए बिना भी अनुकरण करना ‘सेवन’ है—इस अभिप्राय से भजना का विशेष अर्थ ‘पास जाना’ कहा गया है।</p>
+<p>“सभी प्रकार से”—काय, वाणी और चित्त से, प्रकट तथा एकान्त दोनों अवस्थाओं में।</p>
+<h3 id="section-8">विनय में आपत्ति और उससे निकलने की कुशलता</h3>
+<p>‘विनय’ से विभंग और खन्धक कहे गए हैं। वास्तविक वस्तु-वीतिक्रम से पहले या उसके बाद नहीं, उसी के साथ आपत्ति में पड़ने की घटना निर्धारित की जाती है। इसलिए वस्तु के साथ आपत्ति का परिच्छेद किया जाता है। इसी से कहा गया: “वस्तु के साथ … जानना आपत्तिकुशलता है।”</p>
+<p>“कर्मवाचा के साथ”—अब्भान और तिणवत्थारक की कर्मवाचा तथा “भन्ते, मैं अमुक नाम की आपत्ति में पड़ा हूँ” आदि वचन के साथ। कर्मवाचा के साथ ही आपत्ति से निकलने का भी परिच्छेद किया जाता है।</p>
+<p>अथवा आपत्ति का कारण ‘वस्तु’ और उससे निकलने का कारण ‘कर्मवाचा’ है। कारण के साथ फल जानने की दृष्टि से “वस्तु के साथ, कर्मवाचा के साथ” कहा गया है।</p>
+<h3 id="section-9">समापत्ति के प्रसंग में परिकर्म और व्युत्थान</h3>
+<p>यही अर्थ “परिकर्म के साथ” इस पद में कहा गया है। “व्युत्थानक प्रज्ञा से”—व्युत्थान का कारण बनने वाली परिकर्म-प्रज्ञा से।</p>
+<h2 id="section-10">संक्षिप्त भावार्थ</h2>
+<p>‘नाम’ के यहाँ कई नय हैं। नामकरण के स्वभाव की व्याख्या, नाम के बिना प्रकट न होने वाले अरूपधर्मों का ग्रहण और निर्वाण का चित्त को अपनी ओर झुकाने वाला उत्कृष्ट आलम्बन होना—ये अलग अपेक्षाएँ हैं। इन्हें बिना प्रसंग एक ही साधारण ‘नाम’ के अर्थ में नहीं समेटना चाहिए।</p>
+<p>आत्मा और लोक के विभिन्न ग्रहण स्कन्धों के आधार पर चलते हैं। आगे व्यावहारिक शिक्षा के प्रसंग में साथ सीखने, समझाने पर विरोध करने और गुरु-ज्येष्ठों के साथ रहने के पद स्पष्ट किए गए हैं। दुर्वचता का सम्बन्ध उस चेतना से है जो व्यक्ति को समझाने में कठिन बनाती है।</p>
+<p>अन्त में कुशलता का अर्थ कारण और फल को उनके प्रसंग सहित पहचानना है। विनय में यह आपत्ति और उससे निकलने के बारे में है। आखिरी छोटे अंश में प्रसंग ध्यान-समापत्ति का है; वहाँ व्युत्थान समापत्ति से निकलना है।</p>
+<h2 id="section-11">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</h2>
+<ul>
+<li><strong>नाम:</strong> पहले नय में नामकरण के स्वभाव, दूसरे में अरूपधर्मों की ग्रहणीयता और निर्वाण के प्रसंग में चित्त को झुकाने का अर्थ है। टीका पृथ्वी आदि को तकनीकी नाम-वर्ग में शामिल नहीं करती।</li>
+<li><strong>हिरि / ओत्तप्प:</strong> नैतिक लज्जा / दोषपूर्ण कर्म के प्रति नैतिक संकोच या भय। यहाँ गुरु-ज्येष्ठ के साथ रहने की व्याख्या में ये पद आए हैं।</li>
+<li><strong>दुर्वचता:</strong> समझाने या शिक्षा देने पर अनुकूल न होने की प्रवृत्ति; केवल ऊँचा या कठोर बोलना नहीं।</li>
+<li><strong>विभंग और खन्धक:</strong> यहाँ विनय के विभाग हैं; अभिधम्म के विभंग ग्रंथ का उल्लेख नहीं।</li>
+<li><strong>अब्भान / तिणवत्थारक:</strong> विनय की प्रक्रियाओं के नाम हैं। पहला पुनःस्वीकार की प्रक्रिया और दूसरा विवाद-शमन की एक विधि है।</li>
+<li><strong>समापत्ति-व्युत्थान:</strong> <a href="https://tipitaka.app/deva/atta-ap-dhs#p2359">संबंधित अट्ठकथा</a> में यहाँ परिकर्म सहित समापत्ति तथा नियत समय पर उससे निकलने की कुशलता का प्रसंग है। इसे पिछले अनुच्छेद के आपत्ति-व्युत्थान से अलग पढ़ना चाहिए।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-dhs">Tipitaka.app</a>। मूल: <a href="../originals/01-tika-ap-dhs.md#p644">सहेजी गई पाली</a>। स्रोत-सीमा: p644–p651, अर्थात <code>[644,652)</code>।
+स्रोत SHA-256: <code>a263f767f8e6200f5636396ee485c51df101617d3a5ca7fc6cab327e021f37c7</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="091-sammutisacca-puggala-arammana.html"><small>← पिछला पाठ</small><span>संमुतिसत्य, व्यक्ति और चित्त का आलम्बन</span></a><a class="up" href="index.html">धम्मसंगणी-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

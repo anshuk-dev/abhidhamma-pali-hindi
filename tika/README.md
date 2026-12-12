@@ -4,7 +4,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
-| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 89 |
+| 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 92 |
 | 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 0 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
@@ -22,7 +22,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-mūlaṭīkā
 
-अगला स्रोत p636; शेष अनुवाद जारी।
+अगला स्रोत p652; शेष अनुवाद जारी।
 
 1. [वंदना, करुणा और प्रज्ञा](hindi/tika-ap-dhs/001-vandana-karuna-panna.md) — p0–p8।
 2. [महाबोधि और अपना तथा दूसरों का हित](hindi/tika-ap-dhs/002-mahabodhi-sva-parahita.md) — p9–p13।
@@ -113,3 +113,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 87. [मिद्ध का अरूपभाव और उपक्लेश की भाषा](hindi/tika-ap-dhs/087-middha-arupa-upakkilesa.md) — p617–p621।
 88. [कौकृत्य, उपादान, दृष्टियाँ और रणसहित धर्म](hindi/tika-ap-dhs/088-kukkucca-upadana-sarana.md) — p622–p628।
 89. [नाम, प्रज्ञप्ति और उनके विभाग की परीक्षा](hindi/tika-ap-dhs/089-nama-pannatti-vibhaga.md) — p629–p635।
+90. [प्रज्ञप्ति के 2-विभाग वाले मत की विस्तृत परीक्षा](hindi/tika-ap-dhs/090-pannatti-anavattha-parikkha.md) — p636–p636।
+91. [संमुतिसत्य, व्यक्ति और चित्त का आलम्बन](hindi/tika-ap-dhs/091-sammutisacca-puggala-arammana.md) — p637–p643।
+92. [नाम के अर्थ, दुर्वचता और विनय–समापत्ति कौशल](hindi/tika-ap-dhs/092-nama-dovacassata-kusalata.md) — p644–p651।
