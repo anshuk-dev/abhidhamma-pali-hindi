@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>प्रतिवेध, पादकध्यान और शमथ–विपश्यना · प्रतिवेध, पादकध्यान और शमथ–विपश्यना</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">प्रतिवेध, पादकध्यान और शमथ–विपश्यना</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>प्रतिवेध, पादकध्यान और शमथ–विपश्यना</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-041-pativedha-padakajjhana.html">संबंधित मूल पाली</a><a href="documents/041-pativedha-padakajjhana.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">पूर्वभाग का ज्ञान और लोकोत्तर प्रतिवेध</a></li><li class="toc-h3"><a href="#section-3">वितर्क के मार्ग को काटना और भावना के विषय</a></li><li class="toc-h3"><a href="#section-4">मार्ग का ध्यान-भेद किससे निश्चित होता है</a></li><li class="toc-h3"><a href="#section-5">अरूप में ध्यानों का निर्देश</a></li><li class="toc-h3"><a href="#section-6">शील के अनुरूप व्यायाम और चित्त की रक्षा</a></li><li class="toc-h3"><a href="#section-7">विद्या, चरण और 2 यान</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">पूर्वभाग का ज्ञान और लोकोत्तर प्रतिवेध</h3>
+<p>वाक्य का सम्बन्ध है: पहले के 2 सत्य ग्रहण करके। ‘इष्ट, कान्त’ कहना निरोध और मार्ग की ओर झुकना दिखाता है, उनका आसक्ति से अभिनन्दन नहीं। उसी ओर झुकना वहाँ काम करना भी समझना चाहिए।</p>
+<p>‘कार्य से’ का अर्थ परिज्ञान आदि से है। ‘आलम्बन-प्रतिवेध’ साक्षात्कार के प्रतिवेध को कहता है।</p>
+<p>प्रश्न: “सभी प्रतिवेधज्ञान लोकोत्तर हैं” क्यों कहा गया? सीखने आदि के अनुसार समझना भी प्रतिवेध है, पर वह लोकोत्तर नहीं?</p>
+<p>उत्तर: अकेले ‘प्रतिवेध’ शब्द से सीखने आदि के प्रतिवेध नहीं कहे जाते। अथवा प्रतिवेध के निमित्त होने के कारण दुःख आदि में सीखने आदि से प्रवृत्त पूर्वभाग का ज्ञान ‘प्रतिवेध’ कहा गया है, स्वयं प्रतिवेध होने से नहीं। “सभी प्रतिवेधज्ञान लोकोत्तर हैं” कहना वास्तव में प्रतिवेधभूत ज्ञान को ध्यान में रखकर है।</p>
+<p>सीखने और प्रश्न पूछने के ज्ञान भी श्रवणज्ञान में ही समा जाते हैं। इसलिए “श्रवण, धारण और सम्मर्शन का ज्ञान लौकिक है” कहकर 3 ही प्रकार बताए गए हैं। सीखने आदि से सत्यों का परिग्रह ‘परिग्रह’ है।</p>
+<p>‘प्रयोग’ क्रिया अथवा व्यायाम है। उसके बहुत बड़ा होने की आवश्यकता और अधिक कठिन होने को “भवाग्र ग्रहण करने के लिए” आदि उपमाओं से दिखाया गया है।</p>
+<h3 id="section-3">वितर्क के मार्ग को काटना और भावना के विषय</h3>
+<p>‘पदघात’ में गया हुआ रास्ता ‘पद’ है। जिस उपाय या कारण से कामवितर्क उत्पन्न होता है, वह उसके आने का रास्ता है। उसे काटना पदघात है।</p>
+<p>‘उत्कर्षित करके’ का अर्थ उत्तरोत्तर अधिक विशेष शान्ति से युक्त करके, बढ़ाकर है।</p>
+<p>‘पाली में विभक्त’—कौन-सी पाली में? धम्मसंगणी में 8 कसिण, 10 अशुभ, 4 ब्रह्मविहार और 4 आरूप्य विभक्त हैं। आगमों में 10 अनुस्मृतियाँ, आहार में प्रतिकूलसंज्ञा और चतुर्धातुव्यवस्थान। इस प्रकार ये वहाँ-वहाँ विभक्त हैं। ‘इन 3 में’ का अर्थ काम आदि 3 स्थानों में है।</p>
+<p>‘मिथ्यावाचा नामक’ से एक चेतना के प्रहातव्य की एकता दिखाई गई है। यहाँ आर्यश्रावक कल्याणपृथग्जन सहित शैक्ष है। ‘कायद्वार के अतिक्रमणों से’ में आजीव हेतु होने वाले प्राणातिपात आदि से अलग-अलग विरति जोड़नी चाहिए।</p>
+<h3 id="section-4">मार्ग का ध्यान-भेद किससे निश्चित होता है</h3>
+<p>‘इसका यह विशेष’—मार्ग होने के अनुसार चारों को एक रूप में लेकर कहा गया है कि इस मार्ग का ध्यान के अनुसार सब समान, सब असमान अथवा कुछ समान होना विशेष है।</p>
+<p>‘पादकध्यान के नियम से होता है’—यहाँ पादकध्यान को मुख्य बनाया गया है। अट्ठसालिनी में विपश्यना का नियम मुख्य है, क्योंकि वहाँ सभी मतों से उसका विरोध नहीं। यहाँ सम्मर्शित ध्यान और व्यक्ति के अभिप्राय वाले मतों का निराकरण करते हुए पादकध्यान का नियम लिया गया है।</p>
+<p>विपश्यना का नियम सामान्य होने से यहाँ भी अस्वीकृत नहीं है। आगे दूसरे आचार्यमतों की भी परीक्षा करनी है। इसलिए पहले कहे पादकध्यान के नियम को खोलते हुए “पादकध्यान के नियम से पहले तो” कहा गया है।</p>
+<h3 id="section-5">अरूप में ध्यानों का निर्देश</h3>
+<p>“अरूप में 4 या 5 ध्यान … कहा गया है”—अभिप्राय अट्ठसालिनी में कहा जाना है।</p>
+<p>प्रश्न: वहाँ तो “अरूप में 3 या 4 ध्यान उत्पन्न होते हैं” कहा गया है, “4 या 5 ध्यान” नहीं?</p>
+<p>उत्तर: यह सच है। किन्तु जिनमें संशय है, उनके उत्पन्न होने को दिखाने से अर्थतः 4 या 5 ध्यान उत्पन्न होना कहा ही गया है। इसलिए यहाँ इस प्रकार कहा गया समझना चाहिए।</p>
+<p>समुदाय की अपेक्षा से “वह लोकोत्तर है, लौकिक नहीं” कहा गया है। वहाँ लौकिक रूप में केवल चतुर्थध्यान उत्पन्न होता है, चारों या पाँचों ध्यानों का समुदाय नहीं।</p>
+<p>‘यहाँ कैसे?’ का अर्थ है: पादकध्यान न होने पर कैसे समझें?</p>
+<p>‘वहाँ उसके बाद के 3 मार्ग उसी ध्यानवाले उत्पन्न होते हैं’—पहले फल आदि की उसी ध्यानवाली समापत्ति को पादक बनाकर ऊपरी मार्ग की भावना होती है, यह अभिप्राय है।</p>
+<p>किन्तु 3 या 4 के पूर्वोक्त ध्यान-विभाग वाला मार्ग विकसित करके वहाँ उत्पन्न हुआ व्यक्ति अरूपध्यान और उसी ध्यान-विभाग के फल को पादक बनाकर ऊपरी मार्ग की भावना करे, तो दूसरे ध्यान-विभाग के मार्ग भी उत्पन्न होते हैं।</p>
+<p>इसलिए ध्यानाङ्ग आदि निश्चित करने वाली पूर्व-अभिसंस्कार की समापत्ति पादक है, केवल सम्मर्शित की जाने वाली वस्तु नहीं। फल की भी पादकता इसी तरह समझनी चाहिए।</p>
+<h3 id="section-6">शील के अनुरूप व्यायाम और चित्त की रक्षा</h3>
+<p>दुःख आदि ज्ञान रूप आदि 6 विषयों वाले हैं। नैष्क्रम्यसंकल्प आदि कसिण आदि अपने-अपने कुशल विषयों वाले हैं। सम्यग्वाचा आदि अङ्ग उस-उस विरमणीय आदि विषय वाले हैं। इसलिए ‘यथानुरूप’ कहा गया है।</p>
+<p>‘उसके अनुरूप’—विप्रतिसार न पैदा करने वाला शील व्यायाम का विशेष प्रत्यय है। इसलिए सम्प्रयुक्त व्यायाम भी शील के अनुरूप कहा गया है। केवल सम्प्रयुक्त का कथन होने से “शीलभूमि में स्थापित हो चुके का” न कहकर “स्थापित होते हुए का” कहा गया है।</p>
+<p>‘चित्त का असम्मोष’ का अर्थ ‘एक रक्षक’ में कही गई सति की रक्षा से चित्त का सुरक्षित होना है। इसीलिए “इस प्रकार … जिसकी चित्तरक्षा सुव्यवस्थित है” कहा गया है।</p>
+<h3 id="section-7">विद्या, चरण और 2 यान</h3>
+<p>आसवक्षयज्ञान का विद्या होना कहा गया है। आसवक्षय रूपी मार्ग में 3 स्कन्धों के संग्रह में प्रज्ञास्कन्ध विद्या है। शील और 4 ध्यानों का चरण होना कहा गया है; इसलिए बाकी 2 स्कन्ध चरण हैं।</p>
+<p>जिससे निर्वाण की ओर जाते हैं, वह यान है। विपश्यना ही यान होने से ‘विपश्यनायान’ है। शील समाधि का विशेष प्रत्यय और समाधि विपश्यना का है। शमथ की सहायक होने से शीलस्कन्ध भी शमथयान में संगृहीत है।</p>
+<p>विपश्यनायान से कामों का दोष स्पष्ट करते हुए और शमथयान से निरामिष ध्यानसुख न छोड़ते हुए दोनों अन्तों के कुमार्ग से बचता है।</p>
+<p>जैसे प्रज्ञा मोह की सीधी प्रतिपक्ष है, वैसे शील और समाधि दोष और लोभ के सीधे प्रतिपक्ष हैं, क्योंकि उन्हें अद्वेष और अलोभ से सिद्ध करना है।</p>
+<p>शील, समाधि और प्रज्ञा के योग से शासन आदि, मध्य और अन्त में कल्याण है; वे ही शासन का आदि, मध्य और अन्त हैं। मार्गस्थ और फलस्थ जिसमें स्थित होकर आर्य होते हैं, वह मार्ग-फल रूपी, 3 स्कन्धों में समाया शासन ‘आर्यभूमि’ है।</p>
+<p><strong>मार्गसत्यनिर्देश की व्याख्या समाप्त।</strong></p>
+<p><strong>सुत्तान्तभाजनीय की व्याख्या समाप्त।</strong></p>
+<h2 id="section-8">संक्षिप्त भावार्थ</h2>
+<p>सीखना और विचार करना मार्ग के लिए आवश्यक पूर्वभाग हो सकते हैं, पर उन्हें उसी अर्थ में लोकोत्तर प्रतिवेध नहीं कहा गया। निरोध और मार्ग की ओर झुकने तथा तृष्णा से उनका अभिनन्दन करने में भी भेद रखा गया है।</p>
+<p>ध्यान और मार्ग के सम्बन्ध में केवल एक कठोर नियम नहीं थोपना चाहिए। यहाँ पादक समापत्ति मुख्य है; विपश्यना का सामान्य नियम भी बना रहता है। फलसमापत्ति के पादक होने और अरूप में ध्यानों की सम्भावना से स्पष्ट है कि केवल स्थूल बाहरी अभ्यास-क्रम देखकर मार्ग का वर्ग नहीं तय किया गया है।</p>
+<p>4 या 5 ध्यान कहना पूरे समूह का कथन है; उसे केवल चौथा या पाँचवाँ ध्यान कह देना ठीक नहीं। लौकिक चतुर्थध्यान का अलग उल्लेख इसी संख्या और क्रमसूचक भेद को स्पष्ट करता है।</p>
+<h2 id="section-9">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</h2>
+<ul>
+<li><strong>पादक / सम्मर्शित:</strong> अभ्यास में आधार बनाई समापत्ति और विपश्यना का विषय बनी समापत्ति एक भूमिका नहीं हैं।</li>
+<li><strong>8 कसिण:</strong> इस स्थल पर स्रोत की सूची में 8 हैं। इसे दूसरी प्रचलित सूची के अनुसार 10 नहीं किया गया है।</li>
+<li><strong>कल्याणपृथग्जन सहित शैक्ष:</strong> वर्तमान व्याख्यात्मक प्रसंग का व्यापक निर्देश। इससे हर पृथग्जन को वास्तविक आर्यत्व प्राप्त मानने का निष्कर्ष नहीं।</li>
+<li><strong>3/4 और 4/5 ध्यान:</strong> उद्धरण की शब्दगत संख्या और उससे सिद्ध अर्थ का अलग कथन है। मूल का प्रश्न तथा उत्तर दोनों रखे गए हैं।</li>
+<li><strong>विद्या–चरण:</strong> यहाँ प्रज्ञास्कन्ध तथा शील-समाधि स्कन्धों में संग्रह के अनुसार।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p288">सहेजी गई पाली</a>। स्रोत-सीमा: p288–p299, अर्थात <code>[288,300)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="040-magganga-kicca-virati.html"><small>← पिछला पाठ</small><span>मार्गाङ्गों के कार्य, विरति और ध्यानसमाधि</span></a><a class="next" rel="next" href="042-saccavibhanga-samapana.html"><small>अगला पाठ →</small><span>व्यापक सत्यदेशना और सत्यविभंग का समापन</span></a><a class="up" href="index.html">विभंग-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
