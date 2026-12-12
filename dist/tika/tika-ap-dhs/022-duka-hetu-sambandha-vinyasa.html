@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>दुकमातिका: हेतु-सम्बन्धों का विन्यास · दुकमातिका: हेतु-सम्बन्धों का विन्यास</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=f46e94e0c4a8" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">दुकमातिका: हेतु-सम्बन्धों का विन्यास</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>दुकमातिका: हेतु-सम्बन्धों का विन्यास</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-022-duka-hetu-sambandha-vinyasa.html">संबंधित मूल पाली</a><a href="documents/022-duka-hetu-sambandha-vinyasa.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">दुकमातिका की पदव्याख्या</a></li><li class="toc-h3"><a href="#section-3">पहले तीन दुकों से अगले तीन का गठन</a></li><li class="toc-h3"><a href="#section-4">छूटे हुए सम्भव दुक और ‘खो पन’</a></li><li class="toc-h3"><a href="#section-5">शेष पदों को फिर अलग दुक क्यों नहीं बनाया?</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">दुकमातिका की पदव्याख्या</h3>
+<p>“मूल के अर्थ में” का आशय है सुस्थापित होने को सिद्ध करने वाला मूलभाव, केवल प्रत्यय होना नहीं। <code>hetudhammā</code> और <code>hetū dhammā</code>—इन दो पाठों में अन्तर समासरूप निर्देश और असमस्त निर्देश का है।</p>
+<p>“उसी प्रकार” का अर्थ सम्प्रयोग से ही है। सहेतुक धर्म हेतुसम्प्रयुक्त होते हैं, इसलिए सम्प्रयोग से कहा गया है; इसलिए नहीं कि सह शब्द का अर्थ ही सम्प्रयोग है।</p>
+<p>सह शब्द एक समूह में उत्पत्ति से भंग तक हेतुओं के साथ समान स्थान ग्रहण करने वाले हेतुयुक्त धर्मों में हेतु आदि की उपस्थिति बताता है। सम्प्रयुक्त शब्द एक उत्पाद आदि के अनुसार हेतुओं के साथ मानो एकभाव को प्राप्त होना बताता है। इसी से दोनों दुकों का अन्तर समझना चाहिए।</p>
+<p>धर्म अलग न भी हों, पद के अर्थ अलग होने से दूसरा दुक कहा जाता है। हेतु-दुक में लिए गए धर्मों से अन्य धर्म सहेतुक-दुक आदि में नहीं कहे गए; उन्हीं को हेतुयुक्त और हेतुरहित आदि रूप से कहा गया है। इसी तरह सहेतुक-दुक में संगृहीत धर्म ही हेतु से सम्प्रयुक्त अथवा विप्रयुक्त रूप से हेतुसम्प्रयुक्त-दुक में आते हैं।</p>
+<p>दूसरा दुक कहने के लिए यह आवश्यक नहीं कि उसमें पहले न बताए गए धर्म ही हों। इसलिए पुनरुक्ति का दोष नहीं है। किस प्रकार देशना करनी चाहिए, इसे जानना देशना का विलास और देशनाज्ञान है। उससे धर्मों का उस-उस प्रकार का होना कहा जाता है।</p>
+<h3 id="section-3">पहले तीन दुकों से अगले तीन का गठन</h3>
+<p>पहले दुक को पूरे रूप में या उसके एक भाग को दूसरे और तीसरे दुकों से जोड़कर चौथा, पाँचवाँ और छठा दुक कहा गया है:</p>
+<ul>
+<li>पूरे पहले दुक को दूसरे दुक के सहेतुक पद से जोड़कर चौथा दुक बनता है।</li>
+<li>पूरे पहले दुक को तीसरे दुक के हेतुसम्प्रयुक्त पद से जोड़कर पाँचवाँ दुक बनता है।</li>
+<li>पहले दुक के नहेतु पद को पूरे दूसरे दुक से जोड़कर छठा दुक बनता है।</li>
+</ul>
+<p>“यह भी सम्भव है” कहने से दिखाया गया है कि जो सीधे नहीं कहा गया, वह भी सम्भावना के आधार पर निर्दिष्ट है। सम्भव होना ग्रहण का कारण है। जैसे हेतु और सहेतुक का मेल सम्भव होने से लिया गया, वैसे ही हेतु और अहेतुक का मेल भी सम्भव होने से ग्रहण करना चाहिए। अन्य स्थानों में भी यही पद्धति जोड़नी चाहिए।</p>
+<h3 id="section-4">छूटे हुए सम्भव दुक और ‘खो पन’</h3>
+<p>पहले दुक को दूसरे और तीसरे दुक के दूसरे पदों से जोड़ने पर दो और दुक बनाए जा सकते हैं:</p>
+<p>१. हेतु भी और अहेतुक भी धर्म; तथा अहेतुक और नहेतु धर्म।
+२. हेतु भी और हेतुविप्रयुक्त भी धर्म; तथा हेतुविप्रयुक्त और नहेतु धर्म।</p>
+<p>इन्हें सम्भावना के आधार पर ही संगृहीत दिखाने के बाद खो पन पद से और दुकों का संग्रह बताने के लिए “वहाँ जो यह…” आदि कहा गया है। वहाँ अर्थात् पाली में। “यह अतिरिक्त अर्थ” से वह अर्थ अभिप्रेत है जो अब कहा जाएगा।</p>
+<p>“अन्य भी” और “दूसरे प्रकार से भी” अलग-अलग प्रवृत्त हों तो दो दुक दिखाए गए हैं। साथ प्रवृत्त हों तो यह द्विभेद भी समझना चाहिए: हेतु धर्म हेतुसम्प्रयुक्त भी हैं और हेतुविप्रयुक्त भी।</p>
+<p>विचाराधीन पाँच दुकों में दूसरे के साथ तीसरे का और चौथे के साथ पाँचवें का अर्थभेद नहीं है। उसी प्रकार छठे से अर्थभेद न होने के कारण “नहेतु धर्म हेतुसम्प्रयुक्त भी हैं और हेतुविप्रयुक्त भी”—यह दुक नहीं कहा गया। पहले दुकों में ही समानार्थ होने की यह पद्धति दिखाई जा चुकी है।</p>
+<h3 id="section-5">शेष पदों को फिर अलग दुक क्यों नहीं बनाया?</h3>
+<p>शेष चार में हेतु–अहेतुक वाले दुक से समानार्थ होने के कारण हेतु–हेतुविप्रयुक्त वाला दुक फिर नहीं कहना चाहिए। हेतु–सहेतुक वाले दुक से समानार्थ होने के कारण हेतु–हेतुसम्प्रयुक्त वाला दुक भी, नहेतु–हेतुसम्प्रयुक्त वाले की तरह, फिर कहने की आवश्यकता नहीं है।</p>
+<p>अब बचे हुए दो में बाद वाले दुक का “हेतु धर्म सहेतुक हैं” पद चौथे दुक के पहले पद से अभिन्न है; इसलिए उसे फिर नहीं कहना चाहिए। “हेतु धर्म अहेतुक हैं” पद “हेतु भी और अहेतुक भी धर्म” से अभिन्न है; इसलिए वह भी फिर नहीं कहना चाहिए।</p>
+<p>बचे हुए एक दुक में “अहेतुक और नहेतु धर्म” पद छठे दुक के दूसरे पद के समानार्थ है; इसलिए वह भी फिर नहीं कहना चाहिए।</p>
+<p>अब केवल एक पद बचा: “हेतु भी और अहेतुक भी धर्म।” एक ही पद से दुक नहीं बनता; इसलिए उसे अलग दुक के रूप में नहीं कहा गया।</p>
+<p>चौथे दुक के दूसरे पद के समानार्थ होने पर भी छठे दुक का पहला पद कहा गया है। उसका प्रयोजन दुक पूरा करना है। अथवा इस प्रक्रिया को दिखाकर सभी सम्भव सम्बन्धों का संग्रह किया गया है—ऐसा समझना चाहिए। सभी सम्भव दुक पहले दुक को दूसरे और तीसरे में समाविष्ट करके, और उन दोनों को पहले में समाविष्ट करके दिखाए गए हैं।</p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>हेतु होना, हेतुयुक्त होना और हेतु से सम्प्रयुक्त होना अलग अर्थ-सम्बन्ध हैं। एक ही धर्म को इन सम्बन्धों से फिर वर्गीकृत करना पुराने कथन का निष्प्रयोजन दोहराव नहीं है।</p>
+<p>आगे के दुक मूल दुकों के पूरे या आंशिक मेल से बनते हैं। टीका सम्भव मेलों को दिखाती है, फिर उन पदों को हटाती है जिनका अर्थ पहले ही आ चुका है। जहाँ केवल एक पद बचता है, वहाँ नया दुक नहीं बन सकता। दूसरी ओर, पूरा दुक बनाने के लिए कभी समानार्थी पद भी रखा जाता है।</p>
+<h2 id="section-7">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>हेतु और प्रत्यय:</strong> यहाँ हेतु मूलभाव है। हर प्रकार का कारण या सहायक प्रत्यय इसी तकनीकी अर्थ में हेतु नहीं हो जाता।</li>
+<li><strong>नहेतु और अहेतुक:</strong> नहेतु स्वयं हेतु न होना है; अहेतुक हेतुओं से रहित होना है। इसी भेद से हेतु–अहेतुक जैसे मेल की सम्भावना समझी जाती है।</li>
+<li><strong>क्रमांक:</strong> दूसरे, तीसरे आदि का उल्लेख मूल दुकों के क्रम से है। किसी उपसमूह का वर्णन आते ही इन क्रमांकों को नये सिरे से गिनना तर्क को बदल देगा।</li>
+<li><strong>सम्प्रयोग:</strong> पहले समझाए एक उत्पाद, निरोध, आश्रय और आलम्बन के लक्षण यहाँ पृष्ठभूमि में हैं। केवल सह शब्द का व्याकरणिक अर्थ उन सभी का स्थान नहीं लेता।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-dhs">Tipitaka.app</a>। मूल: <a href="../originals/01-tika-ap-dhs.md#p138">सहेजी गई पाली</a>। स्रोत-सीमा: p138–p140, अर्थात <code>[138,141)</code>।
+स्रोत SHA-256: <code>a263f767f8e6200f5636396ee485c51df101617d3a5ca7fc6cab327e021f37c7</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="021-sunnata-sanidassana-tika-samapana.html"><small>← पिछला पाठ</small><span>शून्यता, दृश्यता और तिकमातिका का समापन</span></a><a class="next" rel="next" href="023-sappaccaya-sankhata-vinneyya.html"><small>अगला पाठ →</small><span>सप्रत्यय, संस्कृत और किसी विज्ञान से ज्ञेय</span></a><a class="up" href="index.html">धम्मसंगणी-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
