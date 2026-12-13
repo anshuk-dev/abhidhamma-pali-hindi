@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 120 |
+| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 124 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā
 
-अगला स्रोत p1242; शेष अनुवाद जारी।
+अगला स्रोत p1286; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -250,3 +250,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 118. [रूप की आयु: 16 और 17 चित्तक्षणों की गणना — विभंग-अनुटीका](hindi/tika-ap-vbh/118-rupayu-solasa-sattarasa.md) — p1220–p1227।
 119. [सहोत्पाद, अलग निरोध और रूपायु की पुनः परीक्षा — विभंग-अनुटीका](hindi/tika-ap-vbh/119-ekuppada-nirodha-rupayu.md) — p1228–p1232।
 120. [चित्त के स्थिति-क्षण पर विवाद और निषेध की सीमा — विभंग-अनुटीका](hindi/tika-ap-vbh/120-citta-thiti-vivada-pakinnaka.md) — p1233–p1241।
+121. [देशना का क्रम, उपादानस्कन्ध और परिज्ञा — विभंग-अनुटीका](hindi/tika-ap-vbh/121-kama-upadana-parinna.md) — p1242–p1253।
+122. [वर्गीकरण का विस्तार और चित्तवीथियों का सम्बन्ध — विभंग-अनुटीका](hindi/tika-ap-vbh/122-abhidhamma-vaddhana-vithi.md) — p1254–p1262।
+123. [उपनिश्रय, स्पर्श-विज्ञान का सम्बन्ध और स्कन्धविभंग का समापन — विभंग-अनुटीका](hindi/tika-ap-vbh/123-upanissaya-phassa-vinnana.md) — p1263–p1275।
+124. [आयतनों के नाम, उनकी संख्या और देशना का क्रम — विभंग-अनुटीका](hindi/tika-ap-vbh/124-ayatana-nama-krama.md) — p1276–p1285।
