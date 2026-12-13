@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 108 |
+| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 112 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā
 
-विभंग-मूलटीका पूरी: p0–p1151। विभंग-अनुटीका p1152–p2218 अभी शेष; अगला स्रोत p1152।
+अगला स्रोत p1178; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -238,3 +238,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 106. [‘मैं हूँ’ और ‘इसके कारण मैं हूँ’: तृष्णा का विस्तार](hindi/tika-ap-vbh/106-tanha-vicarita-samapana.md) — p1115–p1121।
 107. [धर्महृदय: समग्र संग्रह, धातु और उत्पादक कर्म](hindi/tika-ap-vbh/107-dhammahadaya-sangaha-kamma.md) — p1122–p1133।
 108. [आयु, उपपत्ति और परिज्ञा; मूलटीका का समापन](hindi/tika-ap-vbh/108-ayu-parinna-mulatika-samapana.md) — p1134–p1151।
+109. [चार सत्यों का दर्शन, नाथ और बुद्धधर्म — विभंग-अनुटीका](hindi/tika-ap-vbh/109-anutika-natha-buddhadhama.md) — p1152–p1160।
+110. [विभंगों का क्रम और 5 स्कन्धों की आवश्यकता — विभंग-अनुटीका](hindi/tika-ap-vbh/110-vibhanga-krama-panca-khandha.md) — p1161–p1163।
+111. [‘स्कन्ध’ का अर्थ और वेदना-संज्ञा का अलग विभाग — विभंग-अनुटीका](hindi/tika-ap-vbh/111-khandha-sabda-vedana-sanna.md) — p1164–p1169।
+112. [रूप का विकार और देशना के दो ढंग — विभंग-अनुटीका](hindi/tika-ap-vbh/112-rupa-ruppana-desana.md) — p1170–p1177।
