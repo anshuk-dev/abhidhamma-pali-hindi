@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>तृतीय और चतुर्थ नय: असंगृहीत से संगृहीत और पुनः संग्रह · तृतीय और चतुर्थ नय: असंगृहीत से संगृहीत और पुनः संग्रह</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">तृतीय और चतुर्थ नय: असंगृहीत से संगृहीत और पुनः संग्रह</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>तृतीय और चतुर्थ नय: असंगृहीत से संगृहीत और पुनः संग्रह</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-007-tatiya-catuttha-naya.html">संबंधित मूल पाली</a><a href="documents/007-tatiya-catuttha-naya.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">3. ततियनय: असङ्गहितेनसङ्गहितपदवण्णना — असंगृहीत के द्वारा संगृहीत का नय</a></li><li class="toc-h3"><a href="#section-3">4. चतुत्थनय: सङ्गहितेनसङ्गहितपदवण्णना — संगृहीत के द्वारा संगृहीत का नय</a></li><li class="toc-h2"><a href="#section-4">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-5">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">3. ततियनय: असङ्गहितेनसङ्गहितपदवण्णना — असंगृहीत के द्वारा संगृहीत का नय</h3>
+<p>रूपस्कन्ध से स्कन्ध-संग्रह के अनुसार असंगृहीत धर्मों में वेदना आदि 3 स्कन्ध और निर्वाण सूक्ष्मरूप के साथ आयतन-धातु की सभागता रखते हैं। फिर भी केवल सूक्ष्मरूप ही रूपस्कन्ध नहीं है। इसलिए पूरे रूपस्कन्ध के साथ उनकी आयतन-धातु-सभागता नहीं है और वे उससे इन संग्रहों में संगृहीत नहीं होते।</p>
+<p>केवल संगृहीत ही नहीं, वे उससे उन्हीं संग्रहों के अनुसार असंगृहीत भी नहीं होते, क्योंकि रूपस्कन्ध के अंश सूक्ष्मरूप के साथ आयतन-धातु की सभागता है। किन्तु यहाँ संगृहीत होने का अभाव ही अभिप्रेत है।</p>
+<p>विज्ञानस्कन्ध और चक्षु-आयतन आदि द्वारा जो असंगृहीत हैं, वे उनके साथ किसी भी ढंग से मिश्रित नहीं हैं। इसलिए वे उनके द्वारा सर्वथा संगृहीत नहीं हैं।</p>
+<p>दुःखसत्य आदि 5 स्कन्धों के समुदाय हैं। स्कन्ध-संग्रह में उनसे असंगृहीत निर्वाण आयतन-धातु-संग्रह में भी उनसे संगृहीत नहीं होता; रूपस्कन्ध का जो तर्क है वही यहाँ है। इसलिए संग्रहकता का अभाव होने से ऐसे पद असंग्रहक के रूप में नहीं लिए गए हैं।</p>
+<p>निर्वाण सहित 5 स्कन्धों के समुदाय वाले अव्याकृत धर्म आदि में तो असंग्रहकता ही नहीं है: ऐसा कोई धर्म नहीं जिसके लिए वे स्कन्ध-संग्रह में असंग्रहक हों। स्वयं का अंश और अपने अंश का सभाग धर्म भी अपने द्वारा असंगृहीत नहीं होता।</p>
+<p>वेदनास्कन्ध आदि को लिया गया है, क्योंकि जो धर्म उनसे असंगृहीत हैं, उनके संग्रहक बनने की अगली अपेक्षा पूरी होती है।</p>
+<h4>धर्मायतन के एक अंश और पूरे धर्मायतन का भेद</h4>
+<p>अट्ठकथा कहती है: “जो धर्म धर्मायतन से संगृहीत हैं।” इस वाक्य को संग्रहक वाले तकनीकी अर्थ में नहीं कह सकते। धर्मायतन भिन्न स्कन्धों और निर्वाण का समुदाय है; उससे कोई धर्म किसी संग्रह में संगृहीत नहीं होता। स्कन्ध-संग्रह में वह स्वयं अपना संग्रहक नहीं है; आयतन-धातु-संग्रह में भी उसकी संग्रहकता नहीं है। यह नय पहले दिखाया गया है।</p>
+<p>इसलिए यहाँ अर्थ है: जो धर्म धर्मायतन की गणना में गिने गए हैं।</p>
+<p>अट्ठकथा के “जो… लिए गए हैं” का आशय है कि निम्न पदों को छोड़कर चयन हुआ है:</p>
+<ol>
+<li>ऋद्धिपाद आदि, जो धर्मायतन के एक अंश को विज्ञान के साथ मिश्रित दिखाते हैं;</li>
+<li>रूपस्कन्ध आदि, जो स्थूलरूप के साथ मिश्रित अंश दिखाते हैं;</li>
+<li>विज्ञानस्कन्ध और चक्षु-आयतन आदि, जो धर्मायतन को बिल्कुल नहीं दिखाते;</li>
+<li>धर्मायतन आदि, जो पूरा धर्मायतन दिखाते हैं।</li>
+</ol>
+<p>शेष ऐसे पद लिए गए हैं जो किसी दूसरे आयतन से अमिश्रित धर्मायतन का एक अंश दिखाते हैं।</p>
+<p>तृतीय नय के असंगृहीत से संगृहीत पदों की व्याख्या समाप्त।</p>
+<h3 id="section-3">4. चतुत्थनय: सङ्गहितेनसङ्गहितपदवण्णना — संगृहीत के द्वारा संगृहीत का नय</h3>
+<p>द्वितीय-तृतीय नय तीन संग्रहों में संग्रहण-असंग्रहण की अलग-अलग प्रवृत्ति से ‘संगृहीत से असंगृहीत’ और ‘असंगृहीत से संगृहीत’ कहे गए थे। चौथे-पाँचवें नय उस प्रकार नहीं हैं। चौथा केवल संग्रहण की प्रवृत्ति से और पाँचवाँ केवल असंग्रहण की प्रवृत्ति से बताया गया है।</p>
+<p>इसलिए चौथे-पाँचवें में संग्रहण की अलग प्रवृत्तियों का वह भेद न रखकर संगृहीत अथवा असंगृहीत विशेष धर्म को आधार बनाया गया है। यहाँ पहले किसी से संगृहीत धर्म द्वारा जो दूसरा विशेष धर्म फिर संगृहीत है, उसी के संग्रह पर प्रश्नोत्तर है।</p>
+<p>उसी चयन को दिखाने के लिए कहा गया: “समुदयसत्य से जो धर्म स्कन्ध… संग्रह से संगृहीत हैं, उन धर्मों से जो धर्म स्कन्ध… संग्रह से संगृहीत हैं…”।</p>
+<h4>तीनों संग्रहों में संग्रहकता की अपेक्षा</h4>
+<p>यहाँ उन पदों को संग्रहक के रूप में नहीं उठाया गया जिनमें किसी संग्रह में संग्रहकता का अभाव है:</p>
+<ul>
+<li>रूपस्कन्ध, विज्ञानस्कन्ध, धर्मायतन और दुःखसत्य आदि तीनों संग्रहों में संग्रहक नहीं हैं;</li>
+<li>चक्षु-आयतन आदि आयतन और धातु—दो संग्रहों में संग्रहक नहीं हैं;</li>
+<li>वेदना आदि स्कन्ध, निरोधसत्य और जीवितेन्द्रिय आदि स्कन्ध-संग्रह में संग्रहक नहीं हैं;</li>
+<li>चक्षुर्विज्ञानधातु आदि धातु-संग्रह में संग्रहक नहीं हैं।</li>
+</ul>
+<p>जो तीनों संग्रहों में संग्रहक हैं, उन्हें यहाँ लिया गया है, क्योंकि उनमें उक्त अभाव नहीं है। उनके द्वारा संगृहीत धर्म भी अपने संग्रहक के संग्रहक अवश्य होते हैं; फिर उसी के संग्रह को पूछना और उत्तर देना है।</p>
+<h4>‘एक स्कन्ध से’ का अर्थ फिर गणना है</h4>
+<p>अट्ठकथा में ‘पूरे स्कन्ध आदि पद से’ का अर्थ पूरे विभाग को कहने वाले रूपस्कन्ध आदि पद से है। आगे जो कहा गया—“जो अपने संग्रहक को संगृहीत करके फिर उसी से संग्रह को प्राप्त हो”—उसमें ‘उस स्कन्ध आदि पद से’ सम्बन्ध जोड़ना चाहिए। वह सम्बन्ध न जोड़कर “ऐसा कोई दूसरा संगृहीत धर्म है ही नहीं” नहीं कहा जा सकता।</p>
+<p>किसी धर्म से जो संगृहीत हुआ, फिर उसी के द्वारा उसी का संग्रह यहाँ नहीं पूछा गया। न स्वयं उसी धर्म का संग्रह पूछा गया है; उसके द्वारा संगृहीत हुए धर्म का पूछा गया है।</p>
+<p>वेदना और शब्द जिस तरह पूरे एक स्कन्ध अथवा पूरे एक आयतन हैं, सूक्ष्मरूप वैसा नहीं है। वह स्कन्ध और आयतन का अंश ही है। इसलिए अट्ठकथा ने ‘सूक्ष्मरूप का एक अंश’ न कहकर ‘सूक्ष्मरूप’ कहा। हर उदाहरण में ‘दूसरे से अमिश्रित’ भी जोड़ना चाहिए।</p>
+<p>जो कहा गया कि “उसी को जो धर्म स्कन्ध आदि रूप में संगृहीत करते हैं, उन्हें ध्यान में रखकर…”—उसे भी वैसे ही नहीं कह सकते। यहाँ संगृहीत से संगृहीत धर्म का फिर उसी संगृहीत धर्म द्वारा संग्रह नहीं पूछा गया है; केवल उसका संग्रह पूछा गया है।</p>
+<p>इसलिए ‘एक स्कन्ध से’ का अर्थ एक स्कन्ध की गणना से ही है, संग्रहक से नहीं। एक स्कन्ध अपने अंश का संग्रहक नहीं होता।</p>
+<p>चतुर्थ नय के संगृहीत से संगृहीत पदों की व्याख्या समाप्त।</p>
+<h2 id="section-4">संक्षिप्त भावार्थ</h2>
+<p>एक अंश का समान विभाग में होना पूरे समुदाय का वैसा होना नहीं बन जाता। धर्मायतन में सूक्ष्मरूप, वेदना आदि और निर्वाण आते हैं; केवल सूक्ष्मरूप के कारण पूरे रूपस्कन्ध को उन सभी का संग्रहक मानना तृतीय नय को गलत समझना होगा।</p>
+<p>चतुर्थ नय में चयन का क्रम फिर बदलता है। पहले संग्रहक से धर्म चुना जाता है और उससे फिर दूसरा धर्म; अन्त में पूछा जाता है कि चुना हुआ धर्म किस गणना में आता है। उस अन्तिम गणना को फिर किसी संग्रहक की तीसरी क्रिया मान लेने से एक अनावश्यक सम्बन्ध जुड़ जाएगा।</p>
+<h2 id="section-5">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>वेदना आदि 3 स्कन्ध:</strong> यहाँ वेदना, संज्ञा और संस्कार हैं; विज्ञान अलग है। धर्मायतन में विज्ञान शामिल नहीं है।</li>
+<li><strong>विपरीत कथन का निषेध:</strong> तृतीय नय के आरम्भ में कुछ सम्बन्धों में न संग्रह, न असंग्रह कहा जा सकता है। केवल संग्रह का निषेध देखकर असंग्रह अवश्य है, ऐसा नहीं मानना चाहिए।</li>
+<li><strong>‘केवल संग्रह’ का अर्थ:</strong> चौथे नय के अन्तिम प्रश्न में उत्तर का साधन स्कन्ध आदि की गणना है। पहले के चयन में संग्रहक का कार्य और अन्तिम गणना अलग चरण हैं।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-pp">Tipitaka.app</a>। मूल: <a href="../originals/03-tika-ap-pp.md#p48">सहेजी गई पाली</a>। स्रोत-सीमा: p48–p55, अर्थात <code>[48,56)</code>।
+स्रोत SHA-256: <code>0a569a48341c394ea78333f952aa1242707065735fecad63ffa5a1edc013e205</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="006-dutiya-naya-cayana-samapana.html"><small>← पिछला पाठ</small><span>द्वितीय नय का समापन: किन पदों का चयन होता है और क्यों</span></a><a class="next" rel="next" href="008-pancama-naya-asangahita.html"><small>अगला पाठ →</small><span>पंचम नय: असंगृहीत से असंगृहीत और वही पद की सीमा</span></a><a class="up" href="index.html">पञ्चप्रकरण-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

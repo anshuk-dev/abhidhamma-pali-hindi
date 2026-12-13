@@ -6,7 +6,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
 | 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
-| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 4 |
+| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 8 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
@@ -344,9 +344,13 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Pañcapakaraṇa-mūlaṭīkā
 
-अगला स्रोत p37; शेष अनुवाद जारी।
+अगला स्रोत p62; शेष अनुवाद जारी।
 
 1. [ग्रन्थारम्भ: मारों का भञ्जन और धातुकथा नाम का आशय](hindi/tika-ap-pp/001-dhatukatha-gantharambha.md) — p0–p7।
 2. [मातिका: वर्गीकरण के नय और उनके प्रवेश-द्वार](hindi/tika-ap-pp/002-dhatukatha-matika-nayamukha.md) — p8–p20।
 3. [मातिका का समापन: संग्रह के अर्थ और चित्तोत्पादों का सामान्य धर्म](hindi/tika-ap-pp/003-dhatukatha-matika-cittuppada.md) — p21–p25।
 4. [प्रथम नय: स्कन्धों का संग्रह और प्रतीत्यसमुत्पाद के पद](hindi/tika-ap-pp/004-dhatukatha-pathama-naya.md) — p26–p36।
+5. [द्वितीय नय: किसी वर्ग में गिनना और संग्रहक होना](hindi/tika-ap-pp/005-dutiya-naya-ganana-sangahaka.md) — p37–p41।
+6. [द्वितीय नय का समापन: किन पदों का चयन होता है और क्यों](hindi/tika-ap-pp/006-dutiya-naya-cayana-samapana.md) — p42–p47।
+7. [तृतीय और चतुर्थ नय: असंगृहीत से संगृहीत और पुनः संग्रह](hindi/tika-ap-pp/007-tatiya-catuttha-naya.md) — p48–p55।
+8. [पंचम नय: असंगृहीत से असंगृहीत और वही पद की सीमा](hindi/tika-ap-pp/008-pancama-naya-asangahita.md) — p56–p61।
