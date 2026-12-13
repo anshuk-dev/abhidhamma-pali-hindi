@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 104 |
+| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 108 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -126,9 +126,9 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 100. [आन्तरिक–बाह्य आलम्बन और आकिञ्चञ्ञायतन का विशेष ग्रहण](hindi/tika-ap-dhs/100-ajjhatta-akincanna-vipaka.md) — p702–p706।
 101. [दुक-अर्थोद्धार: सहोत्पत्ति की गणना और ग्रंथ का समापन](hindi/tika-ap-dhs/101-dukatthuddhara-samapana.md) — p707–p721।
 
-### Vibhaṅga-mūlaṭīkā
+### Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā
 
-अगला स्रोत p1093; शेष अनुवाद जारी।
+विभंग-मूलटीका पूरी: p0–p1151। विभंग-अनुटीका p1152–p2218 अभी शेष; अगला स्रोत p1152।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -234,3 +234,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 102. [आलस्य, छल और मान के सूक्ष्म भेद](hindi/tika-ap-vbh/102-alasya-kuhana-mana.md) — p1021–p1050।
 103. [द्विक और त्रिक में क्लेशों का विवेचन](hindi/tika-ap-vbh/103-dvika-trika-klesa.md) — p1051–p1071।
 104. [चतुष्क से षट्क: तृष्णा, बन्धन और दृष्टि](hindi/tika-ap-vbh/104-catukka-pancaka-chakka.md) — p1072–p1092।
+105. [सप्तक से दशक: बहाने, निर्णय और मिथ्या विमुक्ति](hindi/tika-ap-vbh/105-sattaka-atthaka-navaka-dasaka.md) — p1093–p1114।
+106. [‘मैं हूँ’ और ‘इसके कारण मैं हूँ’: तृष्णा का विस्तार](hindi/tika-ap-vbh/106-tanha-vicarita-samapana.md) — p1115–p1121।
+107. [धर्महृदय: समग्र संग्रह, धातु और उत्पादक कर्म](hindi/tika-ap-vbh/107-dhammahadaya-sangaha-kamma.md) — p1122–p1133।
+108. [आयु, उपपत्ति और परिज्ञा; मूलटीका का समापन](hindi/tika-ap-vbh/108-ayu-parinna-mulatika-samapana.md) — p1134–p1151।

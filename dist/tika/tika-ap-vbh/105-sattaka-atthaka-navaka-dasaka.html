@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>सप्तक से दशक: बहाने, निर्णय और मिथ्या विमुक्ति · सप्तक से दशक: बहाने, निर्णय और मिथ्या विमुक्ति</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">सप्तक से दशक: बहाने, निर्णय और मिथ्या विमुक्ति</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>सप्तक से दशक: बहाने, निर्णय और मिथ्या विमुक्ति</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-105-sattaka-atthaka-navaka-dasaka.html">संबंधित मूल पाली</a><a href="documents/105-sattaka-atthaka-navaka-dasaka.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">(7.) सप्तकनिर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">(8.) अष्टकनिर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-4">(9.) नवकनिर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-5">(10.) दशकनिर्देश की व्याख्या</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">(7.) सप्तकनिर्देश की व्याख्या</h3>
+<p>62 दृष्टियों में इनसे भिन्न कोई दूसरा सप्तक नहीं है। इसलिए यहाँ 7 उच्छेदवादों को ही उस नाम से न कहकर “7 दृष्टियाँ” कहा गया है।</p>
+<p><strong>सप्तकनिर्देश की व्याख्या समाप्त।</strong></p>
+<h3 id="section-3">(8.) अष्टकनिर्देश की व्याख्या</h3>
+<h4>आलस्य का कारण और उसका बहाना</h4>
+<p>“मुझे कोई काम करना पड़ेगा…” आदि सोचकर पीछे हटने के ढंग से उत्पन्न होने वाले चित्त ‘कौसीद्य के कारण’ हैं। अथवा स्वयं कौसीद्य ही दूसरे कौसीद्य का कारण बनता है; इस अर्थ में कौसीद्य को ही ‘कौसीद्य के कारण’ समझना चाहिए।</p>
+<p>“मानो माष का ढेर हो”—इस पद की एक व्याख्या में ‘आचित’ का अर्थ भीगा हुआ और ‘मञ्ञे’ का अर्थ ‘जैसे’ लिया गया है। इसी आशय से “भीगे हुए माष के समान” अर्थ स्पष्ट किया गया है। अथवा इसका अर्थ माष के ढेर के समान है।</p>
+<h4>दूसरी बात लाकर प्रश्न से बचना</h4>
+<p>‘फरति’ का अर्थ छूता है, टकराता है।</p>
+<p>“दूसरे कारण से”—जैसे किसी से कहा जाए: “आज तुमने विकाल में भोजन किया; इसलिए तुमने आपत्ति की है।” वह उत्तर दे: “कल मैंने उचित समय पर भोजन किया था; इसलिए मैंने आपत्ति नहीं की।” इस प्रकार दूसरा, अनुपयुक्त कारण लाकर वह उस उचित कारण को ढक देता है जिस पर प्रश्न किया गया था।</p>
+<p>पूछे हुए विषय से बात को बाहर इस तरह ले जाना कि वह उस विषय पर टिकने ही न पाए, बात को मोड़ देना और बिखेर देना—यह ‘बाहर की ओर हटाना’ है।</p>
+<h4>असंज्ञी आत्मा का मत</h4>
+<p>‘असञ्ञीवादी’ कहकर व्यक्तियों के माध्यम से उनकी दृष्टियाँ बताई गई हैं। अथवा जिन अभिनिवेशों के आधार पर वे आत्मा को असंज्ञी कहते हैं, वे अभिनिवेश ही ‘असञ्ञीवाद’ हैं। ‘अरूपसमापत्ति-निमित्त’ आकाश आदि हैं।</p>
+<p><strong>अष्टकनिर्देश की व्याख्या समाप्त।</strong></p>
+<h3 id="section-4">(9.) नवकनिर्देश की व्याख्या</h3>
+<p>यहाँ दसवें का उल्लेख नहीं है। इसीलिए कहा गया है कि “ये केवल सत्त्वों के विषय में उत्पन्न होने के अनुसार बताए गए हैं।”</p>
+<h4>सुख का विवेक और तृष्णा का निर्णय</h4>
+<p>‘सुखविनिश्चय’ का अर्थ यह तय करना है कि कौन-सा सुख अपनाने योग्य है और कौन-सा नहीं। ‘भीतर का सुख’ अपनाने योग्य नैष्क्रम्य-सुख है।</p>
+<p>“विनिश्चय के 2 भेद हैं”—यह कथन निम्न गाथा के निर्देश में आया है:</p>
+<blockquote>
+<p>लोक में जिसे सुखद और असुखद कहते हैं,
+उसी पर आश्रित होकर इच्छा उत्पन्न होती है।
+रूपों में नष्ट होना और होना देखकर,
+लोक का प्राणी निर्णय करता है।</p>
+</blockquote>
+<p>यह गाथा सुत्तनिपात 873 और महानिद्देस 102 में है।</p>
+<p>“यहाँ विनिश्चय कहा गया है”—इस विभंगपाली में जो छन्दराग के प्रत्यय होने के कारण ‘विनिश्चय’ शब्द से कहा गया है, वही सक्कपञ्ह में भी इच्छा के उद्गम के रूप में ‘वितर्क’ शब्द से आया है (दीघनिकाय 2.357)। इस प्रकार यह दिखाया गया है कि वितर्क ही वह विनिश्चय है और यहाँ उसी को लिया गया है।</p>
+<p>‘बलवान् निश्चय’ का अर्थ प्रबल तृष्णा के द्वारा आलम्बन को निश्चित करके पकड़ लेना है।</p>
+<h4>मान को ‘संखत’ क्यों कहा गया?</h4>
+<p>दूसरे धर्म भी संस्कृत—प्रत्ययों से बने हुए—हैं। फिर भी “मैं”, “मैं हूँ” के रूप में मान का यह गढ़ा जाना विशेष प्रबल है; इसलिए मान को ‘संखत’ कहा गया है। अथवा श्रेष्ठता आदि के अनुसार “मैं हूँ” कहकर अपने को गढ़ लेना ही यहाँ ‘संखत’ है।</p>
+<p>“मैं होऊँगा” आदि रूप में चलने की प्रवृत्ति तृष्णा और दृष्टि में विशेष रूप से होती है। इसलिए उन्हें भी हिलने-डुलने आदि के रूप में बताया गया है।</p>
+<p><strong>नवकनिर्देश की व्याख्या समाप्त।</strong></p>
+<h3 id="section-5">(10.) दशकनिर्देश की व्याख्या</h3>
+<h4>उपाय-सोच और पुनर्विचार में छिपा मोह</h4>
+<p>जाल फेंकने की व्यवस्था आदि में कुशल होने की कल्पना ‘उपायचिन्ता’ है। उसके गलत होने को ढकते हुए जिस रूप में मोह चलता है, उसे “उपायचिन्ता के रूप में उत्पन्न मोह” समझना चाहिए।</p>
+<p>किए जा चुके पाप में दोष न देखते हुए चलने वाली संज्ञा अथवा संकल्प ‘प्रत्यवेक्षण’ है। उसके गलत होने को ढकने वाला, उसी ढंग से चलने वाला मोह; अथवा उसमें दोष न देखना—यह “प्रत्यवेक्षण के रूप में उत्पन्न मोह” है।</p>
+<p>‘विमुक्त होने की संज्ञा’ अधिमान से संयुक्त धारणा है। अथवा तीर्थिकों का अपनी दृष्टि के अनुसार अपने को मुक्त समझना है।</p>
+<p>कुछ आचार्य “मैं मुक्त हूँ” के रूप में उत्पन्न अकुशल चित्त को ‘मिथ्याविमुक्ति’ कहते हैं। लेकिन जब कोई किसी अवस्था को फल की तरह विमुक्त मानता है, तब उस दृष्टि-संयुक्त चित्त में दृष्टि को ‘मिथ्याज्ञान’ और समाधि को ‘मिथ्याविमुक्ति’ कहना उपयुक्त हो सकता है।</p>
+<p><strong>दशकनिर्देश की व्याख्या समाप्त।</strong></p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>यहाँ संख्या के आधार पर बने वर्गों की पद-व्याख्या आगे बढ़ती है। आलस्य केवल निष्क्रियता नहीं रहता; वह अपने लिए आगे भी निष्क्रिय रहने का कारण बना सकता है। प्रश्न से बचने वाला व्यक्ति उत्तर देने के बजाय ऐसा तथ्य सामने लाता है जो असली प्रश्न को छूता ही नहीं।</p>
+<p>‘विनिश्चय’ हर प्रसंग में ज्ञानपूर्ण विवेक नहीं है। इस अकुशल क्रम में वही वितर्क तृष्णा के लिए विषय तय करता है। इसी तरह योजनाबद्ध काम करना, पीछे मुड़कर सोचना या अपने को मुक्त समझना—इन नामों से ही सही ज्ञान सिद्ध नहीं होता; यहाँ उनके भीतर मिथ्यात्व ढकने वाले मोह और दृष्टि की जाँच की गई है।</p>
+<h2 id="section-7">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>कौसीद्य:</strong> यहाँ मन का प्रयास से पीछे हटना है। टीका उसके कारण बने चित्तोत्पाद और पहले आलस्य से पैदा होने वाले अगले आलस्य—दोनों व्याख्याएँ देती है।</li>
+<li><strong>माष:</strong> उड़द। उपमा में भीगे माष का भारीपन और माष का ढेर—दो अर्थ दिए गए हैं।</li>
+<li><strong>मिथ्याविमुक्ति:</strong> पहले कुछ आचार्यों का मत है; उसके बाद टीकाकार दृष्टि और समाधि के कार्य अलग करके एक अधिक उपयुक्त सम्भावना बताता है। इस दूसरे कथन को निर्विवाद अंतिम सिद्धान्त नहीं बनाया गया है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p1093">सहेजी गई पाली</a>। स्रोत-सीमा: p1093–p1114, अर्थात <code>[1093,1115)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="104-catukka-pancaka-chakka.html"><small>← पिछला पाठ</small><span>चतुष्क से षट्क: तृष्णा, बन्धन और दृष्टि</span></a><a class="next" rel="next" href="106-tanha-vicarita-samapana.html"><small>अगला पाठ →</small><span>‘मैं हूँ’ और ‘इसके कारण मैं हूँ’: तृष्णा का विस्तार</span></a><a class="up" href="index.html">विभंग-मूलटीका एवं अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

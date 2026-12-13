@@ -726,7 +726,7 @@
     {
       "order": 2,
       "key": "tika-ap-vbh",
-      "title": "Vibhaṅga-mūlaṭīkā",
+      "title": "Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā",
       "saved": true,
       "source_total": 2219,
       "source_sha256": "bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762",
@@ -1460,9 +1460,49 @@
           "source_from": 1072,
           "source_to": 1093,
           "status": "translated"
+        },
+        {
+          "file": "hindi/tika-ap-vbh/105-sattaka-atthaka-navaka-dasaka.md",
+          "title": "सप्तक से दशक: बहाने, निर्णय और मिथ्या विमुक्ति",
+          "source_from": 1093,
+          "source_to": 1115,
+          "status": "translated"
+        },
+        {
+          "file": "hindi/tika-ap-vbh/106-tanha-vicarita-samapana.md",
+          "title": "‘मैं हूँ’ और ‘इसके कारण मैं हूँ’: तृष्णा का विस्तार",
+          "source_from": 1115,
+          "source_to": 1122,
+          "status": "translated"
+        },
+        {
+          "file": "hindi/tika-ap-vbh/107-dhammahadaya-sangaha-kamma.md",
+          "title": "धर्महृदय: समग्र संग्रह, धातु और उत्पादक कर्म",
+          "source_from": 1122,
+          "source_to": 1134,
+          "status": "translated"
+        },
+        {
+          "file": "hindi/tika-ap-vbh/108-ayu-parinna-mulatika-samapana.md",
+          "title": "आयु, उपपत्ति और परिज्ञा; मूलटीका का समापन",
+          "source_from": 1134,
+          "source_to": 1152,
+          "status": "translated"
         }
       ],
-      "translated_to": 1093
+      "translated_to": 1152,
+      "parts": [
+        {
+          "title": "विभंग-मूलटीका",
+          "source_from": 0,
+          "source_to": 1152
+        },
+        {
+          "title": "विभंग-अनुटीका",
+          "source_from": 1152,
+          "source_to": 2219
+        }
+      ]
     },
     {
       "order": 3,

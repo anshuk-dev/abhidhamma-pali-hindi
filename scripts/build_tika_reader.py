@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'tika'
 NOTE = 'टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग'
 TITLES = [
-    'धम्मसंगणी-मूलटीका', 'विभंग-मूलटीका', 'पञ्चप्रकरण-मूलटीका',
+    'धम्मसंगणी-मूलटीका', 'विभंग-मूलटीका एवं अनुटीका', 'पञ्चप्रकरण-मूलटीका',
     'धम्मसंगणी-अनुटीका', 'पञ्चप्रकरण-अनुटीका',
     'अभिधम्मावतारो–नामरूपपरिच्छेदो', 'अभिधम्मत्थसंगहो',
     'अभिधम्मावतार-पुराणटीका', 'अभिधम्ममातिकापाळि',
@@ -113,6 +113,19 @@ def build_tika(out):
         body = (f'<div class="introduction"><p>{html.escape(b["title"])}</p><p class="publication-status">{state}</p>'
                 f'<p>पूरा मूल सुरक्षित है। {theme.devanagari(len(chapters))} हिंदी पाठ उपलब्ध; '
                 f'{theme.devanagari(cursor)} / {theme.devanagari(b["source_total"])} स्रोत-स्थान अनूदित।</p></div>')
+        if b.get('parts'):
+            part_rows = []
+            part_cursor = 0
+            for part in b['parts']:
+                start, end = part['source_from'], part['source_to']
+                assert start == part_cursor < end <= b['source_total']
+                done = max(0, min(cursor, end) - start)
+                status = 'पूरा' if done == end - start else 'जारी' if done else 'शेष'
+                part_rows.append(f'<li>{html.escape(part["title"])}: {status} — '
+                                 f'{done} / {end - start} स्रोत-स्थान।</li>')
+                part_cursor = end
+            assert part_cursor == b['source_total']
+            body += '<section aria-label="संग्रह के अलग ग्रंथ"><h2>इस संग्रह के ग्रंथ</h2><ul>' + ''.join(part_rows) + '</ul></section>'
         if chapters:
             body += f'<div class="start-reading"><a class="primary-link" href="{chapters[0]["reader"]}">हिंदी पढ़ें</a></div>' + search(rows)
         body += (f'<nav class="reading-nav" aria-label="मूल स्रोत"><a href="../originals/{quote(original.name)}" download>पूरा मूल पाली Markdown</a>'
