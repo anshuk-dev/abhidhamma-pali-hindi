@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 128 |
+| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 132 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā
 
-अगला स्रोत p1318; शेष अनुवाद जारी।
+अगला स्रोत p1358; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -258,3 +258,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 126. [क्षण-क्षण परिवर्तन की युक्ति और लक्षणों का भेद — विभंग-अनुटीका](hindi/tika-ap-vbh/126-khana-parivatta-lakkhana.md) — p1293–p1297।
 127. [निर्वाण को केवल अभाव मानने की परीक्षा: आगम का आधार — विभंग-अनुटीका](hindi/tika-ap-vbh/127-nibbana-abhava-agama.md) — p1298–p1310।
 128. [निर्वाण, चार मार्ग और अभाववाद की तार्किक परीक्षा — विभंग-अनुटीका](hindi/tika-ap-vbh/128-nibbana-eka-aneka-yutti.md) — p1311–p1317।
+129. [आयतन का समापन और 6 धातुओं में 18 का संग्रह — विभंग-अनुटीका](hindi/tika-ap-vbh/129-dhatu-chakka-sangaha.md) — p1318–p1331।
+130. [धातुओं के उदाहरण, मोती और वेदना का फैलना — विभंग-अनुटीका](hindi/tika-ap-vbh/130-dhatu-loha-mutta-vedana.md) — p1332–p1339।
+131. [कर्मपथ, धातु का अर्थ और मनोधातु के प्रत्यय — विभंग-अनुटीका](hindi/tika-ap-vbh/131-dhatu-manodhatu-paccaya.md) — p1340–p1349।
+132. [एक चक्षु, अनेक वर्ण और मनोधातु की सीमा — विभंग-अनुटीका](hindi/tika-ap-vbh/132-samudita-vanna-manodhatu.md) — p1350–p1357।
