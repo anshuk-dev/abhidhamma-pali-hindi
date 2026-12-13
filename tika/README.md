@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 182 |
+| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 186 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā
 
-अगला स्रोत p1844; शेष अनुवाद जारी।
+अगला स्रोत p1889; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -312,3 +312,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 180. [उत्पन्न, अनुशय और मार्ग-प्रहाण: सम्यक्प्रधान का समापन](hindi/tika-ap-vbh/180-uppanna-anusaya-magga-samapana.md) — p1818–p1825।
 181. [ऋद्धिपाद: सिद्धि, उपाय और वीर्य के दो उल्लेख](hindi/tika-ap-vbh/181-iddhipada-nirutti-viriya.md) — p1826–p1830।
 182. [ऋद्धिपाद: सामान्य और विशेष अर्थ, नयों की गणना तथा समापन](hindi/tika-ap-vbh/182-iddhipada-bheda-naya-samapana.md) — p1831–p1843।
+183. [बोध्यङ्ग: संसार में ठहरना, आयूहन और आमिष](hindi/tika-ap-vbh/183-bojjhanga-patitthana-amisabhava.md) — p1844–p1851।
+184. [बोध्यङ्ग: ज्ञान के विषय, पर्यायगत प्रयोग और वोस्सग्ग](hindi/tika-ap-vbh/184-bojjhanga-pariyaya-vossagga.md) — p1852–p1865।
+185. [मार्गाङ्ग: विरति का कार्य और प्रश्नों की विधि](hindi/tika-ap-vbh/185-magganga-virati-panhavibhaga.md) — p1866–p1873।
+186. [ध्यान-विभंग: शिक्षा, भिक्षु-पद और शील की भूमिका](hindi/tika-ap-vbh/186-jhana-sikkha-bhikkhu-sila.md) — p1874–p1888।
