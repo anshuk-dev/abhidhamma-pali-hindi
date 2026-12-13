@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>जागरण-अभ्यास और दैनिक क्रियाओं में सम्प्रजन्य · जागरण-अभ्यास और दैनिक क्रियाओं में सम्प्रजन्य</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">जागरण-अभ्यास और दैनिक क्रियाओं में सम्प्रजन्य</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>जागरण-अभ्यास और दैनिक क्रियाओं में सम्प्रजन्य</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-089-jagariya-sampajanna.html">संबंधित मूल पाली</a><a href="documents/089-jagariya-sampajanna.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">निद्देसवण्णना — विस्तृत निर्देश की व्याख्या, आगे</a></li><li class="toc-h2"><a href="#section-3">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-4">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">निद्देसवण्णना — विस्तृत निर्देश की व्याख्या, आगे</h3>
+<h4>जागरण-अभ्यास और निद्रा की पहचान</h4>
+<p>चित्त को आवरणकारी धर्मों से शुद्ध करने की भावना ही जागरण-अभ्यास है। इसी आधार पर ‘भावना’ कहा गया है।</p>
+<p>‘निद्रा का परिग्रहण करने वाला’ वह है जो इस प्रकार पहचानता है: “यह निद्रा है; इसके पहले और इसके बाद यह नहीं है; यह इसका प्रत्यय है”—आदि। ‘युक्त’ का अर्थ प्रयत्न आरम्भ करने वाला है। सातत्य और निपुणता को प्रवृत्त करता हुआ जागरण-अभ्यास में लगा रहता है—इस तरह वाक्य का सम्बन्ध दिखाया गया है।</p>
+<h4>लौकिक विपश्यना में सभी साधना-वर्ग एक साथ क्यों नहीं गिने गए?</h4>
+<p>‘लौकिक में भी… कहा है’ वाला कथन इस आशय से समझना चाहिए: विपश्यना-भावना में सतिपट्ठान आदि एक ही आलम्बन में साथ प्रवृत्त नहीं होते। जो इन्द्रिय और बल प्रवृत्त होते हैं, वे भी बोध्यङ्गों में ही समाहित हैं।</p>
+<p>प्रीति-सम्बोध्यङ्ग के उल्लेख से उसके उपनिश्रय बने श्रद्धा-इन्द्रिय और श्रद्धा-बल भी ग्रहण किए जा चुके हैं, क्योंकि कहा गया है: “श्रद्धा के उपनिश्रय से प्रामोद्य”—संयुत्तनिकाय 2.23। विपश्यना-क्षण में मार्ग के अङ्ग भी 5 ही प्रवृत्त होते हैं।</p>
+<h4>सम्प्रजन्य के 4 प्रकार</h4>
+<p>चारों ओर से, सम्यक् अथवा सम रूप से प्रयोजन आदि को जानना ‘सम्पजान’ है; वही सम्प्रजन्य है। ‘इससे’ का आशय है कि सम्प्रजन्य स्मृति से सम्प्रयुक्त है। इसलिए संक्षिप्त निर्देश में अलग न कही गई स्मृति भी विस्तृत निर्देश में ‘स्मृतिमान’ पद से कही गई है।</p>
+<ul>
+<li><strong>सार्थक-सम्प्रजन्य:</strong> प्रयोजनयुक्त आगे बढ़ने आदि की क्रियाओं को ठीक जानना।</li>
+<li><strong>साप्पाय-सम्प्रजन्य:</strong> इसी प्रकार उनकी उपयुक्तता को ठीक जानना।</li>
+<li><strong>गोचर-सम्प्रजन्य:</strong> आगे बढ़ने आदि की क्रियाएँ भिक्षाटन के गोचर में हों या कहीं और, कर्मस्थानरूपी गोचर को छोड़े बिना उसमें सम्प्रजन्य बनाए रखना।</li>
+<li><strong>असम्मोह-सम्प्रजन्य:</strong> आगे बढ़ने आदि में सम्मोह न होना ही सम्प्रजन्य है।</li>
+</ul>
+<h4>वचन मानना और कर्मस्थान को प्रधान रखना</h4>
+<p>श्रावक के प्रसंग में ‘2 बातें’ का अर्थ वचन मानने या न मानने की बात है: ऐसी दोहरी बात पहले कभी नहीं की गई थी। आशय है: “मैं वचन मानता ही हूँ। इसलिए आज्ञा सुगमता से स्वीकार करने वाला होने के कारण उत्तर देता हूँ।”</p>
+<p>‘कर्मस्थान को ही प्रधान बनाकर’ का अर्थ है कर्मस्थान को अग्र, मुख्य रखकर। इससे दिखाया गया है कि आगे बताए जाने वाले “पात्र भी अचेतन है…” आदि कर्मस्थान को, अथवा जिस कर्मस्थान को पहले से सँभालता आ रहा है उसे, छोड़े बिना कार्य करना है।</p>
+<p>‘इसलिए’ का सम्बन्ध “धर्मकथा करनी ही चाहिए—ऐसा कहते हैं” से जोड़ना चाहिए। ‘भय में’ से शत्रु-सेना आदि का भय अभिप्रेत है। ‘शेष स्थान’ वह स्थान है जहाँ यवागू ग्रहण नहीं की गई है।</p>
+<p>‘खड़े रहना और चंक्रमण ही’ का कथन अधिष्ठान किए जाने वाले ईर्यापथों के अनुसार है। इसका अर्थ भोजन आदि के समय अनिवार्य बैठने की क्रिया का भी निषेध नहीं है।</p>
+<h4>बाहिय दारुचीरिय को दिया गया संक्षिप्त उपदेश</h4>
+<p>दारुचीरिय स्थविर ने इतने ही उपदेश से अर्हत्त्व साक्षात् किया:</p>
+<blockquote>
+<p>“इसलिए, बाहिय, तुम्हें ऐसा सीखना चाहिए: देखे हुए में केवल देखा हुआ होगा; सुने हुए में केवल सुना हुआ; अनुभव किए हुए में केवल अनुभव किया हुआ; जाने हुए में केवल जाना हुआ।</p>
+<p>जब तुम्हारे लिए ऐसा होगा, तब, बाहिय, तुम ‘उससे’ नहीं होगे। जब तुम ‘उससे’ नहीं होगे, तब तुम ‘वहाँ’ नहीं होगे। जब तुम ‘वहाँ’ नहीं होगे, तब न यहाँ होगे, न परे और न दोनों के बीच। यही दुःख का अन्त है।” — उदान 10।</p>
+</blockquote>
+<h4>पैर की गति के अलग चरण</h4>
+<p>कुछ ‘व्यतिहरण’ उस पार्श्वगत गति को कहते हैं जिससे ठूँठ आदि बचाए जाते हैं, अथवा टिके हुए पैर से बचते हुए दूसरा पैर आगे जाता है।</p>
+<p>दूसरी व्याख्या में टिके हुए पैर तक लाना ‘अतिहरण’ और उससे आगे ले जाना ‘व्यतिहरण’ है। इन दोनों का यह भी अन्तर है। ‘अवीचि’ का अर्थ बिना अन्तराल के है।</p>
+<h4>इन्द्रिय-वीथि और मनोद्वार में राग का अन्तर</h4>
+<p>“पहले जवन में भी… नहीं होता”—यह कथन पञ्चविज्ञान-वीथि में ‘स्त्री’ या ‘पुरुष’ मानकर राग आदि न होने को लेकर है।</p>
+<p>उस वीथि में आवर्जन और व्यवस्थान के अयोनिशः होने से इष्ट स्त्री-रूप आदि में लोभ तथा अनिष्ट में प्रतिघ उत्पन्न होता है। लेकिन मनोद्वार में ‘स्त्री’ या ‘पुरुष’ मानकर राग आदि होता है। उसका मूल पञ्चद्वार-जवन है; अथवा पहले कहे भवङ्ग आदि का पूरा क्रम है।</p>
+<p>इस प्रकार मनोद्वार-जवन के मूल के अनुसार ‘मूल-परिज्ञा’ कही गई है। ‘आगन्तुकता’ और ‘अल्पकालिकता’ पञ्चद्वार-जवन की ही नई उत्पत्ति और क्षणिक अल्पता के अनुसार हैं। ‘मणिसर्प’ सिंहलद्वीप में पाई जाने वाली एक सर्पजाति है—ऐसा कहते हैं। ‘चलन’ का अर्थ कम्पन है।</p>
+<h4>भोजन की क्रिया को समझना</h4>
+<p>‘अतिहरण करता है’ का अर्थ मुख तक लाता है। ‘व्यतिहरण करता है’ का अर्थ वहाँ से पेट तक ले जाता है; अथवा पेट में गए आहार को एक ओर ले जाता है। ‘गीलापन सँभालता है’ का अर्थ वायु आदि से अत्यधिक सूखने न देना है।</p>
+<p>‘आभुजति’ का अर्थ आहार की खोज, निगलना, पचने या न पचने आदि का आवर्जन करता है, उन्हें जानता है। उस-उस ज्ञान को सिद्ध करने वाला ही प्रयोग ‘सम्यक् प्रयोग’ कहा गया है।</p>
+<p>अथवा “सम्यक् प्रतिपत्ति के अनुसार भीतर ‘आत्मा’ नाम का कोई खाने वाला नहीं है” आदि का जानना ‘आभुजन’ है।</p>
+<p>‘अस्थान’ मनुष्यों या अमनुष्यों के अधिकार में आया अनुपयुक्त स्थान है—खेत, देवायतन आदि। ‘तुम्ब से’ का अर्थ बाँस की नली आदि जलपात्र से है। ‘उसे’ का संकेत बाहर फेंके गए पानी की ओर है।</p>
+<h4>चलना, सोना, जागना और मौन</h4>
+<p>‘गए हुए में’ का अर्थ चलने में है। पहले आगे बढ़ने और लौटने के उल्लेख में चलने के भीतर शरीर को आगे-पीछे ले जाना कहा गया था। यहाँ चलना स्वयं ग्रहण किया गया है। अथवा इनका अन्तर आगे बताया जाने वाला है।</p>
+<p>‘इतने से’ का आशय है: केवल इतना कह देने से कि 4 ईर्यापथ कर्मस्थान छोड़े बिना प्रवृत्त होते हैं, गोचर-सम्प्रजन्य स्पष्ट नहीं होता।</p>
+<p>“इस तरह सोने में कर्मस्थान अस्पष्ट रह जाता है”—इसका अर्थ है कि केवल चलने, खड़े रहने और बैठने की प्रवृत्तियों का परिग्रहण करने वाले के लिए सोने में प्रवृत्त होने वाली स्थितियाँ स्पष्ट नहीं होतीं।</p>
+<p>काय आदि की क्रियाओं में प्रवृत्त होने तथा आवर्जनरूपी क्रिया से उत्पन्न होने के कारण जवन, अथवा 6 द्वारों की पूरी प्रवृत्ति, ‘क्रियामय प्रवृत्ति’ कहलाती है। दूसरा ध्यान वाक्-संस्कार से रहित होने के कारण ‘मौन’ कहा जाता है।</p>
+<h4>अभ्यास-स्थान और ‘सिर धोना’</h4>
+<p>‘उपासना-स्थान’ धनुर्धरों के अभ्यास-स्थान की तरह साधना के प्रशिक्षण और कर्मस्थान के अभ्यास का स्थान है। इसी अर्थ को दिखाने के लिए ‘योगपथ’ कहा गया है।</p>
+<p>‘सिर धोता है’ से इच्छा की दासता से मुक्त होना ज्ञापित किया गया है। अथवा मिथ्या प्रतिपत्ति करने वालों द्वारा डाली गई अपयश की धूल धोना अभिप्रेत है।</p>
+<h2 id="section-3">संक्षिप्त भावार्थ</h2>
+<p>जागरण-अभ्यास में केवल नींद कम करना नहीं, आवरणकारी धर्मों से चित्त शुद्ध करने की भावना और निद्रा की स्थिति पहचानना अभिप्रेत है। सम्प्रजन्य भी क्रिया का नाम जानने तक सीमित नहीं है: प्रयोजन, उपयुक्तता, साधना के गोचर की रक्षा और असम्मोह—इनके कार्य अलग हैं।</p>
+<p>देखने के उदाहरण में टीका एक सूक्ष्म भेद रखती है। इन्द्रिय-वीथि में इष्ट-अनिष्ट रूप से लोभ या प्रतिघ उठ सकता है; इससे वहाँ ‘स्त्री’ या ‘पुरुष’ की संज्ञा के साथ वही प्रक्रिया होने का निष्कर्ष नहीं निकलता। उस ग्रहण का मनोद्वारगत विस्तार अलग है। इसी तरह भोजन में ज्ञात होती क्रियाओं और उनके भीतर किसी स्थायी भोक्ता की कल्पना का भेद रखा गया है।</p>
+<p>अभ्यास के निर्देशों को उनकी सीमा में पढ़ना भी आवश्यक है। खड़े रहने और चंक्रमण का विशेष नियम भोजन के समय बैठने की अस्वीकृति नहीं है। ‘मौन’ का तकनीकी उदाहरण दूसरे ध्यान का है; और क्रियामय प्रवृत्ति कहने से हर जवन अभिधम्म का क्रिया-चित्त नहीं बन जाता।</p>
+<h2 id="section-4">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>बाहिय के उपदेश में ‘उससे’ और ‘वहाँ’:</strong> मूल के <code>na tena</code> और <code>na tattha</code> को संक्षिप्त रूप में रखा गया है। यहाँ उद्धरण उनका विस्तृत सम्बन्ध नहीं खोलता; अतिरिक्त व्याख्या को बुद्धवचन बनाकर नहीं जोड़ा गया है।</li>
+<li><strong>क्रियामय और क्रिया-चित्त:</strong> पहला यहाँ काय आदि की क्रिया और आवर्जन से जुड़ी प्रवृत्ति का कथन है। उसे कुशल-अकुशल-विपाक से अलग तकनीकी क्रिया-चित्त-वर्ग का पर्याय मानने से मूल का दायरा बदल जाएगा।</li>
+<li><strong>निद्रा का परिग्रहण:</strong> निद्रा, उससे पहले-बाद की प्रवृत्ति और उसके प्रत्यय पहचानने की चर्चा है। इस छोटे निर्देश को जागते रहने की अवधि का नया सार्वभौमिक नियम नहीं बनाया गया है।</li>
+<li><strong>यवागू:</strong> पतला पकाया हुआ अन्न-पेय। इस पद का उल्लेख भिक्षाटन के प्रसंग के विशेष स्थान को पहचानने के लिए है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p779">सहेजी गई पाली</a>। स्रोत-सीमा: p779–p797, अर्थात <code>[779,798)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="088-jhana-sikkha-sila.html"><small>← पिछला पाठ</small><span>ध्यानविभंग की शुरुआत: शिक्षा, भिक्खुभाव और शील-संवर</span></a><a class="next" rel="next" href="090-jhana-niddesa-samapana.html"><small>अगला पाठ →</small><span>ध्यान के शेष निर्देश, अरूप समापत्तियाँ और अध्याय का समापन</span></a><a class="up" href="index.html">विभंग-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
