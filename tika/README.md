@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 124 |
+| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 128 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā
 
-अगला स्रोत p1286; शेष अनुवाद जारी।
+अगला स्रोत p1318; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -254,3 +254,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 122. [वर्गीकरण का विस्तार और चित्तवीथियों का सम्बन्ध — विभंग-अनुटीका](hindi/tika-ap-vbh/122-abhidhamma-vaddhana-vithi.md) — p1254–p1262।
 123. [उपनिश्रय, स्पर्श-विज्ञान का सम्बन्ध और स्कन्धविभंग का समापन — विभंग-अनुटीका](hindi/tika-ap-vbh/123-upanissaya-phassa-vinnana.md) — p1263–p1275।
 124. [आयतनों के नाम, उनकी संख्या और देशना का क्रम — विभंग-अनुटीका](hindi/tika-ap-vbh/124-ayatana-nama-krama.md) — p1276–p1285।
+125. [आयतनों की धर्मता, अनित्यता और अनात्म — विभंग-अनुटीका](hindi/tika-ap-vbh/125-ayatana-anicca-dukkha-anatta.md) — p1286–p1292।
+126. [क्षण-क्षण परिवर्तन की युक्ति और लक्षणों का भेद — विभंग-अनुटीका](hindi/tika-ap-vbh/126-khana-parivatta-lakkhana.md) — p1293–p1297।
+127. [निर्वाण को केवल अभाव मानने की परीक्षा: आगम का आधार — विभंग-अनुटीका](hindi/tika-ap-vbh/127-nibbana-abhava-agama.md) — p1298–p1310।
+128. [निर्वाण, चार मार्ग और अभाववाद की तार्किक परीक्षा — विभंग-अनुटीका](hindi/tika-ap-vbh/128-nibbana-eka-aneka-yutti.md) — p1311–p1317।

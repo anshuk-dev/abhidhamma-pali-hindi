@@ -1,0 +1,24 @@
+# मूल पाली — आयतनों की धर्मता, अनित्यता और अनात्म — विभंग-अनुटीका
+
+संबंधित टीका-अंश; रोमन पाली।
+
+<span class="unit-anchor" id="p1286"></span>
+**Tato**ti hadayavatthubhedato. Yañhi hadayavatthuṃ nissāya ekaṃ manoviññāṇaṃ pavattati, na tadeva nissāya aññaṃ pavattati. **Niddesavasenā**ti saṅkhepavitthāraniddesavasena. **Yojetabbaṃ** ‘‘kusalasamuṭṭhānaṃ kusalasamuṭṭhānassa sabhāga’’ntiādinā.
+
+<span class="unit-anchor" id="p1287"></span>
+**Sabhāvo**ti visayivisayabhāvo, tadabhinibbattiyañca yogyatā. **Kāraṇasamatthatā**ti kāraṇabhūtā samatthatā paccayabhāvo. **Dvārādibhāvo**ti dvārārammaṇe dvāravuttibhāvo. **Imasmiṃ atthe**ti anantaraṃ vuttaatthe. **Yasmā**ti yāya dhammatāya yena dvārādibhāvena kāraṇabhūtena. **Sambhavanavisesana**nti kiriyāya parāmasanamāha. **Yaṃ** sambhavanaṃ, dhammatāvesāti attho. **Rittakānevā**ti dhuvādibhāvarittakāneva. Visamādīsu ajjhāsayo etesanti visamādiajjhāsayāni, visamādiajjhāsayāni viya hontīti **visamādiajjhāsayāni,** cakkhādīni. **Visamabhāva…pe… vanabhāvehī**ti visamabhāvādisannissitaahiādisadisupādinnadhammehi cakkhādīhi, vanasannissitamakkaṭasadisena cittena ca abhiramitattā. **Vanabhāvo**ti hi vanajjhāsayoti attho.
+
+<span class="unit-anchor" id="p1288"></span>
+**Purimantavivittatā**ti pubbabhāgaviraho. Uppādato purimakoṭṭhāso hi idha purimanto. **Aparante**ti aparabhāge, bhaṅgato uddhanti attho. Udayabbayaparicchinno hi sabhāvadhammo. Yaṃ sandhāya  vuttaṃ ‘‘anidhānagatā bhaggā, puñjo natthi anāgate’’ti (mahāni. 10). **Sadā abhāvo**ti na sadā abhāvapatiṭṭhāpanaṃ sabbakālampi natthīti, atha kho udayabbayaparicchinnattā sadābhāvapaṭikkhepoti āha **‘‘aniccalakkhaṇa’’**nti. **Sabhāvavijahana**nti bhaṅgappattimāha. Viparivattanaṃ uppādajarāvatthāhi santānaṃ vinā na vikārāpattīti āha **‘‘santānavikārāpatti vā’’**ti.
+
+<span class="unit-anchor" id="p1289"></span>
+**Jātidhammatādīhī**ti jātijarābyādhimaraṇādisabhāvatāhi. **Aniṭṭhatā**ti na iṭṭhatā, dukkhatāti attho. **Purimaṃ sāmaññalakkhaṇa**nti ‘‘paṭipīḷanaṭṭhenā’’ti pubbe sāmaññato vuttaṃ dukkhalakkhaṇaṃ. Paccayavasena dukkhanākārena pavattamānānaṃ sabhāvadhammānaṃ dukkhanaṃ puggalasseva vasena dukkhamatāti āha **‘‘puggalassa pīḷanato dukkhama’’**nti. **Dukkhavacana**nti ‘‘dukkha’’nti satthu vacanaṃ.
+
+<span class="unit-anchor" id="p1290"></span>
+**‘‘Natthi etassa vasavattako’’**ti iminā natthi etassa attāti anattāti imamatthaṃ dasseti, **‘‘nāpi idaṃ vasavattaka’’**nti iminā pana na attāti anattāti. **Attano**ti niyakajjhattaṃ sandhāya vadati. **Parasmi**nti tato aññasmiṃ. **Parassa ca attanī**ti etthāpi eseva nayo. **Taṃ etassa natthī**ti taṃ yathāvuttaparaparikappitaṃ vasavattakaṃ etassa cakkhādino natthi, etena catukoṭikasuññatāya saṅgaho daṭṭhabbo. ‘‘Suññaṃ taṃ tena vasavattanākārenā’’ti iminā ubhayathāpi avasavattanaṭṭhe dassitabbe tattha tāva ekaṃ dassetuṃ **‘‘parassā’’**tiādiṃ vatvā puna **‘‘atha vā’’**tiādinā itaraṃ dasseti. Sāmi eva sāmiko, na sāmiko **assāmiko**ti evaṃ atthe gayhamāne ‘‘assāmikato’’ti padassa suññavisesanatāya payojanaṃ natthi. **Kāmakāriya**nti yathākāmakaraṇīyaṃ. **Avasavattanatthaṃ visesetvā dasseti** samāsadvayatthasaṅgahato.
+
+<span class="unit-anchor" id="p1291"></span>
+Sasantāne dhammānaṃ visadisuppatti idha bhāvasaṅkantigamanaṃ nāmāti āha **‘‘santatiyaṃ bhāvantaruppattiyevā’’**ti. Tathā visadisuppattiyaṃ purimākāravigamo pakatibhāvavijahananti āha **‘‘santatiyā yathāpavattākāravijahana’’**nti. Bhavatīti vā bhāvo, avatthāviseso, tassa saṅkamanaṃ **bhāvasaṅkanti**. Sabhāvadhammo hi uppādakkhaṇaṃ ṭhitikkhaṇañca patvā bhijjatīti uppādāvatthāya jarāvatthaṃ, tato bhaṅgāvatthaṃ saṅkamatīti vuccati. Tathā saṅkamato ca attalābhakkhaṇato uddhaṃ jarāmaraṇehi taṃsabhāvapariccāgo pakatibhāvavijahananti khaṇavasena cetaṃ yojetabbaṃ. **Pubbāparavasenā**ti  ca khaṇānaṃ pubbāparavasenāti attho sambhavati. **Ekatthattā**ti  samānādhikaraṇattā, na pana visesanavisesitabbabhāvānaṃ ekattā. ‘‘Cakkhuṃ anicca’’nti vutte ‘‘aniccaṃ cakkhu’’ntipi vuttameva hotīti ‘‘yaṃ cakkhu, taṃ aniccaṃ, yaṃ aniccaṃ, taṃ cakkhu’’nti āpannamevāti āha **‘‘aniccānaṃ sesadhammānampi cakkhubhāvo āpajjatī’’**ti.
+
+<span class="unit-anchor" id="p1292"></span>
+**Tehi ca** aniccadukkhalakkhaṇehi ca **anattalakkhaṇameva visesena dassitaṃ** ‘‘yadaniccaṃ, taṃ dukkhaṃ, yaṃ dukkhaṃ, tadanattā’’tiādīsu (saṃ. ni. 3.15, 45, 76, 85; 2.4.1, 2; paṭi. ma. 2.10) viya. **Dosalakkhaṇākāranidassanattho**ti dosassa lakkhitabbākāranidassanattho. **Evaṃ dukkhenā**ti evaṃ nānappakārena akkhirogādidukkhena ābādhatāya. **Anattalakkhaṇadīpakāna**nti anattatāpaññāpanassa jotakānaṃ upāyabhūtānaṃ. Na hi ghaṭabhedakaṇṭakavedhādivasena labbhamānā aniccadukkhatā sattānaṃ ekantato anattatādhigamahetū honti. Paccayapaṭibaddhatāabhiṇhasampaṭipīḷanādivasena pana labbhamānā honti. Tathā hi cakkhādīni kammādimahābhūtādipaccayapaṭibaddhavuttīni, tato eva ahutvā sambhavanti, hutvā paṭiventīti aniccāni, abhiṇhasampaṭipīḷitattā dukkhāni, evaṃbhūtāni ca avasavattanato anattakānīti pariggahe ṭhitehi samupacitañāṇasambhārehi passituṃ sakkā.
