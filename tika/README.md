@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 177 |
+| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 182 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā
 
-अगला स्रोत p1797; शेष अनुवाद जारी।
+अगला स्रोत p1844; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -307,3 +307,8 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 175. [कायानुपश्यना: अभ्यास-गणना, रूप की सीमा और समापन](hindi/tika-ap-vbh/175-kaya-rupa-pariccheda-samapana.md) — p1755–p1775।
 176. [वेदना और चित्त की अनुपश्यना: व्यवहार और वास्तविक विवेचन](hindi/tika-ap-vbh/176-vedana-citta-anupassana.md) — p1776–p1785।
 177. [धर्मानुपश्यना का नीवरण-पर्व: मनस्कार, मैत्री और संशय](hindi/tika-ap-vbh/177-dhammanupassana-nivarana.md) — p1786–p1796।
+178. [बोध्यङ्ग-पर्व और सतिपट्ठान-विभंग का समापन](hindi/tika-ap-vbh/178-bojjhanga-satipatthana-samapana.md) — p1797–p1809।
+179. [सम्यक्प्रधान: योग्य प्रयत्न, धर्मच्छन्द और विशेष व्रत](hindi/tika-ap-vbh/179-sammappadhana-chanda-vatta.md) — p1810–p1817।
+180. [उत्पन्न, अनुशय और मार्ग-प्रहाण: सम्यक्प्रधान का समापन](hindi/tika-ap-vbh/180-uppanna-anusaya-magga-samapana.md) — p1818–p1825।
+181. [ऋद्धिपाद: सिद्धि, उपाय और वीर्य के दो उल्लेख](hindi/tika-ap-vbh/181-iddhipada-nirutti-viriya.md) — p1826–p1830।
+182. [ऋद्धिपाद: सामान्य और विशेष अर्थ, नयों की गणना तथा समापन](hindi/tika-ap-vbh/182-iddhipada-bheda-naya-samapana.md) — p1831–p1843।
