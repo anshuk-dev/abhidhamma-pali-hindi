@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>कायानुपश्यना का निर्देश और अभ्यास सीखने की कुशलता · कायानुपश्यना का निर्देश और अभ्यास सीखने की कुशलता</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">कायानुपश्यना का निर्देश और अभ्यास सीखने की कुशलता</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>कायानुपश्यना का निर्देश और अभ्यास सीखने की कुशलता</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-079-kayanupassana-uggaha.html">संबंधित मूल पाली</a><a href="documents/079-kayanupassana-uggaha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">कायानुपस्सनानिद्देसवण्णना — कायानुपश्यना के विस्तृत निर्देश की व्याख्या</a></li><li class="toc-h2"><a href="#section-3">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-4">आवश्यक पारिभाषिक टिप्पणी</a></li><li class="toc-h2"><a href="#section-5">अनुवाद-संबंधी अनिश्चितता</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">कायानुपस्सनानिद्देसवण्णना — कायानुपश्यना के विस्तृत निर्देश की व्याख्या</h3>
+<h4>‘सभी प्रकार’ कहने की सीमा</h4>
+<p>‘सभी प्रकार’ कहने में संक्षिप्त निर्देश में दिखाई गई आन्तरिक आदि अनुपश्यनाओं के प्रकार समाहित हैं। उन्हीं के अन्तर्गत 14 प्रकार, कायगतासति-सुत्त में केश आदि के वर्ण-कसिण को आलम्बन बनाकर बताए गए 4 ध्यानों के प्रकार, तथा लौकिक आदि प्रकार भी आते हैं; इसलिए वे भी समाहित हैं।</p>
+<p>विस्तृत निर्देश में केवल एक प्रकार का निर्देश उदाहरण के रूप में किया गया है। ‘सभी प्रकार’ का विशेष उल्लेख इसलिए भी है कि बाहरी मतों में कुछ अंश की सम्भावना होती है।</p>
+<h4>त्वचा से घिरा शरीर</h4>
+<p>‘चारों ओर से त्वचा द्वारा सीमित’ कहने पर प्रश्न हो सकता है: “केश, लोम और नख त्वचा से घिरे नहीं हैं; और त्वचा स्वयं भी तो है?”</p>
+<p>ऐसा होने पर भी काय का अधिकांश भाग त्वचा से सीमित है। इसलिए काय का त्वचा से सीमित होना नकारा नहीं जाता; इसी आधार पर ऐसा कहा गया है।</p>
+<p>“जिसकी सीमा त्वचा है, वह त्वचा-पर्यन्त है”—इस कथन में शरीर का एक अंश बनी त्वचा भी समाहित है। केश आदि उससे सम्बद्ध हैं और उनकी जड़ें उसके भीतर प्रविष्ट हैं; इसलिए वे भी त्वचा-पर्यन्त हैं। इस प्रकार 32 आकारों का पूरा समूह, अर्थात पूरा काय, त्वचा-पर्यन्त कहा गया है।</p>
+<p>‘अनेक प्रकार की अशुचि से भरा हुआ’ कहा गया है। वे प्रकार कौन-से हैं? जिन रूपों में अशुचि को अनेक प्रकार का बताया गया है, उन्हें ही “केश, लोम…” आदि से खोला गया है। इसी अर्थ को स्पष्ट करते हुए अट्ठकथा कहती है: “ये केश आदि आकार हैं।” ‘आकार’ और ‘प्रकार’ का यहाँ एक ही अर्थ है।</p>
+<h4>बैठकी, सीखने की कुशलता और पाठ का क्रम</h4>
+<p>बैठे हुए व्यक्ति में जब तक स्थिर बैठे रहने से उत्पन्न दुःख नहीं उठता, अथवा जब तक वह उठ नहीं जाता, तब तक की अवधि एक ‘बैठकी’ है।</p>
+<p>जिस विधि से सीखने में कुशलता होती है, उस 7 प्रकार की विधि को ‘उग्गह-कौशल’ कहते हैं। अथवा उस विधि से उत्पन्न ज्ञान इस नाम से कहा जाता है।</p>
+<p>मस्तिष्क में पृथ्वी-धातु की प्रधानता है; इसलिए उसे करीष के बाद पाठ-क्रम में जोड़ने की बात कही गई है।</p>
+<p>यहाँ “मांस… वृक्क… केश” के क्रम में वृक्क-पञ्चक आदि का पहले अनुलोम स्वाध्याय कहा गया है। फिर प्रतिलोम स्वाध्याय पहले के समूहों से जोड़कर बताया गया है। आगे जिस स्वाध्याय में अलग से 3 पञ्चाह और पूर्ववर्ती समूहों के साथ मिलाकर 3 पञ्चाह, अर्थात कुल 6 पञ्चाह कहे जाएँगे, उनके आदि और अन्त को दिखाने के लिए यह क्रम बताया गया है। अनुलोम-प्रतिलोम स्वाध्याय में प्रतिलोम स्वाध्याय ही अन्त में होता है। अथवा इसे स्वाध्याय का एक अन्य प्रकार भी समझ सकते हैं।</p>
+<p>‘हाथ की शृंखला’ से अँगुलियों की पंक्ति अभिप्रेत है। ‘लक्षण का प्रतिवेध’ अशुभ-लक्षण का अथवा धातु-लक्षण का प्रतिवेध है।</p>
+<p>‘सभाग-परिच्छेद’ में ‘सभाग’ का अर्थ अपना भाग है। अपने भाग से होने वाला सीमांकन सभाग-परिच्छेद है। आशय है नीचे, ऊपर और चारों ओर की सीमाओं से, तथा अपने ही समूह के अन्य केशों आदि से सीमित होना।</p>
+<h4>साधारणता और ध्यान का आलम्बन</h4>
+<p>‘धातुविभंग’—मज्झिमनिकाय 3.342 आदि—पुक्कुसाति-सुत्त है।</p>
+<p>‘साधारण रूप से’ कहने से ही अर्थ पूरा हो सकता था। उसके साथ ‘सर्व’ का उल्लेख इसलिए है कि वर्ण-कसिण की पद्धति से यह 4 ध्यानों वाले शमथ में भी सामान्यतः लागू होता है।</p>
+<p>‘जिसमें उतरना है और जिसे छोड़ना है’ का आशय है अपनाए जाने और छोड़े जाने वाले मार्ग।</p>
+<p>‘बाहर के नानाविध आलम्बन’ में यह भी समझना चाहिए कि कायानुपश्यना छोड़कर केश आदि को शुभ आदि के रूप में ग्रहण किया जाए, तो वे केश आदि भी यहाँ बाहर के नानाविध आलम्बन हैं।</p>
+<p>“जहाँ-जहाँ आवाज की गई, वहीं-वहीं उठना”—वानर के दृष्टान्त का आशय यह है कि पहले की तरह एक जगह आवाज होने पर वह क्रम से सभी ताड़ों पर उतरता-उठता हुआ अन्तिम ताड़ या आरम्भ के ताड़ तक नहीं जाता। अब जिस-जिस जगह आवाज की जाती है, वह उसी-उसी जगह से उठता है।</p>
+<h4>अधिचित्त और समाधि-निमित्त</h4>
+<p>‘अधिचित्त’ से शमथ-विपश्यना का चित्त अभिप्रेत है। ‘अनुयुक्त’ का अर्थ है उसमें लगा हुआ, प्रयत्नपूर्वक उसकी भावना करने वाला।</p>
+<p>‘समाधि-निमित्त’ पहचान के आकार से स्वयं समाधि है। “मन में करना चाहिए” का अर्थ है चित्त में करना, उत्पन्न करना चाहिए। अथवा समाधि का कारण बना आलम्बन समाधि-निमित्त है; तब अर्थ है उस आलम्बन का आवर्जन करना चाहिए।</p>
+<p>‘सम्भावना है’ वाले कथन में ‘है’ पद शेष समझना चाहिए। “वह चित्त कौसीद्य की ओर जा सकता है” का आशय है: ऐसा होने का कारण उपस्थित है। अथवा उस मनसिकार को ही कारण मानकर कथन जोड़ें: “वह मनसिकार चित्त को कौसीद्य की ओर ले जा सकता है।”</p>
+<p><strong>पाठगत कठिनाई वाला वाक्य:</strong> उद्धृत पद है—“और भंगुर नहीं।” उसके बाद के सहेजे गए व्याख्यावाक्य में कर्मण्यभाव को प्राप्त होने से ‘भंग होने का स्वभाव’ अर्थ आता है। उद्धरण के निषेध और इस व्याख्या का सम्बन्ध स्पष्ट नहीं है; दोनों को बदलने के बजाय कठिनाई नीचे अलग दी गई है।</p>
+<h4>स्वर्णकार का दृष्टान्त और साक्षात्करण की योग्यता</h4>
+<p>‘आलिम्पेति’ का अर्थ है अग्नि प्रज्वलित करता है, जलाता है।</p>
+<p>‘वह प्रयोजन’ आभूषण का रूप तैयार करने वाला प्रयोजन है। ‘उसका’ से स्वर्णकार अभिप्रेत है: वह प्रयोजन पूरा होता है, सिद्ध होता है। अथवा ‘उसका’ का सम्बन्ध सुवर्ण से है, और अर्थ यह है कि स्वर्णकार उस सुवर्ण से वह प्रयोजन प्राप्त करता है।</p>
+<p>‘अभिज्ञा से साक्षात्करणीय’ से इद्धिविध आदि ज्ञान द्वारा साक्षात् किया जाने वाला इद्धिविध आदि का प्रत्यक्ष अनुभव अभिप्रेत है।</p>
+<p>जिसके पास प्रत्यक्षता है, वह ‘साक्षी’ है। साक्षी होने की योग्यता ‘सक्खिभब्बता’ है—अर्थात साक्षी बन सकना।</p>
+<p>अथवा वह साक्षी भी है और योग्य भी, इसलिए ‘सक्खिभब्ब’ है। वह इद्धिविध आदि के योग्य है और उनमें साक्षी है। इस अवस्था का नाम ‘सक्खिभब्बता’ है; वह इसे प्राप्त करता है।</p>
+<p>‘आयतन में’ का अर्थ है पूर्वहेतु आदि कारण के विद्यमान होने पर।</p>
+<h4>चित्त को उत्साहित करना</h4>
+<p>‘शीतीभाव’ निर्वाण है, अथवा क्लेशजन्य सन्ताप का उपशम।</p>
+<p>‘सम्पहंसित करता है’ का अर्थ है: सम ढंग से प्रवृत्त चित्त को उसकी उसी प्रवृत्ति के विषय में प्रज्ञा से सन्तुष्ट और उत्साहित करता है।</p>
+<p>अथवा जब चित्त नीरस होकर भावना में प्रवेश नहीं करता, तब जन्म आदि संवेग के विषयों का प्रत्यवेक्षण करके उसे उत्साहित करता है, उसकी प्रेरणा जगाता है।</p>
+<h2 id="section-3">संक्षिप्त भावार्थ</h2>
+<p>कायानुपश्यना की एक पद्धति बताने का अर्थ बाकी सभी पद्धतियों को उससे बाहर करना नहीं है। टीका पहले इस दायरे को स्पष्ट करती है, फिर शरीर के सीमांकन और अभ्यास सीखने के क्रम की सूक्ष्म व्याख्या देती है। केश आदि को शुभ रूप में ग्रहण करना और उन्हीं का कायानुपश्यना के विषय के रूप में उपयोग करना भी अलग है; वस्तु वही होने से साधना का ढंग स्वतः वही नहीं हो जाता।</p>
+<p>अभ्यास की कुशलता में पाठ का क्रम, स्मरण, प्रतिवेध और चित्त की दशा पहचानना, सभी आते हैं। समाधि-निमित्त का अर्थ स्वयं समाधि भी हो सकता है और उसका सहायक आलम्बन भी। चित्त को उत्साहित करने के प्रसंग में संतुलित प्रवृत्ति को पुष्ट करना और भावना में न लगते चित्त को संवेग से प्रेरित करना, दोनों अलग स्थितियाँ रखी गई हैं।</p>
+<h2 id="section-4">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>पञ्चाह:</strong> 5 दिनों की अवधि। 3 पञ्चाह 15 दिन और 6 पञ्चाह 30 दिन हैं। यहाँ अलग अभ्यास और पहले के समूहों के साथ संयुक्त अभ्यास, दोनों का क्रम है।</li>
+<li><strong>उग्गह-कौशल:</strong> साधना का विषय ठीक तरह सीखने की विधि, अथवा उससे उत्पन्न ज्ञान। इसे आगे आने वाले प्रतिवेध का पर्याय नहीं बनाया गया है।</li>
+<li><strong>सक्खिभब्बता:</strong> साक्षी बन सकने की योग्यता; अथवा साक्षी और समर्थ होने की संयुक्त अवस्था। दोनों व्युत्पत्तियाँ मूल में हैं।</li>
+</ul>
+<h2 id="section-5">अनुवाद-संबंधी अनिश्चितता</h2>
+<p>स्रोत p612 में <code>Na ca pabhaṅgū</code>—‘और भंगुर नहीं’—के बाद <code>kammaniyabhāvūpagamanena ca pabhijjanasabhāvanti attho</code> है। बाद के वाक्य में भंग होने के स्वभाव का सकारात्मक रूप आता है। <a href="https://digital-buddhism.com/pi/tipitaka/tipitaka-abh02t-tik6-xml">एक अन्य उपलब्ध पाली पाठ</a> में भी यही शब्दक्रम मिलता है; इससे कोई सुधरा पाठ सिद्ध नहीं होता।</p>
+<p>उद्धृत पद और चित्त के कर्मण्य होने के प्रसंग से सम्भावित आशय है कि चित्त टूटकर बिखरने वाला नहीं रहता। लेकिन व्याख्यावाक्य में निषेध का अनुवर्तन मानना पड़ेगा या कोई पाठगत समस्या है, इसका यहाँ निश्चय नहीं किया गया है। मूल में अपने आप ‘न’ जोड़कर या ‘च’ बदलकर अनुवाद निश्चित नहीं बनाया गया है।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p603">सहेजी गई पाली</a>। स्रोत-सीमा: p603–p615, अर्थात <code>[603,616)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="078-kaya-vedana-uddesa.html"><small>← पिछला पाठ</small><span>काय का विश्लेषण और वेदना आदि की अनुपश्यना</span></a><a class="next" rel="next" href="080-kaya-pariccheda-bhavana-samapana.html"><small>अगला पाठ →</small><span>काय का परिच्छेद, भावना की तैयारी और कायानुपश्यना का समापन</span></a><a class="up" href="index.html">विभंग-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

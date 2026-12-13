@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 76 |
+| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 80 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā
 
-अगला स्रोत p571; शेष अनुवाद जारी।
+अगला स्रोत p647; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -206,3 +206,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 74. [मातिका का समापन और अकुशल-निर्देश: पद का विस्तार तथा स्व-प्रत्यय का निषेध](hindi/tika-ap-vbh/074-matika-samapana-akusala.md) — p543–p550।
 75. [कुशल, विपाक और अविद्या: कार्य, परिणाम तथा देशना की सीमा](hindi/tika-ap-vbh/075-kusala-vipaka-avijja-bheda.md) — p551–p563।
 76. [कुशलमूलक विपाक और प्रतीत्यसमुत्पादविभंग का समापन](hindi/tika-ap-vbh/076-kusalamulaka-vipaka-samapana.md) — p564–p570।
+77. [सतिपट्ठान के अर्थ, चार अनुपश्यनाएँ और उनका प्रयोजन](hindi/tika-ap-vbh/077-satipatthana-artha-prayojana.md) — p571–p587।
+78. [काय का विश्लेषण और वेदना आदि की अनुपश्यना](hindi/tika-ap-vbh/078-kaya-vedana-uddesa.md) — p588–p602।
+79. [कायानुपश्यना का निर्देश और अभ्यास सीखने की कुशलता](hindi/tika-ap-vbh/079-kayanupassana-uggaha.md) — p603–p615।
+80. [काय का परिच्छेद, भावना की तैयारी और कायानुपश्यना का समापन](hindi/tika-ap-vbh/080-kaya-pariccheda-bhavana-samapana.md) — p616–p646।
