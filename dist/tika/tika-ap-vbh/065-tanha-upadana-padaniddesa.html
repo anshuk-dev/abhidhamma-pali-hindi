@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>तृष्णा और उपादान: वेदना की शर्त तथा पकड़ की दृढ़ता · तृष्णा और उपादान: वेदना की शर्त तथा पकड़ की दृढ़ता</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">तृष्णा और उपादान: वेदना की शर्त तथा पकड़ की दृढ़ता</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>तृष्णा और उपादान: वेदना की शर्त तथा पकड़ की दृढ़ता</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-065-tanha-upadana-padaniddesa.html">संबंधित मूल पाली</a><a href="documents/065-tanha-upadana-padaniddesa.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">तण्हापदनिद्देसवण्णना — तृष्णा पद के निर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">सुख, दुःख और उपेक्षा—तीनों का सम्बन्ध</a></li><li class="toc-h3"><a href="#section-4">‘वुसीमा’ के अर्थ</a></li><li class="toc-h3"><a href="#section-5">उपादानपदनिद्देसवण्णना — उपादान पद के निर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-6">‘प्रायः’ पहले आत्मग्रहण क्यों?</a></li><li class="toc-h3"><a href="#section-7">विषय और आलय</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">तण्हापदनिद्देसवण्णना — तृष्णा पद के निर्देश की व्याख्या</h3>
+<p>‘ममता से’ का अर्थ है प्रिय मानते हुए, अर्थात आस्वादन करने वाली तृष्णा से। इस उपमा में पुत्र की तरह वेदना को समझना चाहिए। दूध आदि की तरह रूप आदि हैं, जो वेदना के प्रत्यय होते हैं। दूध आदि देने वाली धाय की तरह चित्रकार आदि 6 प्रकार के लोग हैं, जो रूप आदि 6 आलम्बन देते हैं।</p>
+<p>उनमें वैद्य रसायन की ओजा—पोषक सार—और उससे उपस्तम्भित जीवित के आधार पर धर्मालम्बन का दाता समझना चाहिए।</p>
+<p>आलम्बन-प्रत्यय उत्पन्न होने वाले धर्म का केवल विषय होता है, उपनिश्रय की तरह उसका उत्पादक नहीं। इसलिए उत्पादक उपनिश्रय के ही अनुसार ‘केवल 1 प्रकार से’ कहा गया है।</p>
+<p>अथवा उपनिश्रय में आलम्बन-उपनिश्रय का संग्रह है। उसके आलम्बन होने से उसी स्वरूप का अन्य आलम्बन-भाव भी सूचित होता है। इसलिए उपनिश्रय के आधार पर ही प्रत्यय होना कहा गया समझना चाहिए।</p>
+<h3 id="section-3">सुख, दुःख और उपेक्षा—तीनों का सम्बन्ध</h3>
+<p>‘अथवा क्योंकि…’ आदि से दिखाया गया है कि केवल विपाक-सुखवेदना ही नहीं, विपाक रूप तीनों वेदनाएँ विशेष रूप से तृष्णा की उपनिश्रय-प्रत्यय हैं। सामान्य रूप से अन्य वेदनाएँ भी हैं।</p>
+<p>“पर उपेक्षा शान्त होने के कारण सुख ही कही गई है”—इसका अभिप्राय है कि उसे और अधिक चाहने के आधार पर वह भी तृष्णा का उपनिश्रय है।</p>
+<p>दूसरी तरह यह भी कहा जा सकता है: अकुशल विपाक बनी उपेक्षा अनिष्ट होने के कारण दुःख में समाहित की जाए; दूसरी उपेक्षा इष्ट होने के कारण सुख में। तब वह दुःख की तरह अथवा सुख की तरह उपनिश्रय होती है।</p>
+<p>“वेदना के प्रत्यय से तृष्णा” कहने पर यह अनुचित परिणाम निकल सकता है कि जिस किसी में वेदना है, उसमें प्रत्यय मौजूद होने से तृष्णा उत्पन्न होगी ही। इसे रोकने के लिए ‘वेदना के प्रत्यय से होने पर भी…’ आदि कहा गया है।</p>
+<p>आपत्ति हो सकती है: “मूल कथन में यह तो नहीं कहा गया कि अनुशय की सहायता वाली वेदना तृष्णा का प्रत्यय होती है। तब अतिप्रसंग को कैसे रोका जा सकता है?”</p>
+<p>उत्तर है: ऐसा नहीं। यह संसार-वट्ट की चर्चा है। अनुशय के बिना वट्ट नहीं होता; इसलिए अर्थतः यही कहा गया है कि अनुशय सहित वेदना ही यहाँ प्रत्यय है।</p>
+<p>अथवा पहले आया “अविद्या के प्रत्यय से” आगे भी लागू है। इससे भी अनुशय सहित वेदना का ही प्रत्यय होना समझ में आता है।</p>
+<p>और “वेदना के प्रत्यय से तृष्णा” में यह नियम समझ आता है कि तृष्णा वेदना पर निर्भर है, वेदना के बिना नहीं। इसका नियम यह नहीं है कि वेदना होने से तृष्णा होती ही है। इसलिए वह अतिप्रसंग है ही नहीं।</p>
+<h3 id="section-4">‘वुसीमा’ के अर्थ</h3>
+<p>‘वुसीमन्त’ का अर्थ है जिसने वास पूरा किया है, जिसने ब्रह्मचर्य का वास पूर्ण कर लिया है।</p>
+<p>अथवा ‘जिसमें वास किया जाता है’ इस अर्थ से मार्ग को ‘वुसि’ कहते हैं। उसमें वास पूर्ण हो चुका है, इसलिए व्यक्ति ‘वुसीमा’ है।</p>
+<p>अथवा वास पूर्णतः समाप्त हो जाने के कारण अग्रफल को ‘वुसि’ कहते हैं। वह जिसमें है, वह ‘वुसीमा’ है।</p>
+<p><strong>तृष्णापदनिर्देश की व्याख्या समाप्त।</strong></p>
+<h3 id="section-5">उपादानपदनिद्देसवण्णना — उपादान पद के निर्देश की व्याख्या</h3>
+<p>“आत्मा शाश्वत है”—यह वाक्य पहले की दृष्टि को ग्रहण करने वाली बाद की दृष्टि का उदाहरण देने के लिए कहा गया है। जैसे बाद की यह दृष्टि पहले वाली को दृढ़ करते हुए पकड़ती है, वैसे ही “दान का फल नहीं है” आदि दृष्टियाँ भी।</p>
+<p>लेकिन आत्मा को पकड़ना आत्मवादोपादान है। इसलिए यह उदाहरण अपने-आप में दृष्ट्युपादान दिखाने वाला नहीं—यह समझना चाहिए।</p>
+<p>अथवा “और लोक भी” में आत्मग्रहण से अलग जो ग्रहण है, वही यहाँ दृष्ट्युपादान है। ‘पहली दृष्टि’ और ‘बाद की दृष्टि’ से उसी का निर्देश समझना चाहिए।</p>
+<p>“धर्मों के संक्षेप और विस्तार में—संक्षेप से तृष्णा की दृढ़ता; संक्षेप से केवल दृष्टि; और विस्तार से…”—इस प्रकार धर्मों के संक्षेप-विस्तार के भीतर से संक्षेप और विस्तार अलग निकाले गए हैं। ‘धर्मसंक्षेपविस्तार में’ का अधिकरण-प्रयोग इसी अलग निर्दिष्ट करने के अर्थ में समझना चाहिए।</p>
+<h3 id="section-6">‘प्रायः’ पहले आत्मग्रहण क्यों?</h3>
+<p>कभी आत्मग्रहण से पहले प्रकृति, अणु आदि का शाश्वत ग्रहण अथवा शरीर का उच्छेदग्रहण हो जाता है। उसके बाद यह आत्मग्रहण होता है कि उनका स्वामी कोई आत्मा है, जो शाश्वत है अथवा नष्ट हो जाता है। इसलिए ‘प्रायः’ कहा गया है।</p>
+<p>अथवा ‘प्रायः पहले आत्मवादोपादान…’ आदि से उस पद का सम्बन्ध लगाना चाहिए।</p>
+<p>प्रतिसन्धि ग्रहण कर चुके व्यक्ति में भव की चाह प्रवृत्त होती ही है। इसलिए भव-राग की जवनवीथि सबसे पहले चलती है। फिर भी “वह भव-राग तृष्णा की दृढ़ता नहीं है”—ऐसा मानते हुए कामोपादान की सबसे पहले उत्पत्ति नहीं कही गई है।</p>
+<p>लेकिन यदि तृष्णा और कामोपादान का भेद ही न किया जाए, तो सारी तृष्णा कामोपादान है। भेद किया जाए, तब भी काम-राग से अलग तृष्णा दृढ़ता को प्राप्त होकर कामोपादान होती है। इसी कारण उसका अरहत्त्वमार्ग से प्रहाण कहा गया है।</p>
+<h3 id="section-7">विषय और आलय</h3>
+<p>उत्पत्ति के स्थान बनने वाले चित्तोत्पाद यहाँ ‘विषय’ हैं। 5 उपादानस्कन्ध आलय हैं। उनमें रमने के कारण प्रजा ‘आलयारामा’ कहलाती है। इसीलिए आलय में उसका रमना अपनी और दूसरे की सन्तति, दोनों में स्पष्ट होता है।</p>
+<p>उपनिश्रय कहने से आलम्बन-उपनिश्रय, अनन्तर-उपनिश्रय और प्रकृति-उपनिश्रय कहे गए हैं। इसलिए अनन्तर-प्रत्यय आदि का भी संग्रह हो जाता है।</p>
+<p><strong>उपादानपदनिर्देश की व्याख्या समाप्त।</strong></p>
+<h2 id="section-8">संक्षिप्त भावार्थ</h2>
+<p>वेदना और तृष्णा के सम्बन्ध में नियम की दिशा सबसे महत्त्वपूर्ण है। तृष्णा वेदना के बिना नहीं, लेकिन वेदना रहते हुए भी तृष्णा का उठना अनिवार्य नहीं। संसार-वट्ट का प्रसंग, अनुशय की स्थिति और अविद्या का आगे लागू होना इस सीमा को समझाते हैं। इसलिए यहाँ वेदना को अपने-आप तृष्णा पैदा कर देने वाला अकेला पर्याप्त कारण नहीं बनाया गया है।</p>
+<p>उपादान की चर्चा में पकड़ का दृढ़ होना और पहले की दृष्टि को बाद की दृष्टि द्वारा मजबूत करना प्रमुख है। फिर भी ‘आत्मा’ को पकड़ने और अन्य दृष्टि को पकड़ने के तकनीकी वर्गों को मिला नहीं देना चाहिए। इसी कारण टीका पहले दिए उदाहरण का प्रयोजन और उसकी सीमा, दोनों बताती है।</p>
+<p>उत्पत्तिक्रम का ‘प्रायः’ भी सभी व्यक्तियों के लिए अनिवार्य क्रम नहीं है। और कामोपादान का विस्तार केवल काम-राग तक सीमित कर देने से उसके अरहत्त्वमार्ग द्वारा प्रहाण का कथन समझ में नहीं आएगा। टीकाकार इसी अन्तर को तृष्णा की दृढ़ता के आधार पर खोलते हैं।</p>
+<h2 id="section-9">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>उपनिश्रय और आलम्बन:</strong> इस अंश में उत्पादक सहारा और केवल विषय होने का भेद बताया गया है; फिर संग्रह की एक दूसरी व्याख्या भी दी गई है। दोनों विकल्प अलग सुरक्षित हैं।</li>
+<li><strong>उपेक्षा:</strong> पहले उसकी शान्तता से चाह का सम्बन्ध बताया है; फिर अकुशल और कुशल विपाक की इष्ट-अनिष्ट दृष्टि से दूसरा विवेचन दिया है। उपेक्षा को हर दशा में दुःख या हर दशा में सुख नहीं बनाया गया है।</li>
+<li><strong>वुसीमा:</strong> ब्रह्मचर्य पूर्ण कर चुके के लिए पद है। मार्ग और अग्रफल के अनुसार उसकी वैकल्पिक व्युत्पत्तियाँ मूल के क्रम से दी गई हैं।</li>
+<li><strong>धर्म-संक्षेप:</strong> प्रसंग में कामोपादान का संक्षिप्त लक्षण तृष्णा की दृढ़ता है; अन्य 3 उपादानों का संक्षेप दृष्टि है। व्याकरण की टिप्पणी इन्हीं को संक्षेप-विस्तार के भीतर से निर्दिष्ट करने की है।</li>
+<li><strong>विषय:</strong> यहाँ उन चित्तोत्पादों का वर्ग है जिनमें उपादान उत्पन्न होता है; हर जगह बाहरी आलम्बन का सामान्य अर्थ न लगाएँ।</li>
+<li><strong>आलय:</strong> इस अंश में 5 उपादानस्कन्ध, जिनमें प्रजा रमती है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p461">सहेजी गई पाली</a>। स्रोत-सीमा: p461–p472, अर्थात <code>[461,473)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="064-phassa-vedana-padaniddesa.html"><small>← पिछला पाठ</small><span>स्पर्श और वेदना: एकवचन, अनेक प्रत्यय और उपनिश्रय</span></a><a class="next" rel="next" href="066-bhava-padaniddesa.html"><small>अगला पाठ →</small><span>भवपदनिर्देश: कर्मभव, उपपत्तिभव और उपादान की प्रत्ययता</span></a><a class="up" href="index.html">विभंग-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

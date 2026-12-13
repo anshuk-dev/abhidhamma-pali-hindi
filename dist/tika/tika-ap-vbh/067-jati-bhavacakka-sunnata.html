@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>जाति, जरा-मरण और भवचक्र: प्रधान कारण तथा शून्यता · जाति, जरा-मरण और भवचक्र: प्रधान कारण तथा शून्यता</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">जाति, जरा-मरण और भवचक्र: प्रधान कारण तथा शून्यता</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>जाति, जरा-मरण और भवचक्र: प्रधान कारण तथा शून्यता</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-067-jati-bhavacakka-sunnata.html">संबंधित मूल पाली</a><a href="documents/067-jati-bhavacakka-sunnata.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">जातिजरामरणादिपदनिद्देसवण्णना — जाति, जरा-मरण आदि पदों की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">भवचक्ककथावण्णना — भवचक्र की चर्चा की व्याख्या</a></li><li class="toc-h3"><a href="#section-4">अनादिता और अविद्या का आरम्भ में कथन</a></li><li class="toc-h3"><a href="#section-5">12 प्रकार की शून्यता</a></li><li class="toc-h3"><a href="#section-6">वेदना में समाप्त प्रथम भवचक्र</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">जातिजरामरणादिपदनिद्देसवण्णना — जाति, जरा-मरण आदि पदों की व्याख्या</h3>
+<p>उपपत्तिभव की उत्पत्ति ही जाति है। इसलिए जाति के प्रत्यय के प्रसंग में ‘उपपत्तिभव नहीं’ कहा गया है।</p>
+<p>लेकिन जाति उत्पन्न होने वाले की जाति है। इसलिए यह भी कहा जा सकता है कि उपपत्तिभव के बिना जाति न होने से उपपत्तिभव जाति का प्रत्यय है। रूप की जाति का पदस्थान भी उत्पन्न होने वाला रूप कहा गया है: “उपचय का पदस्थान उपचित रूप है; सन्तति का पदस्थान निरन्तर प्रवृत्त रूप है”—धम्मसंगणी-अट्ठकथा 641।</p>
+<p>उत्पन्न स्कन्धों का अवमानित अथवा सम्मानित होना ‘हीन–प्रणीतता’ है। ‘आदि’ में सुन्दर और असुन्दर वर्ण आदि का भेद शामिल है। आन्तरिक सन्तान में आने वाले कारण से अलग, इन विशेषों को करने वाला कोई अन्य कारण न होने से ‘आन्तरिक सन्तान में’ कहा गया है।</p>
+<p>‘उस-उस के द्वारा’ का अर्थ ज्ञातियों की विपत्ति आदि, जरा-मरण से अलग दुःखधर्मों के द्वारा है। ‘उपनिश्रयकोटि से’ का अर्थ उपनिश्रय के अंश अथवा उपनिश्रय के सीमित अर्थ से है।</p>
+<p>जो पट्ठान में नहीं आया, लेकिन जिसके होने पर दूसरा होता है और न होने पर नहीं होता, उसे सुत्तान्तिक पद्धति से उपनिश्रय कहते हैं। वही ‘उपनिश्रयकोटि’ कहलाता है।</p>
+<p><strong>जाति-जरा-मरण आदि पदों की व्याख्या समाप्त।</strong></p>
+<h3 id="section-3">भवचक्ककथावण्णना — भवचक्र की चर्चा की व्याख्या</h3>
+<p>‘समित’ का अर्थ साथ जुड़ा हुआ, बिना टूटे चलने वाला है। ‘कामयान’ का अर्थ चाह रहा व्यक्ति है; अथवा काम जिसका यान है, वह कामयान है। ‘रुप्पति’ का अर्थ यहाँ शोक से पीड़ित होता है।</p>
+<p>‘परियुट्ठानट्ठायी’ वह है जिसका स्वभाव पर्युत्थान के रूप में बने रहना है। ‘परियुट्ठट्ठायी’ पाठ भी है। उसमें ‘परियुट्ठ’ दृष्टि से अभिभूत अवस्था है; उसके द्वारा बने रहने वाला ‘परियुट्ठट्ठायी’ समझना चाहिए।</p>
+<p>‘5 पूर्वनिमित्त’ से मृत्यु से पहले के ये 5 लक्षण अभिप्रेत हैं—इतिवुत्तक 83:</p>
+<ul>
+<li>मालाएँ मुरझाती हैं;</li>
+<li>वस्त्र मैले होते हैं;</li>
+<li>बगलों से पसीना निकलता है;</li>
+<li>शरीर में विवर्णता आती है;</li>
+<li>देव को अपने देवासन में अभिरति नहीं होती।</li>
+</ul>
+<p>इन्हें देखकर, कर्म से उत्पन्न स्कन्ध कहलाने वाले उपपत्तिभव में भव-छन्द के बल से, देवों में प्रबल शोक उत्पन्न होता है।</p>
+<p>‘बाल’ का अर्थ अज्ञानी है। इस पद से अविद्या का कारण होना दिखाया गया है। ‘3 प्रकार’ से उस अज्ञानी के अपने दुष्कर्मों के अनुरूप चर्चा सुनने, दण्ड-यातना देखने और मृत्यु के समय कर्म सामने उपस्थित होने के निमित्त से होने वाला शोक आदि दुःख अभिप्रेत है।</p>
+<p>‘आसवों को सिद्ध करते हैं’ का अर्थ आसवों का बोध कराते हैं, उनकी ओर ज्ञान पहुँचाते हैं।</p>
+<h3 id="section-4">अनादिता और अविद्या का आरम्भ में कथन</h3>
+<p>‘ऐसा होने पर’ का अर्थ है: आदि अविदित होने से अनादिता होने पर।</p>
+<p>‘आदिमत्तकथन’ की एक व्याख्या यह है: जिसका आदि है, वह ‘आदिम’ भवचक्र है; उसका भाव ‘आदिमत्त’ है, और उसका कथन ‘आदिमत्तकथन’ है।</p>
+<p>अथवा ‘मत्त’ विशेष को सीमित करने वाला पद है। अनादिता होने पर अविद्या आरम्भ, मध्य और अन्त—सर्वत्र हो सकती है। तब अविद्या का केवल आरम्भ में होना बताना विरुद्ध होगा—यह आपत्ति का आशय है।</p>
+<p>‘अविद्या के ग्रहण से’ का अर्थ अविद्या को उत्पन्न करने, उसे कथन में लाने से है; अथवा उसका प्रहाण न करके अपनी सन्तान में उसे सन्निहित रखने से। ‘कर्म आदि’ कर्म-वट्ट और विपाक-वट्ट हैं।</p>
+<p>वट्ट का कारण होने में प्रधान होने से अविद्या को ‘प्रधान धर्म’ कहा गया है।</p>
+<p>यहाँ कल्पित आत्मा के विशेषणों में, जो बोलता है वह ‘वद’ है। जो जानता अथवा अनुभव करता है, वह ‘वेदेय्य’ है: सुख आदि का अनुभव करता है, अथवा सभी विषयों को जानता है; या “सुखी है” आदि के रूप में अपने और दूसरों के द्वारा जानता और जाना जाता है।</p>
+<p>‘ब्रह्मा आदि अथवा आत्मा’ में ‘वा’ का अर्थ ‘और’ है। इसलिए ‘कर्ता और वेदक से रहित’ में भी ‘और’ के अर्थ वाला समास कहा गया है।</p>
+<h3 id="section-5">12 प्रकार की शून्यता</h3>
+<p>‘12 प्रकार की शून्यता से शून्य’ का एक अर्थ है: अविद्या आदि 12 प्रकार के अङ्गों की शून्यता से शून्य।</p>
+<p>अथवा चारों प्रकार की शून्यता को एक साथ रखकर, 12 अङ्ग होने से उसका 12 प्रकार का होना कहा गया है। उस 12 प्रकार की शून्यता से शून्य—यह अर्थ है।</p>
+<h3 id="section-6">वेदना में समाप्त प्रथम भवचक्र</h3>
+<p>‘पूर्वान्त से लाने के कारण’ का अर्थ है: अतीत से वर्तमान विपाक लाने के अनुसार सीमित यह भवचक्र वेदना पर समाप्त होता है। भवचक्र का एक अंश भी ‘भवचक्र’ कहलाता है।</p>
+<p>अथवा तृष्णा-सहाय अविद्या के लिए वेदना प्रत्यय होती है। इसलिए वेदना से अविद्या और उससे संस्कार—इस तरह सम्बन्ध जुड़ने से वेदना पर समाप्त भवचक्र कहना उचित है। तृष्णामूलक भवचक्र में भी इसी तरह सम्बन्ध लगाना चाहिए। दोनों एक-दूसरे में प्रवेश करते हैं।</p>
+<p>अविद्या धर्मों का स्वभाव ढककर विपरीत अभिनिवेश पैदा करती है और दृष्टि-चरित वालों को संसार में ले जाती है। अथवा उनके संसार को—संस्कार आदि की प्रवृत्ति को—चलाती है। इसी कारण वह ‘संसार की नायिका’ कही गई है।</p>
+<p>‘फल की उत्पत्ति से’ में फलोत्पत्ति को कर्ता के रूप में लेना चाहिए। यहाँ विज्ञान आदि वर्तमान फलों की उत्पत्ति देखी गई है। वह पिछले भव में अदृष्ट अपने हेतुओं—अविद्या और संस्कार—का अपने फल को उत्पन्न किए बिना ही कट न जाना प्रकट करती है।</p>
+<p>अथवा पहला भवचक्र दूसरे के साथ सम्बद्ध कहा गया है। वेदना कहलाने वाले फल के उत्पन्न होने से तृष्णा आदि हेतुओं का अनुच्छेद प्रकट होता है। इसलिए अर्थ है: फलोत्पत्ति कारण बनकर, पहले भवचक्र के हेतुओं की परम्परा का न कटना दिखाती है।</p>
+<p>अथवा संस्कार आदि फलों की उत्पत्ति से ही अविद्या आदि हेतुओं का फल उत्पन्न किए बिना न कटना प्रकट होता है। या पहला भवचक्र विज्ञान आदि के हेतु बने संस्कार आदि का अनुबन्ध ही दिखाता है; दूसरे भवचक्र की तरह अन्त भी नहीं दिखाता। इसी अर्थ में ‘फलोत्पत्ति से हेतुओं का अनुच्छेद प्रकट करने के कारण’ कहा गया है।</p>
+<p>“विज्ञान के प्रत्यय से नामरूप” में आयतन अधूरे रहने वाले कलल-रूप को कहकर, उसके ऊपर “नामरूप के प्रत्यय से षडायतन” में 6 आयतनों की प्रवृत्ति कही गई है। इसीलिए ‘क्रमशः प्रवृत्ति दिखाने के कारण’ कहा गया है।</p>
+<p>“भव के प्रत्यय से जाति” में आयतनों की क्रमिक उत्पत्ति नहीं कही गई है। इसलिए ‘सहोत्पत्ति दिखाने के कारण’ कहा गया है।</p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>जाति के प्रश्न में भी प्रयोग का स्तर देखना पड़ता है। उपपत्तिभव की उत्पत्ति स्वयं जाति है—इस अर्थ में उसे जाति के जनक कर्मभव की जगह नहीं रखा जाता। दूसरी ओर, जो उत्पन्न हो रहा है उसके बिना उसकी जाति न होने के अर्थ में उसका प्रत्यय होना कहा जा सकता है। टीका दोनों अर्थ अलग रखती है।</p>
+<p>अविद्या को देशना के आरम्भ में रखने से संसार का पहला ऐतिहासिक क्षण सिद्ध नहीं होता। यहाँ प्रधान कारण को सामने रखकर चक्र समझाया गया है। ‘आदिमत्त’ की दोनों व्याख्याएँ इसी प्रश्न की भाषा खोलती हैं। शून्यता का कथन भी 12 अङ्गों के भीतर स्थायी कर्ता या अनुभवकर्ता की अतिरिक्त सत्ता न मिलने के प्रसंग में है।</p>
+<p>वेदना पर समाप्त पहला क्रम और जरा-मरण पर समाप्त दूसरा क्रम 2 असम्बद्ध संसार नहीं हैं। उनके अङ्गों का कारणगत सम्बन्ध परस्पर जुड़ता है। ‘हेतुओं का न कटना’ पुराने चित्तों की अपरिवर्तनीय सत्ता बने रहने का कथन नहीं; फलोत्पत्ति और आगे की कारण-परम्परा का विवेचन है। इसी कथन की वैकल्पिक व्याख्याएँ अनुवाद में अलग रखी गई हैं।</p>
+<h2 id="section-8">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>उपनिश्रयकोटि:</strong> यहाँ सुत्त की व्यापक आधार-भाषा है। टीका स्वयं इसे पट्ठान में बताए विशेष उपनिश्रय-वर्ग से अलग करके समझाती है।</li>
+<li><strong>दण्ड-यातना:</strong> ‘कम्मकारणा’ इस प्रसंग में दण्ड की यातनाएँ हैं। इसे ‘कर्म का दार्शनिक कारण देखना’ न समझें।</li>
+<li><strong>चार प्रकार की शून्यता:</strong> अट्ठकथा के प्रसंग में एक पद्धति ध्रुव, शुभ, सुख और अपने वश में रहने वाले आत्मभाव से शून्यता बताती है। दूसरी पद्धति अङ्ग का आत्मा न होना, आत्मा का न होना, आत्मा में न होना और आत्मायुक्त न होना बताती है। टीका यहाँ चारों को एकत्र लेकर प्रत्येक अङ्ग के अनुसार 12 की गणना समझाती है।</li>
+<li><strong>आदिमत्त:</strong> पहली व्याख्या में ‘आदि वाला होने’ का भाव है; दूसरी में ‘केवल आदि’ की सीमा। दोनों को एक ही व्युत्पत्ति बनाकर नहीं मिलाया गया है।</li>
+<li><strong>अनुच्छेद:</strong> परम्परा का न कटना। इसके सामने ‘उच्छेद’ परम्परा का कटना होगा; यहाँ ‘अनुच्छेद’ को समाप्ति का पर्याय न पढ़ें।</li>
+<li><strong>कलल-रूप:</strong> गर्भशायी जन्म के आरम्भिक, अभी अधूरे आयतनों वाले रूप का प्रसंग। उसके क्रमिक विकास और दूसरे वर्णन की सहोत्पत्ति को अलग रखा गया है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p484">सहेजी गई पाली</a>। स्रोत-सीमा: p484–p494, अर्थात <code>[484,495)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="066-bhava-padaniddesa.html"><small>← पिछला पाठ</small><span>भवपदनिर्देश: कर्मभव, उपपत्तिभव और उपादान की प्रत्ययता</span></a><a class="up" href="index.html">विभंग-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

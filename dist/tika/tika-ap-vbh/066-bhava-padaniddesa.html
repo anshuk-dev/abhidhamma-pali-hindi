@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>भवपदनिर्देश: कर्मभव, उपपत्तिभव और उपादान की प्रत्ययता · भवपदनिर्देश: कर्मभव, उपपत्तिभव और उपादान की प्रत्ययता</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">भवपदनिर्देश: कर्मभव, उपपत्तिभव और उपादान की प्रत्ययता</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>भवपदनिर्देश: कर्मभव, उपपत्तिभव और उपादान की प्रत्ययता</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-066-bhava-padaniddesa.html">संबंधित मूल पाली</a><a href="documents/066-bhava-padaniddesa.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">भवपदनिद्देसवण्णना — भव पद के निर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">कर्मभव में चेतना और उसके संप्रयुक्त धर्म</a></li><li class="toc-h3"><a href="#section-4">संस्कारों को फिर भव कहने का प्रयोजन</a></li><li class="toc-h3"><a href="#section-5">शीलव्रतोपादान से रूप और अरूप भव का प्रश्न</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">आवश्यक पारिभाषिक टिप्पणी</a></li><li class="toc-h2"><a href="#section-8">अनुवाद-संबंधी पाठगत अनिश्चितता</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">भवपदनिद्देसवण्णना — भव पद के निर्देश की व्याख्या</h3>
+<p>कर्मभव को उसके फल का नाम देकर ‘भव’ कहा गया है। इसलिए उपपत्तिभव की व्युत्पत्ति को दोनों के लिए सामान्य बनाकर ‘होता है, इसलिए भव’ कहा गया है।</p>
+<p>‘भव को जाता है’ का अर्थ है: फल को निष्पन्न करने की दृष्टि से, अपने प्रवृत्त होने के समय, भव की ओर उन्मुख होकर प्रवृत्त होता है। अथवा यहाँ उत्पन्न करना ही ‘जाना’ अभिप्रेत है।</p>
+<p>‘संज्ञा वालों का भव संज्ञाभव है’ में संज्ञावान अर्थ देने वाले ‘वन्तु’ का लोप समझना चाहिए। अथवा उसी अर्थ में अकार करके ‘सञ्ञभव’ यह पाठ भी है।</p>
+<p>जो बिखरता, फैलता और विस्तार पाता है, वह ‘वोकार’ है; अथवा बिखरना ही वोकार है। उसका एक में प्रवृत्त होना लेकर ‘1 वोकार’ कहा गया है। अर्थ है किसी एक अंश में विस्तृत होकर उत्पन्न होना।</p>
+<h3 id="section-3">कर्मभव में चेतना और उसके संप्रयुक्त धर्म</h3>
+<p>‘अथवा चेतना-संप्रयुक्त … संगृहीत हैं’ कहकर संचय की ओर ले जाने के कारण उन धर्मों का कर्म कहलाना दिखाया गया है। इसी आधार पर उनका कर्मभव में संग्रह होना पर्याय से कहा गया है। मुख्य, प्रत्यक्ष अर्थ में तो चेतना ही कर्मभव है।</p>
+<p>कहा गया है—धातुकथा 244:</p>
+<blockquote>
+<p>“कर्मभव 3 स्कन्धों, 1 आयतन और 1 धातु से संप्रयुक्त है; और 1 स्कन्ध, 1 आयतन तथा 1 धातु के कुछ धर्मों से संप्रयुक्त है।”</p>
+</blockquote>
+<p>उपपत्तिभव भी तीनों त्रिकों में कहे गए उपपत्ति-स्कन्ध ही हैं। जैसे कहा गया है—धातुकथा 67:</p>
+<blockquote>
+<p>“उपपत्तिभव—कामभव, संज्ञाभव, 5-स्कन्ध वाला भव—5 स्कन्धों, 11 आयतनों और 17 धातुओं में संगृहीत है।”</p>
+</blockquote>
+<p>यदि अनुपादिन्न धर्मों को भी लेना होता, तो “12 आयतनों और 18 धातुओं में” कहना पड़ता।</p>
+<h3 id="section-4">संस्कारों को फिर भव कहने का प्रयोजन</h3>
+<p>आपत्ति हो सकती है: “संस्कार और भव का धर्मगत विस्तार अलग है। इसलिए केवल वही संस्कार दोबारा नहीं कहे गए हैं। तब ‘यह पुनर्वचन सार्थक ही है’ कहना उचित नहीं।”</p>
+<p>उत्तर है: ऐसा नहीं। संस्कार भव का एक भाग हैं; उसी अंश को फिर ‘भव’ कहा गया है।</p>
+<p>अथवा दूसरे पक्ष ने धर्मगत अन्तर की गणना किए बिना पुनर्वचन की आपत्ति उठाई है। इसलिए आपत्तिकर्ता के आशय के अनुसार ‘यह पुनर्वचन सार्थक ही है’ कहा गया है।</p>
+<p>कामभव आदि उत्पन्न करने वाले कर्म को कामभव आदि कहना अट्ठकथा में फल का नाम लेकर किया गया प्रयोग है। भीतर समाहित प्रकारों को अलग नहीं गिनते। काम आदि भवों को कर्मभव और उपपत्तिभव के आधार पर दुगुना करके ‘6 भव’ कहा गया है।</p>
+<p>‘अविशेष से’ का अर्थ उपादानों का भेद किए बिना है। इसी भेद को न करने पर 12 भेदों के संग्रह के रूप में ‘6 भव’ कहा गया है।</p>
+<h3 id="section-5">शीलव्रतोपादान से रूप और अरूप भव का प्रश्न</h3>
+<p>गोशील और कुक्कुरशील को पूरा-पूरा ग्रहण करने पर गायों और कुत्तों की संगति कही गई है। इसी आधार पर कुछ लोग मानते हैं कि शीलव्रतोपादान वाले की झान-भावना सफल नहीं होती। वे कहते हैं कि उससे रूप और अरूप भव नहीं होते।</p>
+<p>लेकिन आगे बताई जाने वाली पद्धति से उसका प्रत्यय होना सम्भव है; इसलिए कहा गया है कि ‘वह मत ग्रहण नहीं करना चाहिए’।</p>
+<p>[समानान्तर पाठ को लेकर सम्भावित अर्थ:] अशुद्धि के मार्ग को शुद्धि का मार्ग मानकर पकड़ना शीलव्रतोपादान है। इसलिए शुद्धिमार्ग की इस पकड़ के कारण रूपावचर और अरूपावचर झानों की उत्पत्ति असङ्गत नहीं है। इस वाक्य के निषेध-सम्बन्धी पाठभेद का विवरण नीचे है।</p>
+<p>पुराण-भारत, सीताहरण, पशुबन्ध-विधि आदि का सुनना यहाँ ‘असद्धर्मश्रवण’ कहा गया है। ‘आदि’ में असत्पुरुष का उपनिश्रय, पहले पुण्य न किया होना और स्वयं को गलत दिशा में लगाना भी शामिल हैं।</p>
+<p>‘उसी के भीतर समाहित ही’ का अर्थ है: दुश्चरित से उत्पन्न और सुचरित से उत्पन्न उस कामभव में ही समाहित।</p>
+<p>संज्ञाभव और 5-स्कन्ध वाले भव का एक भाग ही उसमें समाहित है; इसी अर्थ से ‘समाहित’ कहा गया है। वे बिना कुछ शेष रहे, पूरे-के-पूरे कामभव में समाहित नहीं हैं।</p>
+<p>‘भेद सहित’ से सुगति, दुर्गति, मनुष्य आदि भेदों वाला अभिप्रेत है। शीलव्रतोपादान का भव का प्रत्यय होना क्रम से न बताकर अन्त में इसलिए कहा गया है कि वह आत्मवादोपादान की तरह बारम्बार प्रकट नहीं होता और आत्मवादोपादान को निमित्त बनाकर होता है।</p>
+<p>‘हेतु-प्रत्यय के भेदों से’ में मार्ग-प्रत्यय भी कहना चाहिए। दृष्ट्युपादान आदि मार्ग-प्रत्यय होते हैं।</p>
+<p><strong>भवपदनिर्देश की व्याख्या समाप्त।</strong></p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>‘भव’ कभी जन्मे हुए स्कन्धों का नाम है और कभी उन्हें उत्पन्न करने वाले कर्म का। दूसरे प्रयोग में फल का नाम कारण पर रखा गया है। इसलिए दोनों को बिना भेद किए पढ़ने से गलत गणना बनेगी। मुख्य अर्थ में कर्मभव चेतना है; उसके संप्रयुक्त धर्मों को कर्मभव में लेना एक व्यापक, पर्यायगत प्रयोग है।</p>
+<p>इसी तरह 12 अथवा 6 की संख्या अलग जीवों की संख्या नहीं, अलग वर्गीकरण से बनी गणना है। उपादान का भेद रखें या न रखें, कर्म और उपपत्ति का भेद रखें या न रखें—इन विकल्पों से गणना बदलती है। किसी बड़े वर्ग में उसका एक अंश समाहित होने से पूरा वर्ग उसी में समाप्त नहीं हो जाता।</p>
+<p>शीलव्रतोपादान की चर्चा में केवल गोव्रत और कुक्कुरव्रत का उदाहरण लेकर हर सम्भव प्रत्ययता निषिद्ध नहीं की गई है। लेकिन उसके बाद के कारण-वाक्य में सहेजे और समानान्तर पाठों का निषेध अलग है। सम्भावित सकारात्मक सम्बन्ध को ऊपर चिह्नित करके रखा है; मूल का पाठ चुपचाप नहीं बदला गया है।</p>
+<h2 id="section-7">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>कर्मभव और उपपत्तिभव:</strong> क्रमशः भव उत्पन्न करने वाले कर्म और उपपत्ति-स्कन्धों का भेद। ‘भव’ शब्द का समान होना दोनों को एक ही धर्म नहीं बनाता।</li>
+<li><strong>वोकार:</strong> इस प्रसंग में स्कन्धगत विस्तार की भाषा; 1, 4 और 5 वोकार की गणना में स्कन्धों की सीमा महत्त्वपूर्ण है।</li>
+<li><strong>अनुपादिन्न:</strong> यहाँ उपपत्तिभव की सीमा तय करते हुए कर्म द्वारा उपादत्त न हुए धर्मों के ग्रहण का प्रश्न है। धातुकथा की 11/17 और 12/18 गणनाएँ इसी भेद का आधार हैं।</li>
+<li><strong>असद्धर्मश्रवण:</strong> सूची टीकाकार के उस प्रसंग की है जिसमें भ्रामक सुनवाई से इच्छित फल के लिए अनुचित कर्म की ओर जाने की चर्चा है। इसे अनुवादक की अलग साहित्यिक या धार्मिक मूल्यांकन-सूची नहीं बनाया गया है।</li>
+<li><strong>मार्ग-प्रत्यय:</strong> दृष्ट्युपादान आदि का प्रत्यय-प्रकार। यहाँ पद को हर बार आर्य मार्ग का ही नाम समझना ठीक नहीं होगा।</li>
+</ul>
+<h2 id="section-8">अनुवाद-संबंधी पाठगत अनिश्चितता</h2>
+<p>p480 में सहेजे विभंग-मूलटीका पाठ में झानों की उत्पत्ति के विषय में <code>na yujjati</code>—‘उचित नहीं’—है। इसके ठीक पहले शीलव्रतोपादान की प्रत्ययता का निषेध करने वाले मत को न लेने की बात है; इसलिए अगले वाक्य का निषेध अर्थगत कठिनाई पैदा करता है।</p>
+<p><a href="https://theravada.vn/17-pannabhuminiddesavannana/">विशुद्धिमग्ग-महाटीका के समानान्तर अंश</a> में <code>na na yujjati</code>—‘अनुचित नहीं’—मिलता है। अट्ठकथा के स्थानीय पाठ में भी इसी उपादान से रूप और अरूप भव की प्रत्ययता स्वीकार की गई है। ऊपर का चिह्नित सम्भावित अर्थ दो निषेधों वाले समानान्तर पाठ के अनुसार है। विभंग-मूलटीका का सुरक्षित मूल न बदला गया है, न उसके अपने पाठ का अंतिम निर्णय किया गया है।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p473">सहेजी गई पाली</a>। स्रोत-सीमा: p473–p483, अर्थात <code>[473,484)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="065-tanha-upadana-padaniddesa.html"><small>← पिछला पाठ</small><span>तृष्णा और उपादान: वेदना की शर्त तथा पकड़ की दृढ़ता</span></a><a class="next" rel="next" href="067-jati-bhavacakka-sunnata.html"><small>अगला पाठ →</small><span>जाति, जरा-मरण और भवचक्र: प्रधान कारण तथा शून्यता</span></a><a class="up" href="index.html">विभंग-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 64 |
+| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 67 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā
 
-अगला स्रोत p461; शेष अनुवाद जारी।
+अगला स्रोत p495; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -194,3 +194,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 62. [नामरूपपदनिर्देश: सहजात विज्ञान और कर्म-विज्ञान का भेद](hindi/tika-ap-vbh/062-namarupa-padaniddesa.md) — p435–p445।
 63. [षडायतनपदनिर्देश: नियत प्रत्यय, एकशेष और सहायक आधार](hindi/tika-ap-vbh/063-salayatana-padaniddesa.md) — p446–p452।
 64. [स्पर्श और वेदना: एकवचन, अनेक प्रत्यय और उपनिश्रय](hindi/tika-ap-vbh/064-phassa-vedana-padaniddesa.md) — p453–p460।
+65. [तृष्णा और उपादान: वेदना की शर्त तथा पकड़ की दृढ़ता](hindi/tika-ap-vbh/065-tanha-upadana-padaniddesa.md) — p461–p472।
+66. [भवपदनिर्देश: कर्मभव, उपपत्तिभव और उपादान की प्रत्ययता](hindi/tika-ap-vbh/066-bhava-padaniddesa.md) — p473–p483।
+67. [जाति, जरा-मरण और भवचक्र: प्रधान कारण तथा शून्यता](hindi/tika-ap-vbh/067-jati-bhavacakka-sunnata.md) — p484–p494।
