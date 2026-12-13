@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 73 |
+| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 76 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā
 
-अगला स्रोत p543; शेष अनुवाद जारी।
+अगला स्रोत p571; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -203,3 +203,6 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 71. [अभिधम्मभाजनीय का आरम्भ: एक चित्तक्षण और प्रत्ययचतुष्क](hindi/tika-ap-vbh/071-abhidhamma-paccayacatukka-arambha.md) — p519–p526।
 72. [सहजात की सीमा और महानिदान की अङ्ग-गणना](hindi/tika-ap-vbh/072-paccaya-sima-mahanidana.md) — p527–p532।
 73. [हेतुक और अन्योन्य चतुष्क: स्वभावधर्म तथा लक्षणों का भेद](hindi/tika-ap-vbh/073-hetuka-annamanna-catukka.md) — p533–p542।
+74. [मातिका का समापन और अकुशल-निर्देश: पद का विस्तार तथा स्व-प्रत्यय का निषेध](hindi/tika-ap-vbh/074-matika-samapana-akusala.md) — p543–p550।
+75. [कुशल, विपाक और अविद्या: कार्य, परिणाम तथा देशना की सीमा](hindi/tika-ap-vbh/075-kusala-vipaka-avijja-bheda.md) — p551–p563।
+76. [कुशलमूलक विपाक और प्रतीत्यसमुत्पादविभंग का समापन](hindi/tika-ap-vbh/076-kusalamulaka-vipaka-samapana.md) — p564–p570।
