@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 207 |
+| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā
 
-अगला स्रोत p2130; शेष अनुवाद जारी।
+पूरा उपलब्ध पाठ अनूदित।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -337,3 +337,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 205. [सप्तम और दशम बल: ध्यान का कार्य और सर्वज्ञता-ज्ञान की सीमा](hindi/tika-ap-vbh/205-sattama-dasama-bala-nana-samapana.md) — p2085–p2093।
 206. [खुद्धकवत्थु का एककनिर्देश: मद, प्रमाद और चित्त की कठोरता](hindi/tika-ap-vbh/206-khuddaka-ekaka-mada-pamada.md) — p2094–p2114।
 207. [एककनिर्देश का समापन: छल, मान और करुणा जैसा दिखता लगाव](hindi/tika-ap-vbh/207-ekaka-kuhana-mana-sineha.md) — p2115–p2129।
+208. [द्विक और त्रिकनिर्देश: वैर, छल और कारणों की पहचान](hindi/tika-ap-vbh/208-khuddaka-duka-tika-upanaha.md) — p2130–p2149।
+209. [चतुष्क से षट्कनिर्देश: पक्षपात, प्रीति और विवाद की जड़ें](hindi/tika-ap-vbh/209-khuddaka-catukka-chakka.md) — p2150–p2168।
+210. [खुद्धकवत्थु का समापन: मान, मिथ्या विमुक्ति और तृष्णा के प्रकार](hindi/tika-ap-vbh/210-khuddaka-mana-tanha-samapana.md) — p2169–p2188।
+211. [धम्महृदय-विभंग: धर्मों का संग्रह, उपपत्ति और आयु — ग्रन्थ का समापन](hindi/tika-ap-vbh/211-dhammahadaya-anutika-samapana.md) — p2189–p2218।
