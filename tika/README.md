@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 140 |
+| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 145 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā
 
-अगला स्रोत p1449; शेष अनुवाद जारी।
+अगला स्रोत p1489; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -270,3 +270,8 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 138. [138. मरण के भेद, शोक और परिदेव](hindi/tika-ap-vbh/138-marana-soka-parideva.md) — p1406–p1417।
 139. [139. अप्रिय का संयोग, अधूरी इच्छा और उपादानस्कन्ध](hindi/tika-ap-vbh/139-dukkha-iccha-upadanakkhandha.md) — p1418–p1433।
 140. [140. तृष्णा की कारण-शक्ति, निरोध और मार्ग की विरतियाँ](hindi/tika-ap-vbh/140-tanha-nirodha-maggavirati.md) — p1434–p1448।
+141. [141. मार्ग के झानाङ्गों का निर्धारण और सुत्तान्त-विभाजन का समापन](hindi/tika-ap-vbh/141-magga-jhananga-niyama.md) — p1449–p1459।
+142. [142. अभिधम्म में सत्य का पूरा विस्तार और प्रहाण का अर्थ](hindi/tika-ap-vbh/142-sacca-abhidhamma-pahana.md) — p1460–p1465।
+143. [143. सत्य-विभंग का समापन और इन्द्रियों का अधिपतिभाव](hindi/tika-ap-vbh/143-indriya-adhipacca-krama.md) — p1466–p1477।
+144. [144. इन्द्रियों के विशिष्ट कार्य और प्रवृत्ति–निवृत्ति का क्रम](hindi/tika-ap-vbh/144-indriya-kicca-pavatti-nivatti.md) — p1478–p1483।
+145. [145. नहीं कहा जा सकता और आलम्बनरहित होने का भेद](hindi/tika-ap-vbh/145-indriya-navattabba-alambana.md) — p1484–p1488।
