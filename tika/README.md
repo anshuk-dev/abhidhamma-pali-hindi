@@ -6,7 +6,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
 | 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
-| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
+| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 4 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
@@ -341,3 +341,12 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 209. [चतुष्क से षट्कनिर्देश: पक्षपात, प्रीति और विवाद की जड़ें](hindi/tika-ap-vbh/209-khuddaka-catukka-chakka.md) — p2150–p2168।
 210. [खुद्धकवत्थु का समापन: मान, मिथ्या विमुक्ति और तृष्णा के प्रकार](hindi/tika-ap-vbh/210-khuddaka-mana-tanha-samapana.md) — p2169–p2188।
 211. [धम्महृदय-विभंग: धर्मों का संग्रह, उपपत्ति और आयु — ग्रन्थ का समापन](hindi/tika-ap-vbh/211-dhammahadaya-anutika-samapana.md) — p2189–p2218।
+
+### Pañcapakaraṇa-mūlaṭīkā
+
+अगला स्रोत p37; शेष अनुवाद जारी।
+
+1. [ग्रन्थारम्भ: मारों का भञ्जन और धातुकथा नाम का आशय](hindi/tika-ap-pp/001-dhatukatha-gantharambha.md) — p0–p7।
+2. [मातिका: वर्गीकरण के नय और उनके प्रवेश-द्वार](hindi/tika-ap-pp/002-dhatukatha-matika-nayamukha.md) — p8–p20।
+3. [मातिका का समापन: संग्रह के अर्थ और चित्तोत्पादों का सामान्य धर्म](hindi/tika-ap-pp/003-dhatukatha-matika-cittuppada.md) — p21–p25।
+4. [प्रथम नय: स्कन्धों का संग्रह और प्रतीत्यसमुत्पाद के पद](hindi/tika-ap-pp/004-dhatukatha-pathama-naya.md) — p26–p36।

@@ -2234,8 +2234,64 @@
       "source_sha256": "0a569a48341c394ea78333f952aa1242707065735fecad63ffa5a1edc013e205",
       "original": "pali/03-tika-ap-pp.md",
       "snapshot": "sources/tika-ap-pp.json",
-      "hindi": [],
-      "translated_to": 0
+      "hindi": [
+        {
+          "file": "hindi/tika-ap-pp/001-dhatukatha-gantharambha.md",
+          "title": "ग्रन्थारम्भ: मारों का भञ्जन और धातुकथा नाम का आशय",
+          "source_from": 0,
+          "source_to": 8,
+          "status": "translated"
+        },
+        {
+          "file": "hindi/tika-ap-pp/002-dhatukatha-matika-nayamukha.md",
+          "title": "मातिका: वर्गीकरण के नय और उनके प्रवेश-द्वार",
+          "source_from": 8,
+          "source_to": 21,
+          "status": "translated"
+        },
+        {
+          "file": "hindi/tika-ap-pp/003-dhatukatha-matika-cittuppada.md",
+          "title": "मातिका का समापन: संग्रह के अर्थ और चित्तोत्पादों का सामान्य धर्म",
+          "source_from": 21,
+          "source_to": 26,
+          "status": "translated"
+        },
+        {
+          "file": "hindi/tika-ap-pp/004-dhatukatha-pathama-naya.md",
+          "title": "प्रथम नय: स्कन्धों का संग्रह और प्रतीत्यसमुत्पाद के पद",
+          "source_from": 26,
+          "source_to": 37,
+          "status": "translated"
+        }
+      ],
+      "translated_to": 37,
+      "parts": [
+        {
+          "title": "धातुकथा-मूलटीका",
+          "source_from": 0,
+          "source_to": 99
+        },
+        {
+          "title": "पुग्गलपञ्ञत्ति-मूलटीका",
+          "source_from": 99,
+          "source_to": 200
+        },
+        {
+          "title": "कथावत्थु-मूलटीका",
+          "source_from": 200,
+          "source_to": 863
+        },
+        {
+          "title": "यमक-मूलटीका",
+          "source_from": 863,
+          "source_to": 1058
+        },
+        {
+          "title": "पट्ठान-मूलटीका",
+          "source_from": 1058,
+          "source_to": 1487
+        }
+      ]
     },
     {
       "order": 4,
