@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 132 |
+| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 136 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā
 
-अगला स्रोत p1358; शेष अनुवाद जारी।
+अगला स्रोत p1397; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -262,3 +262,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 130. [धातुओं के उदाहरण, मोती और वेदना का फैलना — विभंग-अनुटीका](hindi/tika-ap-vbh/130-dhatu-loha-mutta-vedana.md) — p1332–p1339।
 131. [कर्मपथ, धातु का अर्थ और मनोधातु के प्रत्यय — विभंग-अनुटीका](hindi/tika-ap-vbh/131-dhatu-manodhatu-paccaya.md) — p1340–p1349।
 132. [एक चक्षु, अनेक वर्ण और मनोधातु की सीमा — विभंग-अनुटीका](hindi/tika-ap-vbh/132-samudita-vanna-manodhatu.md) — p1350–p1357।
+133. [133. धातु-विभंग का समापन और सत्य के अभिसमय की भूमिकाएँ](hindi/tika-ap-vbh/133-sacca-sasana-abhisamaya.md) — p1358–p1368।
+134. [134. सत्यपदों का अर्थ और चार सत्यों का एक अभिसमय](hindi/tika-ap-vbh/134-sacca-nirutti-ekabhisamaya.md) — p1369–p1379।
+135. [135. कारणवादों का परिचय और आर्यसत्य के चतुष्क](hindi/tika-ap-vbh/135-karanavada-sacca-catukka.md) — p1380–p1390।
+136. [136. कारण-फल, समवाय और उद्देश-व्याख्या का समापन](hindi/tika-ap-vbh/136-hetuphala-samavaya-uddesa.md) — p1391–p1396।
