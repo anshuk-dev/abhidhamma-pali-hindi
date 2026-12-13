@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 84 |
+| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 88 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā
 
-अगला स्रोत p703; शेष अनुवाद जारी।
+अगला स्रोत p779; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -214,3 +214,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 82. [नीवरणों की पहचान और उनके त्याग की पद्धति](hindi/tika-ap-vbh/082-nivarana-pabba.md) — p658–p671।
 83. [बोध्यङ्ग-पर्व और सतिपट्ठानविभंग का समापन](hindi/tika-ap-vbh/083-bojjhanga-satipatthana-samapana.md) — p672–p684।
 84. [सम्यक्प्रधानविभंग: प्रयास, उत्पन्न क्लेश और मार्ग का कार्य](hindi/tika-ap-vbh/084-sammappadhana-vibhanga.md) — p685–p702।
+85. [इद्धिपादविभंग: सिद्धि, उसका साधन और अधिपति का भेद](hindi/tika-ap-vbh/085-iddhipada-vibhanga.md) — p703–p722।
+86. [बोध्यङ्गविभंग: स्मृति, विवेक और उपेक्षा के अर्थ](hindi/tika-ap-vbh/086-bojjhanga-vibhanga.md) — p723–p745।
+87. [मार्गाङ्गविभंग: 5 कारापक अङ्ग और विरति का कार्य](hindi/tika-ap-vbh/087-magganga-vibhanga.md) — p746–p753।
+88. [ध्यानविभंग की शुरुआत: शिक्षा, भिक्खुभाव और शील-संवर](hindi/tika-ap-vbh/088-jhana-sikkha-sila.md) — p754–p778।
