@@ -2,6 +2,7 @@
 """Register an actually translated Hindi batch and save its recovery boundary."""
 import argparse
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,8 +16,13 @@ def register(key, file, start, end, title, following):
     book = next(b for b in config['books'] if b['key'] == key)
     src = DATA / 'hindi' / key / file
     assert src.resolve().parent == (DATA / 'hindi' / key).resolve() and src.suffix == '.md'
+    # The list supplies the serial; do not repeat the filename's serial in its label.
+    serial = src.stem.split('-', 1)[0]
+    if serial.isdigit():
+        title = re.sub(r'^\s*' + str(int(serial)) + r'\.\s+', '', title)
     assert start == book['translated_to'] < end <= book['source_total']
-    text = src.read_text()
+    text = src.read_text().translate(str.maketrans('०१२३४५६७८९', '0123456789'))
+    src.write_text(text)
     assert book['source_sha256'] in text
     for heading in ['## सहज एवं अर्थनिष्ठ हिंदी अनुवाद', '## संक्षिप्त भावार्थ']:
         assert heading in text and text.split(heading, 1)[1].strip()
