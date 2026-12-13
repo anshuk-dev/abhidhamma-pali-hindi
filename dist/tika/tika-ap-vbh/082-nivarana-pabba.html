@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>नीवरणों की पहचान और उनके त्याग की पद्धति · नीवरणों की पहचान और उनके त्याग की पद्धति</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">नीवरणों की पहचान और उनके त्याग की पद्धति</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>नीवरणों की पहचान और उनके त्याग की पद्धति</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-082-nivarana-pabba.html">संबंधित मूल पाली</a><a href="documents/082-nivarana-pabba.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">धम्मानुपस्सनानिद्देस — धर्मानुपश्यना का विस्तृत निर्देश</a></li><li class="toc-h3"><a href="#section-3">क. नीवरणपब्बवण्णना — नीवरण-पर्व की व्याख्या</a></li><li class="toc-h2"><a href="#section-4">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-5">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">धम्मानुपस्सनानिद्देस — धर्मानुपश्यना का विस्तृत निर्देश</h3>
+<h3 id="section-3">क. नीवरणपब्बवण्णना — नीवरण-पर्व की व्याख्या</h3>
+<h4>‘कामच्छन्द है’ जानने का अर्थ</h4>
+<p>कृष्ण और शुक्ल धर्मों का एक साथ युग्मित होना नहीं है। इसलिए जानने के समय उसी नीवरण के उपस्थित न होने को ध्यान में रखकर अट्ठकथा ने ‘बार-बार उठने के आधार पर’ कहा है।</p>
+<h4>कामच्छन्द को बढ़ाने वाला शुभ-निमित्त</h4>
+<p>‘शुभ भी’ से कामच्छन्द भी अभिप्रेत है। अपने ग्रहण करने के आकार के कारण वह ‘शुभ’ कहा जाता है। उसी आकार से प्रवृत्त होने वाले दूसरे कामच्छन्द का निमित्त होने के कारण उसे ‘निमित्त’ भी कहा जाता है।</p>
+<p>वांछित हित और सुख का उपाय न बनने वाला मनसिकार ‘अनुपाय-मनसिकार’ है। ‘वहाँ’ का सम्बन्ध दोनों प्रकार के शुभ-निमित्त से है—उससे भी जिसे उत्पन्न करना है, और उससे भी जो आलम्बन है।</p>
+<p>‘अशुभ भी’ से अशुभ-ध्यान भी अभिप्रेत है। उसे 10 अशुभों तथा केश आदि में प्रवृत्त समझना चाहिए। गिरिमानन्द-सुत्त में केश आदि के विषय की संज्ञा को ‘अशुभ-संज्ञा’ कहा गया है।</p>
+<p>यहाँ अयोनिशो-मनसिकार और योनिशो-मनसिकार के चारों प्रकार इसलिए दिखाए गए हैं कि कुछ शेष न रहे। लेकिन इस प्रसंग में मुख्यतः अशुभ में ‘शुभ’ मनसिकार करना और अशुभ में ‘अशुभ’ मनसिकार करना अभिप्रेत है। अथवा अन्य प्रकार भी इसके अनुकूल होने से यहाँ अभिप्रेत हैं।</p>
+<h4>भोजन की मात्रा और कामच्छन्द का त्याग</h4>
+<p>कुछ कहते हैं: भोजन की मात्रा जानने वाले को स्त्यान-मिद्ध अभिभूत नहीं करता। इसलिए अवसर न पाकर कामराग प्रहीण होता है।</p>
+<p>लेकिन भोजन में मात्राज्ञ व्यक्ति भोजन के विषय में आहार की प्रतिकूलता की संज्ञा उत्पन्न करता है। वह आहार के बदल जाने, उसके आधार और उसके सहायक आश्रय में अशुभता आदि देखता है; काय का आहार के सहारे टिकना आदि भी देखता है। इसलिए उसका कामच्छन्द प्रहीण होता ही है।</p>
+<p>अभिधम्म की पद्धति में सारा लोभ कामच्छन्द-नीवरण है। इसलिए उसके भावी अनुत्पाद के सम्बन्ध में ‘अर्हत्त्वमार्ग से’ कहा गया है।</p>
+<h4>मैत्री के निर्दिष्ट, अनिर्दिष्ट और दिशागत प्रसार</h4>
+<p>मैत्री सीखने में स्वयं, गुरु, अत्यन्त प्रिय मित्र और मध्यस्थ के अनुसार विषय निर्दिष्ट करना ‘ओदिस्सक’ है। सीमा-भेद कर लेने पर अनिर्दिष्टता होती है। एक दिशा में फैलाना दिशागत प्रसार है।</p>
+<p>अथवा विहार, गली, गाँव आदि के अनुसार निर्दिष्ट दिशागत प्रसार होता है। विहार आदि का ऐसा निर्देश किए बिना पूर्व आदि दिशाओं के अनुसार अनिर्दिष्ट दिशागत प्रसार होता है। इन 2 प्रकार के सीखने को ध्यान में रखकर भी ‘निर्दिष्ट, अनिर्दिष्ट और दिशागत प्रसार’ कहा गया है।</p>
+<p>इस सीखने को उपचर तक समझना चाहिए। सीखी हुई मैत्री का आसेवन ‘भावना’ है।</p>
+<p>अनिर्दिष्ट प्रसार वाली मैत्री इन 5 पदों के अनुसार 5 प्रकार की है:</p>
+<ol>
+<li>सभी सत्त्व।</li>
+<li>सभी प्राणी।</li>
+<li>सभी भूत।</li>
+<li>सभी व्यक्ति।</li>
+<li>सभी आत्मभाव में समाविष्ट जीव।</li>
+</ol>
+<p>इनमें से प्रत्येक के लिए 4 भावनाएँ हैं: “वैररहित हों; व्यापाद से रहित हों; क्लेश-दुःख से रहित हों; सुखपूर्वक अपने को सँभालें।” इस संयोजन से वही 20 प्रकार की होती है।</p>
+<p>निर्दिष्ट प्रसार वाली मैत्री विषयों के 7 भेदों से 7 प्रकार की है: सभी स्त्रियाँ, पुरुष, आर्य, अनार्य, देव, मनुष्य और विनिपातिक। प्रत्येक को उन्हीं 4 भावनाओं से जोड़ने पर वह 28 प्रकार की होती है।</p>
+<p>10 दिशाओं को विषय बनाने पर दिशागत मैत्री-प्रसार 10 प्रकार का है। अथवा प्रत्येक दिशा में सत्त्व आदि के अनिर्दिष्ट पदों, स्त्री आदि के निर्दिष्ट पदों और वैररहितता आदि की भावनाओं का संयोजन करने पर अनिर्दिष्ट तथा निर्दिष्ट प्रसार के कुल 480 भेद समझने चाहिए।</p>
+<h4>स्त्यान-मिद्ध, औद्धत्य और कौकृत्य</h4>
+<p>‘काय-विनामना’ का अर्थ है काय को विभिन्न प्रकार से मोड़ना।</p>
+<p>‘अतिभोजन में निमित्त ग्रहण करना’ का अर्थ है अतिभोजन में स्त्यान-मिद्ध का कारण पहचानना: “इतना खाने से स्त्यान-मिद्ध का कारण बनता है; इतना खाने से नहीं बनता।” यह उसके कारण और अकारण को पहचानना है। धुताङ्ग वीर्य पर आश्रित हैं; इसलिए “धुताङ्ग पर आश्रित उपयुक्त चर्चा से भी” कहा गया है।</p>
+<p>किए या न किए काम को लेकर पछतावे के रूप में प्रवृत्त कौकृत्य भी औद्धत्य के समान लक्षण वाला है—उसका स्वभाव भी उपशम का अभाव है। इसलिए चित्त का उपशम न होना ‘औद्धत्य-कौकृत्य ही’ कहा गया है।</p>
+<p>बहुश्रुत व्यक्ति ग्रन्थ और अर्थ, दोनों के अनुसार अर्थ आदि का अन्वेषण करता है; इसलिए चित्त का विक्षेप नहीं होता। विधिपूर्वक प्रतिपत्ति और उसके अनुरूप प्रतिकार करने से किए-अनकिए का पछतावा भी नहीं होता। इसी से कहा गया है: “बहुश्रुतता से भी औद्धत्य-कौकृत्य प्रहीण होता है।”</p>
+<p>वृद्धों का सेवन वृद्धों जैसी शीलित चाल-चलन लाता है। वह चित्त के उपशम का कारण है; इसलिए औद्धत्य-कौकृत्य के प्रहाण का कारण कहा गया है। लेकिन कल्याणमित्र के प्रसंग में केवल वृद्धता अपेक्षित नहीं है: वहाँ विनयधर और कौकृत्य दूर करने वाले कल्याणमित्र कहे गए हैं।</p>
+<h4>विचिकित्सा का आधार और श्रद्धा का निश्चय</h4>
+<p>‘स्थानिक’ की एक व्युत्पत्ति है—यहाँ टिकता है। जिनमें विचिकित्सा टिकती है, वे विचिकित्सा-स्थानिक हैं। दूसरी व्युत्पत्ति में ‘स्थानिक’ का अर्थ है जिनमें टिकना है: विचिकित्सा जिनमें टिकने वाली है, वे विचिकित्सा-स्थानिक हैं।</p>
+<p>बहुश्रुतता और परिप्रश्न करने से 8 विषयों वाली विचिकित्सा भी प्रहीण होती है। फिर भी शेष संशयों का मूल त्रिरत्न के विषय में संशय है—इसी आधार पर कहा गया है: “3 रत्नों को लेकर।”</p>
+<p>विनय में व्यवहारगत जानकारी “शिक्षा में सन्देह करता है”—धम्मसंगणी 1008; विभंग 915—के रूप में कही गई विचिकित्सा को दूर करती है। इसलिए “विनय में अभ्यस्त वशीभाव से भी” कहा गया है।</p>
+<p>‘ओकप्पनीय श्रद्धा कहे जाने वाले अधिमोक्ष की बहुलता’ का अर्थ है उसमें प्रवेश करने वाली श्रद्धा-रूप अधिमोक्ष से बार-बार निश्चय करना। यह निश्चय करना अधिमोक्ष उत्पन्न करना ही है। अथवा श्रद्धा की ओर झुकाव ‘अधिमुक्ति’ है।</p>
+<p><strong>नीवरण-पर्व की व्याख्या समाप्त।</strong></p>
+<h2 id="section-4">संक्षिप्त भावार्थ</h2>
+<p>नीवरण को जानना और उसी क्षण उसके साथ सम्प्रयुक्त होना एक बात नहीं है। इसलिए ‘है’ का कथन यहाँ बार-बार उठने की प्रवृत्ति से समझाया गया है। आगे कामच्छन्द के निमित्त में भी केवल बाहर की सुन्दर वस्तु नहीं, उसी प्रकार का ग्रहण और उससे दूसरा कामच्छन्द उठने का सम्बन्ध शामिल है।</p>
+<p>मैत्री का विवेचन उसके विषय, प्रसार और भावनाओं को अलग रखता है। 5 सामान्य पदों और 7 निर्दिष्ट वर्गों को प्रत्येक की 4 भावनाओं से जोड़ने पर 20 और 28 भेद बनते हैं; 10 दिशाओं में इन 48 संयोजनों का प्रसार 480 भेद देता है। यह गणना अभ्यास की अलग रचनाएँ समझाती है।</p>
+<p>शेष नीवरणों में भी उपाय कारण पहचानने से जुड़ते हैं: भोजन की उपयुक्त मात्रा, ग्रन्थ और अर्थ का अध्ययन, विनय की जानकारी और कल्याणमित्रता। केवल व्यक्ति की आयु या केवल शब्द-स्मरण को पर्याप्त नहीं कहा गया है; अभ्यास, अर्थबोध और निश्चय के सम्बन्ध खोले गए हैं।</p>
+<h2 id="section-5">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>कृष्ण-शुक्ल:</strong> यहाँ अकुशल और कुशल धर्मों का भेद है। ‘शुभ-निमित्त’ वाले बाद के वाक्य में ‘शुभ’ सौन्दर्य ग्रहण करने का आकार है; उसे कुशलता का पर्याय न मानें।</li>
+<li><strong>सीमा-भेद:</strong> स्वयं आदि के प्रति अलग-अलग खिंची सीमा का मिटना, जिससे मैत्री समान रूप से प्रवृत्त हो। यहाँ किसी भौगोलिक सीमा का तोड़ना अभिप्रेत नहीं है।</li>
+<li><strong>स्त्यान-मिद्ध / औद्धत्य-कौकृत्य:</strong> क्रमशः चित्त की अकर्मण्यता-तन्द्रा तथा चंचलता-पछतावे के नीवरण। उपशम का समान अभाव बताने से औद्धत्य और कौकृत्य एक ही चैतसिक नहीं हो जाते।</li>
+<li><strong>विनिपातिक:</strong> अधोगति में पड़े प्राणियों का वर्ग। 7 निर्दिष्ट विषयों में यह मनुष्य और देव आदि से अलग पद है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p658">सहेजी गई पाली</a>। स्रोत-सीमा: p658–p671, अर्थात <code>[658,672)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="081-vedana-citta-niddesa.html"><small>← पिछला पाठ</small><span>वेदनानुपश्यना और चित्तानुपश्यना के निर्देश</span></a><a class="next" rel="next" href="083-bojjhanga-satipatthana-samapana.html"><small>अगला पाठ →</small><span>बोध्यङ्ग-पर्व और सतिपट्ठानविभंग का समापन</span></a><a class="up" href="index.html">विभंग-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
