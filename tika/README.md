@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 194 |
+| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 198 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā
 
-अगला स्रोत p1981; शेष अनुवाद जारी।
+अगला स्रोत p2018; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -324,3 +324,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 192. [अप्पमञ्ञा: मैत्री का विस्तार और उसकी सीमाएँ](hindi/tika-ap-vbh/192-appamanna-disapharana-samapana.md) — p1942–p1953।
 193. [शिक्षापद: शील का आधार और शैक्षों में विरति](hindi/tika-ap-vbh/193-sikkhapada-virati-samapana.md) — p1954–p1966।
 194. [प्रतिसम्भिदा का संग्रहवार: अर्थ, निरुक्ति और ज्ञान की स्पष्टता](hindi/tika-ap-vbh/194-patisambhida-nirutti-adhigama.md) — p1967–p1980।
+195. [प्रतिसम्भिदा: अर्थ–धर्म की भूमिका और आलम्बन का प्रश्न](hindi/tika-ap-vbh/195-patisambhida-attha-dhamma-samapana.md) — p1981–p1995।
+196. [ज्ञान की मातिका: ज्ञान का विषय और प्रज्ञा के कार्य](hindi/tika-ap-vbh/196-nana-matika-atthajapika.md) — p1996–p2000।
+197. [दशक-मातिका: ज्ञानों की गणना और बुद्धबल का अर्थ](hindi/tika-ap-vbh/197-nana-ganana-bala-matika.md) — p2001–p2006।
+198. [एककनिर्देश: इन्द्रिय-विज्ञान, मनोद्वार और नाम-ग्रहण](hindi/tika-ap-vbh/198-ekaka-vinnana-namagahana.md) — p2007–p2017।
