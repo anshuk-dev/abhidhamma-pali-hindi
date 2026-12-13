@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 165 |
+| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 169 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā
 
-अगला स्रोत p1645; शेष अनुवाद जारी।
+अगला स्रोत p1685; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -295,3 +295,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 163. [षडायतन और स्पर्श: प्रत्ययों की भिन्न भूमिकाएँ](hindi/tika-ap-vbh/163-salayatana-phassa-paccaya.md) — p1605–p1614।
 164. [वेदना, तृष्णा और उपादान: अनुभव और दृढ़ पकड़](hindi/tika-ap-vbh/164-vedana-tanha-upadana.md) — p1615–p1629।
 165. [भव और जाति: कर्म-चेतना, उपपत्ति और जन्म का भेद](hindi/tika-ap-vbh/165-bhava-jati-kamma-cetana.md) — p1630–p1644।
+166. [भवचक्र: कारण-फल की सन्धियाँ और कर्म का विवेचन](hindi/tika-ap-vbh/166-bhavacakka-sandhi-kamma.md) — p1645–p1654।
+167. [भवचक्र: अनित्यता, प्रत्ययाधीनता और गम्भीर अर्थ](hindi/tika-ap-vbh/167-bhavacakka-anicca-paccaya.md) — p1655–p1664।
+168. [एकत्व और नानात्व: भवचक्र तथा सुत्तन्तभाग का समापन](hindi/tika-ap-vbh/168-ekatta-nanatta-bhavacakka-samapana.md) — p1665–p1670।
+169. [अभिधम्मभाजनीय: प्रत्यय-चतुष्क और देशनाओं का सामंजस्य](hindi/tika-ap-vbh/169-abhidhamma-paccaya-catukka.md) — p1671–p1684।
