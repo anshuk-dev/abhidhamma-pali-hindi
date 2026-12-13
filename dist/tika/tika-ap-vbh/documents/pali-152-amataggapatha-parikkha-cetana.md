@@ -1,0 +1,15 @@
+# मूल पाली — 152. औद्धत्य के मत की परीक्षा और 20–21 चेतनाओं का प्रश्न
+
+संबंधित टीका-अंश; रोमन पाली।
+
+<span class="unit-anchor" id="p1539"></span>
+Ettha ca yaṃ ‘‘na bhāvanāya pahātabbampi atthi uddhaccasahagata’’ntiādi amataggapathe vuttaṃ, taṃ akāraṇaṃ, kasmā? Tassa ekantena bhāvanāya pahātabbattā. Yathāha  ‘‘katame dhammā bhāvanāya pahātabbā? Uddhaccasahagato cittuppādo’’ti (dha. sa. 1583). Yadi hi uddhaccasahagataṃ na bhāvanāya pahātabbampi abhavissa, yathā atītārammaṇattike ‘‘niyogā anāgatārammaṇā natthī’’ti  vatvā ‘‘kāmāvacarakusalassa vipākato dasa cittuppādā’’tiādinā puna vibhajitvā vuttaṃ, evamidhāpi ‘‘katame dhammā bhāvanāya pahātabbā? Niyogā bhāvanāya pahātabbā natthī’’ti vatvā ‘‘uddhaccasahagato cittuppādo siyā bhāvanāya pahātabbo, siyā na vattabbo ‘dassanena pahātabbo’tipi ‘bhāvanāya pahātabbo’tipī’’tiādi vattabbaṃ siyā, na ca tathā vuttaṃ. Yā ca tamatthaṃ paṭipādentena ‘‘yadi vucceyyu’’ntiādinā yutti vuttā, sāpi ayutti. Kasmā? Dassanena pahātabbārammaṇānaṃ rāgadiṭṭhivicikicchuddhaccānaṃ dassanena pahātabbabhāvasseva icchitattā.
+
+<span class="unit-anchor" id="p1540"></span>
+Yañca ‘‘uddhaccaṃ uppajjatī’’ti uddhaccasahagatacittuppādo vuttoti dassetuṃ adhipatipaccayaniddese uddhaccassa anuddharaṇaṃ kāraṇabhāvena vuttaṃ, tampi akāraṇaṃ aññathāpi sāvasesapāṭhadassanato. Tathā hi ‘‘atīto dhammo paccuppannassa dhammassa, anāgato dhammo paccuppannassa dhammassa ārammaṇapaccayena paccayo’’ti (paṭṭhā. 2.18.2) etesaṃ vibhaṅge cetopariyañāṇaggahaṇaṃ katvā ‘‘paccuppanno dhammo paccuppannassa dhammassā’’ti imassa vibhaṅge labbhamānampi cetopariyañāṇaggahaṇaṃ na kataṃ.
+
+<span class="unit-anchor" id="p1541"></span>
+Sahāyabhāvo ca dassanena pahātabbānaṃ bhāvanāya pahātabbassa vipākadānaṃ pati vicāretabbo. Kiṃ avijjādi viya dānādīnaṃ uppattiyā eva vikuppādanasamatthatāpādanena dassanena pahātabbā bhāvanāya pahātabbānaṃ sahakārikāraṇaṃ honti, udāhu kileso viya kammassa paṭisandhidāne satīti, kiñcettha – yadi purimanayo, sotāpannādisekkhasantāne bhāvanāya pahātabbassa kiriyabhāvo āpajjati, sahāyavekallena avipākasabhāvatāya āpāditattā khīṇataṇhāvijjāmāne santāne dānādi viya. Atha dutiyo, bhāvanāya pahātabbābhimatassāpi dassanena pahātabbabhāvo āpajjati, paṭisandhidāne sati apāyagamanīyasabhāvānativattanato. Yaṃ panettha vattabbaṃ, taṃ heṭṭhā vuttameva, tasmā pāḷiyā aṭṭhakathāya  ca avirujjhanavasenettha atthavinicchayo vuttanayeneva veditabbo.
+
+<span class="unit-anchor" id="p1542"></span>
+**Sā**ti  uddhaccacetanā. **Viññāṇapaccayabhāve**ti sampuṇṇavipākaviññāṇapaccayabhāve. **Kāraṇaṃ dassento**ti avikalaphaluppādanādhikāre tadabhāvato yadipi uddhaccacetanā viññāṇassa paccayabhāve apanetabbā, avijjāya pana paccayuppannabhāve gahetabbāti imaṃ kāraṇaṃ dassento. **Sabbāpī**ti vīsatipi. Tenāha **‘‘ekavīsatīti vattabba’’**nti. **Ta**nti yena kāraṇena saṅkhāraggahaṇena abhiññācetanāya aggahaṇaṃ, taṃ kāraṇaṃ. **Itarāvacanassāpī**ti uddhaccacetanāvacanassāpi. Kiṃ pana taṃ? Viññāṇassa paccayabhāvābhāvo eva. **Bhedābhāvā**ti kāyavacīsaṅkhāravasena vibhāgābhāvato. **Saṃyogo**ti tikantarapadavasena saṃyojanaṃ, tathā saṅgahoti attho.

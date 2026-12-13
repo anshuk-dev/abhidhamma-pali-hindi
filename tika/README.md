@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 149 |
+| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 153 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā
 
-अगला स्रोत p1525; शेष अनुवाद जारी।
+अगला स्रोत p1550; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -279,3 +279,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 147. [147. अविद्या को मूल कहना और आहारों के काल-सम्बन्ध](hindi/tika-ap-vbh/147-avijja-mula-ahara-kala.md) — p1497–p1504।
 148. [148. अविद्या–तृष्णा, संस्कार और 12 अङ्गों की सीमा](hindi/tika-ap-vbh/148-avijja-tanha-sankhara-dvadasanga.md) — p1505–p1513।
 149. [149. जरा-मरण पर देशना का अन्त और अविद्या का निर्देश](hindi/tika-ap-vbh/149-jaramarana-bhavacakka-avijja.md) — p1514–p1524।
+150. [150. पुण्य, दान और अभिज्ञा-चेतना का फल](hindi/tika-ap-vbh/150-punna-dana-abhinna-vipaka.md) — p1525–p1532।
+151. [151. अभिज्ञा के अन्य कारणवाद और औद्धत्य-चेतना का विवाद](hindi/tika-ap-vbh/151-abhinna-uddhacca-vipaka-vada.md) — p1533–p1538।
+152. [152. औद्धत्य के मत की परीक्षा और 20–21 चेतनाओं का प्रश्न](hindi/tika-ap-vbh/152-amataggapatha-parikkha-cetana.md) — p1539–p1542।
+153. [153. संस्कारों के अनेक प्रत्यय और स्पर्श–वेदना का निश्चित सम्बन्ध](hindi/tika-ap-vbh/153-sankhara-anekapaccaya-phassa.md) — p1543–p1549।
