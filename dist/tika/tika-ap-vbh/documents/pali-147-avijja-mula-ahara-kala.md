@@ -1,0 +1,27 @@
+# मूल पाली — 147. अविद्या को मूल कहना और आहारों के काल-सम्बन्ध
+
+संबंधित टीका-अंश; रोमन पाली।
+
+<span class="unit-anchor" id="p1497"></span>
+**Pāḷidhamma**nti tepiṭakabuddhavacanaṃ. **Paṭiccasamuppāda**nti paṭiccasamuppādapāḷiṃ.
+
+<span class="unit-anchor" id="p1498"></span>
+**Atthaṃ katvā**ti hitaṃ katvā. Yathāyaṃ hitāvaho hoti, evaṃ katvā. **Aṭṭhiṃ katvā**ti vā attānaṃ atthikaṃ katvā. Sutacintāmayādiṃ **ñāṇavisesaṃ**. Tadaṅgavikkhambhanādinā **kilesakkhayavisesaṃ**.
+
+<span class="unit-anchor" id="p1499"></span>
+Bhavādīsu ādīnavappaṭicchādanato, balavūpanissayato, kammassa visesahetubhāvato ca vaṭṭassa mūlakāraṇaṃ avijjā. Vipākavaṭṭanimittassa kammavaṭṭassa kāraṇabhūtampi kilesavaṭṭaṃ avijjāmūlakanti dassanatthaṃ avijjā ādito vuttā. Taṇhāpi hi avijjāya paṭicchāditādīnave eva visaye assādānupassino pavattati, na aññathā. **Mūlādidassanasāmaññañcā**ti  valliyā mūlamajjhapariyosānassa dassanena paṭiccasamuppādassa taṃdassanasāmaññañca yojetabbaṃ, samantacakkhunā sabbassa diṭṭhattepi  desanākāle desanāñāṇacakkhunā bodhetabbatāvasena ekadesadassanassa adhippetattā.
+
+<span class="unit-anchor" id="p1500"></span>
+Diṭṭhisahitāya mānasahitāya vā taṇhāya ‘‘aha’’nti, itarāya ‘‘mama’’nti **abhivadato**. ‘‘Abhinandanato’’ti hi iminā sappītikāya taṇhāya pavatti dassitā. **‘‘Abhivadato’’**ti iminā tato balavatarāya diṭṭhisahitāya mānasahitāya vā. **‘‘Ajjhosāya tiṭṭhato’’**ti iminā pana tatopi balavatamāya diṭṭhisahitāya, kevalāya vā taṇhāya pavatti dassitā. Gilitvā pariniṭṭhāpetvā ṭhānañhi ajjhosānaṃ. **Tappaccaya**nti taṇhāpaccayaṃ. Kathaṃ pana nandivacanena catubbidhampi upādānaṃ vuttanti āha **‘‘nanditā’’**tiādi. Tattha **nanditātadavippayogatāhī**ti nandibhāvena sabhāvato taṇhupādānaṃ, tāya nandiyā taṇhāya avippayogena avinābhāvena diṭṭhupādānaṃ vuttanti veditabbaṃ. **‘‘Diṭṭhābhinandanabhāvenā’’**ti iminā diṭṭhiyāpi nandibhāvamāha.
+
+<span class="unit-anchor" id="p1501"></span>
+**Paṭisandhipavattiphassādayo**ti paṭisandhiyaṃ pavatte ca uppannaphassamanosañcetanāviññāṇāni. **‘‘Vipākavaṭṭabhūte’’**ti ca idaṃ pavattavisesanaṃ daṭṭhabbaṃ. **Vaṭṭūpatthambhakā**ti vaṭṭattayūpanissayā. **Itare**ti akammajā. **Tasmi**nti yathāvutte āhāracatukke. **Vattuṃ vaṭṭantī**ti taṇhānidānūpanissayato ‘‘taṇhānidānā’’ti vattuṃ yujjanti.
+
+<span class="unit-anchor" id="p1502"></span>
+Yathā ariyamaggo antadvayavajjitamajjhimapaṭipadābhāvato ‘‘ñāyo’’ti vuccati, evaṃ paṭiccasamuppādopīti āha **‘‘ñāyoti maggo, soyeva vā paṭiccasamuppādo’’**ti. **Attano paṭivedhāya saṃvattati** asammohapaṭivedhena paṭivijjhitabbattā. **Saṃvattatī**ti ca nimittassa kattūpacāravasenetaṃ vuttaṃ yathā ‘‘ariyabhāvakarāni saccāni ariyasaccānī’’ti. **Pakatiādayo** heṭṭhā saccavibhaṅge hetuvippaṭipattikathāyaṃ dassitā eva. **Akāraṇaṃ ‘‘kāraṇa’’nti gaṇhanti** yathā kāpilādayo. **Na kiñci kāraṇaṃ bujjhanti** yathā taṃ aññe bālaputhujjanā. **Itarāsa**nti majjhato paṭṭhāya yāva pariyosānā desanādīnaṃ tissannaṃ. **Tadatthatāsambhavepī**ti yathāsakehi kāraṇehi pavattidassanatthatāsambhavepi. **Atthantarasabbhāvato**ti payojanantarasabbhāvato. Vuttāni hi aṭṭhakathāyaṃ (vibha. aṭṭha. 225) ‘‘jarāmaraṇādikassa  dukkhassa attanā adhigatakāraṇasandassanatthaṃ. Āhāranidānavavatthāpanānusārena yāva atītaṃ addhānaṃ atiharitvā puna  atītaddhato pabhuti hetuphalapaṭipāṭisandassanatthaṃ. Anāgataddhahetusamuṭṭhānato pabhuti anāgataddhasandassanattha’’nti tissannaṃ yathākkamaṃ tīṇi payojanāni.
+
+<span class="unit-anchor" id="p1503"></span>
+**Taṃtaṃphalapaṭivedho**ti jātiādīnaṃ jarāmaraṇāditaṃtaṃphalāvagamo. **Anuvilokayato**ti purime vikappe vipassanānimittaṃ anuvilokanaṃ, dutiye desanānimittaṃ. Kāmupādānabhūtā taṇhā manosañcetanāhārasaṅkhātassa bhavassa, taṃsampayuttānaṃ, tannimittānañca sesāhārānaṃ visesapaccayo hotīti āha **‘‘āhārataṇhādayo paccuppannaddhā’’**ti. **Ādi**-saddena yāva viññāṇaṃ gahetabbaṃ. **Āhārataṇhādayo**ti ettha paccuppannakammavaṭṭapariyāpanne āhāre gahetvā addhayojanaṃ katvā anāgatavipākavaṭṭapariyāpanne gahetvā yojetuṃ vuttaṃ **‘‘āhārā vā taṇhāya pabhāvetabbā anāgato addhā’’**ti. **Pabhāvetabbā**ti āyatiṃ uppādetabbā. **Yujjatī**ti phalabhūte āhāre paccuppanne paccakkhato dassetvā ‘‘taṃnidānaṃ taṇhaṃ tassā nidāna’’ntiādinā phalaparamparāya kāraṇaparamparāya ca dassanaṃ tathābujjhanakānaṃ puggalānaṃ ajjhāsayānulomato, dhammasabhāvāvilomanato ca yuttiyā saṅgayhati. Yadi taṇhādayo atīto addhā, taṇhāggahaṇeneva saṅkhārāvijjā gahitāti kimatthaṃ puna te gahitāti āha **‘‘saṅkhārāvijjā tatopi atītataro addhā vutto saṃsārassa anādibhāvadassanattha’’**nti. **Atīta**nti vā atītatāsāmaññena atītatarampi saṅgahitaṃ daṭṭhabbaṃ.
+
+<span class="unit-anchor" id="p1504"></span>
+**Punabbhavābhinibbattiāhārakā**ti punabbhavūpapattipaccayā. **Iti vacanato**ti evaṃ vuttavacanasabbhāvato. Viññāṇāhāro tāva punabbhavābhinibbattiyā hetu, itare pana kathanti āha **‘‘taṃsampayuttattā…pe… kabaḷīkārāhārassā’’**ti. Tassa āyatiṃ punabbhavābhinibbattiāhārakā cattāro āhārāti sambandho. Saddhādīnaṃ upanissayatā pariccāgādikāle, rāgādīnaṃ gadhitassa bhojanādikāle. Tena yathākkamaṃ kusalākusalakammaviññāṇāyūhanaṃ dassitaṃ. **Tasmā**ti yasmā āyatiṃ punabbhavābhinibbattiāhārakā cattāro āhārā gayhanti, tasmā. **Purimoyevattho**ti  ‘‘āhārataṇhādayo paccuppannaddhā’’tiādinā vuttaattho. **Atīte**ti atīte addhani. **Tato para**nti tato atītaddhato paraṃ paccuppanne anāgate ca addhani ‘‘saṅkhārapaccayā viññāṇa’’ntiādinā. **Paccakkhāna**nti paccuppannabhavapariyāpannatāya paccakkhabhūtānaṃ. **Paccuppannaṃ hetu**nti etarahi vattamānaṃ taṇhādikaṃ āhārādīnaṃ hetuṃ.

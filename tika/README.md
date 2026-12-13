@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 145 |
+| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 149 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā
 
-अगला स्रोत p1489; शेष अनुवाद जारी।
+अगला स्रोत p1525; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -275,3 +275,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 143. [143. सत्य-विभंग का समापन और इन्द्रियों का अधिपतिभाव](hindi/tika-ap-vbh/143-indriya-adhipacca-krama.md) — p1466–p1477।
 144. [144. इन्द्रियों के विशिष्ट कार्य और प्रवृत्ति–निवृत्ति का क्रम](hindi/tika-ap-vbh/144-indriya-kicca-pavatti-nivatti.md) — p1478–p1483।
 145. [145. नहीं कहा जा सकता और आलम्बनरहित होने का भेद](hindi/tika-ap-vbh/145-indriya-navattabba-alambana.md) — p1484–p1488।
+146. [146. प्रतीत्यसमुत्पाद की व्याख्या: विभज्यवाद और प्रमाण की मर्यादा](hindi/tika-ap-vbh/146-paticcasamuppada-vibhajjavada.md) — p1489–p1496।
+147. [147. अविद्या को मूल कहना और आहारों के काल-सम्बन्ध](hindi/tika-ap-vbh/147-avijja-mula-ahara-kala.md) — p1497–p1504।
+148. [148. अविद्या–तृष्णा, संस्कार और 12 अङ्गों की सीमा](hindi/tika-ap-vbh/148-avijja-tanha-sankhara-dvadasanga.md) — p1505–p1513।
+149. [149. जरा-मरण पर देशना का अन्त और अविद्या का निर्देश](hindi/tika-ap-vbh/149-jaramarana-bhavacakka-avijja.md) — p1514–p1524।
