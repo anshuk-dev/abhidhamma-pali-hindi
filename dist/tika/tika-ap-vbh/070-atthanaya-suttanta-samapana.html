@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>अर्थनय और सुत्तन्तभाजनीय का समापन · अर्थनय और सुत्तन्तभाजनीय का समापन</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">अर्थनय और सुत्तन्तभाजनीय का समापन</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>अर्थनय और सुत्तन्तभाजनीय का समापन</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-070-atthanaya-suttanta-samapana.html">संबंधित मूल पाली</a><a href="documents/070-atthanaya-suttanta-samapana.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">इन्द्रिय, विषयग्रहण और स्पर्श का कार्य</a></li><li class="toc-h3"><a href="#section-3">उपादान और जरा-मरण के अर्थ</a></li><li class="toc-h3"><a href="#section-4">‘अर्थनय’ की व्याख्याएँ</a></li><li class="toc-h3"><a href="#section-5">भिन्नता को असम्बद्धता मान लेने की भूल</a></li><li class="toc-h3"><a href="#section-6">भवचक्र को ज्ञान से चीरने का प्रसंग</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">इन्द्रिय, विषयग्रहण और स्पर्श का कार्य</h3>
+<p>‘अधिपतित्व का अर्थ’ यहाँ इन्द्रिय-प्रत्यय होना है। “यह लोक भी है, द्वार भी है, क्षेत्र भी है”—धम्मसंगणी 598–599—इस प्रकार कहे लोक आदि के अर्थ चक्षु आदि 5 आयतनों के साथ लगाने चाहिए।</p>
+<p>मन-आयतन भी विनाशशील है और मनोस्पर्श आदि का द्वार तथा क्षेत्र है। इसलिए उसके लिए भी ये अर्थ सम्भव हैं।</p>
+<p>सामने आए रूप आदि को प्रकाशित कर सकने की योग्यता वाला प्रकाशन चक्षु आदि का ‘विषयी’ होना है। मन-आयतन का विषयी होना जानना है।</p>
+<p>‘सङ्घट्टन’ का अर्थ विशेष रूप से चक्षुस्पर्श आदि 5 के लिए है। शेष अर्थ सभी 6 स्पर्शों के लिए लगाने चाहिए। स्पर्शन स्पर्श का स्वभाव है, सङ्घट्टन उसका कार्य है और शेष—सङ्गति तथा सन्निपात—उसके उपस्थित होने के रूप हैं।</p>
+<p>‘आलम्बन के रस का अनुभव’ कार्य की दृष्टि से कहा गया है। ‘वेदयित’—अनुभव करना—लक्षण की दृष्टि से कहा गया है।</p>
+<p>“आत्मा अनुभव करता है”—यह अभिनिवेश बलवान है। इसलिए वेदना का जीव-रहित होना गम्भीर है। जीव-रहित वेदना का अनुभव करना ‘जीव-रहित अनुभवन’ है। उसी का अर्थ ‘निज्जीववेदयित’ है।</p>
+<h3 id="section-3">उपादान और जरा-मरण के अर्थ</h3>
+<p>‘आदान’ चारों उपादानों के लिए सामान्य है। ‘ग्रहण’ विशेष रूप से कामोपादान के लिए है; शेष 3 के लिए अभिनिवेश आदि अर्थ हैं। “दृष्टियों का दुर्गम अरण्य” कहे जाने से दृष्टियों का कठिनता से पार किया जाना भी अभिप्रेत है।</p>
+<p>अथवा पकड़ दृढ़ होने के कारण कठिनता से पार किया जाना चारों उपादानों में लगाना चाहिए।</p>
+<p>‘योनि, गति, स्थिति और निवासों में फेंकना’ इस समास में ‘में’ बताने वाली सप्तमी-विभक्ति का लोप नहीं हुआ है। इसलिए उस पद का आयूहना और अभिसंस्करण पदों के साथ समास होता है।</p>
+<p>जरा-मरण अङ्ग में मरण प्रधान है। इसलिए क्षय आदि गम्भीर अर्थ मरण के ही बताए गए हैं। नवीन अवस्था के क्षय से दाँत टूटना आदि परिपक्वता की प्रवृत्ति जरा है।</p>
+<p>अथवा ‘क्षय’ जरा का अर्थ बताया गया समझना चाहिए। नवीनता का हटना भी क्षय कहना उचित है। ‘विपरिणाम’ दोनों—जरा और मरण—का अर्थ है।</p>
+<p>अथवा सन्तति की दृष्टि से जरा में क्षय और व्यय लगाना चाहिए। व्यवहारगत और क्षणिक, दोनों दृष्टियों से मरण में भेद और विपरिणाम लगाना चाहिए।</p>
+<h3 id="section-4">‘अर्थनय’ की व्याख्याएँ</h3>
+<p>‘अर्थनय’ अर्थों के नय हैं। अविद्या आदि अर्थों के द्वारा एकत्व आदि अपने रूप में समझे जाते हैं। इसलिए एकत्व आदि उन अर्थों के नय कहे गए हैं। जो समझे जाते हैं, वे नय हैं—यह पहली व्याख्या है।</p>
+<p>अथवा अर्थ ही एकत्व आदि के रूप में समझे और जाने जाते हैं। इसलिए वे अर्थ ‘अर्थनय’ कहे गए हैं।</p>
+<p>अथवा जिनके द्वारा अर्थों को समझा जाता है, वे नय हैं। एकत्व आदि से अर्थ “एक है” आदि रूपों में समझे जाते हैं। इसलिए एकत्व आदि अर्थों के नय हैं—इसी से अर्थनय।</p>
+<p>सन्तान का विच्छेद न होने से “बीज वृक्षरूप को प्राप्त हुआ और वृक्षरूप में प्रवृत्त है” ऐसा एकता से कहा जाता है। इस अर्थ में सन्तान का न टूटना एकत्व है। इसी तरह यहाँ भी अविद्या आदि की सन्तान का न टूटना एकत्व है—यह दिखाया गया है।</p>
+<h3 id="section-5">भिन्नता को असम्बद्धता मान लेने की भूल</h3>
+<p>‘मानो भिन्न सन्तान का ही’ का अर्थ है: सम्बन्ध-रहित भिन्नता को ग्रहण करना। इस तरह “एक सत्त्व सर्वथा कट गया और कोई दूसरा सत्त्व उत्पन्न हो गया” मानने वाला उच्छेद-दृष्टि ग्रहण करता है।</p>
+<p>‘कहीं से भी’ के प्रसंग में यह समझना चाहिए: यदि सर्वथा दूसरे से दूसरे की उत्पत्ति हो सकती हो, तो बालू से तेल और गन्ने से दूध क्यों न उत्पन्न हों? इससे यह निष्कर्ष लिया जाता है कि किसी का कोई हेतु है ही नहीं—यह अहेतुक-दृष्टि है।</p>
+<p>अथवा हेतु के न होने पर भी नियत होने के कारण तिल, गाय, शुक्र–शोणित आदि से तेल, दूध, शरीर आदि प्रवृत्त होते हैं—ऐसा मानकर नियतिवाद ग्रहण किया जाता है। इन दोनों का सम्बन्ध यथायोग्य समझना चाहिए।</p>
+<h3 id="section-6">भवचक्र को ज्ञान से चीरने का प्रसंग</h3>
+<p>‘क्यों?’ का सम्बन्ध इस कथन से है: इस भवचक्र को चीरे बिना संसार के भय से पार गया हुआ कोई व्यक्ति स्वप्न में भी नहीं है। ‘दुरभियान’ कठिनता से पार किया जाने वाला है।</p>
+<p>‘अशनिविचक्र की तरह’ का अर्थ अशनिमण्डल की तरह है। वह प्रवृत्त होता है तो निर्मथन ही करता है; निर्मथन न करता हुआ नहीं। इसी प्रकार भवचक्र भी दुःख उत्पन्न करता ही है। इसीलिए उसे ‘निरन्तर निर्मथन करने वाला’ कहा गया है।</p>
+<p>ज्ञान की तलवार से इसे चीरे बिना संसार के भय से पार कोई नहीं गया—इसे सिद्ध करने के लिए ‘कहा भी गया है…’ आदि कहा गया है।</p>
+<p>धागों का उलझा हुआ गुच्छा ‘तन्ताकुलक’ है। उसके जैसा हो जाना ‘तन्ताकुलकजाता’ है—अर्थात क्लेश, कर्म और विपाक से अत्यन्त उलझ जाना। गुणा नाम की चिड़िया का घोंसला ‘गुणागुण्डिक’ है।</p>
+<p>उन्नति न होने से ‘अपाय’, दुःखद गति होने से ‘दुर्गति’, और सुख की सम्पदा से गिरने के कारण ‘विनिपात’ कहा गया है। यहाँ इन नामों से 4 प्रकार के अपाय कहे गए हैं। इस तरह उलझा हुआ व्यक्ति इन्हें और “स्कन्धों की क्रमिक परम्परा…” आदि से कहे संसार को पार नहीं करता।</p>
+<p>अथवा पूरा संसार ही यहाँ उन्नति से हटने आदि अर्थों के कारण अपाय आदि नामों से कहा गया है, क्योंकि वह केवल दुःखस्कन्ध का ही रूप है।</p>
+<p><strong>भवचक्र-कथा की व्याख्या समाप्त।</strong></p>
+<p><strong>सुत्तन्तभाजनीय की व्याख्या समाप्त।</strong></p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>यहाँ इन्द्रिय का अधिपतित्व, स्पर्श का कार्य और वेदना का अनुभव अलग-अलग तकनीकी अर्थों में समझाए गए हैं। विशेषतः ‘जीव-रहित अनुभवन’ में अनुभव को मिटाया नहीं गया; अनुभव से अलग किसी स्थायी जीव के आग्रह की कठिनाई बताई गई है।</p>
+<p>अर्थनय की 3 व्युत्पत्तियाँ देने के बाद टीका कारणगत सन्तति की एकता समझाती है। इसी सन्तति में धर्म अलग-अलग होते हैं। भिन्नता को पूर्ण असम्बद्धता बना देने से उच्छेद की ओर, और उपयुक्त कारण–फल का नियम न समझने से अहेतुकता या नियतिवाद की ओर जाना सम्भव है।</p>
+<p>अन्तिम उपमाएँ चक्र की जटिलता और दुःखोत्पादक प्रवृत्ति का विवेचन समाप्त करती हैं। प्रतीत्यसमुत्पादविभंग की सुत्तन्तभाजनीय-व्याख्या यहाँ पूरी होती है; इसके बाद अभिधम्मभाजनीय का विवेचन आता है।</p>
+<h2 id="section-8">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>अधिपतित्व:</strong> इस वाक्य में स्पष्टतः इन्द्रिय-प्रत्यय का अर्थ है। इसे अलग तकनीकी अधिपति-प्रत्यय का नाम मान लेने से अर्थ बदल जाएगा।</li>
+<li><strong>विषयी और विषय:</strong> क्रमशः विषय के ग्रहण का आधार तथा ग्रहण किया जाने वाला। चक्षु आदि की ‘प्रकाशन-योग्यता’ को स्वयं कोई स्वतन्त्र जानने वाला आत्मा नहीं कहा गया है।</li>
+<li><strong>रस:</strong> ‘आलम्बन का रस’ विषय के अनुभव-पक्ष में है; ‘कार्य की दृष्टि से’ वाले प्रयोग में रस धर्म का कार्य बताने वाला तकनीकी पद है।</li>
+<li><strong>चार अर्थनय:</strong> अट्ठकथा के प्रसंग में एकत्व, नानात्व, अव्यापार और एवंधर्मता हैं। ऊपर की 3 व्याख्याएँ ‘अर्थनय’ शब्द की हैं; वे नयों की संख्या को 3 नहीं कर देतीं।</li>
+<li><strong>एकत्व:</strong> यहाँ सन्तति का न टूटना। बीज और वृक्ष के उदाहरण को सभी अवस्थाओं में अपरिवर्तनीय एक ही वस्तु की सत्ता का प्रमाण नहीं बनाया गया है।</li>
+<li><strong>अहेतुकता और नियतिवाद:</strong> टीका में दोनों गलत ग्रहणों का विवेचन है। तिल, गाय आदि की सूची उनके प्रसंग के उदाहरण हैं; इसे आधुनिक जैविक विवेचन का स्थान नहीं दिया गया है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p510">सहेजी गई पाली</a>। स्रोत-सीमा: p510–p518, अर्थात <code>[510,519)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="069-bhavacakka-upama-gambhirata.html"><small>← पिछला पाठ</small><span>भवचक्र की उपमाएँ और प्रत्यय-सम्बन्ध की गम्भीरता</span></a><a class="up" href="index.html">विभंग-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
