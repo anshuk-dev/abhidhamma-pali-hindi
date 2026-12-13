@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>चतुष्क से षट्क: तृष्णा, बन्धन और दृष्टि · चतुष्क से षट्क: तृष्णा, बन्धन और दृष्टि</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">चतुष्क से षट्क: तृष्णा, बन्धन और दृष्टि</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>चतुष्क से षट्क: तृष्णा, बन्धन और दृष्टि</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-104-catukka-pancaka-chakka.html">संबंधित मूल पाली</a><a href="documents/104-catukka-pancaka-chakka.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">(4.) चतुष्कनिर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">(5.) पञ्चकनिर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-4">(6.) षट्कनिर्देश की व्याख्या</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">(4.) चतुष्कनिर्देश की व्याख्या</h3>
+<h4>उत्तरोत्तर उत्तम सामग्री की चाह</h4>
+<p>“‘इति’ निदर्शनार्थ निपात है”—इससे दिखाया गया है कि उसका अर्थ ‘इस प्रकार’ के समान है।</p>
+<p>“भवाभव के कारण भी”—यहाँ जिसके द्वारा जीव उत्पन्न होते या बने रहते हैं, वह ‘भव’ है, अर्थात घी आदि औषध। वही जब अधिक उत्तम और समृद्ध हो, तो ‘अभव’ है।</p>
+<p>अथवा पहली 3 तृष्णाओं को छोड़कर शेष सारी तृष्णा को “भवाभव के कारण उत्पन्न होती है” कहा गया है। कारण यह है कि उसका प्रहाण भावना में रमण करने वाले आर्यवंश से होता है।</p>
+<h4>पक्षपात और भय</h4>
+<p>“इससे” का संकेत छन्द आदि की अगति की ओर है। “नहीं जाते” का अर्थ उस तरह प्रवृत्त नहीं होते, वह-वह काम नहीं करते। “इसके द्वारा” का संकेत छन्द आदि के कारण अगति में जाने की ओर है। छन्द आदि में जिसकी ओर झुकाव हो, उसी के अनुसार जाना ‘यथानिन्नगमन’ है।</p>
+<p>जैसे “राजा” आदि कहने पर राजा आदि के कारण मन में उठने वाला डर समझा जाता है, वैसे ही तरंग आदि के कारण उठा चित्त का उद्वेग ‘तरंग आदि का भय’ है।</p>
+<p>अथवा इससे क्रोध और खिन्नता, पेट का लोभ, 5 कामगुण और स्त्रियाँ अभिप्रेत हैं, क्योंकि कहा गया है—“भिक्षुओ, तरंग का भय क्रोध और खिन्नता का नाम है” आदि (मज्झिमनिकाय 2.162; अंगुत्तरनिकाय 4.122; इतिवुत्तक 109)। यहाँ 5 कामगुणों और स्त्रियों के उल्लेख से उनके प्रति आश्रित छन्दराग समझना चाहिए। पेट का लोभ भी लोभ ही है।</p>
+<p>उत्क्षेपणीय कर्म आदि ‘विनय-दण्ड’ हैं।</p>
+<p>“तिम्बरुक परिव्राजक भगवान् के पास आया…उसने कहा: ‘भो गोतम, क्या सुख-दुःख स्वयं किया हुआ है?’ भगवान् ने कहा: ‘तिम्बरुक, ऐसा मत कहो’…”—इस प्रकार निदानवर्ग में यह प्रसंग आया है (संयुक्तनिकाय 2.18)। इसी कारण इसे ‘तिम्बरुक-दृष्टि’ कहा गया है।</p>
+<p><strong>चतुष्कनिर्देश की व्याख्या समाप्त।</strong></p>
+<h3 id="section-3">(5.) पञ्चकनिर्देश की व्याख्या</h3>
+<h4>मानसिक बन्धन और देवलोक की अपेक्षा</h4>
+<p>“आने नहीं देते”—इसका अर्थ समझना चाहिए कि वे आने के प्रत्यय नहीं बनते।</p>
+<p>‘अवदेहन’ का अर्थ भरने से, और मांस की वृद्धि का कारण बनने के रूप में, बढ़ाना है। ग्रीष्म में भोजन करके लेटने वाले को सुख होता है; उस ऋतुजनित सुख को ‘शय्यासुख’ कहा गया है। आशय लेटे रहने की शारीरिक मुद्रा के सुख से है।</p>
+<p>‘व्रत’ धुतांग हैं। ‘तप’ खन्धक में बताए गए कर्तव्य हैं, अथवा वीर्य है।</p>
+<p>प्रश्न: शील कहने से खन्धक के कर्तव्य और मैथुन-विरति भी आ जाते हैं। तब तप और ब्रह्मचर्य का अलग उल्लेख क्यों किया जाए?</p>
+<p>उत्तर: अलग उल्लेख उचित है। दूसरे शीलों से भिन्न करके यह दिखाना है कि कोई तप और ब्रह्मचर्य को देवत्व का कारण मानकर अपनाता है। अथवा इसलिए कि इस प्रकार का मानसिक बन्धन बाहरी मतों के लोगों में भी चलता हुआ दिखाया गया है। उनके यहाँ अहिंसा आदि शील, गोव्रत आदि व्रत, दुष्कर तपश्चरण तप और मैथुन-विरति ब्रह्मचर्य हैं—क्रमशः ऐसे समझना चाहिए। वे देवसमूह में उत्पत्ति का संकल्प करके इनका आचरण करते हैं।</p>
+<p>“और अन्यथा”—श्रद्धा, रुचि आदि के आधार पर यह कल्पना करके: “यह आत्मा रूपवान् है, चार महाभूतों से बना है, माता-पिता से उत्पन्न है; शरीर के भेद के बाद इसका उच्छेद हो जाता है…” आदि (दीघनिकाय 1.85)।</p>
+<h4>विपत्ति, असहनशीलता और भय</h4>
+<p>विपत्तियों में सम्बन्धियों, सम्पत्ति और रोग की विपत्ति कहने से उन कारणों से उत्पन्न शोक आदि भी लिए गए समझने चाहिए। देखने और सुनने पर प्रतिकूल लगना ‘दर्शन-श्रवण-प्रतिकूलता’ है।</p>
+<p>यहाँ 5 दोषों के रूप में उनकी कारणभूत असहनशीलता को ही विभाग करके बताया गया है। अथवा असहनशीलता के मूल से उत्पन्न दुष्कृत, दुर्भाषित आदि दोष कहे गए हैं, जो अप्रिय हो जाने आदि के कारण बनते हैं।</p>
+<p>मिथ्या आजीविका के कारण मृत्यु के समय उत्पन्न भय को ‘आजीवकभय’ कहा गया है। लेकिन ‘आजीविकाभय’ पाठ हो तो अर्थ यह समझना चाहिए: आवश्यक सामग्री नहीं मिल रही है, यह देखकर आजीविका के कारण मन में उद्वेग होना।</p>
+<p>यश की आवाज़ ‘सिलोक’ है; उसका विरोधी ‘असिलोक’ अपकीर्ति है। इसलिए ‘निन्दा का भय’ कहा गया है।</p>
+<p>‘उप्पिलावित’ उल्लसित हो उठने के रूप में शान्ति का अभाव है। अथवा पीति का वह ढंग है जो शान्त न होने का कारण बनता है।</p>
+<p><strong>पञ्चकनिर्देश की व्याख्या समाप्त।</strong></p>
+<h3 id="section-4">(6.) षट्कनिर्देश की व्याख्या</h3>
+<h4>विवाद की जड़ और असावधान संगति</h4>
+<p>“क्रोधी होता है, वैर बाँधे रखता है…” आदि सूत्र-वचन में क्रोध आदि से उत्पन्न उपनाह आदि को क्रोध आदि के सहायक कारण के रूप में बताया गया है। इसलिए क्रोध आदि ही ‘विवाद के मूल’ हैं; यहाँ उन्हीं को कहा गया है।</p>
+<p>‘सन्दिट्ठिपरामासिता’ अपनी दृष्टि में अड़कर बैठ जाना है। ‘अप्पतिस्सय’ वह है जो आश्रयभूत गुरुओं से रहित है।</p>
+<p>‘अप्रमादलक्षण’ का अर्थ स्मृति से अलग न होना है, अथवा कुशल में निरन्तर लगे रहना। ‘युक्तप्रयुक्तता’ उसकी ओर झुकाव के कारण भलीभाँति लगे रहने की अवस्था है।</p>
+<p>‘गणसंगणिका’ क्लेश के वश से चलने वाली संगति है। स्त्रियों से सम्बन्धित बातें और स्त्री का स्वर सुनने में आस्वाद लेना ‘श्रवण-संसर्ग’ है। स्त्री को कुछ देने या उससे कुछ लेने में आस्वाद लेना ‘परिभोग-संसर्ग’ है।</p>
+<h4>सौमनस्य, उपेक्षा और विचार</h4>
+<p>“सौमनस्य के साथ विचरण करते हैं, इसलिए सौमनस्य-उपविचार हैं”—यहाँ अकुशल सौमनस्य से युक्त रूप आदि विषयों के विचार अभिप्रेत समझने चाहिए। उपेक्षा-उपविचार भी इसी तरह हैं।</p>
+<p>“अथवा उससे संयुक्त”—इससे दिखाया गया है कि विचार कहने से वितर्क भी लिया गया है। वितर्क के प्रवर्तन के अनुसार “वितर्क करता है” यह कथन भी हो जाता है।</p>
+<p>“अज्ञान से संयुक्त”—इसका अर्थ बताते हुए कुछ आचार्य कहते हैं कि विचिकित्सा और औद्धत्य से युक्त चित्तों की उपेक्षा मोह है। लेकिन लोभ से संयुक्त उपेक्षा भी गृहाश्रित नहीं होती, ऐसा नहीं है; वह भी गृहाश्रित होती है।</p>
+<h4>अकारण उत्पत्ति का मत</h4>
+<p>अधिच्चसमुप्पन्निक यह ग्रहण करता है—“आत्मा का उद्भव अपने आप, बिना कारण हुआ होगा।” इस प्रकार वह शाश्वतदृष्टि वाला होता है। उसकी जैसी दृष्टि दिखाने के लिए “अधिच्चसमुप्पन्निक की ही तरह” कहा गया है।</p>
+<p>“न सो जातो” में ‘जातो’ को ‘जातु’ निपात के ‘उ’ को ‘ओ’ करके कहा गया है। अथवा इसे उसी अर्थ का दूसरा निपात समझना चाहिए।</p>
+<p>‘सब्बासव-दृष्टि’ सब्बासवपरियाय में आई हुई दृष्टि है।</p>
+<p><strong>षट्कनिर्देश की व्याख्या समाप्त।</strong></p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>चतुष्कों में संसाधनों की बढ़ती चाह, पक्षपात और भय के प्रत्यक्ष तथा रूपकगत अर्थ खोले गए हैं। पञ्चकों में प्रश्न उठता है कि बाहरी तौर पर धार्मिक आचरण भी किस अपेक्षा से मानसिक बन्धन बन सकता है। उत्तर उस अपेक्षा को अलग करता है जिसमें अभ्यास केवल किसी देवसमूह में जन्म लेने का साधन बन जाता है।</p>
+<p>षट्कों की व्याख्या में विवाद, संगति और विषयों में मन के रमने का आधार देखा गया है। यहाँ विश्लेषण का क्षेत्र अकुशल प्रवृत्तियाँ हैं; इसलिए उपेक्षा को केवल संशय या औद्धत्य वाले चित्तों तक सीमित करके लोभ-संयुक्त उपेक्षा को छोड़ना स्वीकार नहीं किया गया।</p>
+<h2 id="section-6">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>भवाभव:</strong> इस पद का यहाँ दिया गया एक अर्थ उत्तम और उससे भी उत्तम औषध-सामग्री है। इसे हर जगह ‘अस्तित्व और अनस्तित्व’ कर देने से यह प्रसंग बिगड़ जाएगा। टीका तृष्णा के व्यापक वर्गीकरण के आधार पर दूसरा अर्थ भी देती है।</li>
+<li><strong>आजीवकभय / आजीविकाभय:</strong> पाठ ने दोनों पाठरूपों के लिए अलग अर्थ दिया है; उन्हें मिलाकर एक ही परिस्थिति नहीं बनाई गई है।</li>
+<li><strong>‘जातो’ का निपात-प्रयोग:</strong> यहाँ उसे सामान्य क्रिया ‘जन्मा’ नहीं समझना चाहिए। पद-व्याख्या का विषय ‘जातु’ के समान निपात का प्रयोग है।</li>
+<li><strong>स्त्री-संसर्ग:</strong> यह पुरुष साधक के इस प्रसंग में आस्वाद और क्लेश के आधार पर किया गया विश्लेषण है; मूल में बताए आस्वाद को हटाकर केवल देना, लेना या सुनना ही दोष नहीं बना दिया गया है।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p1072">सहेजी गई पाली</a>। स्रोत-सीमा: p1072–p1092, अर्थात <code>[1072,1093)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="103-dvika-trika-klesa.html"><small>← पिछला पाठ</small><span>द्विक और त्रिक में क्लेशों का विवेचन</span></a><a class="up" href="index.html">विभंग-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
