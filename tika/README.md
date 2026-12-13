@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 136 |
+| 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 140 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā
 
-अगला स्रोत p1397; शेष अनुवाद जारी।
+अगला स्रोत p1449; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -266,3 +266,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 134. [134. सत्यपदों का अर्थ और चार सत्यों का एक अभिसमय](hindi/tika-ap-vbh/134-sacca-nirutti-ekabhisamaya.md) — p1369–p1379।
 135. [135. कारणवादों का परिचय और आर्यसत्य के चतुष्क](hindi/tika-ap-vbh/135-karanavada-sacca-catukka.md) — p1380–p1390।
 136. [136. कारण-फल, समवाय और उद्देश-व्याख्या का समापन](hindi/tika-ap-vbh/136-hetuphala-samavaya-uddesa.md) — p1391–p1396।
+137. [137. जन्म का दुःख और आयतनों की उत्पत्ति](hindi/tika-ap-vbh/137-jati-dukkha-ayatana.md) — p1397–p1405।
+138. [138. मरण के भेद, शोक और परिदेव](hindi/tika-ap-vbh/138-marana-soka-parideva.md) — p1406–p1417।
+139. [139. अप्रिय का संयोग, अधूरी इच्छा और उपादानस्कन्ध](hindi/tika-ap-vbh/139-dukkha-iccha-upadanakkhandha.md) — p1418–p1433।
+140. [140. तृष्णा की कारण-शक्ति, निरोध और मार्ग की विरतियाँ](hindi/tika-ap-vbh/140-tanha-nirodha-maggavirati.md) — p1434–p1448।
