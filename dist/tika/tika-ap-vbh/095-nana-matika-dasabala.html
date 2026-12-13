@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-vbh" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>ज्ञान की विषय-सूची और तथागत के 10 बलों की भूमिका · ज्ञान की विषय-सूची और तथागत के 10 बलों की भूमिका</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">ज्ञान की विषय-सूची और तथागत के 10 बलों की भूमिका</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>ज्ञान की विषय-सूची और तथागत के 10 बलों की भूमिका</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-095-nana-matika-dasabala.html">संबंधित मूल पाली</a><a href="documents/095-nana-matika-dasabala.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">16. ञाणविभंग — ज्ञान का विवेचन</a></li><li class="toc-h3"><a href="#section-3">1. एककमातिकादिवण्णना — एकक-मातिका आदि की व्याख्या</a></li><li class="toc-h3"><a href="#section-4">10. दसकमातिकावण्णना — 10 के विभाग वाली विषय-सूची की व्याख्या</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">16. ञाणविभंग — ज्ञान का विवेचन</h3>
+<h3 id="section-3">1. एककमातिकादिवण्णना — एकक-मातिका आदि की व्याख्या</h3>
+<h4>ज्ञान की वस्तु और यथार्थ विषय</h4>
+<p>अवसर या आधार होने के अर्थ से सम्प्रयुक्त धर्म और आलम्बन, दोनों ज्ञान की ‘वस्तु’ हैं।</p>
+<p>‘यथार्थ वस्तु को स्पष्ट करना’ का अर्थ है ‘हेतु नहीं’ आदि अवितथ, एक-एक प्रकार के विषय को स्पष्ट करना। जैसे एक धर्म हेतु नहीं है, वैसे दूसरा भी नहीं है—इस प्रकार ग्रहण करने योग्य अवितथ सामान्य से युक्त ज्ञान-आलम्बन ‘यथार्थ वस्तु’ है।</p>
+<p>अथवा यथार्थ, अवितथ सामान्य के अनुसार वस्तु को स्पष्ट करना ‘यथार्थ वस्तु का विभावन’ है।</p>
+<h4>युग्म और त्रिक के अनुरूप विभाजन</h4>
+<p>‘युग्म के अनुरूप’ का अर्थ कुछ ‘दुक-मातिका के अनुरूप’ करते हैं। लेकिन अन्तिम युग्म दुक-मातिका पर आश्रित होकर नहीं कहा गया है। इसलिए ‘युग्म होने के अनुरूप’ कहना चाहिए। इसी तरह ‘त्रिक के अनुरूप’ भी समझना चाहिए।</p>
+<p>अन्तिम युग्म में ‘अर्थ’ फल है। धातु-शब्दों के अनेक अर्थ होते हैं; यहाँ फल को जन्म देने के कारण कारणगत प्रज्ञा ‘अत्थजापिका’ है।</p>
+<p>जिसका अर्थ, अर्थात फल, जनित हुआ है, वह ‘जापितत्था’ है। यह फल से सम्प्रयुक्त प्रज्ञा है—कारणगत प्रज्ञा के सदृश, फल को प्रकाशित करने वाली।</p>
+<h3 id="section-4">10. दसकमातिकावण्णना — 10 के विभाग वाली विषय-सूची की व्याख्या</h3>
+<h4>उद्धृत ज्ञानों और उनकी संख्याओं का स्रोत</h4>
+<p>“सारिपुत्त, ये 4 योनियाँ हैं। कौन-सी… जो मुझे इस प्रकार जानता है…”—मज्झिमनिकाय 1.152—इस वचन से 4 योनियों का परिच्छेद करने वाला ज्ञान कहा गया है। “सारिपुत्त, मैं निरय को भी जानता हूँ…”—मज्झिमनिकाय 1.153—से 5 गतियों का परिच्छेद करने वाला ज्ञान कहा गया है।</p>
+<p>“संयुत्त में आए 73 ज्ञान, 77 ज्ञान”—ऐसा कहा गया है। लेकिन उसके निदानवग्ग में 77 और 44 ज्ञान आए हैं। 73 ज्ञान तो श्रुतमय आदि के रूप में प्रतिसम्भिदामग्ग में दिखाई देते हैं, संयुत्त में नहीं।</p>
+<p>‘अन्य भी’ से ज्ञान के अनेक भेद समाहित हैं: यहाँ एकक आदि के अनुसार कहे गए; अन्यत्र “पूर्वान्त में ज्ञान” आदि से कहे गए; तथा ब्रह्मजाल आदि में “तथागत इसे जानता है कि ये दृष्टि-स्थान इस प्रकार ग्रहण किए गए हैं” आदि से कहे गए।</p>
+<p>यथार्थ प्रतिवेध से वह ज्ञान स्वयं अकम्प्य है और उससे युक्त व्यक्ति को ज्ञेय विषयों में समर्थ बनाता है। इसलिए “अकम्प्य होने और सहारा देने के अर्थ से” कहा गया है।</p>
+<h4>श्रेष्ठ स्थान और निर्भीक सिंहनाद</h4>
+<p>‘श्रेष्ठ स्थान’ सर्वज्ञता है। प्रतिज्ञान के द्वारा सर्वज्ञता की ओर अभिमुख होने से, अथवा 8 परिषदों में पहुँचने से बुद्ध ‘आसभ’ कहे गए हैं। ‘लेकिन यह’ कहने से बुद्धों का स्थान सर्वज्ञता ही कहा गया है।</p>
+<p>‘स्थित रहते हुए ही’ का अर्थ है कि बिना बोले स्थित रहते हुए भी प्रतिज्ञान करना कहा जाता है।</p>
+<p>8 परिषदों के विषय में वचन है: “सारिपुत्त, मैं सैकड़ों क्षत्रिय परिषदों में जाना जानता हूँ… वहाँ मुझे भय या संकोच घेर लेगा—ऐसा कोई निमित्त नहीं देखता”—मज्झिमनिकाय 1.151। इसमें दिखाए अकम्प्य ज्ञान से युक्त होकर “मैं दशबल हूँ” यह अभय-नाद करते हैं। ‘सिंहनाद-सुत्त से’ का अर्थ खन्धकवग्ग में आए सुत्त से है।</p>
+<h4>धर्मचक्र का उदय और उसकी निरन्तर स्थिति</h4>
+<p>“देवों और मनुष्यों का 4 चक्रों वाला क्रम प्रवृत्त होता है”—अङ्गुत्तरनिकाय 4.31—इस सुत्त के शेष भाग से सत्पुरुषों का आश्रय आदि के फल की सम्पन्नता और प्रवृत्ति कही गई है। अथवा पहले के सत्पुरुष-आश्रय आदि पर निर्भर होकर बाद के उन्हीं गुणों की सम्पन्नता और प्रवृत्ति कही गई है। इसलिए ‘आदि’ शब्द से वहाँ का ‘चक्र’ शब्द भी ग्रहण किया गया समझना चाहिए।</p>
+<p>प्रतिवेध की पराकाष्ठा होने से अर्हत्त्वमार्ग-ज्ञान ‘प्रतिवेध’ है। इसलिए “फल-क्षण में उत्पन्न कहा जाता है” कहा गया है।</p>
+<p>देशना-ज्ञान पहले प्राप्त हो चुका हो, तब भी उसका उद्देश्य उसके कार्य की सिद्धि है; वह दूसरे के समझने से ही होती है। इसलिए “अञ्ञासिकोण्डञ्ञ के स्रोतापत्तिफल-क्षण में प्रवृत्त कहा जाता है” कहा गया है।</p>
+<p>इसके बाद परिनिर्वाण तक देशना-ज्ञान की प्रवृत्ति को पहले से प्रवर्तित उसी धर्मचक्र की स्थिति समझना चाहिए—जैसे चक्र प्रवर्तित कर चुके चक्रवर्ती के चक्ररत्न की स्थिति।</p>
+<h4>कर्म, प्रतिपदा और हानभागीय धर्म</h4>
+<p>जो ग्रहण किए जाते हैं, वे ‘समादान’ हैं। वे ग्रहण करके किए गए होते हैं; इसलिए ‘समादान करके किए हुए’ कहा गया है।</p>
+<p>‘अथवा कर्म ही कर्म-समादान है’ कहने से दिखाया गया है कि ‘समादान’ पद कोई नया अर्थ नहीं जोड़ता—जैसे ‘मुत्तगत’ में ‘गत’ पद।</p>
+<p>‘अगति की ओर जाने वाली’ का अर्थ निर्वाणगामिनी है। कहा भी गया है: “सारिपुत्त, मैं निर्वाण को और निर्वाणगामिनी प्रतिपदा को जानता हूँ”—मज्झिमनिकाय 1.153।</p>
+<p>‘हानभागीय धर्म’ का अर्थ ह्रास की ओर ले जाने वाला स्वभाव है; अथवा काम-सहगत संज्ञा आदि धर्म। ‘वह कारण’ पहले किए गए अभिसंस्कार आदि हैं।</p>
+<h4>स्थान-अस्थान और क्लेश के आवरण</h4>
+<p>‘अब’ पद को “इस क्रम से कहे गए हैं—ऐसा समझना चाहिए” के साथ जोड़ना है। ‘क्लेशावरण-अभाव’ यहाँ क्लेश का आवरण और उसका अभाव, दोनों को समेटता है।</p>
+<p>क्लेशक्षय के अधिगम के लिए क्लेश का आवरण ‘अस्थान’ है; उसका अभाव ‘स्थान’ है। अधिगम न होने के लिए क्लेश का आवरण ‘स्थान’ है और उसका अभाव ‘अस्थान’ है।</p>
+<p>उस अभाव के उल्लेख में “दिया हुआ दान है” आदि सम्यग्दृष्टि की स्थिति और उसके विपरीत दृष्टि के स्थान का न होना ग्रहण किया गया है। इन्हें अधिगम के स्थान के रूप में देखने वाले इस ज्ञान से भगवान अधिगम और अनधिगम के स्थान-अस्थान बने क्लेशावरण और उसके अभाव को देखते हैं। इसी अर्थ को सिद्ध करते हुए कहा गया है: “लौकिक सम्यग्दृष्टि की स्थिति देखने और नियत मिथ्यादृष्टि के स्थान का अभाव देखने से।”</p>
+<p>यहाँ मुख्यतः अधिगम का स्थान देखना ही अभिप्रेत है, क्योंकि आगे योग्य व्यक्ति के अनुसार ही विपाकावरण का अभाव देखना आदि कहा जाएगा। लेकिन इसी ज्ञान से दूसरा पक्ष भी सिद्ध होता है, इसलिए प्रसंग से उसका भी उल्लेख हुआ समझना चाहिए।</p>
+<h4>धातुओं का अन्तर और दिखाई देने वाले आचरण से आगे की प्रवृत्ति</h4>
+<p>‘धातुओं का वैषम्य देखने से’ के 3 अर्थ हैं:</p>
+<ul>
+<li>राग आदि की अधिकता आदि के अनुसार उनसे युक्त धातुओं के अन्तर देखना;</li>
+<li>“इस धातु की अधिकता से यह रागचरित है” आदि के अनुसार चर्या के कारण देखना;</li>
+<li>अथवा स्वभाव बने होने से राग आदि ही धातुएँ हैं—इस अर्थ से राग आदि के अन्तर देखना।</li>
+</ul>
+<p>‘प्रयोग को ग्रहण किए बिना’ का आशय है सन्तति महामात्य और अङ्गुलिमाल आदि की तरह, कामराग, व्यापाद आदि के अनुसार दिखाई देने वाले प्रयोग को आधार बनाए बिना देखना।</p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>ज्ञान की गणना का उद्देश्य अलग-अलग नाम भर देना नहीं है। पहले यह स्पष्ट किया गया है कि ज्ञान किस सामान्य लक्षण वाले विषय को पहचानता है और किस अर्थ में फल उत्पन्न करने वाली अथवा फल से सम्बद्ध प्रज्ञा कही जाती है। उद्धरण में 73 ज्ञानों का स्रोत भी टीका स्वयं जाँचती है और उसका सुधार बताती है।</p>
+<p>धर्मचक्र के प्रसंग में ज्ञान पहले प्राप्त हो जाना, उसका कार्य पूरा होना और पहले से प्रवर्तित चक्र का आगे स्थिर रहना अलग अवस्थाएँ हैं। इसलिए श्रोता के फल-क्षण से सम्बन्ध का अर्थ बुद्ध के ज्ञान की पहली प्राप्ति उस समय होना नहीं है।</p>
+<p>10 बलों के क्रम की भूमिका में किसी साधक के अधिगम की सम्भावना, अवरोध और प्रवृत्ति देखना प्रमुख है। जो कारण अधिगम के लिए अनुकूल है, वही अनधिगम के लिए प्रतिकूल है। धातु और चर्या के विषय में भी केवल बाहरी आचरण देखकर अन्तिम निर्णय करने की सीमा बताई गई है।</p>
+<h2 id="section-6">आवश्यक पारिभाषिक टिप्पणी</h2>
+<ul>
+<li><strong>स्थान-अस्थान:</strong> यहाँ सम्बन्धित उपलब्धि के लिए उपयुक्त कारण-स्थिति और उसका विपरीत। केवल भौगोलिक स्थान इसका अर्थ नहीं है।</li>
+<li><strong>धातु:</strong> राग आदि से सम्बद्ध स्वभाव और चर्या के कारणों के अर्थ में भी प्रयुक्त है; इस अंश में धातु का अर्थ केवल महाभूत नहीं है।</li>
+<li><strong>अत्थजापिका / जापितत्था:</strong> फल का उत्पादन करने वाली कारणगत प्रज्ञा और फल से सम्प्रयुक्त, उसे प्रकाशित करने वाली प्रज्ञा का युग्म। दोनों को केवल ‘अर्थ जानने वाली’ कहने से मूल का भेद मिट जाएगा।</li>
+<li><strong>अगति:</strong> इस विशेष प्रसंग में निर्वाण का संकेत है। इसे पहले के छन्द आदि से होने वाले पक्षपाती आचरण की ‘अगति’ से न मिलाएँ।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-vbh">Tipitaka.app</a>। मूल: <a href="../originals/02-tika-ap-vbh.md#p885">सहेजी गई पाली</a>। स्रोत-सीमा: p885–p896, अर्थात <code>[885,897)</code>।
+स्रोत SHA-256: <code>bf08eef0597347f1532965c5ba868d632b040b2677450295ad0f00ee7e68e762</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="094-patisambhida-visaya-samapana.html"><small>← पिछला पाठ</small><span>प्रतिसम्भिदाओं के विषय और अर्थ-धर्म का प्रसंगगत भेद</span></a><a class="next" rel="next" href="096-ekaka-pancavinnana.html"><small>अगला पाठ →</small><span>एकक-निर्देश: 5 विज्ञानों और मनोद्वार के कार्यों का भेद</span></a><a class="up" href="index.html">विभंग-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

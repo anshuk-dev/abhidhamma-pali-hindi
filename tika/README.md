@@ -5,7 +5,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | क्रम | स्रोत-संग्रह | मूल पाली Markdown | स्रोत-स्थान | हिंदी पाठ |
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
-| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 92 |
+| 2 | Vibhaṅga-mūlaṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 96 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 0 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
@@ -128,7 +128,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Vibhaṅga-mūlaṭīkā
 
-अगला स्रोत p855; शेष अनुवाद जारी।
+अगला स्रोत p911; शेष अनुवाद जारी।
 
 1. [चार सत्य देखने वाले नाथ और 18 बुद्धधर्म](hindi/tika-ap-vbh/001-catusaccadasa-buddhadhamma.md) — p0–p8।
 2. [विभंग का प्रयोजन और स्कन्ध का राश्यर्थ](hindi/tika-ap-vbh/002-khandha-rasi-vibhanga.md) — p9–p13।
@@ -222,3 +222,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 90. [ध्यान के शेष निर्देश, अरूप समापत्तियाँ और अध्याय का समापन](hindi/tika-ap-vbh/090-jhana-niddesa-samapana.md) — p798–p827।
 91. [अप्रमाणविभंग: असीम प्रसार और मैत्री की रक्षा](hindi/tika-ap-vbh/091-appamanna-vibhanga.md) — p828–p840।
 92. [शिक्षापदविभंग: विरति, चेतना और प्रशिक्षण की सीमा](hindi/tika-ap-vbh/092-sikkhapada-vibhanga.md) — p841–p854।
+93. [प्रतिसम्भिदा का संग्रह: अर्थ, भाषा और ज्ञान की विशदता](hindi/tika-ap-vbh/093-patisambhida-sangaha.md) — p855–p869।
+94. [प्रतिसम्भिदाओं के विषय और अर्थ-धर्म का प्रसंगगत भेद](hindi/tika-ap-vbh/094-patisambhida-visaya-samapana.md) — p870–p884।
+95. [ज्ञान की विषय-सूची और तथागत के 10 बलों की भूमिका](hindi/tika-ap-vbh/095-nana-matika-dasabala.md) — p885–p896।
+96. [एकक-निर्देश: 5 विज्ञानों और मनोद्वार के कार्यों का भेद](hindi/tika-ap-vbh/096-ekaka-pancavinnana.md) — p897–p910।
