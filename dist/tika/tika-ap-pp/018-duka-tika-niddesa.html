@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>दुक-निद्देस का समापन और तिक-निद्देस का आरम्भ · दुक-निद्देस का समापन और तिक-निद्देस का आरम्भ</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">दुक-निद्देस का समापन और तिक-निद्देस का आरम्भ</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>दुक-निद्देस का समापन और तिक-निद्देस का आरम्भ</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-018-duka-tika-niddesa.html">संबंधित मूल पाली</a><a href="documents/018-duka-tika-niddesa.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">दुक-निद्देस का समापन</a></li><li class="toc-h3"><a href="#section-3">3. तिक-निद्देसवण्णना</a></li><li class="toc-h2"><a href="#section-4">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-5">प्रमुख पारिभाषिक शब्द</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">दुक-निद्देस का समापन</h3>
+<p>“बछड़े का मांस लेकर उसे सूअर का मांस कहने पर संकोच नहीं करता”—इसका अर्थ है कि वह जानता तो है कि यह बछड़े का मांस है, फिर भी उसे सूअर का मांस कहने में लज्जा या अपराध-बोध नहीं करता। वह बात को दबाकर आगे बढ़ जाता है।</p>
+<p>“तृप्त” का अर्थ है कि उसका काम पूरा हो गया है, इसलिए अब उसमें कोई बेचैनी या आगे कुछ पाने की इच्छा नहीं है।</p>
+<p>दुक-निद्देसवण्णना समाप्त हुई।</p>
+<h3 id="section-3">3. तिक-निद्देसवण्णना</h3>
+<h4>शेष संयम और अकुशल शील</h4>
+<p>“शेष संयम के भेद” से मनःसंयम, स्मृतिसंयम आदि समझने चाहिए। “अकुशल शील से युक्त” का अर्थ है—अकुशल काय-कर्म, अकुशल वाक्-कर्म और पापपूर्ण आजीविका जैसे अकुशल आचरणों से युक्त होना। ऐसे व्यक्ति का आचरण आशंका से भरा रहता है।</p>
+<h4>समान विषय वाले व्यक्तियों में भेद</h4>
+<p>जिन व्यक्तियों का विषय एक जैसा है, उनके बीच का अन्तर दिखाने के लिए “कायसाक्षी” आदि नाम रखे गए हैं। एक ही ध्यान या विमोक्ष से सम्बन्ध होने पर भी व्यक्ति की उपलब्धि, आस्रवक्षय और प्रज्ञा के कारण नाम अलग हो सकता है।</p>
+<h4>शासन का आधार</h4>
+<p>“समाधि आदि” में समाधि को पहले कहा गया है। लोकोत्तर धर्म परमार्थतः शासन हैं, और उनका आधार बनने वाली समाधि उनका आरम्भिक अंग है। उसके अत्यन्त निकट होने के कारण विपश्यना भी उसी क्रम में आती है। मार्ग उसका मूल और एक अंश है। इसलिए समाधि, विपश्यना और मार्ग—तीनों को यहाँ साधना के क्रम में समझना चाहिए।</p>
+<h4>उच्छङ्ग के समान प्रज्ञा</h4>
+<p>“जिसकी प्रज्ञा गोद के समान है, उस व्यक्ति को गोद के समान समझना चाहिए”—इसका आशय है कि उसकी प्रज्ञा उच्छङ्ग, अर्थात् गोद, जैसी है। जैसे गोद में रखी वस्तुएँ अधिक देर स्थिर नहीं रहतीं, वैसे ही उस व्यक्ति में धर्म अधिक देर टिकते नहीं। इसलिए उसे “उच्छङ्ग के समान प्रज्ञा वाला” कहा गया है।</p>
+<p>इसी तरह उलटे रखे घड़े के समान प्रज्ञा भी समझनी चाहिए। उसमें रखी वस्तुएँ टिक नहीं पातीं। दोनों उपमाएँ व्यक्ति की प्रज्ञा के अस्थिर और शीघ्र लुप्त हो जाने वाले पक्ष को बताती हैं।</p>
+<h4>पत्थर पर खिंची रेखा के समान क्रोध</h4>
+<p>जिसका क्रोध दूसरे के अपराध से उत्पन्न होकर देर तक और दृढ़ बना रहता है, उसे “पत्थर पर खिंची रेखा के समान” कहा जाता है। पत्थर पर बनी रेखा जल्दी मिटती नहीं, इसलिए यह उपमा स्थायी रोष और पुराने अपराध को पकड़े रहने का संकेत है। इसी पद्धति से आगे आने वाली दूसरी उपमाओं का अर्थ भी समझना चाहिए।</p>
+<h2 id="section-4">संक्षिप्त भावार्थ</h2>
+<p>दुक-निद्देस के अन्तिम पदों में टीका व्यवहार की ईमानदारी, काम पूरा होने के बाद की तृप्ति और व्यक्ति की प्रतिक्रिया को समझाती है। तिक-निद्देस में वही पद्धति आगे बढ़ती है। समान ध्यान या विषय रखने वाले व्यक्तियों में संयम, शील, समाधि और प्रज्ञा का अन्तर अलग-अलग नामों का कारण बनता है।</p>
+<p>उच्छङ्ग, उलटे घड़े और पत्थर की रेखा की उपमाएँ मानसिक गुणों की स्थिरता बताती हैं। कहीं धर्म ठहरते नहीं, कहीं प्रज्ञा उलटने से उपलब्धि सुरक्षित नहीं रहती, और कहीं क्रोध बहुत देर तक मिटता नहीं।</p>
+<h2 id="section-5">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>मनःसंयम:</strong> मन के द्वार पर सावधानी और संयम।</li>
+<li><strong>कायसाक्षी:</strong> ध्यान और विमोक्ष की प्रत्यक्ष उपलब्धि से पहचाना जाने वाला व्यक्ति।</li>
+<li><strong>उच्छङ्गप्रज्ञ:</strong> ऐसी प्रज्ञा जो गोद में रखी वस्तु की तरह स्थिर नहीं रहती।</li>
+<li><strong>पाषाणलेखोपम:</strong> पत्थर पर खिंची रेखा के समान देर तक टिकने वाला क्रोध।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-pp">Tipitaka.app</a>। मूल: <a href="../originals/03-tika-ap-pp.md#p150">सहेजी गई पाली</a>। स्रोत-सीमा: p150–p159, अर्थात <code>[150,160)</code>।
+स्रोत SHA-256: <code>0a569a48341c394ea78333f952aa1242707065735fecad63ffa5a1edc013e205</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="017-ekaka-niddesa-anagami-duka.html"><small>← पिछला पाठ</small><span>एकक-निद्देस का समापन और दुक-निद्देस का आरम्भ</span></a><a class="up" href="index.html">पञ्चप्रकरण-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
