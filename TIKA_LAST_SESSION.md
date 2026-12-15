@@ -1,9 +1,9 @@
 # Current checkpoint — 16 December 2026
 - Active goal covers all 9 Tika collections. All originals saved. Keep the 7 Mula and 7 Atthakatha books unchanged. Follow TIKA_PLAN.md and skills/pali-hindi-anuvad/SKILL.md. Natural Hindi, separate भावार्थ, necessary notes, English digits 0–9. No new automation or 7 AM schedule.
-- All9 immutable originals, 24576 positions. Hindi 330 canonical, last GitHub/live verified 330. Dhs 101 [0,722) complete. Vbh 211 [0,2219) complete. PP 18 [0,160)/1487. Remaining 6 collections not started. Total 3101/24576 (12.61%), 21475 remaining.
-- कैनॉनिकल हिंदी 330 अंश COMPLETE; वर्तमान Pañcapakaraṇa-mūlaṭīkā `[0,160)`। नवीन `hindi/tika-ap-pp/018-duka-tika-niddesa.md` स्रोत[150,160) पूरा हिंदी/अलग भावार्थ/आवश्यक टिप्पणी। मूल से एक वास्तविक अर्थ-जाँच हुई; स्वतंत्र विशेषज्ञ-प्रमाण नहीं।
-- Catalog half-open coverage: tika-ap-pp `[0,160)`; सभी9मूल संग्रह पहले से पूरे। हिंदी330अंश; पूरी नौ-संग्रह हिंदी का लक्ष्य अभी सक्रिय। स्रोत-स्थान प्रतिशत श्रम/शब्द-प्रतिशत नहीं है।
-- ठीक अगला: PP019 पुग्गलपञ्ञत्तिपकरण-मूलटीका p160 से आगे, तिक-निद्देस जारी। पूरे सही अंश दोबारा न करें।
+- All9 immutable originals, 24576 positions. Hindi 331 canonical, last GitHub/live verified 330. Dhs 101 [0,722) complete. Vbh 211 [0,2219) complete. PP 19 [0,170)/1487. Remaining 6 collections not started. Total 3111/24576 (12.67%), 21465 remaining.
+- कैनॉनिकल हिंदी 331 अंश COMPLETE; वर्तमान Pañcapakaraṇa-mūlaṭīkā `[0,170)`। नवीन `hindi/tika-ap-pp/019-tika-catukka-niddesa.md` स्रोत[160,170) पूरा हिंदी/अलग भावार्थ/आवश्यक टिप्पणी। मूल से एक वास्तविक अर्थ-जाँच हुई; स्वतंत्र विशेषज्ञ-प्रमाण नहीं।
+- Catalog half-open coverage: tika-ap-pp `[0,170)`; सभी9मूल संग्रह पहले से पूरे। हिंदी331अंश; पूरी नौ-संग्रह हिंदी का लक्ष्य अभी सक्रिय। स्रोत-स्थान प्रतिशत श्रम/शब्द-प्रतिशत नहीं है।
+- ठीक अगला: PP020 पुग्गलपञ्ञत्तिपकरण-मूलटीका p170 से आगे, चतुक्क-निद्देस जारी। पूरे सही अंश दोबारा न करें।
 - PP009–010 preserve the author's proposed numbers 18 to 16 and 23 to 21. PP011–012 preserve the old and revised uddāna, different exclusions, both interpretations of moghapucchaka. Local Attha PP and Anutika PP references were used for context only. No new unresolved readings.
 - Existing textual notes stay in the translations. In particular PP004 p29 mahantare division, PP008 p58 sangahitena/asangahitena, Vbh208 p2143 vayappamāṇo, Vbh211 p2192 sutakkhara and Vbh180 p1818 positive reading. Do not guess corrections to Pali.
 - User's duplicate serial fix is retained. All 79 Vibhanga list entries and Markdown headings 133–211 verified single. Registration removes repeated serials from titles.
