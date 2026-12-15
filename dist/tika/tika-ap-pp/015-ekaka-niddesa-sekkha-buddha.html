@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>एकक-निद्देस: शैक्ष, भय से निवृत्ति और बुद्धत्व · एकक-निद्देस: शैक्ष, भय से निवृत्ति और बुद्धत्व</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">एकक-निद्देस: शैक्ष, भय से निवृत्ति और बुद्धत्व</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>एकक-निद्देस: शैक्ष, भय से निवृत्ति और बुद्धत्व</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-015-ekaka-niddesa-sekkha-buddha.html">संबंधित मूल पाली</a><a href="documents/015-ekaka-niddesa-sekkha-buddha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">शेष एकक-निद्देस</a></li><li class="toc-h2"><a href="#section-3">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-4">प्रमुख पारिभाषिक शब्द</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">शेष एकक-निद्देस</h3>
+<h4>पृथग्जन-गोत्र</h4>
+<p>“पृथग्जन-गोत्र” का अर्थ है पृथग्जन की 3 शिक्षाओं को पार कर जाना। तीनों संयोजनों का पूरी तरह नष्ट न होना ही उन्हें “पृथग्जन की शिक्षाएँ” कहलाने का कारण है। इसलिए जिसने अभी इनका अतिक्रमण नहीं किया, वह पृथग्जन-गोत्र में है।</p>
+<h4>भय से निवृत्त 7 शैक्ष</h4>
+<p>अर्हत्त्वमार्ग में स्थित व्यक्ति संसार के भय से उद्विग्न होकर ऊपर के संयोजनों से निवृत्त होता है। इस कारण 7 शैक्ष “भय से निवृत्त” कहे गए हैं। वह भय के कारण संसार से हट रहा है, इसलिए इस पद का आशय केवल सामान्य सावधानी नहीं है।</p>
+<h4>अल्पप्रज्ञ और मार्गफल का आधार</h4>
+<p>जिन व्यक्तियों में भवंग-प्रज्ञा नहीं है, उन्हें “विपाकावरण से युक्त” कहा गया है। कुछ त्रिहेतुक प्रतिच्छेद वाले व्यक्तियों को भी “अल्पप्रज्ञ” कहा जाता है। टीका बताती है कि इन्हें “मार्गफल के उपनिस्सय से वंचित” कहना चाहिए, क्योंकि प्रज्ञा के बिना मार्गफल का ऐसा आधार नहीं बनता।</p>
+<h4>उत्तरकुरु और नियत धर्म</h4>
+<p>जहाँ नियत, अनियत और मिश्रित प्रवृत्तियाँ संभव होती हैं, वहीं नियत धर्म भी होते हैं। उत्तरकुरु में ऐसी मिश्रित प्रवृत्ति नहीं है। इसलिए वहाँ “नियत” नाम का व्यक्ति या धर्म नहीं माना जाता।</p>
+<h4>13 शीर्ष और अर्हत् का परिनिर्वाण</h4>
+<p>प्रतिसम्भिदा-मार्ग में 13 प्रकार के “शीर्ष” बताए गए हैं। इनमें कुछ ऐसे हैं जिन्हें समाप्त किया जाना है—जैसे क्लेश-शीर्ष और प्रवृत्ति-शीर्ष। कुछ समाप्त करने वाले हैं—जैसे अधिमोक्ष-शीर्ष। समाप्त करने वाले मार्ग और उसके फल का आलम्बन गमनीय-शीर्ष कहलाता है। उसका विषय भीतर का फल-विमोक्ष है।</p>
+<p>समाप्त करने वाले मार्ग और फल का आलम्बन संस्कार-शीर्ष है; संस्कारों का विवेक ही निरोध है। इन वर्गों को साथ रखकर समाप्ति और उसके फल की एक साथ सिद्धि दिखाने के लिए प्रतिसम्भिदा में 13 शीर्षों का वर्णन किया गया है। यहाँ “आस्रवों की समाप्ति और जीवन की समाप्ति एक के बाद एक होती है” कहा गया है, इसलिए टीका केवल क्लेश-प्रवृत्ति-शीर्ष के आधार पर व्याख्या करती है।</p>
+<p>प्रवृत्ति-शीर्ष भी मार्ग से संसार से बाहर निकलते समय समाप्त होता है, क्योंकि मार्ग च्युति के बाद उसे आगे प्रवाहित नहीं होने देता। लेकिन च्युति तक जीवन की प्रवृत्ति बनी रहती है। इसलिए कहा गया है कि “जीवितेन्द्रिय, च्युति-चित्त के द्वारा प्रवृत्ति-शीर्ष को समाप्त करता है।”</p>
+<p>क्लेशों की समाप्ति के बाद होने वाली पच्चवेक्खण-वार भी उसी समाप्ति की अगली वार है। “विमुक्त हूँ”—ऐसा ज्ञान होने पर पच्चवेक्खण पूरा होता है और क्लेशों की समाप्ति पूर्ण मानी जाती है। यदि यह पूर्णता च्युति-चित्त से होती है, तो उसी से जीवन की समाप्ति भी होती है। इन दोनों वारों की समानता के कारण क्लेश-समाप्ति और जीवन-समाप्ति एक दूसरे के बाद होने वाली कही गई हैं।</p>
+<p>“भवंग में उतरकर परिनिब्बान करता है” का अर्थ यह समझना चाहिए कि परिनिब्बान-चित्त को ही यहाँ भवंग में उतरने के रूप में कहा गया है।</p>
+<h4>महाप्रयोग और अनश्वर प्रवाह</h4>
+<p>“महाप्रयोग” का अर्थ बड़ा कार्य है—ऐसा महाक्रियात्मक कार्य जो विपत्ति उत्पन्न करने वाले बड़े बादल के उठने जैसी विनाशकारी स्थिति को रोक दे। “वह ठहरे” का अर्थ है कि वह विनाश आगे न बढ़े।</p>
+<p>“जिसकी उपासना करनी चाहिए”—इस अर्थ में “आराधनीय” कहा गया है।</p>
+<h4>त्रिविध ज्ञान और बुद्धत्व</h4>
+<p>जिस ज्ञान से व्यक्ति अपना कार्य पूरा करता है, उस श्रेष्ठ विद्या को प्राप्त करने पर उसकी त्रिविधज्ञता वास्तविक अर्थ में सिद्ध होती है। परम्परा से प्राप्त आधार के कारण यह त्रिविधज्ञता विशेष रूप से स्थापित होती है। इसलिए कहा गया है कि यहाँ “आगमन ही धुरा है”—अर्थात् पूर्ववर्ती साधना और ज्ञान की परम्परा ही इसका मुख्य आधार है।</p>
+<p>“वहाँ भी” में ‘वहाँ’ निमित्त का अर्थ रखता है, अथवा सर्वज्ञता प्राप्त करने का आधार बताता है। वास्तव में वहीं सर्वज्ञता प्राप्त व्यक्ति कहलाता है।</p>
+<p>“अनसुने धर्मों में” का अर्थ है—पहले से अनसुने सत्यों में। बुद्ध ने उन सत्यों को स्वयं जाना, इसलिए यह पद केवल सामान्यतः अज्ञात वस्तुओं के लिए नहीं है।</p>
+<h4>उभयतोभागविमुक्त</h4>
+<p>ग्रंथों में “रूपी रूपों को देखता है” आदि कहकर 8 विमोक्षों का वर्णन किया गया है और निरोधसमापत्ति पर उनका क्रम समाप्त होता है। फिर कहा जाता है कि जो भिक्षु इन 8 विमोक्षों को शरीर से स्पर्श करके विहार करता है और प्रज्ञा से देखकर उसके आस्रव क्षीण हो जाते हैं, वह उभयतोभागविमुक्त है।</p>
+<p>महानिदान-सुत्त में यह कथन श्रेष्ठ उभयतोभागविमुक्त के प्रसंग में आया है। यहाँ की टीका किटागिरि-सुत्त के आधार पर सभी उभयतोभागविमुक्तों को समेटती है। इसलिए वह कहती है कि “वह 8 समापत्तियों को उनसे सहजात नामकाय के साथ प्राप्त करके विहार करता है।”</p>
+<p>किटागिरि-सुत्त में 4 अरूपसमापत्तियों के आधार पर 4 उभयतोभागविमुक्त बताए गए हैं। श्रेष्ठ उभयतोभागविमुक्त वही है जिसमें ऊपर बताए गए सभी लक्षण मिलते हैं। कायसाक्षी के विषय में भी यही पद्धति लागू होती है।</p>
+<h2 id="section-3">संक्षिप्त भावार्थ</h2>
+<p>यह अंश व्यक्ति-भेद को केवल नामों की सूची नहीं रहने देता। पृथग्जन, शैक्ष, भय से निवृत्त और मार्गफल से वंचित व्यक्तियों की पहचान उनके गोत्र, संयोजन, प्रज्ञा और साधना-आधार से की जाती है। उत्तरकुरु का उदाहरण बताता है कि “नियत” जैसे पद तभी लागू होते हैं जब उनका आवश्यक जीवन-प्रवाह और धर्मगत सम्भावना मौजूद हो।</p>
+<p>अर्हत् के प्रसंग में क्लेशों की समाप्ति, जीवन की समाप्ति और पच्चवेक्खण का क्रम अलग-अलग स्तरों पर समझाया गया है। बुद्ध और उभयतोभागविमुक्त के प्रसंग में टीका मूल सुत्त-वचनों के अलग-अलग संदर्भों को मिलाकर एक सामान्य लक्षण प्रस्तुत करती है।</p>
+<h2 id="section-4">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>पृथग्जन-गोत्र:</strong> वह स्थिति जिसमें 3 संयोजन पूरी तरह नष्ट नहीं हुए हैं।</li>
+<li><strong>शैक्ष:</strong> वह आर्य साधक जिसके लिए प्रशिक्षण शेष है।</li>
+<li><strong>उभयतोभागविमुक्त:</strong> जो समापत्तियों का शारीरिक अनुभव और प्रज्ञा द्वारा आस्रवक्षय, दोनों प्राप्त करता है।</li>
+<li><strong>पच्चवेक्खण:</strong> मुक्ति और उसके फल की पूर्णता को देखकर किया जाने वाला प्रत्यवेक्षण।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-pp">Tipitaka.app</a>। मूल: <a href="../originals/03-tika-ap-pp.md#p119">सहेजी गई पाली</a>। स्रोत-सीमा: p119–p129, अर्थात <code>[119,130)</code>।
+स्रोत SHA-256: <code>0a569a48341c394ea78333f952aa1242707065735fecad63ffa5a1edc013e205</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="014-ekaka-niddesa-vimokkha.html"><small>← पिछला पाठ</small><span>एकक-निद्देस: विमोक्ष और समापत्ति</span></a><a class="next" rel="next" href="016-ekaka-niddesa-kayasakkhi-ditthipatta.html"><small>अगला पाठ →</small><span>एकक-निद्देस: कायसाक्षी और दृष्टिप्राप्त</span></a><a class="up" href="index.html">पञ्चप्रकरण-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
