@@ -6,7 +6,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
 | 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
-| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 12 |
+| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 14 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
@@ -344,7 +344,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Pañcapakaraṇa-mūlaṭīkā
 
-अगला स्रोत p99; शेष अनुवाद जारी।
+अगला स्रोत p119; शेष अनुवाद जारी।
 
 1. [ग्रन्थारम्भ: मारों का भञ्जन और धातुकथा नाम का आशय](hindi/tika-ap-pp/001-dhatukatha-gantharambha.md) — p0–p7।
 2. [मातिका: वर्गीकरण के नय और उनके प्रवेश-द्वार](hindi/tika-ap-pp/002-dhatukatha-matika-nayamukha.md) — p8–p20।
@@ -358,3 +358,5 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 10. [षष्ठ नय का समापन: काल, सन्तान और विचार का सम्प्रयोग](hindi/tika-ap-pp/010-chattha-naya-kala-vicara.md) — p66–p69।
 11. [सप्तम से दशम नय तक — सम्प्रयोग और विप्रयोग के दो चरण](hindi/tika-ap-pp/011-sattama-dasama-sampayoga-vippayoga.md) — p70–p83।
 12. [एकादश से चतुर्दश नय तक — संग्रह, सम्बन्ध और धातुकथा का समापन](hindi/tika-ap-pp/012-ekadasa-cuddasa-dhatukatha-samapana.md) — p84–p98।
+13. [मातिका में पञ्ञत्ति के भेद](hindi/tika-ap-pp/013-puggala-matika-pannatti-bheda.md) — p99–p108।
+14. [एकक-निद्देस: विमोक्ष और समापत्ति](hindi/tika-ap-pp/014-ekaka-niddesa-vimokkha.md) — p109–p118।
