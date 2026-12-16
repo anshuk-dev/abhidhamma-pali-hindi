@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>सुत्तन्तिक दुक की समाप्ति और अट्ठकथा-कण्ड · सुत्तन्तिक दुक की समाप्ति और अट्ठकथा-कण्ड</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=183aaa9ee399"><script src="reader.js?v=fb20f19d8754" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">सुत्तन्तिक दुक की समाप्ति और अट्ठकथा-कण्ड</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>सुत्तन्तिक दुक की समाप्ति और अट्ठकथा-कण्ड</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-069-suttantika-duka-saccanuloma-samapti.html">संबंधित मूल पाली</a><a href="documents/069-suttantika-duka-saccanuloma-samapti.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">प्रतिवेध और मुक्ति का मार्ग</a></li><li class="toc-h3"><a href="#section-3">चार सत्यों का अनुलोम</a></li><li class="toc-h3"><a href="#section-4">क्षय-समय</a></li><li class="toc-h3"><a href="#section-5">अधिमुक्ति</a></li><li class="toc-h3"><a href="#section-6">क्षयान्त-ज्ञान</a></li><li class="toc-h3"><a href="#section-7">निक्खेप-कण्ड की समाप्ति</a></li><li class="toc-h2"><a href="#section-8">4. अट्ठकथा-कण्ड</a></li><li class="toc-h3"><a href="#section-9">टीका में आए अर्थों का उद्धार</a></li><li class="toc-h2"><a href="#section-10">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-11">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-12">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-dhs#p670"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p670"></span></p>
+<blockquote>
+<p>Vaḍḍhayitvā sammasitvā, muttiyā maggamabravī’’ti</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p671"></span>
+‘‘Saccapariyosāne’’ti ca.</p>
+<p><span class="unit-anchor" id="roman-p672"></span>
+Yathā  dukkhādīnaṃ pariññādivasena pavattamānaṃ paṭivedhañāṇaṃ asammohato te avilometvā avirodhetvā pavattati nāma, evaṃ tadupanissayabhāvaṃ vipassanāñāṇampi yathābalaṃ te avilometvā pavattatīti <strong>catunnaṃ saccānaṃ anulomanti vutta</strong>nti dutiyo atthavikappo vutto. Ettha ca ‘‘catunnaṃ saccāna’’nti padaṃ vinā upacārena vuttaṃ, purimasmiṃ upacārenāti daṭṭhabbaṃ. Sammādiṭṭhippadhānattā vā sesamaggaṅgānaṃ maggasaccekadesassa paṭivedhassa anulomaṃ samudāyānulomaṃ vuttaṃ, catusaccekadesassa maggassa vā.</p>
+<p><span class="unit-anchor" id="roman-p673"></span>
+<strong>Khayasamaye</strong>ti khayasamūhe. ‘‘Kilesānaṃ khayavasena pavattadhammapuñje’’ti ca vadanti.</p>
+<p><span class="unit-anchor" id="roman-p674"></span>
+Aparibandhabhāvena nirāsaṅkā, ārammaṇe abhiratibhāvena ca pavatti adhimuccanaṭṭhoti āha <strong>‘‘ani…pe… ttanaṭṭhenā’’</strong>ti.</p>
+<p><span class="unit-anchor" id="roman-p675"></span>
+Ariyamaggappavattiyā  uttarakālaṃ pavattamānaṃ phalañāṇaṃ taṃtaṃmaggavajjhakilesānaṃ khayapariyosāne pavattattā ‘‘khīṇante ñāṇa’’nti vuttaṃ. Yasmā pana taṃ maggānantaraṃ uppajjati, tasmā maggena ṭhānaso khīṇesu kilesesu tesaṃ khīṇabhāvānantaraṃ pavattamānaṃ khīṇabhāvānaṃ paṭhamakāle pavattantipi vuccatīti dutiyo vikappo vutto.</p>
+<p><span class="unit-anchor" id="roman-p676"></span>
+Dukanikkhepakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p677"></span>
+Nikkhepakaṇḍavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p678"></span></p>
+<h2 id="roman-section-1">4. Aṭṭhakathākaṇḍaṃ</h2>
+<p><span class="unit-anchor" id="roman-p679"></span></p>
+<h2 id="roman-section-2">Tikaatthuddhāravaṇṇanā</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p670"></span></p>
+<blockquote>
+<p>वड्ढयित्वा सम्मसित्वा, मुत्तिया मग्गमब्रवी’’ति</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p671"></span>
+‘‘सच्चपरियोसाने’’ति च.</p>
+<p><span class="unit-anchor" id="deva-p672"></span>
+यथा  दुक्खादीनं परिञ्ञादिवसेन पवत्तमानं पटिवेधञाणं असम्मोहतो ते अविलोमेत्वा अविरोधेत्वा पवत्तति नाम, एवं तदुपनिस्सयभावं विपस्सनाञाणम्पि यथाबलं ते अविलोमेत्वा पवत्ततीति <strong>चतुन्नं सच्चानं अनुलोमन्ति वुत्त</strong>न्ति दुतियो अत्थविकप्पो वुत्तो. एत्थ च ‘‘चतुन्नं सच्चान’’न्ति पदं विना उपचारेन वुत्तं, पुरिमस्मिं उपचारेनाति दट्ठब्बं. सम्मादिट्ठिप्पधानत्ता वा सेसमग्गङ्गानं मग्गसच्चेकदेसस्स पटिवेधस्स अनुलोमं समुदायानुलोमं वुत्तं, चतुसच्चेकदेसस्स मग्गस्स वा.</p>
+<p><span class="unit-anchor" id="deva-p673"></span>
+<strong>खयसमये</strong>ति खयसमूहे. ‘‘किलेसानं खयवसेन पवत्तधम्मपुञ्जे’’ति च वदन्ति.</p>
+<p><span class="unit-anchor" id="deva-p674"></span>
+अपरिबन्धभावेन निरासङ्का, आरम्मणे अभिरतिभावेन च पवत्ति अधिमुच्चनट्ठोति आह <strong>‘‘अनि…पे… त्तनट्ठेना’’</strong>ति.</p>
+<p><span class="unit-anchor" id="deva-p675"></span>
+अरियमग्गप्पवत्तिया  उत्तरकालं पवत्तमानं फलञाणं तंतंमग्गवज्झकिलेसानं खयपरियोसाने पवत्तत्ता ‘‘खीणन्ते ञाण’’न्ति वुत्तं. यस्मा पन तं मग्गानन्तरं उप्पज्जति, तस्मा मग्गेन ठानसो खीणेसु किलेसेसु तेसं खीणभावानन्तरं पवत्तमानं खीणभावानं पठमकाले पवत्तन्तिपि वुच्चतीति दुतियो विकप्पो वुत्तो.</p>
+<p><span class="unit-anchor" id="deva-p676"></span>
+दुकनिक्खेपकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p677"></span>
+निक्खेपकण्डवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p678"></span></p>
+<h2 id="deva-section-1">4. अट्ठकथाकण्डं</h2>
+<p><span class="unit-anchor" id="deva-p679"></span></p>
+<h2 id="deva-section-2">तिकअत्थुद्धारवण्णना</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">प्रतिवेध और मुक्ति का मार्ग</h3>
+<p>“उसे बढ़ाकर और विचार करके, मुक्ति का मार्ग बताया”—इस पद्य में साधक पहले संसार के दोषों से संवেগ उत्पन्न करता है, फिर उस संवेदना और ध्यान को बढ़ाता है, विषय का सूक्ष्म परीक्षण करता है और अन्ततः मुक्ति की ओर ले जाने वाले मार्ग को समझाता है। यहाँ विषय और उसे जानने वाला ज्ञान सहचर्य के कारण एक-दूसरे के नाम से कहे गए हैं।</p>
+<p>“सच्चाई की पूर्णता के अवसर पर” कहने का आशय है—चार आर्यसत्यों का प्रत्यक्ष ज्ञान अपने चरम निष्कर्ष तक पहुँचने पर।</p>
+<h3 id="section-3">चार सत्यों का अनुलोम</h3>
+<p>दुःख आदि सत्यों के परिज्ञान, प्रहाण और साक्षात्कार के रूप में प्रवृत्त होने वाला प्रतिवेध-ज्ञान जब मोह से विकृत हुए बिना और किसी विरोध के बिना चलता है, तब वह उन सत्यों के अनुकूल कहा जाता है। उसी प्रतिवेध-ज्ञान का आश्रय बनने वाला विपश्यना-ज्ञान भी अपनी शक्ति के अनुसार, उन सत्यों के विपरीत गए बिना प्रवृत्त होता है। इस अर्थ में “चार सत्यों का अनुलोम” कहा गया है—यह दूसरा अर्थ-विकल्प है।</p>
+<p>यहाँ “चार सत्यों का” पद उपचार से कहा गया है; पहले विकल्प में भी उपचार ही समझना चाहिए। एक दूसरा विवेचन यह है कि सम्यक्-दृष्टि प्रधान होने के कारण शेष मार्गाङ्गों का प्रतिवेध, मार्ग-सत्य के एक अंश का प्रतिवेध है; इसलिए समूह के अनुकूल होने से उसे “समुदाय का अनुलोम” कहा गया है। अथवा चार सत्यों के एक अंशस्वरूप मार्ग का प्रतिवेध ही चार सत्यों के अनुकूल कहा गया है।</p>
+<h3 id="section-4">क्षय-समय</h3>
+<p>“क्षय-समय” का अर्थ है—क्षय का समूह या क्षय की अवस्था। कुछ आचार्य इसका अर्थ इस प्रकार करते हैं: “जिस समय क्लेशों के क्षय के कारण प्रवृत्त होने वाला धर्म-समूह उपस्थित होता है।” इसलिए यह केवल क्षणिक विनाश का नाम नहीं, बल्कि क्लेश-क्षय से सम्बद्ध ज्ञान और धर्मों की समष्टि का भी संकेत है।</p>
+<h3 id="section-5">अधिमुक्ति</h3>
+<p>जिस प्रवृत्ति में कोई अवरोध नहीं, इसलिए संशय नहीं रहता, और जो आलम्बन में रुचि तथा स्थिर झुकाव के कारण चलती है, उसे <strong>अधिमुच्यन</strong> कहा गया है। टीका इसका अर्थ “निश्चयपूर्वक टिकना” या “आलम्बन में मन को दृढ़तापूर्वक लगाना” बताती है। यहाँ अधिमुक्ति केवल इच्छा नहीं, बल्कि बाधारहित और विषय में स्थिर मनोवृत्ति है।</p>
+<h3 id="section-6">क्षयान्त-ज्ञान</h3>
+<p>आर्य-मार्ग के प्रवृत्त होने के बाद उत्पन्न होने वाला फल-ज्ञान, उस-उस मार्ग द्वारा छोड़े जाने वाले क्लेशों के पूर्ण क्षय पर प्रवृत्त होता है। इसलिए उसे <strong>क्षीणान्त में उत्पन्न होने वाला ज्ञान</strong> कहा जाता है।</p>
+<p>एक दूसरा अर्थ भी दिया गया है। फल-ज्ञान मार्ग के तुरन्त बाद उत्पन्न होता है; मार्ग ने जिन क्लेशों को उसी स्थान पर नष्ट कर दिया, उनके क्षीण हो जाने के ठीक बाद—अर्थात् क्षय की पहली अवस्था में—उत्पन्न होने के कारण भी उसे “क्षीणान्त-ज्ञान” कहा जा सकता है।</p>
+<h3 id="section-7">निक्खेप-कण्ड की समाप्ति</h3>
+<p>इस प्रकार दुक-निक्खेप-कथा की अट्ठकथा-व्याख्या समाप्त होती है। इसके साथ ही निक्खेप-कण्ड की पूरी व्याख्या भी समाप्त मानी जाती है।</p>
+<h2 id="section-8">4. अट्ठकथा-कण्ड</h2>
+<p>अब ग्रन्थ का चौथा विभाग, <strong>अट्ठकथा-कण्ड</strong>, आरम्भ होता है।</p>
+<h3 id="section-9">टीका में आए अर्थों का उद्धार</h3>
+<p>इस विभाग में टीका में प्रयुक्त अर्थों को अलग-अलग निकालकर, उनके प्रसंग, सम्बन्ध और दार्शनिक प्रयोजन के साथ स्पष्ट किया जाएगा।</p>
+<h2 id="section-10">संक्षिप्त भावार्थ</h2>
+<p>इन अंशों में सुत्तन्तिक दुक की व्याख्या समाप्त होती है। प्रतिवेध-ज्ञान, विपश्यना और चार आर्यसत्यों के अनुलोम सम्बन्ध को दो अर्थों से समझाया गया है। फिर क्षय-समय, अधिमुक्ति और मार्ग के बाद उत्पन्न फल-ज्ञान की संज्ञा स्पष्ट की गई है। अन्त में दुक-निक्खेप-कथा और पूरे निक्खेप-कण्ड की समाप्ति घोषित करके अट्ठकथा-कण्ड का आरम्भ किया गया है।</p>
+<h2 id="section-11">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>अनुलोम:</strong> सत्य के वास्तविक स्वरूप के अनुरूप, उसके विपरीत न जाने वाला ज्ञान-प्रवाह।</li>
+<li><strong>प्रतिवेध:</strong> सत्य को प्रत्यक्ष रूप से भेदकर जानना।</li>
+<li><strong>क्षय-समय:</strong> क्लेशों के क्षय से सम्बद्ध अवस्था या धर्म-समूह।</li>
+<li><strong>अधिमुक्ति:</strong> अवरोधरहित, विषय में दृढ़ और निश्चयपूर्ण मनोप्रवृत्ति।</li>
+<li><strong>फल-ज्ञान:</strong> आर्य-मार्ग के तुरन्त बाद उत्पन्न होकर उसी मार्ग से छोड़े गए क्लेशों के क्षय का अनुभव कराने वाला ज्ञान।</li>
+</ul>
+<h2 id="section-12">दार्शनिक टिप्पणी</h2>
+<p>“चार सत्यों का अनुलोम” यह नहीं कहता कि विपश्यना-ज्ञान स्वयं चारों सत्यों का पूर्ण प्रत्यक्ष फल है। वह उन सत्यों के अनुरूप तैयारी और समर्थन देने वाला ज्ञान है; पूर्ण प्रतिवेध आर्य-मार्ग में होता है। फल-ज्ञान फिर उसी मार्ग से हुए क्लेश-क्षय के तुरन्त पश्चात् उस उपलब्धि को ग्रहण करता है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-dhs#p670">tipitaka.app — धम्मसंगणी-अनुटीका</a>। स्रोत-सीमा: p670–p679, अर्थात <code>[670,680)</code>। स्रोत SHA-256: <code>23e0f9f7d5ba1adf067b5fe558110b577da42de93642f2b3ec0fe23aa6c162db</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="068-suttantika-duka-indriya-samvara-ahara.html"><small>← पिछला पाठ</small><span>सुत्तन्तिक दुक — इन्द्रिय-संवर और आहार</span></a><a class="up" href="index.html">धम्मसंगणी-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
