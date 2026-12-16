@@ -159,6 +159,20 @@ def chapter_nav(previous=None, following=None, index=None, noun='पाठ'):
     return f'<nav class="chapter-nav" aria-label="पाठों के बीच जाएँ">{"".join(links)}</nav>' if links else ''
 
 
+def parallel_reader(roman_html, devanagari_html, translation_html):
+    """Shared local Pali-script switch and Hindi parallel reading surface."""
+    return ('<section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ">'
+            '<div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2>'
+            '<div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें">'
+            '<button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button>'
+            '<button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button>'
+            '</div></div>'
+            f'<div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden>{roman_html}</div>'
+            f'<div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari">{devanagari_html}</div></div>'
+            '<div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div>'
+            f'<article class="reading">{translation_html}</article></div></section>')
+
+
 def redirect(href, book_title):
     """A stub that keeps an old address working; the fragment is carried over."""
     return (f'<!doctype html><html lang="hi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'

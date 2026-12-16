@@ -16,6 +16,7 @@ from urllib.parse import quote, unquote, urlsplit
 from markdown_it import MarkdownIt
 from mdit_py_plugins.footnote import footnote_plugin
 import site_theme as theme
+from pali_script import devanagari, source_markup
 
 DIG = str.maketrans('०१२३४५६७८९', '0123456789')
 MD = MarkdownIt('commonmark', {'html': True}).enable('table').use(footnote_plugin)
@@ -149,7 +150,11 @@ def build(out, book):
             details = ('<details class="source-details"><summary>स्रोत और डाउनलोड</summary>' + (render(book, source) if source else '')
                        + f'<p><a download href="documents/hindi/{quote(fname(h))}">हिंदी Markdown</a> · '
                        f'<a download href="documents/pali/{quote(fname(p))}">मूल Markdown</a></p></details>')
-            body = tools + theme.contents(headings) + f'<article class="reading">{article}</article>' + nav + details
+            roman_article = render(book, source_markup(f['root']), True)
+            deva_article = render(book, devanagari(source_markup(f['root'])), True)
+            roman_article = re.sub(r'id="(unit|section)-', r'id="source-\1-', roman_article)
+            deva_article = re.sub(r'id="(unit|section)-', r'id="deva-\1-', deva_article)
+            body = tools + theme.contents(headings) + theme.parallel_reader(roman_article, deva_article, article) + nav + details
             subtitle = f'हिंदी उपलब्ध: मूल {first}–{last}' + (f'; {book.done_label}' if done == ids else '; आगे अनुवाद जारी')
             (target / slug).write_text(theme.page(
                 book=book.key, book_title=book.name, title=title, kind='reading', note=NOTE, subtitle=subtitle, body=body,

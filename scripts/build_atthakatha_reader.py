@@ -11,6 +11,7 @@ import unicodedata
 
 from markdown_it import MarkdownIt
 import site_theme as theme
+from pali_script import devanagari, source_markup
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'atthakatha'
@@ -144,10 +145,14 @@ def build_atthakatha(out):
             details = '<details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary>' + render(provenance)[0] + '</details>'
             previous = (quote(book_chapters[book_position - 1]['file'].removesuffix('.md') + '.html'), book_chapters[book_position - 1]['title']) if book_position else None
             following = (quote(book_chapters[book_position + 1]['file'].removesuffix('.md') + '.html'), book_chapters[book_position + 1]['title']) if book_position + 1 < len(book_chapters) else None
-            body = tools + theme.contents(headings) + f'<article class="reading"><span class="unit-anchor" id="unit-{start}"></span>{content}</article>' + details
+            original = chapter_source(source, start, end, chapter['title'])
+            roman_content = render(source_markup(re.sub(r'^# [^\n]+\n', '', original, count=1)))[0]
+            deva_content = render(devanagari(source_markup(re.sub(r'^# [^\n]+\n', '', original, count=1))))[0]
+            roman_content = re.sub(r'id="(source-|section-)', r'id="pali-\1', roman_content)
+            deva_content = re.sub(r'id="(source-|section-)', r'id="deva-\1', deva_content)
+            body = tools + theme.contents(headings) + theme.parallel_reader(roman_content, deva_content, f'<span class="unit-anchor" id="unit-{start}"></span>{content}') + details
             body += theme.chapter_nav(previous, following, (book_index, book['title'] + ' की पाठ-सूची'))
             (folder / page).write_text(shell(out, folder, c, book=c['slug'], book_title=book['title'] + ' — अट्ठकथा', prefix='../books/' + book['slug'] + '/', title=chapter['title'], body=body, note=NOTE))
-            original = chapter_source(source, start, end, chapter['title'])
             pali_name = 'pali-' + name
             (doc_dir / pali_name).write_text(original)
             pali_body = ('<div class="reading-tools"><nav class="reading-nav" aria-label="पाठ और स्रोत">'

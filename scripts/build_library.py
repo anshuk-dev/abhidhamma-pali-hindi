@@ -4,6 +4,7 @@ from urllib.parse import quote, unquote, urlsplit
 import argparse, hashlib, html, json, os, re, shutil, tempfile
 import site_theme as theme
 from number_style import visible_numbers, english_numbers
+from pali_script import devanagari, source_markup
 from build_vibhanga_reader import build_vibhanga
 from build_dhatukatha_reader import build_dhatukatha
 from build_puggalapannatti_reader import build_puggalapannatti
@@ -42,6 +43,31 @@ def legacy_root(out):
   if p.suffix!='.html':shutil.copyfile(p,target)
   elif rel.as_posix()!='index.html':target.write_text(theme.redirect('books/01-dhammasangani/'+quote(rel.as_posix()),'धम्मसंगणी'))
 
+def add_static_parallel_readers(out):
+ """Upgrade the completed static Mūla readers using their sibling Pāḷi pages."""
+ article_re = re.compile(r'<article class="reading[^\"]*"[^>]*>.*?</article>', re.S)
+ def dev_text(html_text):
+  return re.sub(r'>([^<>]+)<', lambda m: '>' + devanagari(m.group(1)) + '<', html_text)
+ for book in COMPLETE:
+  folder = out / 'books' / book
+  if not folder.is_dir():
+   continue
+  for page in sorted(folder.glob('*.html')):
+   if page.name.startswith('pali-') or 'parallel-reader' in page.read_text(errors='ignore'):
+    continue
+   source_page = (folder / 'original' / page.name) if book == '07-patthana' else (folder / ('pali-' + page.name))
+   if not source_page.is_file():
+    continue
+   trans = page.read_text()
+   source = source_page.read_text()
+   tm = article_re.search(trans); sm = article_re.search(source)
+   if not tm or not sm:
+    continue
+   roman = source_markup(re.sub(r'id="(unit|section)-', r'id="source-\1-', sm.group(0)))
+   deva = dev_text(roman).replace('lang="pi-Latn"', 'lang="pi-Deva"')
+   parallel = theme.parallel_reader(roman, deva, source_markup(tm.group(0)))
+   page.write_text(trans[:tm.start()] + parallel + trans[tm.end():])
+
 def generate(out):
  out.mkdir(parents=True,exist_ok=True)
  legacy_root(out)
@@ -62,6 +88,7 @@ def generate(out):
   hindi=source/'3-Abhidhammapiṭaka'/(stem+'-Hindi')
   done=len([p for p in hindi.glob('*.md') if p.name!='README.md'])
   entries.append({'slug':slug,'title':title,'description':desc,'progress':progress,'complete':ready,'hindi_files':done,'reader':f'books/{slug}/index.html' if ready or reader_units.get(slug) else None})
+ add_static_parallel_readers(out)
  link_library(out)
  commentary=build_atthakatha(out)
  tika=build_tika(out)
