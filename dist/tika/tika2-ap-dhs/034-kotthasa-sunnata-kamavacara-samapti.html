@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>कोट्ठासवार, शून्यता और कामावचर-कुशल का समापन · कोट्ठासवार, शून्यता और कामावचर-कुशल का समापन</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=183aaa9ee399"><script src="reader.js?v=c01a2f756a11" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">कोट्ठासवार, शून्यता और कामावचर-कुशल का समापन</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>कोट्ठासवार, शून्यता और कामावचर-कुशल का समापन</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-034-kotthasa-sunnata-kamavacara-samapti.html">संबंधित मूल पाली</a><a href="documents/034-kotthasa-sunnata-kamavacara-samapti.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">येवापनक धम्मों का संग्रह</a></li><li class="toc-h3"><a href="#section-3">आहार-प्रत्यय</a></li><li class="toc-h3"><a href="#section-4">मार्ग और विज्ञान</a></li><li class="toc-h3"><a href="#section-5">कोट्ठासवार की व्याख्या का समापन</a></li><li class="toc-h3"><a href="#section-6">शून्यता-वार आदि की व्याख्या</a></li><li class="toc-h3"><a href="#section-7">‘उक्त समय’ का अर्थ</a></li><li class="toc-h3"><a href="#section-8">उत्साह</a></li><li class="toc-h3"><a href="#section-9">अत्यधिक समाधि का अभाव</a></li><li class="toc-h3"><a href="#section-10">काय-वाची क्रिया और अपूर्ण भावना</a></li><li class="toc-h3"><a href="#section-11">कामावचर-कुशल की व्याख्या का समापन</a></li><li class="toc-h2"><a href="#section-12">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-13">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-14">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-dhs#p320"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p320"></span>
+<strong>Te</strong>ti phassapañcamakādayo. <strong>Saṅgahagamanenevā</strong>ti sādhāraṇatādinā kenaci sadisatālesena, na phassādayo viya visuṃ dhammabhāvenevāti attho. <strong>Tathā avippakiṇṇattā</strong>ti phassādayo viya sarūpena visuṃ visuṃ avuttattā. Yadipi chandādayo saṅgahasuññatavāresupi sarūpena na vuttā, khandhāyatanadhāturāsīsu pana saṅgahitāyevāti dassetuṃ <strong>‘‘yasmā panā’’</strong>tiādimāha. <strong>Taṃniddese</strong>ti saṅkhārakkhandhaniddese. Khandhānaṃ dhātāyatanabhāve byabhicārābhāvato akhandhabhāvanivāraṇena anāyatanādhātubhāvanivāraṇampi daṭṭhabbaṃ. <strong>Na yevāpanakā ṭhapetabbā</strong>ti khandhādirāsiantogadhataṃ sandhāya vuttaṃ. Uddesādīsu pana ‘‘yevāpanātveva vuttānaṃ tesaṃ tathāyeva saṅgaho yutto’’ti aṭṭhakathāyaṃ ‘‘ṭhapetvā yevāpanake’’ti vuttaṃ. Sarūpena avuttānampi cittuppādapariyāpannānaṃ  khandhādibhāvo na vāretabboti na yevāpanakā ṭhapetabbāti vuttanti ubhayesampi adhippāyo veditabbo.</p>
+<p><span class="unit-anchor" id="roman-p321"></span>
+<strong>Āhārapaccayasaṅkhātenā</strong>ti upatthambhakapaccayasaṅkhātena. So ca āhārānaṃ upatthambhakabhāvo pākaṭoti katvā vutto, na janakattābhāvato. Ojaṭṭhamakarūpassa hi vedanādīnañca āhāraṇato tesaṃ janakattaṃ labbhatīti. Yadi upatthambhako idha paccayoti adhippeto, kabaḷīkārāhārassa tāva hotu, itaresaṃ kathanti āha <strong>‘‘yathā hī’’</strong>tiādi. <strong>Sahajātādipaccaye</strong>ti sahajātaaññamaññanissayasampayuttaatthiavigatapaccaye vadati, mahācatukkaṃ vā, <strong>ekenākārenā</strong>ti rūpārūpānaṃ upatthambhakattena upakārakabhāvamāha. So eva ca nesaṃ āharaṇakiccaṃ. ‘‘Saṅkhārapaccayā viññāṇa’’nti vacanato cetanāya viññāṇassa paccayabhāvo sātisayoti āha <strong>‘‘viññāṇaṃ visesenā’’</strong>ti.</p>
+<p><span class="unit-anchor" id="roman-p322"></span>
+<strong>Yathāgatamaggoti vutto</strong> kāraṇaphalānaṃ abhedūpacārenāti daṭṭhabbaṃ, nānākkhaṇiko aṭṭhaṅgikamaggo upanissayo etassāti <strong>aṭṭhaṅgikamaggūpanissayo</strong>. Ariyamaggassa yathāgatamaggapariyāyo vuccamāno tassa yā purimakālabhūtā abhedopacārasiddhā āgamanāvatthā tato nātivilakkhaṇāti imamatthaṃ vibhāvetīti āha <strong>‘‘pubbabhāga…pe… dīpitā’’</strong>ti. Viññāṇassa cittavicittatā vijānanabhāvavisesā evāti āha <strong>‘‘vijānanameva cittavicittatā’’</strong>ti. <strong>Vedanākkhandhādīna</strong>nti <strong>ādi</strong>-saddena ‘‘dvāyatanāni hontī’’tiādīsu vuttamanāyatanādayopi saṅgaṇhāti. <strong>Tappaṭikkhepo</strong>ti tassa jātiniddesabhāvassa paṭikkhepo. <strong>Kato hotī</strong>ti etena āhārindriyajhānamaggaphalahetuyo yattakā imasmiṃ citte labbhanti, te sabbepi ‘‘eko viññāṇāhāro hotī’’tiādinā avuttāpi atthato vuttāyevāti dasseti. Esa nayo aññatthāpi.</p>
+<p><span class="unit-anchor" id="roman-p323"></span>
+Koṭṭhāsavārakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p324"></span></p>
+<h2 id="roman-section-1">Suññatavārādivaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p325"></span>
+<strong>Yathāvutte</strong>  <strong>samaye</strong>ti vuttappakārasamūhe.</p>
+<p><span class="unit-anchor" id="roman-p326"></span>
+<strong>Ussāhanaṃ</strong> pesanaṃ niyojanaṃ.</p>
+<p><span class="unit-anchor" id="roman-p327"></span>
+<strong>Nātisamāhitāyā</strong>ti nānāvajjanūpacāraṃ sandhāya vadati. <strong>Yevāpanakehipi nibbisesataṃ dasseti</strong> karuṇāmuditānampi uppajjanato.</p>
+<p><span class="unit-anchor" id="roman-p328"></span>
+<strong>Kāyavacīkiriyā</strong> kāyavacīpavatti, viññatti eva vā. <strong>Asamattabhāvana</strong>nti pubbabhāgabhāvanamāha.</p>
+<p><span class="unit-anchor" id="roman-p329"></span>
+Kāmāvacarakusalavaṇṇanā niṭṭhitā.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p320"></span>
+<strong>ते</strong>ति फस्सपञ्चमकादयो. <strong>सङ्गहगमनेनेवा</strong>ति साधारणतादिना केनचि सदिसतालेसेन, न फस्सादयो विय विसुं धम्मभावेनेवाति अत्थो. <strong>तथा अविप्पकिण्णत्ता</strong>ति फस्सादयो विय सरूपेन विसुं विसुं अवुत्तत्ता. यदिपि छन्दादयो सङ्गहसुञ्ञतवारेसुपि सरूपेन न वुत्ता, खन्धायतनधातुरासीसु पन सङ्गहितायेवाति दस्सेतुं <strong>‘‘यस्मा पना’’</strong>तिआदिमाह. <strong>तंनिद्देसे</strong>ति सङ्खारक्खन्धनिद्देसे. खन्धानं धातायतनभावे ब्यभिचाराभावतो अखन्धभावनिवारणेन अनायतनाधातुभावनिवारणम्पि दट्ठब्बं. <strong>न येवापनका ठपेतब्बा</strong>ति खन्धादिरासिअन्तोगधतं सन्धाय वुत्तं. उद्देसादीसु पन ‘‘येवापनात्वेव वुत्तानं तेसं तथायेव सङ्गहो युत्तो’’ति अट्ठकथायं ‘‘ठपेत्वा येवापनके’’ति वुत्तं. सरूपेन अवुत्तानम्पि चित्तुप्पादपरियापन्नानं  खन्धादिभावो न वारेतब्बोति न येवापनका ठपेतब्बाति वुत्तन्ति उभयेसम्पि अधिप्पायो वेदितब्बो.</p>
+<p><span class="unit-anchor" id="deva-p321"></span>
+<strong>आहारपच्चयसङ्खातेना</strong>ति उपत्थम्भकपच्चयसङ्खातेन. सो च आहारानं उपत्थम्भकभावो पाकटोति कत्वा वुत्तो, न जनकत्ताभावतो. ओजट्ठमकरूपस्स हि वेदनादीनञ्च आहारणतो तेसं जनकत्तं लब्भतीति. यदि उपत्थम्भको इध पच्चयोति अधिप्पेतो, कबळीकाराहारस्स ताव होतु, इतरेसं कथन्ति आह <strong>‘‘यथा ही’’</strong>तिआदि. <strong>सहजातादिपच्चये</strong>ति सहजातअञ्ञमञ्ञनिस्सयसम्पयुत्तअत्थिअविगतपच्चये वदति, महाचतुक्कं वा, <strong>एकेनाकारेना</strong>ति रूपारूपानं उपत्थम्भकत्तेन उपकारकभावमाह. सो एव च नेसं आहरणकिच्चं. ‘‘सङ्खारपच्चया विञ्ञाण’’न्ति वचनतो चेतनाय विञ्ञाणस्स पच्चयभावो सातिसयोति आह <strong>‘‘विञ्ञाणं विसेसेना’’</strong>ति.</p>
+<p><span class="unit-anchor" id="deva-p322"></span>
+<strong>यथागतमग्गोति वुत्तो</strong> कारणफलानं अभेदूपचारेनाति दट्ठब्बं, नानाक्खणिको अट्ठङ्गिकमग्गो उपनिस्सयो एतस्साति <strong>अट्ठङ्गिकमग्गूपनिस्सयो</strong>. अरियमग्गस्स यथागतमग्गपरियायो वुच्चमानो तस्स या पुरिमकालभूता अभेदोपचारसिद्धा आगमनावत्था ततो नातिविलक्खणाति इममत्थं विभावेतीति आह <strong>‘‘पुब्बभाग…पे… दीपिता’’</strong>ति. विञ्ञाणस्स चित्तविचित्तता विजाननभावविसेसा एवाति आह <strong>‘‘विजाननमेव चित्तविचित्तता’’</strong>ति. <strong>वेदनाक्खन्धादीन</strong>न्ति <strong>आदि</strong>-सद्देन ‘‘द्वायतनानि होन्ती’’तिआदीसु वुत्तमनायतनादयोपि सङ्गण्हाति. <strong>तप्पटिक्खेपो</strong>ति तस्स जातिनिद्देसभावस्स पटिक्खेपो. <strong>कतो होती</strong>ति एतेन आहारिन्द्रियझानमग्गफलहेतुयो यत्तका इमस्मिं चित्ते लब्भन्ति, ते सब्बेपि ‘‘एको विञ्ञाणाहारो होती’’तिआदिना अवुत्तापि अत्थतो वुत्तायेवाति दस्सेति. एस नयो अञ्ञत्थापि.</p>
+<p><span class="unit-anchor" id="deva-p323"></span>
+कोट्ठासवारकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p324"></span></p>
+<h2 id="deva-section-1">सुञ्ञतवारादिवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p325"></span>
+<strong>यथावुत्ते</strong>  <strong>समये</strong>ति वुत्तप्पकारसमूहे.</p>
+<p><span class="unit-anchor" id="deva-p326"></span>
+<strong>उस्साहनं</strong> पेसनं नियोजनं.</p>
+<p><span class="unit-anchor" id="deva-p327"></span>
+<strong>नातिसमाहिताया</strong>ति नानावज्जनूपचारं सन्धाय वदति. <strong>येवापनकेहिपि निब्बिसेसतं दस्सेति</strong> करुणामुदितानम्पि उप्पज्जनतो.</p>
+<p><span class="unit-anchor" id="deva-p328"></span>
+<strong>कायवचीकिरिया</strong> कायवचीपवत्ति, विञ्ञत्ति एव वा. <strong>असमत्तभावन</strong>न्ति पुब्बभागभावनमाह.</p>
+<p><span class="unit-anchor" id="deva-p329"></span>
+कामावचरकुसलवण्णना निट्ठिता.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">येवापनक धम्मों का संग्रह</h3>
+<p><strong>“वे”</strong> से स्पर्श-पञ्चमक आदि धम्म अभिप्रेत हैं। <strong>“केवल संग्रह में आने से”</strong> का अर्थ है—सामान्यता आदि किसी समानता के आधार पर उनका एकत्र होना; यह नहीं कि वे स्पर्श आदि की तरह प्रत्येक अलग-अलग स्वभाव-धर्म के रूप में यहाँ कहे गए हैं।</p>
+<p>इसी प्रकार <strong>“अलग-अलग न बिखरे होने से”</strong> का अर्थ है—स्पर्श आदि की तरह उनका अपना-अपना स्वरूप अलग-अलग करके नहीं कहा गया।</p>
+<p>यद्यपि छन्द आदि शून्य-संग्रह वाले वारों में भी अपने स्वरूप से नहीं कहे गए, फिर भी वे स्कन्ध, आयतन और धातु की राशियों में अन्तर्भूत हैं। यही दिखाने के लिए कहा गया—“क्योंकि…” आदि।</p>
+<p><strong>“उसके निद्देस में”</strong> से संस्कार-स्कन्ध का निद्देस अभिप्रेत है। स्कन्ध, धातु और आयतन के रूप में उनका ग्रहण कहीं भी असंगत नहीं होता; इसलिए उन्हें केवल ‘अस्कन्ध’ न मानने से यह भी समझना चाहिए कि वे अनायतन और अधातु नहीं हैं।</p>
+<p>“येवापनक को अलग रखना चाहिए”—यह कथन उन्हें स्कन्ध आदि की राशि में अन्तर्भूत मानने के सन्दर्भ में है। लेकिन उद्देश आदि में अट्ठकथा कहती है—“येवापनक कहे गए धम्मों का संग्रह उसी रूप में उचित है; येवापनकों को अलग रखकर।”</p>
+<p>स्वरूप से न कहे गए होने पर भी जो धम्म किसी चित्तोत्पाद में अन्तर्भूत हैं, उन्हें स्कन्ध आदि के रूप में ग्रहण करने से रोकना नहीं चाहिए। इसलिए “येवापनक को अलग रखना चाहिए” और “उन्हें अन्तर्भूत रखना चाहिए”—इन दोनों कथनों का अपना-अपना प्रसंग समझना चाहिए।</p>
+<h3 id="section-3">आहार-प्रत्यय</h3>
+<p><strong>“आहार-प्रत्यय के रूप में”</strong> का अर्थ है—उपस्तम्भक प्रत्यय के रूप में। आहारों का उपस्तम्भक होना स्पष्ट है; यहाँ उन्हें जनक न होने के कारण नहीं, बल्कि उनके मुख्य सहायक कार्य के कारण इस नाम से कहा गया है। ओज-स्वरूप आठ प्रकार के रूप और वेदना आदि को आहार देने के कारण उनमें जनक-भाव भी पाया जाता है।</p>
+<p>यदि यहाँ उपस्तम्भक प्रत्यय अभिप्रेत है, तो वह कबलिंकार आहार के लिए तो ठीक है; लेकिन अन्य आहारों के लिए कैसे? इसका उत्तर है—“जैसे…” आदि।</p>
+<p><strong>“सहजात आदि प्रत्यय”</strong> से सहजात, अञ्ञमञ्ञ, निस्सय, सम्पयुत्त, अत्थि और अविगत प्रत्यय अभिप्रेत हैं; अथवा चार महाप्रत्यय अभिप्रेत हैं। <strong>“एक ही प्रकार से”</strong> कहकर रूप और अरूप—दोनों को उपस्तम्भ देने वाले उनके सहायक भाव का निर्देश है। यही उनका आहार-कार्य है।</p>
+<p>“संस्कार-प्रत्यय से विज्ञान” वचन के कारण चेतना का विज्ञान के लिए प्रत्यय-भाव विशेष रूप से प्रबल है; इसलिए कहा गया—<strong>“विज्ञान को विशेष रूप से”</strong>।</p>
+<h3 id="section-4">मार्ग और विज्ञान</h3>
+<p><strong>“जिस मार्ग से आया कहा गया”</strong>—इसे कारण और फल के अभेद का उपचार समझना चाहिए। जिस अष्टाङ्गिक मार्ग का आलम्बन है, वह इसी कारण <strong>अष्टाङ्गिक-मार्ग-उपनिश्रय</strong> कहलाता है।</p>
+<p>आर्य-मार्ग के लिए ‘जिस मार्ग से आया’ पर्याय कहे जाने पर उसकी पूर्वकालीन आगमन-अवस्था, जो अभेद-उपचार से सिद्ध होती है, आर्य-मार्ग से बहुत भिन्न नहीं है। इसी अर्थ को स्पष्ट करने के लिए कहा गया—<strong>“पूर्वभाग… आदि से प्रकाशित।”</strong></p>
+<p>विज्ञान का चित्त-विचित्र होना उसके जानने के विशेष भाव ही हैं; इसलिए कहा गया—<strong>“जानना ही चित्त की विचित्रता है।”</strong></p>
+<p><strong>“वेदना-स्कन्ध आदि”</strong> में ‘आदि’ शब्द से “दो आयतन होते हैं” आदि वचनों में बताए गए मन-आयतन आदि भी सम्मिलित हैं। <strong>“उसका प्रतिषेध”</strong> उस जाति-निर्देश के प्रतिषेध को कहा गया है।</p>
+<p>“किया गया है”—इससे दिखता है कि इस चित्त में जितने आहार, इन्द्रिय, झान, मार्ग और फल-हेतु उपलब्ध हैं, वे सभी “एक विज्ञान-आहार होता है” आदि से अलग-अलग न कहे जाने पर भी अर्थतः कहे हुए माने जाते हैं। यही नियम अन्य स्थानों पर भी लागू है।</p>
+<h3 id="section-5">कोट्ठासवार की व्याख्या का समापन</h3>
+<p>कोट्ठासवार की व्याख्या समाप्त होती है।</p>
+<h3 id="section-6">शून्यता-वार आदि की व्याख्या</h3>
+<p>अब <strong>शून्यता-वार आदि की व्याख्या</strong> आरम्भ होती है।</p>
+<h3 id="section-7">‘उक्त समय’ का अर्थ</h3>
+<p><strong>“उक्त समय में”</strong> का अर्थ है—ऊपर बताए गए प्रकार का पूरा समूह या प्रसंग। यहाँ समय किसी एक क्षण का संकीर्ण नाम नहीं, बल्कि पहले वर्णित धम्म-समूह और उसके प्रसंग का संकेत है।</p>
+<h3 id="section-8">उत्साह</h3>
+<p><strong>“उत्साह”</strong> का अर्थ है—प्रेरित करना, भेजना या किसी कार्य में नियोजित करना।</p>
+<h3 id="section-9">अत्यधिक समाधि का अभाव</h3>
+<p><strong>“अत्यधिक समाहित नहीं”</strong>—इसका सम्बन्ध विविध आलम्बनों की ओर होने वाले आवर्जन के उपचार से है; इसका अर्थ यह नहीं कि चित्त में समाधि बिल्कुल नहीं है।</p>
+<p>येवापनक धम्मों के सम्बन्ध में भी कोई अलग भेद नहीं दिखाया गया है, क्योंकि करुणा और मुदिता भी इसी प्रकार उत्पन्न हो सकती हैं। उनका उल्लेख इस बात को स्पष्ट करता है कि केवल कुछ नामों के आधार पर येवापनकों में अनावश्यक विभाजन न किया जाए।</p>
+<h3 id="section-10">काय-वाची क्रिया और अपूर्ण भावना</h3>
+<p><strong>“काय-वाची क्रिया”</strong> का अर्थ काय और वाणी की प्रवृत्ति है; अथवा काय-वाची विज्ञप्ति भी अभिप्रेत हो सकती है।</p>
+<p><strong>“असम्पूर्ण भावना”</strong> से आरम्भिक या पूर्वभाग की भावना अभिप्रेत है—वह अभी पूर्ण अप्पना या सिद्धि की अवस्था तक नहीं पहुँची।</p>
+<h3 id="section-11">कामावचर-कुशल की व्याख्या का समापन</h3>
+<p>कामावचर-कुशल की व्याख्या समाप्त होती है।</p>
+<h2 id="section-12">संक्षिप्त भावार्थ</h2>
+<p>इस अंश में येवापनक धम्मों को अलग-अलग पदों में न कहे जाने और फिर भी स्कन्ध, आयतन, धातु तथा चित्तोत्पाद की राशियों में अन्तर्भूत होने का भेद समझाया गया है। आहार को मुख्यतः उपस्तम्भक प्रत्यय, चेतना को विज्ञान का विशेष प्रत्यय और पूर्वभाग के मार्ग को आर्य-मार्ग का उपनिश्रय बताया गया है। कोट्ठासवार समाप्त होने के बाद शून्यता-वार में “उक्त समय”, उत्साह, करुणा-मुदिता और अपूर्ण भावना के पदों का अर्थ दिया गया है। अन्त में कामावचर-कुशल का पूरा विवेचन समाप्त होता है।</p>
+<h2 id="section-13">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>संग्रह:</strong> किसी समानता या राशिगत अन्तर्भाव के कारण धम्मों का एकत्र होना; यह हर धम्म के अलग स्वभाव-निर्देश के समान नहीं।</li>
+<li><strong>उपस्तम्भक प्रत्यय:</strong> धम्मों की धारा को सहारा देने वाला कारण; केवल जन्म देने वाला कारण नहीं।</li>
+<li><strong>उपनिश्रय:</strong> किसी मार्ग या धम्म का ऐसा आधार जो आगे की प्रवृत्ति को विशेष बल देता है।</li>
+<li><strong>शून्यता-वार:</strong> जहाँ धम्मों के निर्देश में स्वभावगत रिक्तता या अलग-निर्देश का अभाव स्पष्ट किया जाता है।</li>
+</ul>
+<h2 id="section-14">दार्शनिक टिप्पणी</h2>
+<p>इस अंश की मुख्य सावधानी “कहा गया” और “अन्तर्भूत है” के अन्तर में है। कोई धम्म अपने नाम से अलग न कहा जाए, फिर भी सम्बन्धित राशि में अर्थतः सम्मिलित हो सकता है। इसी कारण कोट्ठासवार में गणना और निद्देसवार में स्वभाव-निर्देश को एक ही स्तर का न मानना चाहिए।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-dhs#p320">tipitaka.app — धम्मसंगणी-अनुटीका</a>। स्रोत-सीमा: p320–p329, अर्थात <code>[320,330)</code>। स्रोत SHA-256: <code>23e0f9f7d5ba1adf067b5fe558110b577da42de93642f2b3ec0fe23aa6c162db</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="033-sati-lahuta-kotthasa.html"><small>← पिछला पाठ</small><span>स्मृति, लघुता और कोट्ठासवार</span></a><a class="up" href="index.html">धम्मसंगणी-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
