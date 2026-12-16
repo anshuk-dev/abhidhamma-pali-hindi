@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>स्मृति, लघुता और कोट्ठासवार · स्मृति, लघुता और कोट्ठासवार</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=183aaa9ee399"><script src="reader.js?v=c01a2f756a11" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">स्मृति, लघुता और कोट्ठासवार</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>स्मृति, लघुता और कोट्ठासवार</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-033-sati-lahuta-kotthasa.html">संबंधित मूल पाली</a><a href="documents/033-sati-lahuta-kotthasa.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">स्मृति का उपस्थान और प्रकाशन</a></li><li class="toc-h3"><a href="#section-3">सूक्ष्मता</a></li><li class="toc-h3"><a href="#section-4">ह्री का भाव</a></li><li class="toc-h3"><a href="#section-5">अव्यापाद</a></li><li class="toc-h3"><a href="#section-6">लघुता और मोह-सम्प्रयुक्त धम्म</a></li><li class="toc-h3"><a href="#section-7">अप्रतिघात</a></li><li class="toc-h3"><a href="#section-8">क्लिन्नता</a></li><li class="toc-h3"><a href="#section-9">कुछ अनुचित प्रवृत्तियों के पद</a></li><li class="toc-h3"><a href="#section-10">निद्देसवार की व्याख्या का समापन</a></li><li class="toc-h3"><a href="#section-11">कोट्ठासवार की व्याख्या</a></li><li class="toc-h2"><a href="#section-12">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-13">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-14">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-dhs#p310"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p310"></span>
+Yena dhammena citte ārammaṇaṃ upatiṭṭhati jotati ca, so dhammo upaṭṭhānaṃ jotananti ca vuttoti āha <strong>‘‘upaṭṭhānaṃ jotanañca satiyevā’’</strong>ti.</p>
+<p><span class="unit-anchor" id="roman-p311"></span>
+<strong>Saṇhaṭṭhenā</strong>ti sukhumaṭṭhena.</p>
+<p><span class="unit-anchor" id="roman-p312"></span>
+<strong>Bhāvo</strong>ti hiriyanaṃ vadati.</p>
+<p><span class="unit-anchor" id="roman-p313"></span>
+<strong>Na</strong>  <strong>byāpādetabbo</strong>ti <strong>abyāpajja</strong>-saddassa kammatthataṃ āha.</p>
+<p><span class="unit-anchor" id="roman-p314"></span>
+Yadi anavajjadhammānaṃ sīghasīghaparivattanasamatthatā lahutā, sāvajjadhammānaṃ kathanti āha <strong>‘‘avijjānīvaraṇāna’’</strong>ntiādi. <strong>Tesaṃ bhāvo</strong>  <strong>garutā</strong>ti etena satipi sabbesaṃ arūpadhammānaṃ samānakhaṇatte mohasampayuttānaṃ sātisayo dandho pavattiākāroti dasseti. So pana tesaṃ dandhākāro santāne pākaṭo hoti.</p>
+<p><span class="unit-anchor" id="roman-p315"></span>
+Appaṭighāto avilomanaṃ.</p>
+<p><span class="unit-anchor" id="roman-p316"></span>
+<strong>Kilinna</strong>nti avassutaṃ.</p>
+<p><span class="unit-anchor" id="roman-p317"></span>
+<strong>Paccosakkanaṃ</strong> māyā yā accasarātipi vuccati. <strong>Arumakkhanaṃ</strong> vaṇālepanaṃ. Veḷu eva dātabbabhāvena pariggahito <strong>veḷudānaṃ</strong> nāma.</p>
+<p><span class="unit-anchor" id="roman-p318"></span>
+Niddesavārakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p319"></span></p>
+<h2 id="roman-section-1">Koṭṭhāsavārakathāvaṇṇanā</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p310"></span>
+येन धम्मेन चित्ते आरम्मणं उपतिट्ठति जोतति च, सो धम्मो उपट्ठानं जोतनन्ति च वुत्तोति आह <strong>‘‘उपट्ठानं जोतनञ्च सतियेवा’’</strong>ति.</p>
+<p><span class="unit-anchor" id="deva-p311"></span>
+<strong>सण्हट्ठेना</strong>ति सुखुमट्ठेन.</p>
+<p><span class="unit-anchor" id="deva-p312"></span>
+<strong>भावो</strong>ति हिरियनं वदति.</p>
+<p><span class="unit-anchor" id="deva-p313"></span>
+<strong>न</strong>  <strong>ब्यापादेतब्बो</strong>ति <strong>अब्यापज्ज</strong>-सद्दस्स कम्मत्थतं आह.</p>
+<p><span class="unit-anchor" id="deva-p314"></span>
+यदि अनवज्जधम्मानं सीघसीघपरिवत्तनसमत्थता लहुता, सावज्जधम्मानं कथन्ति आह <strong>‘‘अविज्जानीवरणान’’</strong>न्तिआदि. <strong>तेसं भावो</strong>  <strong>गरुता</strong>ति एतेन सतिपि सब्बेसं अरूपधम्मानं समानखणत्ते मोहसम्पयुत्तानं सातिसयो दन्धो पवत्तिआकारोति दस्सेति. सो पन तेसं दन्धाकारो सन्ताने पाकटो होति.</p>
+<p><span class="unit-anchor" id="deva-p315"></span>
+अप्पटिघातो अविलोमनं.</p>
+<p><span class="unit-anchor" id="deva-p316"></span>
+<strong>किलिन्न</strong>न्ति अवस्सुतं.</p>
+<p><span class="unit-anchor" id="deva-p317"></span>
+<strong>पच्चोसक्कनं</strong> माया या अच्चसरातिपि वुच्चति. <strong>अरुमक्खनं</strong> वणालेपनं. वेळु एव दातब्बभावेन परिग्गहितो <strong>वेळुदानं</strong> नाम.</p>
+<p><span class="unit-anchor" id="deva-p318"></span>
+निद्देसवारकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p319"></span></p>
+<h2 id="deva-section-1">कोट्ठासवारकथावण्णना</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">स्मृति का उपस्थान और प्रकाशन</h3>
+<p>जिस धम्म के कारण चित्त में आलम्बन उपस्थित होकर प्रकाशित होता है, उसी धम्म को <strong>उपस्थान</strong> और <strong>प्रकाशन</strong> कहा गया है। इसलिए कहा गया—“उपस्थान और प्रकाशन केवल स्मृति ही है।” स्मृति आलम्बन को सामने रखती है और उसे स्पष्ट बनाती है।</p>
+<h3 id="section-3">सूक्ष्मता</h3>
+<p><strong>“सण्ह-भाव से”</strong> का अर्थ है—सूक्ष्मता के कारण। यहाँ धम्म की बारीकी और कोमल प्रवृत्ति अभिप्रेत है, केवल आकार में छोटा होना नहीं।</p>
+<h3 id="section-4">ह्री का भाव</h3>
+<p><strong>“भाव”</strong> से यहाँ लज्जा या ह्री का उदय अभिप्रेत है—ऐसी आन्तरिक संकोच-वृत्ति जो अनुचित कर्म से मन को रोकती है।</p>
+<h3 id="section-5">अव्यापाद</h3>
+<p><strong>“जिसे पीड़ित नहीं करना चाहिए”</strong>—इससे <strong>अव्यापाद</strong> शब्द का कर्मवाच्य अर्थ स्पष्ट किया गया है। अर्थात् किसी प्राणी या धम्म के प्रति हानि पहुँचाने की प्रवृत्ति न होना ही यहाँ अभिप्रेत है।</p>
+<h3 id="section-6">लघुता और मोह-सम्प्रयुक्त धम्म</h3>
+<p>यदि अनवद्य धम्मों को बहुत शीघ्र-शीघ्र परिवर्तित होने में समर्थ होना ही लघुता है, तो सावद्य धम्मों के विषय में क्या कहा जाए? इस प्रश्न के उत्तर में कहा गया—<strong>“अविद्या से आवृत धम्मों के विषय में…”</strong>।</p>
+<p><strong>“उनका भाव गरुता है”</strong>—इससे यह दिखाया गया है कि सभी अरूप-धर्म एक ही क्षण में उत्पन्न होते हुए भी मोह से संयुक्त धम्मों की प्रवृत्ति विशेष रूप से मन्द और भारी होती है। उनका यह भारीपन उनकी धारा में स्पष्ट दिखाई देता है।</p>
+<h3 id="section-7">अप्रतिघात</h3>
+<p><strong>अप्रतिघात</strong> का अर्थ है—वस्तु के विरुद्ध न मुड़ना, उसका प्रतिरोध न करना। मन या धम्म के प्रवाह में टकराव और उलटाव का अभाव ही इसका आशय है।</p>
+<h3 id="section-8">क्लिन्नता</h3>
+<p><strong>“क्लिन्न”</strong> का अर्थ है—भीगा हुआ या भीतर तक सिक्त। यहाँ किसी प्रवृत्ति का आलम्बन में इस प्रकार डूब जाना अभिप्रेत है कि वह उससे प्रभावित होकर चलती है।</p>
+<h3 id="section-9">कुछ अनुचित प्रवृत्तियों के पद</h3>
+<p><strong>“पच्चोसक्कन”</strong> उस माया को कहा जाता है जिसे “अत्यधिक आगे बढ़ जाना” भी कहा जाता है—अर्थात् छल से अपनी सीमा पार कर जाना।</p>
+<p><strong>“अरुमक्खण”</strong> का अर्थ है—घाव पर लेप लगाना।</p>
+<p>बाँस को ही दान देने योग्य वस्तु मानकर ग्रहण करने पर उसे <strong>वेळुदान</strong> कहा जाता है। यहाँ नाम उस वस्तु के सामान्य दान से नहीं, बाँस को विशेष रूप से देने की बात से बनता है।</p>
+<h3 id="section-10">निद्देसवार की व्याख्या का समापन</h3>
+<p>निद्देसवार की व्याख्या समाप्त होती है।</p>
+<h3 id="section-11">कोट्ठासवार की व्याख्या</h3>
+<p>अब <strong>कोट्ठासवार की व्याख्या</strong> आरम्भ होती है।</p>
+<h2 id="section-12">संक्षिप्त भावार्थ</h2>
+<p>इस छोटे अंश में स्मृति को आलम्बन को सामने लाने और प्रकाशित करने वाली शक्ति बताया गया है। इसके बाद सूक्ष्मता, ह्री, अव्यापाद, मोह-सम्प्रयुक्त धम्मों का भारीपन, अप्रतिघात और क्लिन्नता जैसे पदों के अर्थ खोले गए हैं। कुछ विशेष लौकिक या रूपकात्मक पदों—माया, घाव पर लेप और बाँस-दान—की शब्दार्थ-व्याख्या देकर निद्देसवार समाप्त होता है और कोट्ठासवार शुरू होता है।</p>
+<h2 id="section-13">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>उपस्थान:</strong> आलम्बन को चित्त के सामने उपस्थित रखना।</li>
+<li><strong>प्रकाशन:</strong> उसी आलम्बन को स्पष्ट और प्रकाशित करना।</li>
+<li><strong>अव्यापाद:</strong> पीड़ा या हानि पहुँचाने की प्रवृत्ति का अभाव।</li>
+<li><strong>गरुता:</strong> मोह-सम्प्रयुक्त धम्मों की मन्द, भारी प्रवृत्ति।</li>
+<li><strong>कोट्ठासवार:</strong> धम्मों को उनके विभाग या अंश के अनुसार समझाने वाला विवेचन-क्रम।</li>
+</ul>
+<h2 id="section-14">दार्शनिक टिप्पणी</h2>
+<p>यहाँ स्मृति को केवल अतीत-स्मरण नहीं माना गया है। उसका प्रमुख कार्य वर्तमान आलम्बन को धारा में स्थिर रखना और उसे स्पष्ट बनाना है। इसी तरह “गरुता” किसी भौतिक भार का नाम नहीं, बल्कि मोह से संयुक्त प्रवृत्ति की मन्दता और जड़ता का विश्लेषणात्मक संकेत है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-dhs#p310">tipitaka.app — धम्मसंगणी-अनुटीका</a>। स्रोत-सीमा: p310–p319, अर्थात <code>[310,320)</code>। स्रोत SHA-256: <code>23e0f9f7d5ba1adf067b5fe558110b577da42de93642f2b3ec0fe23aa6c162db</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="032-kamavacara-kusala-niddesa.html"><small>← पिछला पाठ</small><span>कामावचर-कुशल और निद्देसवार</span></a><a class="up" href="index.html">धम्मसंगणी-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
