@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>पट्ठान-मूलटीका: दुक-पट्ठान से प्रश्न-गणना और ग्रन्थ-समापन · पट्ठान-मूलटीका: दुक-पट्ठान से प्रश्न-गणना और ग्रन्थ-समापन</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=183aaa9ee399"><script src="reader.js?v=c01a2f756a11" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">पट्ठान-मूलटीका: दुक-पट्ठान से प्रश्न-गणना और ग्रन्थ-समापन</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>पट्ठान-मूलटीका: दुक-पट्ठान से प्रश्न-गणना और ग्रन्थ-समापन</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-157-patthana-pucchaganana-samapti.html">संबंधित मूल पाली</a><a href="documents/157-patthana-pucchaganana-samapti.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">हेतु-दुक और दुक-पट्ठान की गणना</a></li><li class="toc-h3"><a href="#section-3">दुक-तिक-पट्ठान</a></li><li class="toc-h3"><a href="#section-4">तिक-दुक-पट्ठान</a></li><li class="toc-h3"><a href="#section-5">तिक-तिक-पट्ठान</a></li><li class="toc-h3"><a href="#section-6">दुक-दुक-पट्ठान</a></li><li class="toc-h3"><a href="#section-7">अनुलोम और समन्त-पट्ठान</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-10">अनुवाद-संबंधी अनिश्चितता</a></li><li class="toc-h2"><a href="#section-11">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-pp#p1449"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p1449"></span></p>
+<blockquote>
+<p>Dvāsattati honti tato, soḷasa lakkhāni hetuduke.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1450"></span></p>
+<blockquote>
+<p>Tā sataguṇā dukasate, satadvayaṃ sattavīsati sahassā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1451"></span></p>
+<blockquote>
+<p>Dvāsattatilakkhāni ca, soḷasakoṭi tato pucchā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1452"></span>
+Dukapaṭṭhānaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1453"></span></p>
+<blockquote>
+<p>Dukatikapaṭṭhāne tika-pakkhepo hoti ekamekaduke;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1454"></span></p>
+<blockquote>
+<p>Tassa chasaṭṭhiguṇena te, chasaṭṭhisataṃ dukā honti.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1455"></span></p>
+<blockquote>
+<p>Hetudukaladdhapucchā, guṇitā tehi ca honti tikapadameva;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1456"></span></p>
+<blockquote>
+<p>Dukapaṭṭhāne pucchā, tāsaṃ gaṇanā ayaṃ ñeyyā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1457"></span></p>
+<blockquote>
+<p>Dvāpaññāsa satāni ca, naveva nahutāni nava ca saṭṭhiñca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1458"></span></p>
+<blockquote>
+<p>Lakkhāni tīhi sahitaṃ, sataṃ sahassañca koṭinaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1459"></span>
+Dukatikapaṭṭhānaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1460"></span></p>
+<blockquote>
+<p>Tikadukapaṭṭhāne  tika-mekekaṃ dvisatabhedanaṃ katvā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1461"></span></p>
+<blockquote>
+<p>Dvāvīsadvisataguṇā, ñeyyā kusalattike laddhā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1462"></span></p>
+<blockquote>
+<p>Pucchā aṭṭhasatādhika-catusahassadvilakkhayuttānaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1463"></span></p>
+<blockquote>
+<p>Koṭīnaṃ chakkamatho, koṭisahassāni cattāri.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1464"></span>
+Tikadukapaṭṭhānaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1465"></span></p>
+<blockquote>
+<p>Tikatikapaṭṭhāne, tesaṭṭhividhekekabhedanā tu tikā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1466"></span></p>
+<blockquote>
+<p>Tehi ca guṇitā kusala-ttikapucchāpi honti pucchā tā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1467"></span></p>
+<blockquote>
+<p>Dvādasa pañcasatā catu-saṭṭhisahassāni navuti cekūnā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1468"></span></p>
+<blockquote>
+<p>Lakkhānamekasaṭṭhi, dvādasasatakoṭiyo ceva.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1469"></span>
+Tikatikapaṭṭhānaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1470"></span></p>
+<blockquote>
+<p>Dvayahīnadvayasataguṇo, ekeko dukaduke tehi;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1471"></span></p>
+<blockquote>
+<p>Hetuduke laddhā saṅkhya-bhedehi ca vaḍḍhitā pucchā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1472"></span></p>
+<blockquote>
+<p>Chasatayutāni pañcā-sītisahassāni lakkhanavakañca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1473"></span></p>
+<blockquote>
+<p>Ekādasāpi koṭi, puna koṭisatāni tettiṃsa.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1474"></span>
+Dukadukapaṭṭhānaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1475"></span></p>
+<blockquote>
+<p>Sampiṇḍitā tu pucchā, anulome chabbidhepi paṭṭhāne;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1476"></span></p>
+<blockquote>
+<p>Chattiṃsatisatasahassa-ṭṭhakayutasattanahutāni.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1477"></span></p>
+<blockquote>
+<p>Lakkhāni chacca cattā-līseva navātha koṭiyo dasa ca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1478"></span></p>
+<blockquote>
+<p>Sattakoṭisatehi ca, koṭisahassāni nava honti.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1479"></span></p>
+<blockquote>
+<p>Tā catuguṇitā pucchā, catuppabhede samantapaṭṭhāne;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1480"></span></p>
+<blockquote>
+<p>Catucattālīsasatattayaṃ, sahassāni terasa ca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1481"></span></p>
+<blockquote>
+<p>Sattāsīti  ca lakkhānaṃ, koṭīnañca sattasattatiyo;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1482"></span></p>
+<blockquote>
+<p>Hontiṭṭhasatāniṭṭha-tiṃsasatasahassāni iti gaṇanā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1483"></span>
+Paṭṭhānassa pucchāgaṇanagāthā.</p>
+<p><span class="unit-anchor" id="roman-p1484"></span>
+Paṭṭhānapakaraṇa-mūlaṭīkā samattā.</p>
+<p><span class="unit-anchor" id="roman-p1485"></span>
+Iti bhadantaānandācariyakena katā līnatthapadavaṇṇanā</p>
+<p><span class="unit-anchor" id="roman-p1486"></span>
+Abhidhammassa mūlaṭīkā samattā.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p1449"></span></p>
+<blockquote>
+<p>द्वासत्तति होन्ति ततो, सोळस लक्खानि हेतुदुके.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1450"></span></p>
+<blockquote>
+<p>ता सतगुणा दुकसते, सतद्वयं सत्तवीसति सहस्सा;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1451"></span></p>
+<blockquote>
+<p>द्वासत्ततिलक्खानि च, सोळसकोटि ततो पुच्छा.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1452"></span>
+दुकपट्ठानं.</p>
+<p><span class="unit-anchor" id="deva-p1453"></span></p>
+<blockquote>
+<p>दुकतिकपट्ठाने तिक-पक्खेपो होति एकमेकदुके;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1454"></span></p>
+<blockquote>
+<p>तस्स छसट्ठिगुणेन ते, छसट्ठिसतं दुका होन्ति.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1455"></span></p>
+<blockquote>
+<p>हेतुदुकलद्धपुच्छा, गुणिता तेहि च होन्ति तिकपदमेव;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1456"></span></p>
+<blockquote>
+<p>दुकपट्ठाने पुच्छा, तासं गणना अयं ञेय्या.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1457"></span></p>
+<blockquote>
+<p>द्वापञ्ञास सतानि च, नवेव नहुतानि नव च सट्ठिञ्च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1458"></span></p>
+<blockquote>
+<p>लक्खानि तीहि सहितं, सतं सहस्सञ्च कोटिनं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1459"></span>
+दुकतिकपट्ठानं.</p>
+<p><span class="unit-anchor" id="deva-p1460"></span></p>
+<blockquote>
+<p>तिकदुकपट्ठाने  तिक-मेकेकं द्विसतभेदनं कत्वा;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1461"></span></p>
+<blockquote>
+<p>द्वावीसद्विसतगुणा, ञेय्या कुसलत्तिके लद्धा.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1462"></span></p>
+<blockquote>
+<p>पुच्छा अट्ठसताधिक-चतुसहस्सद्विलक्खयुत्तानं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1463"></span></p>
+<blockquote>
+<p>कोटीनं छक्कमथो, कोटिसहस्सानि चत्तारि.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1464"></span>
+तिकदुकपट्ठानं.</p>
+<p><span class="unit-anchor" id="deva-p1465"></span></p>
+<blockquote>
+<p>तिकतिकपट्ठाने, तेसट्ठिविधेकेकभेदना तु तिका;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1466"></span></p>
+<blockquote>
+<p>तेहि च गुणिता कुसल-त्तिकपुच्छापि होन्ति पुच्छा ता.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1467"></span></p>
+<blockquote>
+<p>द्वादस पञ्चसता चतु-सट्ठिसहस्सानि नवुति चेकूना;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1468"></span></p>
+<blockquote>
+<p>लक्खानमेकसट्ठि, द्वादससतकोटियो चेव.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1469"></span>
+तिकतिकपट्ठानं.</p>
+<p><span class="unit-anchor" id="deva-p1470"></span></p>
+<blockquote>
+<p>द्वयहीनद्वयसतगुणो, एकेको दुकदुके तेहि;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1471"></span></p>
+<blockquote>
+<p>हेतुदुके लद्धा सङ्ख्य-भेदेहि च वड्ढिता पुच्छा.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1472"></span></p>
+<blockquote>
+<p>छसतयुतानि पञ्चा-सीतिसहस्सानि लक्खनवकञ्च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1473"></span></p>
+<blockquote>
+<p>एकादसापि कोटि, पुन कोटिसतानि तेत्तिंस.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1474"></span>
+दुकदुकपट्ठानं.</p>
+<p><span class="unit-anchor" id="deva-p1475"></span></p>
+<blockquote>
+<p>सम्पिण्डिता तु पुच्छा, अनुलोमे छब्बिधेपि पट्ठाने;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1476"></span></p>
+<blockquote>
+<p>छत्तिंसतिसतसहस्स-ट्ठकयुतसत्तनहुतानि.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1477"></span></p>
+<blockquote>
+<p>लक्खानि छच्च चत्ता-लीसेव नवाथ कोटियो दस च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1478"></span></p>
+<blockquote>
+<p>सत्तकोटिसतेहि च, कोटिसहस्सानि नव होन्ति.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1479"></span></p>
+<blockquote>
+<p>ता चतुगुणिता पुच्छा, चतुप्पभेदे समन्तपट्ठाने;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1480"></span></p>
+<blockquote>
+<p>चतुचत्तालीससतत्तयं, सहस्सानि तेरस च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1481"></span></p>
+<blockquote>
+<p>सत्तासीति  च लक्खानं, कोटीनञ्च सत्तसत्ततियो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1482"></span></p>
+<blockquote>
+<p>होन्तिट्ठसतानिट्ठ-तिंससतसहस्सानि इति गणना.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1483"></span>
+पट्ठानस्स पुच्छागणनगाथा.</p>
+<p><span class="unit-anchor" id="deva-p1484"></span>
+पट्ठानपकरण-मूलटीका समत्ता.</p>
+<p><span class="unit-anchor" id="deva-p1485"></span>
+इति भदन्तआनन्दाचरियकेन कता लीनत्थपदवण्णना</p>
+<p><span class="unit-anchor" id="deva-p1486"></span>
+अभिधम्मस्स मूलटीका समत्ता.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">हेतु-दुक और दुक-पट्ठान की गणना</h3>
+<p>हेतु-दुक में आगे 72 और 16 लाख प्रश्न होते हैं। उन्हें दुक-शत के क्रम में 100 से गुणा करने पर 2,27,000 की राशि बनती है। इसके बाद 72 लाख और 16 करोड़ प्रश्न माने जाते हैं।</p>
+<p><strong>दुक-पट्ठान।</strong></p>
+<h3 id="section-3">दुक-तिक-पट्ठान</h3>
+<p>दुक-तिक-पट्ठान में प्रत्येक दुक में तिक का प्रक्षेप किया जाता है। इस गणना को 66 से गुणा करने पर 6,600 दुक प्राप्त होते हैं। हेतु-दुक से प्राप्त प्रश्नों को इनसे गुणा करने पर तिक-पद की संख्या मिलती है। दुक-पट्ठान के प्रश्नों की गणना इस प्रकार है:</p>
+<p>5,200, 90,000, 69,00,000, 3,00,000, 1,000 और 100 करोड़।</p>
+<p><strong>दुक-तिक-पट्ठान।</strong></p>
+<h3 id="section-4">तिक-दुक-पट्ठान</h3>
+<p>तिक-दुक-पट्ठान में प्रत्येक तिक को 200 भेदों में विभाजित किया जाता है। कुशल-तिक में प्राप्त संख्या 22 को 200 से गुणा करके यह गणना समझी जाती है। प्रश्नों की राशि 4,800 और 2,00,000 से जुड़ती है; फिर 6 करोड़ और 4,000 करोड़ की संख्या आती है।</p>
+<p><strong>तिक-दुक-पट्ठान।</strong></p>
+<h3 id="section-5">तिक-तिक-पट्ठान</h3>
+<p>तिक-तिक-पट्ठान में प्रत्येक तिक के 63 भेद होते हैं। इन्हीं भेदों से कुशल-तिक के प्रश्नों को गुणा करने पर अगली प्रश्न-संख्या प्राप्त होती है: 12,500, 64,091, 61 लाख और 1,200 करोड़।</p>
+<p><strong>तिक-तिक-पट्ठान।</strong></p>
+<h3 id="section-6">दुक-दुक-पट्ठान</h3>
+<p>दुक-दुक-पट्ठान में प्रत्येक दुक के लिए 200 में से 2 घटाकर प्राप्त संख्या से प्रश्नों को गुणा किया जाता है। इस प्रकार हेतु-दुक में मिली संख्या, इन भेदों से बढ़कर, दुक-दुक-पट्ठान की प्रश्न-संख्या बनती है। यहाँ 6,00,000, 85,000 और 9,00,000 की राशियाँ आती हैं; आगे 11 करोड़ और 3,300 करोड़ भी गिने जाते हैं।</p>
+<p><strong>दुक-दुक-पट्ठान।</strong></p>
+<h3 id="section-7">अनुलोम और समन्त-पट्ठान</h3>
+<p>अनुलोम के छह प्रकार के पट्ठानों में प्राप्त प्रश्नों को एकत्र करने पर 8,336, 70,000, 6,00,000, 46, 9 करोड़ और 10 करोड़ की राशियाँ मिलती हैं। इनके साथ 700 करोड़ और 9,000 करोड़ भी सम्मिलित हैं।</p>
+<p>समन्त-पट्ठान के चार प्रकारों में इन्हीं प्रश्नों को 4 से गुणा किया जाता है। तब 44,300 और 13,000 की संख्याएँ प्राप्त होती हैं; साथ ही 87 लाख और 77 करोड़ भी गिने जाते हैं। अंतिम गणना 8,38,000 है।</p>
+<p><strong>पट्ठान की प्रश्न-गणना की गाथाएँ समाप्त।</strong></p>
+<p>यह पट्ठान-पकरण की मूलटीका समाप्त हुई।</p>
+<p>भदन्त आचार्य आनंद द्वारा रची गई यह ‘गूढ़ अर्थ वाले पदों की व्याख्या’ समाप्त हुई।</p>
+<p>अभिधम्म की मूलटीका समाप्त हुई।</p>
+<h2 id="section-8">संक्षिप्त भावार्थ</h2>
+<p>समापन-गाथाएँ पट्ठान में बनने वाले प्रश्नों की गणना को क्रमशः दुक-तिक, तिक-दुक, तिक-तिक और दुक-दुक संयोजनों तक ले जाती हैं। प्रत्येक संयोजन में तिक और दुक के भेदों को मूल प्रश्न-संख्या से गुणा किया जाता है। फिर अनुलोम के छह और समन्त-पट्ठान के चार प्रकारों में प्राप्त राशियों को जोड़ा और गुणा करके अंतिम कुल बताया जाता है। इसके बाद ग्रंथकार आचार्य आनंद अपनी मूलटीका के समाप्त होने की घोषणा करते हैं।</p>
+<h2 id="section-9">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>दुक / तिक:</strong> क्रमशः दो और तीन धम्मों अथवा पदों के वर्ग।</li>
+<li><strong>पट्ठान:</strong> प्रत्ययों के आधार पर धम्मों के सम्बन्धों की प्रश्नात्मक और विश्लेषणात्मक रचना।</li>
+<li><strong>अनुलोम:</strong> क्रम के साथ चलने वाला प्रतिपादन।</li>
+<li><strong>समन्त-पट्ठान:</strong> चार प्रकारों में समग्र रूप से प्रश्नों को समेटने वाला पट्ठान-विभाग।</li>
+<li><strong>पुच्छा:</strong> यहाँ सामान्य जिज्ञासा नहीं, बल्कि पट्ठान की निर्धारित प्रश्न-इकाई है।</li>
+</ul>
+<h2 id="section-10">अनुवाद-संबंधी अनिश्चितता</h2>
+<p>अंतिम गाथाओं में संख्याएँ संयुक्त पाली संख्या-पदों में दी गई हैं। 6,00,000, 85,000, 9,00,000, 3,300 करोड़ और अंतिम 8,38,000 जैसी राशियाँ मूल संख्या-रचना तथा उपलब्ध सहायक पाठ के आधार पर दी गई हैं। इन्हें किसी आधुनिक दशमलव गणना में बदलने के बजाय परम्परागत भारतीय संख्या-नामों के साथ रखा गया है।</p>
+<h2 id="section-11">दार्शनिक टिप्पणी</h2>
+<p>यहाँ विशाल संख्याएँ धम्मों की अलग-अलग सत्ता की गणना नहीं हैं। वे यह दिखाती हैं कि एक ही प्रत्यय-सम्बन्ध को तिक, दुक और उनके परस्पर संयोजनों, अनुलोम तथा पटिच्चनी जैसे नयों में कितने प्रश्न-रूपों से जाँचा जाता है। इसलिए यह अंश पट्ठान की विश्लेषण-पद्धति का औपचारिक समापन है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika-ap-pp#p1449">tipitaka.app — पट्ठान-मूलटीका</a>। स्रोत-सीमा: p1449–p1486, अर्थात <code>[1449,1487)</code>। स्रोत SHA-256: <code>0a569a48341c394ea78333f952aa1242707065735fecad63ffa5a1edc013e205</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="156-tikapatthana-ganana.html"><small>← पिछला पाठ</small><span>तिक-पट्ठान और प्रश्न-गणना का विस्तार</span></a><a class="up" href="index.html">पञ्चप्रकरण-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

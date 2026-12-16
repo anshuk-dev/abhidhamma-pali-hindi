@@ -344,7 +344,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Pañcapakaraṇa-mūlaṭīkā
 
-अगला स्रोत p1449; शेष अनुवाद जारी।
+पञ्चप्रकरण-मूलटीका पूर्ण (p1487 तक); अगला सक्रिय संग्रह विभंग-अनुटीका है।
 
 1. [ग्रन्थारम्भ: मारों का भञ्जन और धातुकथा नाम का आशय](hindi/tika-ap-pp/001-dhatukatha-gantharambha.md) — p0–p7।
 2. [मातिका: वर्गीकरण के नय और उनके प्रवेश-द्वार](hindi/tika-ap-pp/002-dhatukatha-matika-nayamukha.md) — p8–p20।
@@ -502,3 +502,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 154. [वितक्क-तिक का समापन और प्रश्न-गणना की गाथाएँ](hindi/tika-ap-pp/154-vitakkattika-dassana-pucchaganana.md) — p1410–p1422।
 155. [प्रश्न-गणना की राशि और अनुलोम-पटिच्चनी](hindi/tika-ap-pp/155-pucchaganana-rasi-gatha.md) — p1423–p1435।
 156. [तिक-पट्ठान और प्रश्न-गणना का विस्तार](hindi/tika-ap-pp/156-tikapatthana-ganana.md) — p1436–p1448।
+157. [पट्ठान-मूलटीका: दुक-पट्ठान से प्रश्न-गणना और ग्रन्थ-समापन](hindi/tika-ap-pp/157-patthana-pucchaganana-samapti.md) — p1449–p1486।
