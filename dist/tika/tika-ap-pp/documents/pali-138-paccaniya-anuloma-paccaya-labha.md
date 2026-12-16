@@ -1,0 +1,18 @@
+# मूल पाली — पटिच्चनी-अनुलोम में प्रत्ययों की उपलब्धि
+
+संबंधित टीका-अंश; रोमन पाली।
+
+<span class="unit-anchor" id="p1270"></span>
+## Paccayapaccanīyānulomavaṇṇanā
+
+<span class="unit-anchor" id="p1271"></span>
+**Sabbatthevā**ti  na kevalaṃ hetumhiyeva, atha kho sabbesu paccayesu paccanīkato ṭhitesūti attho. Purejātaṃ āsevanañca alabhantaṃ kañci nidassanavasena dassento **‘‘paṭisandhivipāko panā’’**tiādimāha.
+
+<span class="unit-anchor" id="p1272"></span>
+**‘‘Purejātapacchājātāsevanavipākavippayuttesu paccanīkato ṭhitesu ekaṃ ṭhapetvā avasesā anulomato labbhantī’’**ti idaṃ avasesānaṃ lābhamattaṃ sandhāya vuttaṃ. Na sabbesaṃ avasesānaṃ lābhanti daṭṭhabbaṃ. Yadipi hi pacchājāte pasaṅgo natthi ‘‘anulomato sabbattheva na labbhatī’’ti apavādassa katattā, purejāto pana vippayutte paccanīkato ṭhite anulomato labbhatīti idampi avasesā sabbeti atthe gayhamāne āpajjeyya. Yampi keci ‘‘vippayuttapaccayarahite āruppepi ārammaṇapurejātassa sambhavaṃ ñāpetuṃ evaṃ vutta’’nti vadanti, tampi tesaṃ rucimattameva. Na hi yattha vatthupurejātaṃ na labbhati, tattha ārammaṇapurejātabhāvena upakārakaṃ hotīti dassitoyaṃ nayoti. **Yujjamānakavasenā**ti paccanīkato ṭhitassa ṭhapetabbattā vuttaṃ, yujjamānakapaccayuppannavasena vāti attho. ‘‘Maggapaccaye paccanīkato ṭhite hetupaccayo anulomato na labbhatī’’ti purimapāṭho, adhipatipaccayopi pana na labbhatīti **‘‘hetādhipatipaccayā anulomato na labbhantī’’**ti paṭhanti. Adhipatipaccaye paccanīkato ṭhite pacchājātato añño anulomato alabbhamāno nāma natthīti na vicāritaṃ. Aññamaññe paccanīkato ṭhite ‘‘arūpānaṃyevā’’ti vuttā nava anulomato na labbhanti, tampi paccanīkato ṭhitehi ārammaṇapaccayādīhi sadisatāya suviññeyyanti na vicāritaṃ bhavissatīti.
+
+<span class="unit-anchor" id="p1273"></span>
+**Yāva**  **āsevanā sabbaṃ sadisa**nti na aññamaññena ghaṭitassa mūlassa vitthāritattā tato parāni mūlāni sandhāya vuttaṃ. Tesu hi anulomato yojetabbapaccayā ca pañhā cāti sabbaṃ sadisanti.
+
+<span class="unit-anchor" id="p1274"></span>
+**Imasmiṃ paccanīyānulome**ti etassa **‘‘imesampi pakiṇṇakānaṃ vasenettha gaṇanavāro asammohato veditabbo’’**ti etena saha sambandho. Tattha **etthā**ti etesu paccayesūti attho veditabbo. Imasmiṃ paccanīyānulome labbhamānesu paccayuppannadhammesupīti vā yojetabbaṃ. Tattha **pi**-saddena imamatthaṃ dīpeti – na kevalaṃ paccayesveva kismiñci paccanīkato ṭhite keci anulomato na labbhanti, atha kho paccayuppannadhammesupi koci ekaccaṃ paccayaṃ labhamāno kañci paccayaṃ na labhatīti. Tattha kammapaccayaṃ labhamāno yebhuyyena indriyapaccayaṃ labhati, maggapaccayaṃ labhamāno yebhuyyena hetupaccayaṃ, tathā ca jhānapaccayaṃ labhamāno maggapaccayanti etesveva lābhālābhā vicāritā. **Yatthā**ti pañcavokārapavatte asaññesu ca. **Rūpadhammā**ti yathāvuttāni kaṭattārūpāneva sandhāya vadati. Na hi pañcavokārapavatte sabbe rūpadhammā hetādīni na labhantīti. ‘‘Hetādhipativipākindriyapaccaye na labhantī’’ti purimapāṭho, jhānamaggepi pana na labhantīti **‘‘hetādhipativipākindriyajhānamaggapaccaye na labhantī’’**ti paṭhanti. Ye rūpadhammānaṃ paccayā honti, tesu arūpaṭṭhānikavajjesu eteyeva na labhantīti adhippāyo. Pacchājātāhāravippayuttapaccayepi hi pavatte kaṭattārūpaṃ labhatīti. Labbhamānālabbhamānapaccayadassanamattañcetaṃ, na tehi paccayehi uppattianuppattidassananti. Evaṃ indriyapaccayālābho jīvitindriyaṃ sandhāya vutto siyā. Yathāvuttesu hi dhammavasena pacchājātādittayampi alabhantaṃ nāma kaṭattārūpaṃ natthi. Ko pana vādo sabbaṭṭhānikakammesu. Indriyaṃ pana alabhantaṃ atthi, kintaṃ? Jīvitindriyanti. Yadi evaṃ upādārūpāni sandhāya aññamaññapaccayampi na labhantīti vattabbaṃ, taṃ pana pākaṭanti na vuttaṃ siyā. Arūpindriyālābhaṃ vā sandhāya indriyapaccayālābho vuttoti daṭṭhabbo.
