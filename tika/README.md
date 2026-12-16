@@ -506,7 +506,9 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-anuṭīkā
 
-धम्मसंगणी-अनुटीका का अनुवाद जारी है; अभी p0–p15 तक `[0,16)` उपलब्ध है।
+धम्मसंगणी-अनुटीका का अनुवाद जारी है; अभी p0–p33 तक `[0,34)` उपलब्ध है।
 
 1. [20 गाथाओं की व्याख्या का आरम्भ](hindi/tika2-ap-dhs/001-visatigatha-vannana-arambha.md) — p0–p8।
 2. [करुणा, प्रज्ञा और बुद्ध-देशना की विशिष्टता](hindi/tika2-ap-dhs/002-visatigatha-vannana-karuna-panna.md) — p9–p15।
+3. [प्रज्ञा के भेद और दया का अर्थ](hindi/tika2-ap-dhs/003-visatigatha-vannana-panna-bheda-daya.md) — p16–p24।
+4. [20 गाथाओं की समाप्ति और निदानकथा का आरम्भ](hindi/tika2-ap-dhs/004-visatigatha-vannana-samapti-nidana.md) — p25–p33।
