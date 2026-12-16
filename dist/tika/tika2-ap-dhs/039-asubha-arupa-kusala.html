@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>अशुभ, रूपावचर-कुशल और अरूपावचर-कुशल · अशुभ, रूपावचर-कुशल और अरूपावचर-कुशल</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=183aaa9ee399"><script src="reader.js?v=c01a2f756a11" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">अशुभ, रूपावचर-कुशल और अरूपावचर-कुशल</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>अशुभ, रूपावचर-कुशल और अरूपावचर-कुशल</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-039-asubha-arupa-kusala.html">संबंधित मूल पाली</a><a href="documents/039-asubha-arupa-kusala.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">ब्रह्मविहार-कथा का समापन</a></li><li class="toc-h3"><a href="#section-3">अशुभ-कथा की व्याख्या</a></li><li class="toc-h3"><a href="#section-4">अरूपावचर-कुशल-कथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-7">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-dhs#p370"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p370"></span>
+Brahmavihārakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p371"></span></p>
+<h2 id="roman-section-1">Asubhakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p372"></span>
+‘‘Ekāhamataṃ vā dvīhamataṃ vā’’tiādinā (dī. ni. 2.379; ma. ni. 1.112) vuttāsu navasu sivathikāsu vaṇṇavasena pavattajjhānaṃ <strong>sivathikāvaṇṇajjhānaṃ</strong>. Nanu cetassa vaṇṇakasiṇehi gahaṇaṃ yuttaṃ, na asubhehīti? Na, sivathikāvaṇṇaṃ upamaṃ katvā attano kāye paṭikūlattaṃ amuñcitvāva vaṇṇavasena pavattanato. Tenevāha <strong>‘‘paṭikūlamanasikārasāmaññenā’’</strong>ti. Ayamattho <strong>sivathikāvaṇṇajjhānassā</strong>ti etthāpi yojetabboti vibhāvento <strong>‘‘tampī’’</strong>tiādimāha.</p>
+<p><span class="unit-anchor" id="roman-p373"></span>
+Asubhakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p374"></span>
+Rūpāvacarakusalavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p375"></span></p>
+<h2 id="roman-section-2">Arūpāvacarakusalakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p376"></span>
+<strong>Rūpanimitta</strong>nti rūpahetu rūpādhikaraṇaṃ. <strong>Rūpārūpanimittesū</strong>ti rūpadhammesu ca pathavīkasiṇādinimittesu ca. <strong>Tadārammaṇajjhānesū</strong>ti ettha <strong>taṃ</strong>-saddena rūpanimittaṃ paccāmasati rūpampi  vā rūpadhammārammaṇānampi rūpāvacarajjhānānaṃ sambhavato. <strong>Rūpādīsū</strong>ti rūpārūpanimittatadārammaṇajjhānesu rūpapaṭibaddhadhammesu ca. <strong>Anāvajjitukāmatādinā</strong>ti <strong>ādi</strong>-saddena asamāpajjitukāmatādiṃ saṅgaṇhāti.</p>
+<p><span class="unit-anchor" id="roman-p377"></span>
+<strong>Cutito uddhaṃ uppattirahānaṃ…pe… anuppattidhammatāpādanena samatikkamo</strong>ti etena samatikkamitabbattena rūpāvacarakusalānaṃ rūpāvacaravipākakiriyehi visesābhāvaṃ dasseti anadhigatabhāvato. Yesañhi rūpasaññādīnaṃ arūpabhāvanāya samatikkamādiko labbhati, te dassetuṃ ‘‘arūpabhāvanāya abhāve cutito uddhaṃ uppattirahāna’’nti vuttanti. <strong>Yā</strong>ti ekantarūpanissitā avasiṭṭhaparittavipākasaññādayo.</p>
+<p><span class="unit-anchor" id="roman-p378"></span>
+Āneñjasantasamāpattisukhānubhavanabhavavisesūpapajjanādayo āruppasamāpattīnaṃ atthāti āha <strong>‘‘rūpasaññā…pe… na attho’’</strong>ti.</p>
+<p><span class="unit-anchor" id="roman-p379"></span>
+<strong>Idha ugghāṭitakasiṇavasena parittānantatā hoti</strong> nippariyāyadesanattāti adhippāyo. Yadi evaṃ parittakasiṇugghāṭite kathamākāsānañcāyatanavacananti? Tatthāpi anantapharaṇasabbhāvato. Tenevāha <strong>‘‘anantapharaṇatāsabbhāve’’</strong>ti. Yadi sabbattha anantapharaṇatā atthi, atha kasmā ‘‘ananto ākāso’’ti na vuttanti āha <strong>‘‘samayavavatthāpanā’’</strong>tiādi. Tattha <strong>paṭipattī</strong>ti jhānabhāvanākāramāha.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p370"></span>
+ब्रह्मविहारकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p371"></span></p>
+<h2 id="deva-section-1">असुभकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p372"></span>
+‘‘एकाहमतं वा द्वीहमतं वा’’तिआदिना (दी. नि. 2.379; म. नि. 1.112) वुत्तासु नवसु सिवथिकासु वण्णवसेन पवत्तज्झानं <strong>सिवथिकावण्णज्झानं</strong>. ननु चेतस्स वण्णकसिणेहि गहणं युत्तं, न असुभेहीति? न, सिवथिकावण्णं उपमं कत्वा अत्तनो काये पटिकूलत्तं अमुञ्चित्वाव वण्णवसेन पवत्तनतो. तेनेवाह <strong>‘‘पटिकूलमनसिकारसामञ्ञेना’’</strong>ति. अयमत्थो <strong>सिवथिकावण्णज्झानस्सा</strong>ति एत्थापि योजेतब्बोति विभावेन्तो <strong>‘‘तम्पी’’</strong>तिआदिमाह.</p>
+<p><span class="unit-anchor" id="deva-p373"></span>
+असुभकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p374"></span>
+रूपावचरकुसलवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p375"></span></p>
+<h2 id="deva-section-2">अरूपावचरकुसलकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p376"></span>
+<strong>रूपनिमित्त</strong>न्ति रूपहेतु रूपाधिकरणं. <strong>रूपारूपनिमित्तेसू</strong>ति रूपधम्मेसु च पथवीकसिणादिनिमित्तेसु च. <strong>तदारम्मणज्झानेसू</strong>ति एत्थ <strong>तं</strong>-सद्देन रूपनिमित्तं पच्चामसति रूपम्पि  वा रूपधम्मारम्मणानम्पि रूपावचरज्झानानं सम्भवतो. <strong>रूपादीसू</strong>ति रूपारूपनिमित्ततदारम्मणज्झानेसु रूपपटिबद्धधम्मेसु च. <strong>अनावज्जितुकामतादिना</strong>ति <strong>आदि</strong>-सद्देन असमापज्जितुकामतादिं सङ्गण्हाति.</p>
+<p><span class="unit-anchor" id="deva-p377"></span>
+<strong>चुतितो उद्धं उप्पत्तिरहानं…पे… अनुप्पत्तिधम्मतापादनेन समतिक्कमो</strong>ति एतेन समतिक्कमितब्बत्तेन रूपावचरकुसलानं रूपावचरविपाककिरियेहि विसेसाभावं दस्सेति अनधिगतभावतो. येसञ्हि रूपसञ्ञादीनं अरूपभावनाय समतिक्कमादिको लब्भति, ते दस्सेतुं ‘‘अरूपभावनाय अभावे चुतितो उद्धं उप्पत्तिरहान’’न्ति वुत्तन्ति. <strong>या</strong>ति एकन्तरूपनिस्सिता अवसिट्ठपरित्तविपाकसञ्ञादयो.</p>
+<p><span class="unit-anchor" id="deva-p378"></span>
+आनेञ्जसन्तसमापत्तिसुखानुभवनभवविसेसूपपज्जनादयो आरुप्पसमापत्तीनं अत्थाति आह <strong>‘‘रूपसञ्ञा…पे… न अत्थो’’</strong>ति.</p>
+<p><span class="unit-anchor" id="deva-p379"></span>
+<strong>इध उग्घाटितकसिणवसेन परित्तानन्तता होति</strong> निप्परियायदेसनत्ताति अधिप्पायो. यदि एवं परित्तकसिणुग्घाटिते कथमाकासानञ्चायतनवचनन्ति? तत्थापि अनन्तफरणसब्भावतो. तेनेवाह <strong>‘‘अनन्तफरणतासब्भावे’’</strong>ति. यदि सब्बत्थ अनन्तफरणता अत्थि, अथ कस्मा ‘‘अनन्तो आकासो’’ति न वुत्तन्ति आह <strong>‘‘समयववत्थापना’’</strong>तिआदि. तत्थ <strong>पटिपत्ती</strong>ति झानभावनाकारमाह.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">ब्रह्मविहार-कथा का समापन</h3>
+<p>ब्रह्मविहार-कथा की व्याख्या समाप्त हुई।</p>
+<h3 id="section-3">अशुभ-कथा की व्याख्या</h3>
+<p>“एक दिन मृत पड़े हुए शरीर, या दो दिन मृत पड़े हुए शरीर…” आदि के रूप में दीघनिकाय और मज्झिमनिकाय में जिन 9 शव-स्मशान-विचारों का वर्णन है, उनमें शव के वर्ण को आधार बनाकर प्रवृत्त होने वाला झान <strong>शव-वर्ण-झान</strong> कहलाता है।</p>
+<p>आपत्ति हो सकती है: शव के वर्ण को तो वर्ण-कसिणों के द्वारा ग्रहण करना उचित होगा; उसे अशुभ के द्वारा ग्रहण करना कैसे उचित है? उत्तर है—यह झान केवल शव के वर्ण को अलग करके नहीं लेता। शव को दृष्टान्त बनाकर अपने शरीर के प्रति जो प्रतिकूलता है, उसे छोड़े बिना, उसी प्रतिकूलता के भीतर वर्ण के आधार पर प्रवृत्त होता है। इसी कारण इसे “प्रतिकूल-मनसिकार की समानता से” कहा गया है।</p>
+<p>टीकाकार आगे स्पष्ट करते हैं कि यही बात <strong>“शव-वर्ण-झान का”</strong> पद पर भी लागू करनी चाहिए। इसी अर्थ को प्रकट करने के लिए “वह भी…” से आगे की व्याख्या की गई है।</p>
+<p>अशुभ-कथा की व्याख्या समाप्त हुई।</p>
+<p>रूपावचर-कुशल की व्याख्या भी समाप्त हुई।</p>
+<h3 id="section-4">अरूपावचर-कुशल-कथा की व्याख्या</h3>
+<p>अब अरूपावचर-कुशल की व्याख्या आरम्भ होती है।</p>
+<p><strong>“रूप-निमित्त”</strong> का अर्थ है—रूप को हेतु अथवा आधार बनाने वाला; अर्थात रूप को आधार मानकर बना हुआ निमित्त। <strong>“रूप और अरूप के निमित्तों में”</strong> से रूपधर्मों तथा पृथ्वी-कसिण आदि के निमित्तों—दोनों का ग्रहण होता है।</p>
+<p><strong>“उसके आलम्बन वाले झानों में”</strong> पद में “उस” शब्द रूप-निमित्त की ओर संकेत करता है। इसे केवल रूप-निमित्त ही समझना आवश्यक नहीं; रूपधर्मों को आलम्बन बनाने वाले रूपावचर-झान भी सम्भव हैं, इसलिए वह संकेत उन झानों पर भी लागू हो सकता है।</p>
+<p><strong>“रूप आदि में”</strong> कहने से रूप और अरूप-निमित्त, उनसे सम्बद्ध झान, तथा रूप पर निर्भर अन्य धर्म—इन सबका आशय लिया जाता है। <strong>“उसे मन में न लाने की इच्छा आदि से”</strong> में “आदि” शब्द के द्वारा समापत्ति में प्रवेश न करने की इच्छा आदि भी सम्मिलित हैं।</p>
+<p>“कट जाने के बाद फिर उत्पन्न न होने की अवस्था… आदि से अतिक्रमण” कहकर यह दिखाया गया है कि रूपावचर-कुशल, रूपावचर-विपाक और रूपावचर-किरिया से किस प्रकार भिन्न है। रूपावचर-कुशल अभी पूर्णतः प्राप्त नहीं हुआ है; इसलिए उसके लिए रूप-संज्ञा आदि का अतिक्रमण, मृत्यु के बाद फिर उत्पन्न न होने की सम्भावना आदि कही जाती है।</p>
+<p>जिन रूप-संज्ञा आदि का अरूप-भावना द्वारा अतिक्रमण सम्भव है, उन्हें बताने के लिए कहा गया है—“अरूप-भावना के अभाव में, मृत्यु के बाद फिर उत्पन्न न होने की…”। <strong>“जो”</strong> शब्द से एकरूप पर निर्भर रहने वाली शेष सीमित विपाक-संज्ञा आदि समझनी चाहिए।</p>
+<p>अरूप-समापत्तियों के विषय में कहा गया है कि उनमें अचलता, शान्ति, समापत्ति-सुख का अनुभव और उस विशेष भव में उत्पन्न होना आदि अर्थ विद्यमान हैं। इसी कारण यह कहा गया—“रूप-संज्ञा आदि का … यहाँ अर्थ नहीं है।” यहाँ आशय यह है कि इन अवस्थाओं को केवल रूप-संज्ञा के अतिक्रमण के रूप में नहीं समझना चाहिए; अरूप-समापत्ति की अपनी विशिष्ट उपलब्धियाँ भी हैं।</p>
+<p><strong>“यहाँ कसिण के उद्घाटन के अनुसार सीमितता और असीमितता होती है”</strong>—इसका अभिप्राय यह है कि यह प्रत्यक्ष और विशिष्ट देशना है। यदि ऐसा है, तो सीमित कसिण के उद्घाटन के बाद “आकाशानञ्चायतन” क्यों कहा जाता है? उत्तर है—वहाँ भी आलम्बन को असीम रूप से फैलाने की सम्भावना रहती है; इसलिए “असीम रूप से फैलाने की स्थिति विद्यमान होने से” कहा गया है।</p>
+<p>यदि हर जगह असीम-प्रसार सम्भव है, तो फिर “आकाश असीम है” ऐसा हर जगह क्यों नहीं कहा गया? इसका उत्तर <strong>“समय के अनुसार विभाग निर्धारित करने”</strong> से दिया जाता है। यहाँ <strong>“प्रतिपत्ति”</strong> शब्द से झान-भावना के अभ्यास का ढंग अभिप्रेत है। अर्थात जिस समय और जिस साधना-विधि की चर्चा हो, उसी के अनुरूप सीमित अथवा असीम कसिण और उससे सम्बद्ध अरूप-समापत्ति का वर्णन किया जाता है।</p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>इस अंश में पहले शव के वर्ण को आधार बनाकर किए जाने वाले अशुभ-झान का स्वरूप स्पष्ट किया गया है। उसका विषय केवल रंग नहीं है; शव की प्रतिकूलता और अपने शरीर के प्रति अनासक्ति का भाव भी साथ बना रहता है। इसके बाद रूपावचर-कुशल और अरूपावचर-कुशल का भेद समझाया गया है। अरूप-भावना रूप-संज्ञा और रूप-आधारित आलम्बनों का अतिक्रमण करती है, लेकिन उसके अलग-अलग चरणों को कसिण के सीमित या असीम प्रसार और साधना के समयानुकूल ढंग से समझना पड़ता है।</p>
+<h2 id="section-6">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>अशुभ:</strong> शरीर या शव की प्रतिकूलता का ध्यान; यहाँ केवल रंग को सुन्दर वस्तु की तरह ग्रहण करना अभिप्रेत नहीं।</li>
+<li><strong>शव-वर्ण-झान:</strong> शव के वर्ण को, उसकी प्रतिकूलता छोड़े बिना, ध्यान का आधार बनाकर उत्पन्न झान।</li>
+<li><strong>रूपावचर-कुशल:</strong> रूप-क्षेत्र में उत्पन्न होने वाला कुशल ध्यान-चित्त।</li>
+<li><strong>अरूपावचर-कुशल:</strong> रूप-संज्ञा और रूप-आधारित आलम्बन के अतिक्रमण से सम्बन्धित कुशल ध्यान-चित्त।</li>
+<li><strong>रूप-निमित्त:</strong> रूप को आधार बनाकर बना ध्यान-चिह्न या आलम्बन।</li>
+<li><strong>प्रतिपत्ति:</strong> झान-भावना को साधने की वास्तविक अभ्यास-विधि।</li>
+</ul>
+<h2 id="section-7">दार्शनिक टिप्पणी</h2>
+<p>यहाँ “रूप-संज्ञा का अतिक्रमण” रूप का नष्ट हो जाना नहीं, बल्कि ध्यान में रूप को आलम्बन बनाने वाली संज्ञा और प्रवृत्ति का पार हो जाना है। इसी तरह सीमित और असीम कसिण का भेद केवल वस्तु के नाम का भेद नहीं, बल्कि उसे साधना में किस सीमा तक फैलाकर ग्रहण किया गया है—इस अभ्यास-भेद का भी संकेत है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-dhs#p370">tipitaka.app — धम्मसंगणी-अनुटीका</a>। स्रोत-सीमा: p370–p379, अर्थात <code>[370,380)</code>। स्रोत SHA-256: <code>23e0f9f7d5ba1adf067b5fe558110b577da42de93642f2b3ec0fe23aa6c162db</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="038-abhibhayatana-vimokkha-brahmavihara.html"><small>← पिछला पाठ</small><span>अभिभायतन, विमोक्ख और ब्रह्मविहार</span></a><a class="up" href="index.html">धम्मसंगणी-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
