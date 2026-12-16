@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>प्रश्न-गणना की राशि और अनुलोम-पटिच्चनी · प्रश्न-गणना की राशि और अनुलोम-पटिच्चनी</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=183aaa9ee399"><script src="reader.js?v=c01a2f756a11" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">प्रश्न-गणना की राशि और अनुलोम-पटिच्चनी</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>प्रश्न-गणना की राशि और अनुलोम-पटिच्चनी</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-155-pucchaganana-rasi-gatha.html">संबंधित मूल पाली</a><a href="documents/155-pucchaganana-rasi-gatha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">प्रश्नों की राशि निकालने का नियम</a></li><li class="toc-h3"><a href="#section-3">हेतु-मूलक आदि की संयुक्त गणना</a></li><li class="toc-h3"><a href="#section-4">शुद्ध-नय के साथ गणना</a></li><li class="toc-h3"><a href="#section-5">अनुलोम में प्रश्नों की राशि</a></li><li class="toc-h3"><a href="#section-6">प्रश्न-नय और पटिच्चनी</a></li><li class="toc-h3"><a href="#section-7">कुशल-तिक की गणना</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-10">अनुवाद-संबंधी अनिश्चितता</a></li><li class="toc-h2"><a href="#section-11">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-pp#p1423"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p1423"></span></p>
+<blockquote>
+<p>Rāsiguṇitassa rāsissaḍḍhaṃ, saha rāsikassa piṇḍo so;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1424"></span></p>
+<blockquote>
+<p>Rāsissa vā sahekassaḍḍhaṃ, puna rāsinā guṇitaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1425"></span></p>
+<blockquote>
+<p>Iti hetumūlakāduka-tikādayo chacca sattatisatā dve;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1426"></span></p>
+<blockquote>
+<p>Catuvīsatettha pucchā, aḍḍhuḍḍhasahassanahutañca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1427"></span></p>
+<blockquote>
+<p>Tāsaṃ  yasmā suddhika-nayo na paccekapaccaye tasmā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1428"></span></p>
+<blockquote>
+<p>Catuvīsatiguṇitānaṃ, sasuddhikānaṃ ayaṃ gaṇanā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1429"></span></p>
+<blockquote>
+<p>Lakkhattayaṃ dvinahutaṃ, pañca sahassāni satta ca satāni;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1430"></span></p>
+<blockquote>
+<p>Dvāpaññāsā etā, anulome piṇḍitā pucchā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1431"></span></p>
+<blockquote>
+<p>Anulomasadisagaṇanā, bhavanti pucchānaye ca paccanīye;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1432"></span></p>
+<blockquote>
+<p>Hāpetvā pana sese, nayadvaye suddhike laddhā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1433"></span></p>
+<blockquote>
+<p>Chappaññāsa bhavanti pucchā, chasatasahitañca lakkhaterasakaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1434"></span></p>
+<blockquote>
+<p>Pucchānayesu gaṇitā, paṭiccavāre catūsvapi.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1435"></span></p>
+<blockquote>
+<p>Sattahi  guṇitā kusalattike dvayaṃ, navutiñceva pañcasatā;</p>
+</blockquote>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p1423"></span></p>
+<blockquote>
+<p>रासिगुणितस्स रासिस्सड्ढं, सह रासिकस्स पिण्डो सो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1424"></span></p>
+<blockquote>
+<p>रासिस्स वा सहेकस्सड्ढं, पुन रासिना गुणितं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1425"></span></p>
+<blockquote>
+<p>इति हेतुमूलकादुक-तिकादयो छच्च सत्ततिसता द्वे;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1426"></span></p>
+<blockquote>
+<p>चतुवीसतेत्थ पुच्छा, अड्ढुड्ढसहस्सनहुतञ्च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1427"></span></p>
+<blockquote>
+<p>तासं  यस्मा सुद्धिक-नयो न पच्चेकपच्चये तस्मा;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1428"></span></p>
+<blockquote>
+<p>चतुवीसतिगुणितानं, ससुद्धिकानं अयं गणना.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1429"></span></p>
+<blockquote>
+<p>लक्खत्तयं द्विनहुतं, पञ्च सहस्सानि सत्त च सतानि;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1430"></span></p>
+<blockquote>
+<p>द्वापञ्ञासा एता, अनुलोमे पिण्डिता पुच्छा.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1431"></span></p>
+<blockquote>
+<p>अनुलोमसदिसगणना, भवन्ति पुच्छानये च पच्चनीये;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1432"></span></p>
+<blockquote>
+<p>हापेत्वा पन सेसे, नयद्वये सुद्धिके लद्धा.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1433"></span></p>
+<blockquote>
+<p>छप्पञ्ञास भवन्ति पुच्छा, छसतसहितञ्च लक्खतेरसकं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1434"></span></p>
+<blockquote>
+<p>पुच्छानयेसु गणिता, पटिच्चवारे चतूस्वपि.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1435"></span></p>
+<blockquote>
+<p>सत्तहि  गुणिता कुसलत्तिके द्वयं, नवुतिञ्चेव पञ्चसता;</p>
+</blockquote>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">प्रश्नों की राशि निकालने का नियम</h3>
+<p>जिस राशि को किसी गुणक से गुणा किया गया हो, उस गुणित राशि का आधा लें और उसमें मूल राशि को जोड़ें—यही कुल राशि होती है।</p>
+<p>या, यदि किसी राशि को एक के साथ जोड़कर उसका आधा लिया जाए और फिर मूल राशि से गुणा किया जाए, तो वही कुल परिणाम प्राप्त होता है।</p>
+<p>गाथा का आशय प्रश्नों की गणना के एक ही नियम को दो रूपों में बताना है: पहले बने हुए समूह की राशि को उसके गुणक के अनुसार बढ़ाया जाता है, फिर उसके आधे और मूल राशि के संयोग से पूर्ण प्रश्न-संख्या निकाली जाती है।</p>
+<h3 id="section-3">हेतु-मूलक आदि की संयुक्त गणना</h3>
+<p>इस प्रकार हेतु-मूलक के द्विक-तिक आदि को लेकर कुल 672? प्रश्न बनते हैं। यहाँ प्रत्येक समूह में 24 प्रश्न हैं और समग्र संख्या एक बड़े संख्यात्मक समूह के रूप में दी गई है।</p>
+<p>यह संख्या शुद्ध प्रश्नों की अकेली गणना नहीं है; इसमें मूलक, द्विक और तिक—इनके परस्पर संयोजन से बनने वाले प्रश्न शामिल हैं।</p>
+<h3 id="section-4">शुद्ध-नय के साथ गणना</h3>
+<p>इन प्रश्नों के लिए शुद्ध-नय प्रत्येक प्रत्यय पर अलग-अलग नहीं लगाया जाता। इसलिए 24 से गुणित, शुद्ध-नय सहित प्रश्नों की यह समग्र गणना है।</p>
+<h3 id="section-5">अनुलोम में प्रश्नों की राशि</h3>
+<p>अनुलोम में प्रश्नों की संयुक्त संख्या इस प्रकार बताई गई है: 3 लाख, 2 नहुत, 5,700 और 52। यह अनुलोम में एकत्र की गई प्रश्न-राशि है।</p>
+<h3 id="section-6">प्रश्न-नय और पटिच्चनी</h3>
+<p>प्रश्न-नय और पटिच्चनी—दोनों में अनुलोम के समान ही गणना होती है। लेकिन शेष दो नयों में शुद्ध-नय के प्रश्नों को घटाने के बाद जो संख्या बचती है, वही ग्रहण की जाती है।</p>
+<p>इस प्रकार प्रश्न-नय में 56 प्रश्न और 13 लाख से सम्बद्ध 600 प्रश्नों की राशि बताई गई है। यहाँ बड़े संख्यात्मक पदों को मूल गाथा की गणना-पद्धति के अनुसार समझना चाहिए; वे अलग-अलग प्रत्ययों के सामान्य प्रश्न नहीं हैं।</p>
+<h3 id="section-7">कुशल-तिक की गणना</h3>
+<p>कुशल-तिक में दो प्रकार की प्रश्न-राशि को सात से गुणा करने पर 500 और 90 की संख्या प्राप्त होती है। इसके साथ 4,000 और 1 लाख की राशि भी उसी गणना में आती है।</p>
+<p>इन पदों का प्रयोजन यह दिखाना है कि कुशल-तिक के मूलक, द्विक और तिक किस प्रकार प्रश्नों की बड़ी संयुक्त संख्या बनाते हैं। गाथाएँ क्रमशः छोटे समूहों की गणना को बड़े समग्र में जोड़ती हैं।</p>
+<h2 id="section-8">संक्षिप्त भावार्थ</h2>
+<p>यह अंश प्रश्नों की विषयगत व्याख्या नहीं, बल्कि उनके गणितीय संगठन का सार देता है। पहले मूलक, द्विक और तिक से बनने वाले समूहों की राशि निकाली जाती है; फिर शुद्ध-नय वाले प्रश्नों को जहाँ आवश्यक हो जोड़ा या घटाया जाता है। अनुलोम और पटिच्चनी में समान गणना-पद्धति है, जबकि अन्य नयों में शुद्ध-नय की उपलब्धता के अनुसार संख्या बदलती है। अन्त में कुशल-तिक की बड़ी संयुक्त प्रश्न-संख्या का संकेत दिया गया है।</p>
+<h2 id="section-9">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>राशि:</strong> प्रश्नों या प्रत्यय-संयोजनों का गणनात्मक समूह।</li>
+<li><strong>गुणित राशि:</strong> किसी मूल समूह को निर्धारित गुणक से बढ़ाकर प्राप्त संख्या।</li>
+<li><strong>शुद्ध-नय:</strong> किसी प्रत्यय को दूसरे संयोजनों से अलग करके की गई स्वतंत्र गणना।</li>
+<li><strong>अनुलोम / पटिच्चनी:</strong> क्रमशः प्रत्ययों को स्थापित करने और निषिद्ध करने की गणना-पद्धतियाँ।</li>
+</ul>
+<h2 id="section-10">अनुवाद-संबंधी अनिश्चितता</h2>
+<p>गाथाओं में प्रयुक्त बड़े संख्यात्मक पद—विशेषकर “छक्का-सत्ततिसता-द्वे”, “अड्डुड्ढ-सहस्स-नहुत” और “लख्खतेरसक”—संयुक्त गणना-रूढ़ियाँ हैं। उपलब्ध अंश में उनका पूरा पूर्ववर्ती गणना-तालिका नहीं है; इसलिए यहाँ उनके गणना-कार्य और मूल क्रम को सुरक्षित रखा गया है। “672?” वाला अंक इसी कारण निश्चित रूप से नहीं भरा गया है; मूल पाली-पाठ के साथ इसे पढ़ना चाहिए।</p>
+<h2 id="section-11">दार्शनिक टिप्पणी</h2>
+<p>यहाँ संख्या का उद्देश्य गणितीय प्रदर्शन नहीं, पट्ठान के प्रश्न-विन्यास की सीमा बताना है। किसी संख्या को समझने के लिए यह देखना आवश्यक है कि वह मूलक, प्रत्यय, शुद्ध-नय और अनुलोम-पटिच्चनी में से किन स्तरों को एक साथ गिन रही है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika-ap-pp#p1423">tipitaka.app — पट्ठान-मूलटीका</a>। स्रोत-सीमा: p1423–p1435, अर्थात <code>[1423,1436)</code>। स्रोत SHA-256: <code>0a569a48341c394ea78333f952aa1242707065735fecad63ffa5a1edc013e205</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="154-vitakkattika-dassana-pucchaganana.html"><small>← पिछला पाठ</small><span>वितक्क-तिक का समापन और प्रश्न-गणना की गाथाएँ</span></a><a class="up" href="index.html">पञ्चप्रकरण-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
