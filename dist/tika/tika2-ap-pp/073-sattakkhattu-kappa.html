@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>सात-जन्म-सीमा और कल्प-स्थिति · सात-जन्म-सीमा और कल्प-स्थिति</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">सात-जन्म-सीमा और कल्प-स्थिति</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>सात-जन्म-सीमा और कल्प-स्थिति</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-073-sattakkhattu-kappa.html">संबंधित मूल पाली</a><a href="documents/073-sattakkhattu-kappa.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">5. सात-जन्म-सीमा-कथा का वर्णन</a></li><li class="toc-h2"><a href="#section-3">तेरहवाँ वर्ग</a></li><li class="toc-h3"><a href="#section-4">1. कल्प-स्थिति-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-5">4. नियत का नियाम-कथा का वर्णन</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-8">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p710"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p710"></span>
+Saḷāyatanakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p711"></span></p>
+<h2 id="roman-section-1">5. Sattakkhattuparamakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p712"></span>
+<strong>Assā</strong>ti imassa sattakkhattuparamassa. Tenāha <strong>‘‘sattakkhattuparamabhāve ca niyāmaṃ  icchasī’’</strong>ti. <strong>Yena</strong> ānantariyakammena. <strong>Antarā</strong>ti satta bhave anibbattetvā tesaṃ antareyeva. <strong>Kecī</strong>ti abhayagirivāsino. <strong>Apare</strong>ti padakārā. <strong>Tassā</strong>ti yo sattakkhattuparamoti vā, kolaṃkoloti vā, ekabījīti vā bhagavatā ñāṇena paricchinditvā byākato, tassa yathāvuttaparicchedā antarā uparimaggādhigamo natthi avitathadesanattā. Yathāparicchedameva tassa abhisamayo, svāyaṃ vibhāgo tesaṃyeva puggalānaṃ indriyaparopariyattena veditabbo bhavaniyāmena tādisassa kassaci abhāvato. Yasmā kassaci mudukānipi indriyāni paccayavisesena tikkhabhāvaṃ āpajjeyyuṃ, tasmā tādisaṃ sandhāya <strong>‘‘bhabboti vuccati, na so abhabbo nāmā’’</strong>ti ca vuttaṃ. Yasmā pana bhagavā na tādisaṃ ‘‘sattakkhattuparamo’’tiādinā niyametvā byākaroti, tasmā āha <strong>‘‘na pana antarā abhisametuṃ bhabbatā vuttā’’</strong>ti. Ayañca nayo ekantena icchitabbo. Aññathā puggalassa saṅkaro siyāti dassento <strong>‘‘yadi cā’’</strong>tiādimāha.</p>
+<p><span class="unit-anchor" id="roman-p713"></span>
+Sattakkhattuparamakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p714"></span>
+Dvādasamavaggavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p715"></span></p>
+<h2 id="roman-section-2">13. Terasamavaggo</h2>
+<p><span class="unit-anchor" id="roman-p716"></span></p>
+<h2 id="roman-section-3">1. Kappaṭṭhakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p717"></span>
+‘‘Heṭṭhā  vuttādhippāyamevā’’ti idaṃ iddhibalakathāyaṃ yaṃ vuttaṃ ‘‘atītaṃ anāgatanti idaṃ avisesena kappaṃ tiṭṭheyyāti paṭiññātattā codetī’’tiādi, taṃ sandhāya vuttanti āha <strong>‘‘heṭṭhāti iddhibalakathāya’’</strong>nti. Tattha ‘‘dve kappe’’tiādiāyuparicchedātikkamasamatthatācodanāvasena āgatā, idha pana saṅghabhedako āyukappameva aṭṭhatvā yadi ekaṃ mahākappaṃ tiṭṭheyya, yathā ekaṃ, evaṃ anekepi kappe tiṭṭheyyāti codanā kātabbā.</p>
+<p><span class="unit-anchor" id="roman-p718"></span>
+Kappaṭṭhakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p719"></span></p>
+<h2 id="roman-section-4">4. Niyatassaniyāmakathāvaṇṇanā</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p710"></span>
+सळायतनकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p711"></span></p>
+<h2 id="deva-section-1">5. सत्तक्खत्तुपरमकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p712"></span>
+<strong>अस्सा</strong>ति इमस्स सत्तक्खत्तुपरमस्स. तेनाह <strong>‘‘सत्तक्खत्तुपरमभावे च नियामं  इच्छसी’’</strong>ति. <strong>येन</strong> आनन्तरियकम्मेन. <strong>अन्तरा</strong>ति सत्त भवे अनिब्बत्तेत्वा तेसं अन्तरेयेव. <strong>केची</strong>ति अभयगिरिवासिनो. <strong>अपरे</strong>ति पदकारा. <strong>तस्सा</strong>ति यो सत्तक्खत्तुपरमोति वा, कोलंकोलोति वा, एकबीजीति वा भगवता ञाणेन परिच्छिन्दित्वा ब्याकतो, तस्स यथावुत्तपरिच्छेदा अन्तरा उपरिमग्गाधिगमो नत्थि अवितथदेसनत्ता. यथापरिच्छेदमेव तस्स अभिसमयो, स्वायं विभागो तेसंयेव पुग्गलानं इन्द्रियपरोपरियत्तेन वेदितब्बो भवनियामेन तादिसस्स कस्सचि अभावतो. यस्मा कस्सचि मुदुकानिपि इन्द्रियानि पच्चयविसेसेन तिक्खभावं आपज्जेय्युं, तस्मा तादिसं सन्धाय <strong>‘‘भब्बोति वुच्चति, न सो अभब्बो नामा’’</strong>ति च वुत्तं. यस्मा पन भगवा न तादिसं ‘‘सत्तक्खत्तुपरमो’’तिआदिना नियमेत्वा ब्याकरोति, तस्मा आह <strong>‘‘न पन अन्तरा अभिसमेतुं भब्बता वुत्ता’’</strong>ति. अयञ्च नयो एकन्तेन इच्छितब्बो. अञ्ञथा पुग्गलस्स सङ्करो सियाति दस्सेन्तो <strong>‘‘यदि चा’’</strong>तिआदिमाह.</p>
+<p><span class="unit-anchor" id="deva-p713"></span>
+सत्तक्खत्तुपरमकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p714"></span>
+द्वादसमवग्गवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p715"></span></p>
+<h2 id="deva-section-2">13. तेरसमवग्गो</h2>
+<p><span class="unit-anchor" id="deva-p716"></span></p>
+<h2 id="deva-section-3">1. कप्पट्ठकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p717"></span>
+‘‘हेट्ठा  वुत्ताधिप्पायमेवा’’ति इदं इद्धिबलकथायं यं वुत्तं ‘‘अतीतं अनागतन्ति इदं अविसेसेन कप्पं तिट्ठेय्याति पटिञ्ञातत्ता चोदेती’’तिआदि, तं सन्धाय वुत्तन्ति आह <strong>‘‘हेट्ठाति इद्धिबलकथाय’’</strong>न्ति. तत्थ ‘‘द्वे कप्पे’’तिआदिआयुपरिच्छेदातिक्कमसमत्थताचोदनावसेन आगता, इध पन सङ्घभेदको आयुकप्पमेव अट्ठत्वा यदि एकं महाकप्पं तिट्ठेय्य, यथा एकं, एवं अनेकेपि कप्पे तिट्ठेय्याति चोदना कातब्बा.</p>
+<p><span class="unit-anchor" id="deva-p718"></span>
+कप्पट्ठकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p719"></span></p>
+<h2 id="deva-section-4">4. नियतस्सनियामकथावण्णना</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>इस प्रकार षडायतन-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-2">5. सात-जन्म-सीमा-कथा का वर्णन</h3>
+<p>“उसकी”—अर्थात उस व्यक्ति की जो अधिकतम सात बार जन्म लेता है। इसी कारण कहा गया है—“क्या तुम सात-जन्म-सीमा की अवस्था में भी नियाम को स्वीकार करते हो?”</p>
+<p>“जिससे”—अर्थात उस आनन्तर्य-कर्म के कारण। “बीच में”—अर्थात सात भवों में जन्म लिए बिना, उन्हीं के बीच में।</p>
+<p>“कुछ लोग”—अभयगिरि-वासी। “अन्य”—पदकार।</p>
+<p>भगवान ने जिस व्यक्ति को ज्ञान से “सात-जन्म-सीमा”, “कुल-से-कुल जाने वाला” या “एक-बीज” कहकर निश्चित किया और बताया है, उसके लिए इस सीमा के भीतर ऊपरी मार्ग की उपलब्धि नहीं होती, क्योंकि बुद्ध का कथन असत्य नहीं होता। उसका अभिसमय उसी निर्धारित सीमा के अनुसार होता है। इन व्यक्तियों का यह भेद उनकी इन्द्रियों की तीक्ष्णता और मन्दता के अनुसार समझना चाहिए; भव-नियम के कारण ऐसा कोई व्यक्ति नहीं होता जो इस सीमा से बाहर चला जाए।</p>
+<p>फिर भी किसी व्यक्ति की मन्द इन्द्रियाँ विशेष प्रत्ययों से तीक्ष्ण हो सकती हैं। ऐसे व्यक्ति को ध्यान में रखकर कहा गया है—“उसे योग्य कहा जाता है; वह अयोग्य नहीं कहलाता।” पर भगवान किसी ऐसे व्यक्ति को “सात-जन्म-सीमा” आदि कहकर निश्चित नहीं बताते। इसलिए कहा गया है—“यह योग्य होना बीच में ही अभिसमय कर लेने की योग्यता नहीं बताता।”</p>
+<p>यह पद्धति निश्चयपूर्वक स्वीकार करनी चाहिए; अन्यथा व्यक्तियों की श्रेणियाँ परस्पर मिश्रित हो जाएँगी। इसी बात को दिखाने के लिए आगे कहा गया है—“यदि ऐसा हो…”।</p>
+<p>इस प्रकार सात-जन्म-सीमा-कथा का वर्णन समाप्त हुआ।</p>
+<p>इससे बारहवें वर्ग का वर्णन समाप्त हुआ।</p>
+<h2 id="section-3">तेरहवाँ वर्ग</h2>
+<h3 id="section-4">1. कल्प-स्थिति-कथा का वर्णन</h3>
+<p>“नीचे कही गई ही मंशा”—यह उस बात की ओर संकेत है जो ऋद्धिबल-कथा में कही गई थी: “अतीत और अनागत—इन शब्दों को बिना विशेष भेद के लेकर ‘कल्प तक टिकेगा’ ऐसी प्रतिज्ञा करने के कारण आपत्ति की जाती है।”</p>
+<p>वहाँ “दो कल्प” आदि कथन आयु-सीमा से आगे टिके रहने की सम्भावना पर आपत्ति के रूप में आए थे। यहाँ तर्क यह होना चाहिए कि यदि संघ-भेद करने वाला व्यक्ति केवल एक आयु-कल्प तक टिक सकता है, तो जिस प्रकार एक कल्प तक, उसी प्रकार अनेक कल्पों तक भी टिकना पड़ेगा।</p>
+<p>इस प्रकार कल्प-स्थिति-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-5">4. नियत का नियाम-कथा का वर्णन</h3>
+<p>अब नियत व्यक्ति के नियाम में प्रवेश की कथा का वर्णन आरम्भ होता है।</p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>सात-जन्म-सीमा-कथा में बुद्ध द्वारा व्यक्तियों की निर्धारित आध्यात्मिक सीमा को असत्य या मनमाना नहीं माना गया। मन्द इन्द्रियों का विशेष प्रत्ययों से तीक्ष्ण होना सम्भव है, पर इससे व्यक्ति की घोषित श्रेणी स्वतः नहीं बदलती। कल्प-कथा में पहले के ऋद्धिबल-तर्क को आगे बढ़ाकर पूछा गया है कि यदि कोई व्यक्ति एक कल्प तक टिक सकता है, तो उसी तर्क से अनेक कल्पों की सम्भावना भी माननी पड़ेगी।</p>
+<h2 id="section-7">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>सात-जन्म-सीमा:</strong> अधिकतम सात भवों में अभिसमय या मुक्ति की दिशा वाला व्यक्ति।</li>
+<li><strong>कुल-से-कुल जाने वाला:</strong> क्रमशः उच्चतर जन्म-सम्बन्धी आध्यात्मिक श्रेणी।</li>
+<li><strong>एक-बीज:</strong> केवल एक और जन्म के शेष रहने वाली श्रेणी।</li>
+<li><strong>नियाम:</strong> आध्यात्मिक दिशा या निश्चित नियम।</li>
+<li><strong>आनन्तर्य-कर्म:</strong> अत्यन्त निश्चित और शीघ्र फल देने वाला कर्म।</li>
+<li><strong>कल्प:</strong> अत्यन्त दीर्घ काल-माप।</li>
+<li><strong>संघ-भेदक:</strong> संघ में विभाजन उत्पन्न करने वाला।</li>
+</ul>
+<h2 id="section-8">दार्शनिक टिप्पणी</h2>
+<p>यहाँ “योग्य” होने और “बीच में ही अभिसमय कर लेने” को समान नहीं माना गया। क्षमता की सम्भावना और बुद्ध द्वारा घोषित आध्यात्मिक सीमा—दोनों को अलग रखना इस तर्क की मुख्य शर्त है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p710">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p710–p719, अर्थात <code>[710,720)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="072-samvara-kamma-salayatana.html"><small>← पिछला पाठ</small><span>संवर-कर्म, कर्म और षडायतन</span></a><a class="next" rel="next" href="074-niyata-niyama-asata-dhammatanha.html"><small>अगला पाठ →</small><span>नियत, नियाम, असात-राग और धम्मतृष्णा</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

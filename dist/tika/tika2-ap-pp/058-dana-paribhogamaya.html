@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>दान और परिभोगमय पुण्य · दान और परिभोगमय पुण्य</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">दान और परिभोगमय पुण्य</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>दान और परिभोगमय पुण्य</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-058-dana-paribhogamaya.html">संबंधित मूल पाली</a><a href="documents/058-dana-paribhogamaya.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">4. दान-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-3">5. परिभोगमय पुण्य-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-4">6. इतोदिन्न-कथा का वर्णन</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-7">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p560"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p560"></span>
+Cetasikakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p561"></span></p>
+<h2 id="roman-section-1">4. Dānakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p562"></span>
+<strong>Phaladānabhāvadīpanattha</strong>nti  phaladānasabbhāvadīpanatthaṃ. <strong>Phaladānaṃ vuttaṃ viya hotī</strong>ti cittena phaladānaṃ padhānabhāve vuttaṃ viya hotīti attho. Aññathā dānabhāvoti na sakkā vattuṃ. Dānabhāvopi hi ‘‘dānaṃ aniṭṭhaphala’’ntiādinā vuttoyevāti. <strong>Tannivāraṇattha</strong>nti phaladānanivāraṇatthaṃ. <strong>Eta</strong>nti ‘‘dānaṃ aniṭṭhaphala’’ntiādivacanaṃ. Bhesajjādivasena ābādhāniṭṭhatā deyyadhammassa aniṭṭhaphalatāpariyāyo daṭṭhabbo.</p>
+<p><span class="unit-anchor" id="roman-p563"></span>
+Kathaṃ  tatheva suttaṃ sakavādiparavādivādesu yujjatīti codanāya <strong>‘‘na pana ekenatthenā’’</strong>ti vuttaṃ vibhāvetuṃ <strong>‘‘deyyadhammova dāna’’</strong>ntiādi vuttaṃ. Tattha nivattanapakkheyeva eva-kāro yutto, na sādhanapakkhe dvinnampi dānabhāvassa icchitattā. Tenāha <strong>‘‘cetasikovāti attho daṭṭhabbo, deyyadhammovā’’</strong>ti ca. Tenevāha <strong>‘‘dvinnañhi dānāna</strong>ntiādi. <strong>Saṅkarabhāvamocanattha</strong>nti satipi dānabhāve sabhāvasaṅkaramocanatthaṃ. Tenāha <strong>‘‘cetasikassā’’</strong>tiādi.</p>
+<p><span class="unit-anchor" id="roman-p564"></span>
+Dānakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p565"></span></p>
+<h2 id="roman-section-2">5. Paribhogamayapuññakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p566"></span>
+<strong>Tassā laddhiyā</strong>ti pañcannaṃ viññāṇānaṃ samodhānaṃ hotīti laddhiyā. <strong>Etesa</strong>nti vattamānacittaparibhogamayapuññānaṃ.</p>
+<p><span class="unit-anchor" id="roman-p567"></span>
+<strong>Ayaṃ vādo hīyati</strong> paribhogasseva abhāvato. <strong>Cāgacetanāya eva puññabhāvo,</strong> na cittavippayuttassa. <strong>Eva</strong>nti iminā pakārena, aparibhutte deyyadhamme puññabhāvenāti attho. Aparibhutte deyyadhamme puññabhāvato eva hi puthujjanakāle dinnaṃ arahā hutvā paribhuñjante tampi puthujjane dānamevāti nicchitaṃ. Paravādīpaṭikkhepamukhena sakavādaṃ patiṭṭhāpeti paṭhamo atthavikappo, dutiyo pana ujukameva sakavādaṃ patiṭṭhāpetīti ayametesaṃ viseso.</p>
+<p><span class="unit-anchor" id="roman-p568"></span>
+Paribhogamayapuññakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p569"></span></p>
+<h2 id="roman-section-3">6. Itodinnakathāvaṇṇanā</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p560"></span>
+चेतसिककथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p561"></span></p>
+<h2 id="deva-section-1">4. दानकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p562"></span>
+<strong>फलदानभावदीपनत्थ</strong>न्ति  फलदानसब्भावदीपनत्थं. <strong>फलदानं वुत्तं विय होती</strong>ति चित्तेन फलदानं पधानभावे वुत्तं विय होतीति अत्थो. अञ्ञथा दानभावोति न सक्का वत्तुं. दानभावोपि हि ‘‘दानं अनिट्ठफल’’न्तिआदिना वुत्तोयेवाति. <strong>तन्निवारणत्थ</strong>न्ति फलदाननिवारणत्थं. <strong>एत</strong>न्ति ‘‘दानं अनिट्ठफल’’न्तिआदिवचनं. भेसज्जादिवसेन आबाधानिट्ठता देय्यधम्मस्स अनिट्ठफलतापरियायो दट्ठब्बो.</p>
+<p><span class="unit-anchor" id="deva-p563"></span>
+कथं  तथेव सुत्तं सकवादिपरवादिवादेसु युज्जतीति चोदनाय <strong>‘‘न पन एकेनत्थेना’’</strong>ति वुत्तं विभावेतुं <strong>‘‘देय्यधम्मोव दान’’</strong>न्तिआदि वुत्तं. तत्थ निवत्तनपक्खेयेव एव-कारो युत्तो, न साधनपक्खे द्विन्नम्पि दानभावस्स इच्छितत्ता. तेनाह <strong>‘‘चेतसिकोवाति अत्थो दट्ठब्बो, देय्यधम्मोवा’’</strong>ति च. तेनेवाह <strong>‘‘द्विन्नञ्हि दानान</strong>न्तिआदि. <strong>सङ्करभावमोचनत्थ</strong>न्ति सतिपि दानभावे सभावसङ्करमोचनत्थं. तेनाह <strong>‘‘चेतसिकस्सा’’</strong>तिआदि.</p>
+<p><span class="unit-anchor" id="deva-p564"></span>
+दानकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p565"></span></p>
+<h2 id="deva-section-2">5. परिभोगमयपुञ्ञकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p566"></span>
+<strong>तस्सा लद्धिया</strong>ति पञ्चन्नं विञ्ञाणानं समोधानं होतीति लद्धिया. <strong>एतेस</strong>न्ति वत्तमानचित्तपरिभोगमयपुञ्ञानं.</p>
+<p><span class="unit-anchor" id="deva-p567"></span>
+<strong>अयं वादो हीयति</strong> परिभोगस्सेव अभावतो. <strong>चागचेतनाय एव पुञ्ञभावो,</strong> न चित्तविप्पयुत्तस्स. <strong>एव</strong>न्ति इमिना पकारेन, अपरिभुत्ते देय्यधम्मे पुञ्ञभावेनाति अत्थो. अपरिभुत्ते देय्यधम्मे पुञ्ञभावतो एव हि पुथुज्जनकाले दिन्नं अरहा हुत्वा परिभुञ्जन्ते तम्पि पुथुज्जने दानमेवाति निच्छितं. परवादीपटिक्खेपमुखेन सकवादं पतिट्ठापेति पठमो अत्थविकप्पो, दुतियो पन उजुकमेव सकवादं पतिट्ठापेतीति अयमेतेसं विसेसो.</p>
+<p><span class="unit-anchor" id="deva-p568"></span>
+परिभोगमयपुञ्ञकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p569"></span></p>
+<h2 id="deva-section-3">6. इतोदिन्नकथावण्णना</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>इस प्रकार चैतसिक-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-2">4. दान-कथा का वर्णन</h3>
+<p>“फल देने की स्थिति को स्पष्ट करने के लिए”—अर्थात फल देने की वास्तविकता दिखाने के लिए। “मानो फल देना कहा गया है”—इसका अर्थ है कि यहाँ चित्त के द्वारा फल देना मुख्य रूप से कहा गया प्रतीत होता है। अन्यथा इसे दान का स्वरूप नहीं कहा जा सकता; क्योंकि “दान अनिष्ट फल वाला है” आदि कथनों में दान का स्वरूप भी स्पष्ट रूप से कहा गया है।</p>
+<p>“उसका निषेध करने के लिए”—अर्थात फल-दान का निषेध करने के लिए। “यह”—इससे “दान अनिष्ट फल वाला है” आदि कथन अभिप्रेत हैं। औषधि आदि के रूप में दिए गए पदार्थ से रोग का अनिष्ट होना, दिये जाने योग्य वस्तु के अनिष्ट फल का ही एक पर्याय समझना चाहिए।</p>
+<p>प्रश्न उठता है कि एक ही सूत्र अपने पक्ष और प्रतिपक्ष—दोनों के मत में कैसे संगत हो सकता है? इसे स्पष्ट करने के लिए कहा गया है—“दोनों का अर्थ एक नहीं है।” इसके बाद “दान तो दिये जाने योग्य पदार्थ ही है” आदि कहा गया है। यहाँ “ही” शब्द केवल उस पक्ष में उपयुक्त है जो दूसरे अर्थ को हटाता है; सिद्ध करने वाले पक्ष में नहीं, क्योंकि दोनों प्रकार के दान का दानत्व स्वीकार किया गया है। इसलिए कहा गया है—“अर्थ चैतसिक ही समझना चाहिए; और दिये जाने योग्य पदार्थ भी।”</p>
+<p>इसीलिए कहा गया है—“दो दानों का…” आदि। “मिश्रण की स्थिति से मुक्त करने के लिए”—यद्यपि दोनों में दानत्व है, फिर भी उनके स्वभावों का परस्पर मिश्रण न हो, इस उद्देश्य से। इसलिए आगे कहा गया है—“चैतसिक का…” आदि।</p>
+<p>इस प्रकार दान-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-3">5. परिभोगमय पुण्य-कथा का वर्णन</h3>
+<p>“उसकी मान्यता के अनुसार”—यह उस मान्यता का संकेत है कि पाँचों विज्ञानों का समवाय होता है। “इनका”—यहाँ वर्तमान चित्त के परिभोग से बने पुण्यों का संकेत है।</p>
+<p>“यह मत कमजोर पड़ता है”—क्योंकि परिभोग का ही अभाव है। “केवल त्याग-चेतना से ही पुण्यत्व है”—चित्त से विप्रयुक्त किसी अलग वस्तु से नहीं। “इस प्रकार”—अर्थात इस तरह कि दिये गए पदार्थ का अभी उपभोग नहीं हुआ, फिर भी उसमें पुण्यत्व माना जाए।</p>
+<p>दिये गए पदार्थ का उपभोग न होने पर भी उसमें पुण्यत्व मानने के कारण यह निश्चित किया गया है कि जो वस्तु साधारण व्यक्ति के समय दी गई थी और बाद में अर्हत् बनकर जिसका उपभोग किया गया, वह भी साधारण व्यक्ति का ही दान कहलाता है। पहले अर्थ-विकल्प में प्रतिपक्ष का खण्डन करते हुए अपने पक्ष को स्थापित किया गया है; दूसरे में सीधे ही अपने पक्ष की स्थापना की गई है। दोनों में यही अन्तर है।</p>
+<p>इस प्रकार परिभोगमय पुण्य-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-4">6. इतोदिन्न-कथा का वर्णन</h3>
+<p>अब इतोदिन्न-कथा का वर्णन आरम्भ होता है।</p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>दान-कथा में दान के दो स्तर अलग किए गए हैं—दान की चित्तगत चेतना और दिया गया वास्तविक पदार्थ। दोनों को एक ही अर्थ मानने से सूत्र-वाक्यों में विरोध दिखाई देता है; भेद रखने पर अपने और प्रतिपक्ष, दोनों के कथन समझ में आते हैं। परिभोगमय पुण्य-कथा में पुण्य का आधार त्याग-चेतना है, केवल बाद का उपभोग नहीं। इसलिए किसी साधारण व्यक्ति द्वारा दिया गया दान बाद में अर्हत् के उपयोग में आए, तब भी उसका दानत्व दाता की ओर ही रहेगा।</p>
+<h2 id="section-6">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>चेतसिक दान:</strong> दान करने की मानसिक चेतना।</li>
+<li><strong>देयधर्म:</strong> दान में दी जाने वाली वास्तविक वस्तु।</li>
+<li><strong>फल-दान:</strong> कर्म या दान का फल उत्पन्न होना।</li>
+<li><strong>परिभोगमय पुण्य:</strong> उपभोग से सम्बन्धित पुण्य की मान्यता।</li>
+<li><strong>त्याग-चेतना:</strong> किसी वस्तु को छोड़ने और देने की मानसिक प्रवृत्ति।</li>
+<li><strong>इतोदिन्न:</strong> “यहाँ से दिया गया” या दान के स्रोत से सम्बन्धित मत।</li>
+</ul>
+<h2 id="section-7">दार्शनिक टिप्पणी</h2>
+<p>टीका दान के नैतिक मूल्य को वस्तु के बाद के उपयोग से नहीं, दाता की त्याग-चेतना और दान-सम्बन्ध से जोड़ती है। वस्तु, चित्त और फल—इन तीन स्तरों को अलग रखने पर दान के फल और उसके भोगकर्ता के सम्बन्ध में होने वाला भ्रम दूर होता है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p560">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p560–p569, अर्थात <code>[560,570)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="057-sangahita-sampayutta-cetasika.html"><small>← पिछला पाठ</small><span>संगृहीत, सम्पयुक्त और चैतसिक-कथा</span></a><a class="next" rel="next" href="059-itodinna-pathavi-jaramarana.html"><small>अगला पाठ →</small><span>इतोदिन्न, पृथ्वी-कर्म-विपाक और जरामरण</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

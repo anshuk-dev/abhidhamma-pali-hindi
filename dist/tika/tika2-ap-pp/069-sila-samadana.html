@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>शील, समादान और अकुशलता · शील, समादान और अकुशलता</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">शील, समादान और अकुशलता</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>शील, समादान और अकुशलता</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-069-sila-samadana.html">संबंधित मूल पाली</a><a href="documents/069-sila-samadana.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">6. दो शीलों से—कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-3">7. शील अचेतसिक है—कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-4">9. समादान-हेतु-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-5">11. विज्ञप्ति के बिना दुशीलता-कथा का वर्णन</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-8">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p670"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p670"></span></p>
+<h2 id="roman-section-1">6. Dvīhisīlehītikathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p671"></span>
+<strong>Appavattinirodha</strong>nti  anuppādanirodhaṃ. Sīlassa vītikkamoyeva nirodho <strong>sīlavītikkamanirodho. Ninnānaṃ</strong> khaṇikanirodhaṃ sallakkhento.</p>
+<p><span class="unit-anchor" id="roman-p672"></span>
+Dvīhisīlehītikathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p673"></span></p>
+<h2 id="roman-section-2">7. Sīlaṃacetasikantikathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p674"></span>
+<strong>Ṭhitena</strong> avinaṭṭhena. <strong>Upacayenā</strong>ti sīlabhūtena kammūpacayena. <strong>‘‘Dānaṃ acetasika’’nti  kathāyaṃ vuttanayenā</strong>ti yathā ‘‘na vattabbaṃ cetasiko dhammo dānanti? Āmantā. Dānaṃ aniṭṭhaphalanti…pe… tena hi cetasiko dhammo dāna’’nti pāḷi pavattā, evaṃ tadanusārena ‘‘na vattabbaṃ cetasikaṃ sīlanti? Āmantā. Sīlaṃ aniṭṭhaphala’’ntiādinā sīlassa cetasikabhāvasādhakāni suttapadāni ca ānetvā tadatthadassanavasena acetasiko rūpādidhammo āyatiṃ vipākaṃ deti. Yadi so sīlaṃ bhaveyya, vinā saṃvarasamādānena vinā viratiyā sīlavā nāma siyā. Yasmā pana samādānacetanā virati saṃvaro sīlaṃ, tasmā ‘‘sīlaṃ iṭṭhaphalaṃ kantaphala’’ntiādinā yojanā kātabbāti imamatthaṃ sandhāya vuttaṃ <strong>‘‘vuttanayenā’’</strong>ti, vuttanayānusārenāti attho. Yasmā pana pāḷiyaṃ yathā ‘‘sīlaṃ acetasika’’nti kathā āgatā, tathā ‘‘dānaṃ acetasika’’nti visuṃ āgatā kathā natthi, tasmā <strong>‘‘sā pana kathā maggitabbā’’</strong>ti vuttaṃ.</p>
+<p><span class="unit-anchor" id="roman-p675"></span>
+Sīlaṃacetasikantikathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p676"></span></p>
+<h2 id="roman-section-3">9. Samādānahetukathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p677"></span>
+Samādānahetukathāyaṃ ‘‘phasso detī’’ti ārabhitvā yāva kaṇhasukkasappaṭibhāgā dhammā sammukhībhāvaṃ āgacchantīti ārāmaropādisuttāharaṇañcāti ettakameva paribhogakathāya sadisanti āha <strong>‘‘samādāna…pe… daṭṭhabbā’’</strong>ti.</p>
+<p><span class="unit-anchor" id="roman-p678"></span>
+Samādānahetukathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p679"></span></p>
+<h2 id="roman-section-4">11. Aviññattidussīlyantikathāvaṇṇanā</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p670"></span></p>
+<h2 id="deva-section-1">6. द्वीहिसीलेहीतिकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p671"></span>
+<strong>अप्पवत्तिनिरोध</strong>न्ति  अनुप्पादनिरोधं. सीलस्स वीतिक्कमोयेव निरोधो <strong>सीलवीतिक्कमनिरोधो. निन्नानं</strong> खणिकनिरोधं सल्लक्खेन्तो.</p>
+<p><span class="unit-anchor" id="deva-p672"></span>
+द्वीहिसीलेहीतिकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p673"></span></p>
+<h2 id="deva-section-2">7. सीलंअचेतसिकन्तिकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p674"></span>
+<strong>ठितेन</strong> अविनट्ठेन. <strong>उपचयेना</strong>ति सीलभूतेन कम्मूपचयेन. <strong>‘‘दानं अचेतसिक’’न्ति  कथायं वुत्तनयेना</strong>ति यथा ‘‘न वत्तब्बं चेतसिको धम्मो दानन्ति? आमन्ता. दानं अनिट्ठफलन्ति…पे… तेन हि चेतसिको धम्मो दान’’न्ति पाळि पवत्ता, एवं तदनुसारेन ‘‘न वत्तब्बं चेतसिकं सीलन्ति? आमन्ता. सीलं अनिट्ठफल’’न्तिआदिना सीलस्स चेतसिकभावसाधकानि सुत्तपदानि च आनेत्वा तदत्थदस्सनवसेन अचेतसिको रूपादिधम्मो आयतिं विपाकं देति. यदि सो सीलं भवेय्य, विना संवरसमादानेन विना विरतिया सीलवा नाम सिया. यस्मा पन समादानचेतना विरति संवरो सीलं, तस्मा ‘‘सीलं इट्ठफलं कन्तफल’’न्तिआदिना योजना कातब्बाति इममत्थं सन्धाय वुत्तं <strong>‘‘वुत्तनयेना’’</strong>ति, वुत्तनयानुसारेनाति अत्थो. यस्मा पन पाळियं यथा ‘‘सीलं अचेतसिक’’न्ति कथा आगता, तथा ‘‘दानं अचेतसिक’’न्ति विसुं आगता कथा नत्थि, तस्मा <strong>‘‘सा पन कथा मग्गितब्बा’’</strong>ति वुत्तं.</p>
+<p><span class="unit-anchor" id="deva-p675"></span>
+सीलंअचेतसिकन्तिकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p676"></span></p>
+<h2 id="deva-section-3">9. समादानहेतुकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p677"></span>
+समादानहेतुकथायं ‘‘फस्सो देती’’ति आरभित्वा याव कण्हसुक्कसप्पटिभागा धम्मा सम्मुखीभावं आगच्छन्तीति आरामरोपादिसुत्ताहरणञ्चाति एत्तकमेव परिभोगकथाय सदिसन्ति आह <strong>‘‘समादान…पे… दट्ठब्बा’’</strong>ति.</p>
+<p><span class="unit-anchor" id="deva-p678"></span>
+समादानहेतुकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p679"></span></p>
+<h2 id="deva-section-4">11. अविञ्ञत्तिदुस्सील्यन्तिकथावण्णना</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">6. दो शीलों से—कथा का वर्णन</h3>
+<p>“अपवृत्ति-निरोध”—अर्थात उत्पत्ति का निरोध। शील का उल्लंघन ही “शील-उल्लंघन-निरोध” कहा गया है। “झुकाव”—क्षणिक निरोध को पहचानते हुए।</p>
+<p>इस प्रकार दो शीलों से—कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-3">7. शील अचेतसिक है—कथा का वर्णन</h3>
+<p>“स्थित”—अर्थात नष्ट न हुआ हुआ। “उपचय से”—अर्थात शीलरूप कर्म-संचय से।</p>
+<p>“दान अचेतसिक है” वाली कथा में जिस पद्धति से कहा गया है, उसी के अनुसार यहाँ भी पाली-वाक्यों का आशय समझना चाहिए: “क्या यह नहीं कहना चाहिए कि दान चैतसिक धर्म है?”—“हाँ।” “दान अनिष्ट फल वाला है…” आदि। उसी प्रकार शील के चैतसिक होने को सिद्ध करने वाले वाक्य लाकर समझाया जाता है कि यदि अचेतसिक रूप आदि धर्म भविष्य में विपाक देते हैं और वे ही शील होते, तो बिना संयम ग्रहण किए और बिना विरति के कोई व्यक्ति शीलवान कहलाता।</p>
+<p>परन्तु समादान-चेतना, विरति और संयम ही शील हैं। इसलिए “शील इष्ट फल और प्रिय फल वाला है” आदि रूप में वाक्य का सम्बन्ध करना चाहिए। इसी आशय से कहा गया है—“कही हुई पद्धति के अनुसार।”</p>
+<p>पाली में “शील अचेतसिक है” जैसी कथा जिस प्रकार आई है, उसी प्रकार “दान अचेतसिक है” नाम की अलग कथा नहीं आई; इसलिए कहा गया है—“उस कथा को खोजकर देखना चाहिए।”</p>
+<p>इस प्रकार शील अचेतसिक है—कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-4">9. समादान-हेतु-कथा का वर्णन</h3>
+<p>समादान-हेतु-कथा में “स्पर्श देता है” से आरम्भ करके उन सूत्र-उदाहरणों तक, जहाँ बाग लगाने आदि के कारण धम्मों के उजले और काले, परस्पर विरोधी पक्ष सामने आते हैं, उतना ही भाग परिभोग-कथा के समान है। इसलिए कहा गया है—“समादान… आदि को उसी प्रकार देखना चाहिए।”</p>
+<p>इस प्रकार समादान-हेतु-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-5">11. विज्ञप्ति के बिना दुशीलता-कथा का वर्णन</h3>
+<p>अब विज्ञप्ति के बिना दुशीलता-कथा का वर्णन आरम्भ होता है।</p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>शील को केवल स्थायी रूप या बाहरी अवस्था नहीं माना गया; उसका आधार समादान-चेतना, विरति और संयम है। इसलिए अचेतसिक पदार्थ को शील मानने से यह अनुचित परिणाम निकलेगा कि बिना कोई संयम ग्रहण किए भी व्यक्ति शीलवान कहलाए। समादान-हेतु-कथा में पहले से आए परिभोग-तर्क के समान सूत्र-पद्धति का उपयोग किया गया है।</p>
+<h2 id="section-7">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>शील:</strong> संयम और विरति पर आधारित नैतिक आचरण।</li>
+<li><strong>समादान-चेतना:</strong> किसी नियम या संयम को ग्रहण करने की मानसिक चेतना।</li>
+<li><strong>विरति:</strong> अनुचित कर्म से सचेत रूप से दूर रहना।</li>
+<li><strong>संयम:</strong> आचरण को रोकने और नियंत्रित करने की शक्ति।</li>
+<li><strong>अचेतसिक:</strong> चित्त-चेतना से पृथक, अचैतसिक धर्म।</li>
+<li><strong>विज्ञप्ति:</strong> किसी मानसिक या शारीरिक प्रवृत्ति का प्रकट संप्रेषण।</li>
+</ul>
+<h2 id="section-8">दार्शनिक टिप्पणी</h2>
+<p>यहाँ “शील” को केवल बाहरी रूप या कर्म-संचय से अलग करके नैतिक चेतना और विरति से जोड़ा गया है। दान-कथा की पद्धति का अनुकरण करते समय टीका समानता के साथ-साथ यह भी बताती है कि स्रोत-पाठ में दोनों कथाएँ समान रूप से उपलब्ध नहीं हैं।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p670">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p670–p679, अर्थात <code>[670,680)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="068-nirodha-panca-vijnana-magga.html"><small>← पिछला पाठ</small><span>निरोध, पाँच विज्ञान और मार्ग-भावना</span></a><a class="next" rel="next" href="070-avinati-jnana-iddhibala.html"><small>अगला पाठ →</small><span>अविज्ञप्ति-दुशीलता, ज्ञान और ऋद्धिबल</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>इतोदिन्न, पृथ्वी-कर्म-विपाक और जरामरण · इतोदिन्न, पृथ्वी-कर्म-विपाक और जरामरण</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">इतोदिन्न, पृथ्वी-कर्म-विपाक और जरामरण</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>इतोदिन्न, पृथ्वी-कर्म-विपाक और जरामरण</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-059-itodinna-pathavi-jaramarana.html">संबंधित मूल पाली</a><a href="documents/059-itodinna-pathavi-jaramarana.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">6. इतोदिन्न-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-3">7. पृथ्वी-कर्म-विपाक-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-4">8. जरामरण-विपाक-कथा का वर्णन</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-7">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p570"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p570"></span>
+<strong>Teneva</strong>  <strong>cīvarādidānenā</strong>ti anumodanaṃ vinā dāyakena pavattitacīvarādidānena. Tenāha <strong>‘‘sayaṃkatena kammunā vināpī’’</strong>ti. <strong>Iminā kāraṇenā</strong>ti anumoditattāva tesaṃ tattha bhogā uppajjantīti etena kāraṇena. <strong>Yadi ya</strong>ntiādi paravādino laddhipatiṭṭhāpanākāradassanaṃ. Tattha <strong>yadi na yāpeyyuṃ, kathaṃ anumodeyyuṃ, cittaṃ pasādeyyuṃ</strong> <strong>, pītiṃ uppādeyyuṃ, somanassaṃ paṭilabheyyu</strong>nti ekacce aññe pete anumodanādīni katvā yāpente disvā anumodanādīni karonti, tasmā te ito dinnena yāpentīti adhippāyo.</p>
+<p><span class="unit-anchor" id="roman-p571"></span>
+Itodinnakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p572"></span></p>
+<h2 id="roman-section-1">7. Pathavīkammavipākotikathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p573"></span>
+<strong>Attavajjehī</strong>ti phassavajjehi. Na hi so eva tena sampayutto hoti. <strong>So</strong>ti phassameva paccāmasati. <strong>Sāvajjane</strong>ti āvajjanasahite, āvajjanaṃ purecārikaṃ katvā eva pavattanaketi attho. <strong>Kammūpanissayabhūtamevā</strong>ti yena kammunā yathāvuttā phassādayo nibbattitā, tassa kammassa upanissayabhūtameva. <strong>Dukkhassā</strong>ti āyatiṃ uppajjanakadukkhassa. ‘‘Mūlataṇhā’’ti dassetīti yojanā, tathā <strong>‘‘upanissayabhūta’’</strong>nti etthāpi. Kammāyūhanassa kāraṇabhūtā purimasiddhā taṇhā kammassa <strong>upanissayo,</strong> katūpacite kamme bhavādīsu namanavasena pavattā hi vipākassa upanissayo.</p>
+<p><span class="unit-anchor" id="roman-p574"></span>
+Okāsakatuppannaṃ akhepetvā parinibbānabhāvo <strong>sakasamayavasena codanāya yujjamānatā</strong>.</p>
+<p><span class="unit-anchor" id="roman-p575"></span>
+<strong>Kamme satī</strong>ti iminā kammassa pathavīādīnaṃ paccayatāmattamāha, na janakattaṃ. Tenāha <strong>‘‘taṃsaṃvattanikaṃ nāma hotī’’</strong>ti.</p>
+<p><span class="unit-anchor" id="roman-p576"></span>
+Pathavīkammavipākotikathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p577"></span></p>
+<h2 id="roman-section-2">8. Jarāmaraṇaṃvipākotikathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p578"></span>
+<strong>Ekārammaṇā</strong>ti  idaṃ anārammaṇatāsādhanavasena sampayogalakkhaṇābhāvassa uddhaṭattā vuttaṃ, na tasseva sampayogalakkhaṇattā.</p>
+<p><span class="unit-anchor" id="roman-p579"></span>
+<strong>Abyākatāna</strong>nti vipākābyākatānaṃ. Itarattha vattabbameva natthi.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p570"></span>
+<strong>तेनेव</strong>  <strong>चीवरादिदानेना</strong>ति अनुमोदनं विना दायकेन पवत्तितचीवरादिदानेन. तेनाह <strong>‘‘सयंकतेन कम्मुना विनापी’’</strong>ति. <strong>इमिना कारणेना</strong>ति अनुमोदितत्ताव तेसं तत्थ भोगा उप्पज्जन्तीति एतेन कारणेन. <strong>यदि य</strong>न्तिआदि परवादिनो लद्धिपतिट्ठापनाकारदस्सनं. तत्थ <strong>यदि न यापेय्युं, कथं अनुमोदेय्युं, चित्तं पसादेय्युं</strong> <strong>, पीतिं उप्पादेय्युं, सोमनस्सं पटिलभेय्यु</strong>न्ति एकच्चे अञ्ञे पेते अनुमोदनादीनि कत्वा यापेन्ते दिस्वा अनुमोदनादीनि करोन्ति, तस्मा ते इतो दिन्नेन यापेन्तीति अधिप्पायो.</p>
+<p><span class="unit-anchor" id="deva-p571"></span>
+इतोदिन्नकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p572"></span></p>
+<h2 id="deva-section-1">7. पथवीकम्मविपाकोतिकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p573"></span>
+<strong>अत्तवज्जेही</strong>ति फस्सवज्जेहि. न हि सो एव तेन सम्पयुत्तो होति. <strong>सो</strong>ति फस्समेव पच्चामसति. <strong>सावज्जने</strong>ति आवज्जनसहिते, आवज्जनं पुरेचारिकं कत्वा एव पवत्तनकेति अत्थो. <strong>कम्मूपनिस्सयभूतमेवा</strong>ति येन कम्मुना यथावुत्ता फस्सादयो निब्बत्तिता, तस्स कम्मस्स उपनिस्सयभूतमेव. <strong>दुक्खस्सा</strong>ति आयतिं उप्पज्जनकदुक्खस्स. ‘‘मूलतण्हा’’ति दस्सेतीति योजना, तथा <strong>‘‘उपनिस्सयभूत’’</strong>न्ति एत्थापि. कम्मायूहनस्स कारणभूता पुरिमसिद्धा तण्हा कम्मस्स <strong>उपनिस्सयो,</strong> कतूपचिते कम्मे भवादीसु नमनवसेन पवत्ता हि विपाकस्स उपनिस्सयो.</p>
+<p><span class="unit-anchor" id="deva-p574"></span>
+ओकासकतुप्पन्नं अखेपेत्वा परिनिब्बानभावो <strong>सकसमयवसेन चोदनाय युज्जमानता</strong>.</p>
+<p><span class="unit-anchor" id="deva-p575"></span>
+<strong>कम्मे सती</strong>ति इमिना कम्मस्स पथवीआदीनं पच्चयतामत्तमाह, न जनकत्तं. तेनाह <strong>‘‘तंसंवत्तनिकं नाम होती’’</strong>ति.</p>
+<p><span class="unit-anchor" id="deva-p576"></span>
+पथवीकम्मविपाकोतिकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p577"></span></p>
+<h2 id="deva-section-2">8. जरामरणंविपाकोतिकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p578"></span>
+<strong>एकारम्मणा</strong>ति  इदं अनारम्मणतासाधनवसेन सम्पयोगलक्खणाभावस्स उद्धटत्ता वुत्तं, न तस्सेव सम्पयोगलक्खणत्ता.</p>
+<p><span class="unit-anchor" id="deva-p579"></span>
+<strong>अब्याकतान</strong>न्ति विपाकाब्याकतानं. इतरत्थ वत्तब्बमेव नत्थि.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">6. इतोदिन्न-कथा का वर्णन</h3>
+<p>“उसी कारण—चीवर आदि का दान”—अर्थात दाता ने बिना किसी विशेष अनुमोदना के स्वयं चीवर आदि दिए। इसीलिए कहा गया है—“अपने द्वारा किए गए कर्म के बिना भी।”</p>
+<p>“इस कारण”—क्योंकि उन्होंने उस दान का अनुमोदन किया था; इसी कारण उन लोगों के लिए वहाँ भोग उत्पन्न होते हैं।</p>
+<p>“यदि वे जीवित न रह पाते, तो कैसे अनुमोदना करते, चित्त को प्रसन्न करते, पीति उत्पन्न करते और सौमनस्य प्राप्त करते?”—यह प्रतिपक्षी की मान्यता को स्थापित करने का ढंग है। उसका आशय यह है कि कुछ अन्य प्रेतों को अनुमोदना आदि करके जीवित रहते हुए देखकर ये भी अनुमोदना आदि करते हैं; इसलिए वे यहाँ से दिए गए दान के कारण जीवित रहते हैं।</p>
+<p>इस प्रकार इतोदिन्न-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-3">7. पृथ्वी-कर्म-विपाक-कथा का वर्णन</h3>
+<p>“आत्मा को छोड़कर”—अर्थात स्पर्श को छोड़कर। वह केवल उसी स्पर्श के साथ संयुक्त नहीं होता। “वह”—यहाँ “वह” शब्द स्पर्श की ही ओर लौटता है।</p>
+<p>“आवर्जन सहित”—अर्थात आवर्जन को आगे रखकर ही प्रवृत्त होने वाला।</p>
+<p>“केवल कर्म का उपनिश्रय”—जिस कर्म के कारण ऊपर बताए गए स्पर्श आदि उत्पन्न हुए, उसी कर्म का उपनिश्रय अभिप्रेत है। “दुःख का”—अर्थात भविष्य में उत्पन्न होने वाले दुःख का। “मूल-तृष्णा को दिखाता है”—यह वाक्य ऐसे ही जोड़ा जाना चाहिए; “उपनिश्रयभूत” पद के साथ भी यही सम्बन्ध समझना चाहिए।</p>
+<p>कर्म-संचय का कारण बनने वाली पहले से स्थापित तृष्णा कर्म का उपनिश्रय है। संचित कर्म में भव आदि की ओर झुकाव के रूप में प्रवृत्त तृष्णा ही विपाक का उपनिश्रय बनती है।</p>
+<p>“स्थान में उत्पन्न होकर, उसे क्षीण किए बिना परिनिर्वाण”—यह आपत्ति अपने सम्प्रदाय की मान्यताओं के आधार पर संगत बनाई जा सकती है।</p>
+<p>“जब कर्म विद्यमान है”—इससे केवल इतना कहा गया है कि कर्म पृथ्वी आदि का प्रत्यय है; यह नहीं कि वही उनका जनक है। इसलिए कहा गया है—“वह उसी की ओर ले जाने वाला होता है।”</p>
+<p>इस प्रकार पृथ्वी-कर्म-विपाक-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-4">8. जरामरण-विपाक-कथा का वर्णन</h3>
+<p>“एक ही विषय वाले”—यह कथन इसलिए किया गया है कि इससे अनारम्मणता के आधार पर सम्प्रयोग-लक्षण के अभाव को सिद्ध किया जा सके; ऐसा नहीं कि एक ही विषय होना स्वयं सम्प्रयोग का लक्षण है।</p>
+<p>“अव्याकृतों का”—अर्थात विपाक-अव्याकृतों का। दूसरे पक्ष में अलग से कुछ कहने की आवश्यकता नहीं है।</p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>इतोदिन्न-कथा में प्रतिपक्षी यह समझाना चाहता है कि प्रेतों को दूसरों के दान और उनकी अनुमोदना से भोग मिलता है। पृथ्वी-कर्म-विपाक-कथा में कर्म को पृथ्वी आदि का केवल उपनिश्रय-प्रत्यय बताया गया है, सीधे जनक नहीं; कर्म-संचय और उसके विपाक के पीछे तृष्णा की भूमिका भी अलग की गई है। जरामरण-विपाक-कथा में समान विषय को सम्प्रयोग का स्वतन्त्र लक्षण मानने से सावधान किया गया है।</p>
+<h2 id="section-6">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>इतोदिन्न:</strong> यहाँ से दिया गया; दान के स्रोत से सम्बन्धित मत।</li>
+<li><strong>अनुमोदना:</strong> दिए गए पुण्यकर्म में प्रसन्न होकर सहमति देना।</li>
+<li><strong>उपनिश्रय:</strong> सहायक या दृढ़ आधार-प्रत्यय।</li>
+<li><strong>कर्म-विपाक:</strong> कर्म से सम्बन्धित फल-उद्भव।</li>
+<li><strong>आवर्जन:</strong> चित्त का विषय की ओर मुड़ना।</li>
+<li><strong>अव्याकृत:</strong> न कुशल, न अकुशल; विशेषतः विपाक-रूप में।</li>
+</ul>
+<h2 id="section-7">दार्शनिक टिप्पणी</h2>
+<p>यहाँ कर्म, तृष्णा, प्रत्यय और जनकत्व को एक नहीं माना गया है। किसी धर्म का सहायक कारण होना यह सिद्ध नहीं करता कि वही अकेला उसका उत्पादक है। इसी तरह विषय की समानता से चित्तों या धर्मों का पूर्ण सम्प्रयोग स्वतः सिद्ध नहीं होता।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p570">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p570–p579, अर्थात <code>[570,580)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="058-dana-paribhogamaya.html"><small>← पिछला पाठ</small><span>दान और परिभोगमय पुण्य</span></a><a class="next" rel="next" href="060-jaramarana-vipaka-vipaka-dhamma-chagati.html"><small>अगला पाठ →</small><span>जरामरण-विपाक, विपाकधर्म और छह गतियाँ</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

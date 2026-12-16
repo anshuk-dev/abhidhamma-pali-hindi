@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>नियत, नियाम, असात-राग और धम्मतृष्णा · नियत, नियाम, असात-राग और धम्मतृष्णा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">नियत, नियाम, असात-राग और धम्मतृष्णा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>नियत, नियाम, असात-राग और धम्मतृष्णा</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-074-niyata-niyama-asata-dhammatanha.html">संबंधित मूल पाली</a><a href="documents/074-niyata-niyama-asata-dhammatanha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">4. नियत व्यक्ति और नियाम-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-3">8. असात-राग-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-4">9. धम्मतृष्णा अव्याकृत है—कथा का वर्णन</a></li><li class="toc-h2"><a href="#section-5">चौदहवाँ वर्ग</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-8">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p720"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p720"></span>
+<strong>Appattaniyāmāna</strong>nti  ye anuppannamicchattasammattaniyatadhammā puggalā, tesaṃ dhamme. Ke pana te? Yathāvuttapuggalasantānapariyāpannā dhammā. Te hi bhūmittayapariyāpannatāya <strong>‘‘tebhūmakā’’</strong>ti vuttā. Ye pana pattaniyāmānaṃ santāne pavattā aniyatadhammā, na tesamettha saṅgaho kato. Na hi tehi samannāgamena aniyatatā atthi. Tenevāha <strong>‘‘tehi samannāgatopi aniyatoyevā’’ti. Imaṃ vohāramatta</strong>nti iminā niyāmo nāma koci dhammo natthi, upacitasambhāratāya abhisambujjhituṃ bhabbatāva tathā vuccatīti dasseti. Niyatoti vacanassa kāraṇabhāvena vuttoti yojanā. <strong>Ubhayassapī</strong>ti niyato niyāmaṃ okkamatīti vacanadvayassa.</p>
+<p><span class="unit-anchor" id="roman-p721"></span>
+Niyatassaniyāmakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p722"></span></p>
+<h2 id="roman-section-1">8. Asātarāgakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p723"></span>
+<strong>Evaṃ pavattamāno</strong>ti ‘‘aho vata me bhaveyyā’’ti evaṃ patthanākārena pavattamāno. <strong>Aññathā</strong>ti nandanādiākārena.</p>
+<p><span class="unit-anchor" id="roman-p724"></span>
+Asātarāgakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p725"></span></p>
+<h2 id="roman-section-2">9. Dhammataṇhāabyākatātikathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p726"></span>
+<strong>Gahetvā</strong>ti  etena gahaṇamattameva taṃ, na pana sā tādisī atthīti dasseti. Na hi lokuttarārammaṇā abyākatā vā taṇhā atthīti. <strong>Tīhi koṭṭhāsehī</strong>ti kāmabhavavibhavataṇhākoṭṭhāsehi. Rūpataṇhādibhedā <strong>chapi taṇhā</strong>.</p>
+<p><span class="unit-anchor" id="roman-p727"></span>
+Dhammataṇhāabyākatātikathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p728"></span>
+Terasamavaggavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p729"></span></p>
+<h2 id="roman-section-3">14. Cuddasamavaggo</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p720"></span>
+<strong>अप्पत्तनियामान</strong>न्ति  ये अनुप्पन्नमिच्छत्तसम्मत्तनियतधम्मा पुग्गला, तेसं धम्मे. के पन ते? यथावुत्तपुग्गलसन्तानपरियापन्ना धम्मा. ते हि भूमित्तयपरियापन्नताय <strong>‘‘तेभूमका’’</strong>ति वुत्ता. ये पन पत्तनियामानं सन्ताने पवत्ता अनियतधम्मा, न तेसमेत्थ सङ्गहो कतो. न हि तेहि समन्नागमेन अनियतता अत्थि. तेनेवाह <strong>‘‘तेहि समन्नागतोपि अनियतोयेवा’’ति. इमं वोहारमत्त</strong>न्ति इमिना नियामो नाम कोचि धम्मो नत्थि, उपचितसम्भारताय अभिसम्बुज्झितुं भब्बताव तथा वुच्चतीति दस्सेति. नियतोति वचनस्स कारणभावेन वुत्तोति योजना. <strong>उभयस्सपी</strong>ति नियतो नियामं ओक्कमतीति वचनद्वयस्स.</p>
+<p><span class="unit-anchor" id="deva-p721"></span>
+नियतस्सनियामकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p722"></span></p>
+<h2 id="deva-section-1">8. असातरागकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p723"></span>
+<strong>एवं पवत्तमानो</strong>ति ‘‘अहो वत मे भवेय्या’’ति एवं पत्थनाकारेन पवत्तमानो. <strong>अञ्ञथा</strong>ति नन्दनादिआकारेन.</p>
+<p><span class="unit-anchor" id="deva-p724"></span>
+असातरागकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p725"></span></p>
+<h2 id="deva-section-2">9. धम्मतण्हाअब्याकतातिकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p726"></span>
+<strong>गहेत्वा</strong>ति  एतेन गहणमत्तमेव तं, न पन सा तादिसी अत्थीति दस्सेति. न हि लोकुत्तरारम्मणा अब्याकता वा तण्हा अत्थीति. <strong>तीहि कोट्ठासेही</strong>ति कामभवविभवतण्हाकोट्ठासेहि. रूपतण्हादिभेदा <strong>छपि तण्हा</strong>.</p>
+<p><span class="unit-anchor" id="deva-p727"></span>
+धम्मतण्हाअब्याकतातिकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p728"></span>
+तेरसमवग्गवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p729"></span></p>
+<h2 id="deva-section-3">14. चुद्दसमवग्गो</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">4. नियत व्यक्ति और नियाम-कथा का वर्णन</h3>
+<p>“अभी नियाम को प्राप्त न हुए”—वे व्यक्ति और उनसे सम्बन्धित धर्म, जिनमें अनुत्पन्न मिथ्यात्व, सम्यक्त्व या नियत अवस्था अभी उत्पन्न नहीं हुई है। कौन-से धर्म? वही जो ऊपर बताए गए व्यक्तियों की सन्तति में अन्तर्भूत हैं। तीनों भूमियों में अन्तर्भूत होने के कारण उन्हें “त्रिभूमिक” कहा गया है।</p>
+<p>जो अनियत धर्म नियाम को प्राप्त व्यक्तियों की सन्तति में प्रवृत्त होते हैं, उन्हें यहाँ शामिल नहीं किया गया। उनके साथ युक्त होने से अनियतता समाप्त नहीं होती। इसी कारण कहा गया है—“उनसे युक्त व्यक्ति भी अनियत ही रहता है।”</p>
+<p>“यह केवल व्यवहारिक नाम है”—इससे बताया गया है कि “नियाम” नाम का कोई अलग धर्म नहीं है; संचित आध्यात्मिक सम्भार के कारण अभिसम्बोधि प्राप्त करने की योग्यता को ही इस प्रकार कहा जाता है। “नियत” शब्द को नियाम का कारण होने के अर्थ में कहा गया है—ऐसा वाक्य का सम्बन्ध समझना चाहिए।</p>
+<p>“दोनों का”—इन दोनों कथनों का: “नियत व्यक्ति नियाम में प्रवेश करता है” और “नियाम में प्रवेश…”।</p>
+<p>इस प्रकार नियत व्यक्ति और नियाम-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-3">8. असात-राग-कथा का वर्णन</h3>
+<p>“इस प्रकार प्रवृत्त होता हुआ”—अर्थात “काश, यह मेरे लिए हो जाए” जैसी इच्छा या प्रार्थना के रूप में प्रवृत्त। “अन्यथा”—अर्थात नन्दन आदि के रूप में, जहाँ सुखद आकर्षण और प्रसन्नता की प्रवृत्ति होती है।</p>
+<p>इस प्रकार असात-राग-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-4">9. धम्मतृष्णा अव्याकृत है—कथा का वर्णन</h3>
+<p>“ग्रहण करके”—इससे बताया गया है कि यह केवल शब्द-ग्रहण है; वास्तव में ऐसी तृष्णा वहाँ मौजूद नहीं। लोकातीत को आलम्बन बनाने वाली अव्याकृत तृष्णा नहीं होती।</p>
+<p>“तीन भागों से”—कामतृष्णा, भवतृष्णा और विभवतृष्णा के तीन भागों से। रूपतृष्णा आदि के भेद से तृष्णा छह प्रकार की भी कही जाती है।</p>
+<p>इस प्रकार धम्मतृष्णा अव्याकृत है—कथा का वर्णन समाप्त हुआ।</p>
+<p>इससे तेरहवें वर्ग का वर्णन समाप्त हुआ।</p>
+<h2 id="section-5">चौदहवाँ वर्ग</h2>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>नियाम-कथा में “नियत” और “नियाम” को अलग स्थायी धर्म नहीं माना गया; यह संचित सम्भार से उत्पन्न अभिसम्बोधि-योग्यता का व्यवहारिक नाम है। असात-राग में इच्छा और सुखद आकर्षण के दो अलग ढंगों को बताया गया है। धम्मतृष्णा-कथा में केवल शब्द के आधार पर ऐसी तृष्णा मानने की आलोचना है, क्योंकि लोकातीत विषय को आलम्बन बनाने वाली अव्याकृत तृष्णा स्वीकार नहीं की जाती।</p>
+<h2 id="section-7">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>नियत:</strong> निश्चित आध्यात्मिक दिशा वाला।</li>
+<li><strong>नियाम:</strong> उस दिशा या नियम में प्रवेश की अवस्था।</li>
+<li><strong>मिथ्यात्व/सम्यक्त्व:</strong> गलत या सही आध्यात्मिक नियति।</li>
+<li><strong>असात-राग:</strong> अप्रिय या असुखद स्थिति से सम्बन्धित आसक्ति।</li>
+<li><strong>धम्मतृष्णा:</strong> धर्म या सिद्धान्तगत विषय की ओर तृष्णा।</li>
+<li><strong>अव्याकृत:</strong> कुशल-अकुशल के रूप में वर्गीकृत न किया गया।</li>
+<li><strong>कामतृष्णा, भवतृष्णा, विभवतृष्णा:</strong> इन्द्रिय-सुख, अस्तित्व और विनाश की ओर तृष्णा।</li>
+</ul>
+<h2 id="section-8">दार्शनिक टिप्पणी</h2>
+<p>“नियत” को किसी अतिरिक्त पदार्थ या आत्मा की तरह पढ़ना इस अंश के आशय के विरुद्ध है। यह संचित कारणों और अभिसम्बोधि की सम्भावना के लिए प्रयुक्त प्रज्ञप्ति है। तृष्णा के वर्गीकरण में भी विषय और नैतिक वर्ग—दोनों को अलग रखना आवश्यक है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p720">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p720–p729, अर्थात <code>[720,730)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="073-sattakkhattu-kappa.html"><small>← पिछला पाठ</small><span>सात-जन्म-सीमा और कल्प-स्थिति</span></a><a class="next" rel="next" href="075-patisandhi-salayatana-anantara.html"><small>अगला पाठ →</small><span>प्रतिसन्धि, षडायतन और अनन्तर-प्रत्यय</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

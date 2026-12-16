@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>आनिसंस, अमत और रूप-आलम्बन · आनिसंस, अमत और रूप-आलम्बन</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">आनिसंस, अमत और रूप-आलम्बन</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>आनिसंस, अमत और रूप-आलम्बन</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-065-anisamsa-amata-rupa-aramman.html">संबंधित मूल पाली</a><a href="documents/065-anisamsa-amata-rupa-aramman.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">नौवाँ वर्ग</a></li><li class="toc-h3"><a href="#section-3">1. आनिसंस-दर्शी-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-4">2. अमत-आलम्बन-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-5">3. रूप ही आलम्बन है—कथा का वर्णन</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-8">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p630"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p630"></span></p>
+<h2 id="roman-section-1">9. Navamavaggo</h2>
+<p><span class="unit-anchor" id="roman-p631"></span></p>
+<h2 id="roman-section-2">1. Ānisaṃsadassāvīkathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p632"></span>
+Daṭṭhabbassa ādīnavato ānisaṃsato ca yadipi paravādinā pacchā nānācittavasena  paṭiññātaṃ, pubbe pana ekato katvā paṭijāni, na ca  taṃ laddhiṃ pariccaji. Tenassa <strong>adhippāyamaddanaṃ yutta</strong>nti daṭṭhabbaṃ. Tenevāha <strong>‘‘anicca…pe… paṭiññātattā’’</strong>ti. <strong>Ārammaṇavasenā</strong>ti ārammaṇakaraṇavasena, na kiccanipphattivasenāti adhippāyo. <strong>Idaṃ</strong> ānisaṃsakathānuyuñjanaṃ ānisaṃsadassanañca. <strong>Ñāṇaṃ vipassanā</strong> paṭivedhañāṇassa viya anubodhañāṇassapi yathārahaṃ pavattinivattīsu kiccakaraṇaṃ yuttanti adhippāyo.</p>
+<p><span class="unit-anchor" id="roman-p633"></span>
+Ānisaṃsadassāvīkathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p634"></span></p>
+<h2 id="roman-section-3">2. Amatārammaṇakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p635"></span>
+<strong>Evamādinā suttabhayenā</strong>ti ettha <strong>ādi-</strong>saddena ‘‘anāsavañca vo, bhikkhave, dhammaṃ desessāmi anāsavagāminiñca paṭipada’’ntiādīni suttapadāni saṅgaṇhāti.</p>
+<p><span class="unit-anchor" id="roman-p636"></span>
+Amatārammaṇakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p637"></span></p>
+<h2 id="roman-section-4">3. Rūpaṃsārammaṇantikathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p638"></span>
+‘‘Tadappatiṭṭhaṃ anārammaṇa’’ntiādīsu paccayattho ārammaṇa-saddo. ‘‘Rūpāyatanaṃ cakkhuviññāṇadhātuyā taṃsampayuttakānañca dhammānaṃ ārammaṇapaccayena paccayo’’tiādīsu olubbhaṭṭhoti āha <strong>‘‘paccayaṭṭho olubbhaṭṭho’’</strong>ti. <strong>Evaṃ vibhāge vijjamāne</strong>ti tattha paccayāyattavuttitā paccayaṭṭho, daṇḍarajjuādi viya dubbalassa cittacetasikānaṃ ālambitabbatāya upatthambhanaṭṭho olubbhaṭṭho. <strong>Visesābhāvaṃ</strong> paccayabhāvasāmaññena kappetvā vā.</p>
+<p><span class="unit-anchor" id="roman-p639"></span>
+Rūpaṃsārammaṇantikathāvaṇṇanā niṭṭhitā.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p630"></span></p>
+<h2 id="deva-section-1">9. नवमवग्गो</h2>
+<p><span class="unit-anchor" id="deva-p631"></span></p>
+<h2 id="deva-section-2">1. आनिसंसदस्सावीकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p632"></span>
+दट्ठब्बस्स आदीनवतो आनिसंसतो च यदिपि परवादिना पच्छा नानाचित्तवसेन  पटिञ्ञातं, पुब्बे पन एकतो कत्वा पटिजानि, न च  तं लद्धिं परिच्चजि. तेनस्स <strong>अधिप्पायमद्दनं युत्त</strong>न्ति दट्ठब्बं. तेनेवाह <strong>‘‘अनिच्च…पे… पटिञ्ञातत्ता’’</strong>ति. <strong>आरम्मणवसेना</strong>ति आरम्मणकरणवसेन, न किच्चनिप्फत्तिवसेनाति अधिप्पायो. <strong>इदं</strong> आनिसंसकथानुयुञ्जनं आनिसंसदस्सनञ्च. <strong>ञाणं विपस्सना</strong> पटिवेधञाणस्स विय अनुबोधञाणस्सपि यथारहं पवत्तिनिवत्तीसु किच्चकरणं युत्तन्ति अधिप्पायो.</p>
+<p><span class="unit-anchor" id="deva-p633"></span>
+आनिसंसदस्सावीकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p634"></span></p>
+<h2 id="deva-section-3">2. अमतारम्मणकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p635"></span>
+<strong>एवमादिना सुत्तभयेना</strong>ति एत्थ <strong>आदि-</strong>सद्देन ‘‘अनासवञ्च वो, भिक्खवे, धम्मं देसेस्सामि अनासवगामिनिञ्च पटिपद’’न्तिआदीनि सुत्तपदानि सङ्गण्हाति.</p>
+<p><span class="unit-anchor" id="deva-p636"></span>
+अमतारम्मणकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p637"></span></p>
+<h2 id="deva-section-4">3. रूपंसारम्मणन्तिकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p638"></span>
+‘‘तदप्पतिट्ठं अनारम्मण’’न्तिआदीसु पच्चयत्थो आरम्मण-सद्दो. ‘‘रूपायतनं चक्खुविञ्ञाणधातुया तंसम्पयुत्तकानञ्च धम्मानं आरम्मणपच्चयेन पच्चयो’’तिआदीसु ओलुब्भट्ठोति आह <strong>‘‘पच्चयट्ठो ओलुब्भट्ठो’’</strong>ति. <strong>एवं विभागे विज्जमाने</strong>ति तत्थ पच्चयायत्तवुत्तिता पच्चयट्ठो, दण्डरज्जुआदि विय दुब्बलस्स चित्तचेतसिकानं आलम्बितब्बताय उपत्थम्भनट्ठो ओलुब्भट्ठो. <strong>विसेसाभावं</strong> पच्चयभावसामञ्ञेन कप्पेत्वा वा.</p>
+<p><span class="unit-anchor" id="deva-p639"></span>
+रूपंसारम्मणन्तिकथावण्णना निट्ठिता.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h2 id="section-2">नौवाँ वर्ग</h2>
+<h3 id="section-3">1. आनिसंस-दर्शी-कथा का वर्णन</h3>
+<p>प्रतिपक्षी ने बाद में यह स्वीकार किया कि देखने योग्य दोष और लाभ अलग-अलग चित्तों से सम्बन्धित हैं, पर पहले उसने उन्हें एक साथ रखकर प्रतिज्ञा की थी और बाद में उस मान्यता को छोड़ा भी नहीं। इसलिए उसके मत को उसी के आशय के विरुद्ध मोड़ना उचित है। इसी कारण कहा गया है—“अनित्य आदि को स्वीकार करने के कारण…”।</p>
+<p>“आलम्बन के आधार पर”—अर्थात किसी वस्तु को आलम्बन बनाने के अर्थ में, न कि कार्य की पूर्ण सिद्धि के अर्थ में। “यह”—यह आनिसंस के विषय में किया गया प्रश्न और आनिसंस का प्रदर्शन है।</p>
+<p>“ज्ञान विपश्यना है”—जैसे प्रत्यक्ष बोध का ज्ञान अपने कार्य में प्रवृत्त होता है, वैसे ही अनुबोध का ज्ञान भी प्रसंगानुसार अपने कार्य को करता और उससे निवृत्त होता है; यही आशय है।</p>
+<p>इस प्रकार आनिसंस-दर्शी-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-4">2. अमत-आलम्बन-कथा का वर्णन</h3>
+<p>“ऐसे ही सूत्र-वचनों के भय से”—यहाँ “आदि” शब्द में ऐसे सूत्र-वाक्य भी शामिल हैं: “भिक्षुओ, मैं तुम्हें आस्रव-रहित धर्म और आस्रव-रहित मार्ग बताऊँगा” आदि।</p>
+<p>इस प्रकार अमत-आलम्बन-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-5">3. रूप ही आलम्बन है—कथा का वर्णन</h3>
+<p>“वह अप्रतिष्ठित है, इसलिए अनालम्बन है” आदि वचनों में “आलम्बन” शब्द का अर्थ प्रत्यय है। “रूपायतन चक्षु-विज्ञान-धातु और उससे संयुक्त धर्मों का आलम्बन-प्रत्यय है” आदि कथनों में इसका अर्थ आश्रय या सहारा है। इसलिए कहा गया है—“प्रत्यय-अर्थ और सहारा-अर्थ।”</p>
+<p>जब यह भेद उपलब्ध है, तब “प्रत्यय-अर्थ” का मतलब है—प्रत्यय पर निर्भर होकर प्रवृत्त होना। “सहारा-अर्थ” का मतलब है—दुर्बल चित्त और चैतसिक धर्मों को किसी आधार से टिकाना, जैसे दण्ड या रस्सी किसी दुर्बल वस्तु को सहारा देते हैं। अथवा प्रत्यय होने की सामान्यता के कारण दोनों में विशेष भेद न मानकर भी ऐसा कहा जा सकता है।</p>
+<p>इस प्रकार रूप ही आलम्बन है—कथा का वर्णन समाप्त हुआ।</p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>नौवें वर्ग में पहले यह दिखाया गया है कि प्रतिपक्षी की पूर्व और बाद की प्रतिज्ञाओं के बीच तनाव होने पर उसी के आशय को उसके विरुद्ध जाँचा जा सकता है। अमत-कथा में सूत्र-वचनों का सही प्रसंग आवश्यक है। रूप-आलम्बन-कथा में “आलम्बन” के दो अर्थ अलग किए गए हैं—कारण-प्रत्यय और सहारा या आधार; दोनों को एक ही अर्थ मानने से सूक्ष्म भेद मिट जाता है।</p>
+<h2 id="section-7">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>आनिसंस:</strong> लाभ, गुण या फलस्वरूप उपयोगिता।</li>
+<li><strong>अनुबोध-ज्ञान:</strong> किसी सत्य को क्रमशः समझने वाला ज्ञान।</li>
+<li><strong>अमत:</strong> अमृत या मृत्यु-रहित अवस्था; प्रसंगानुसार निर्वाण-सन्दर्भ।</li>
+<li><strong>आलम्बन:</strong> विषय, कारण-प्रत्यय या सहारा—प्रसंग के अनुसार।</li>
+<li><strong>प्रत्यय-अर्थ:</strong> किसी धर्म के उदय और प्रवाह का कारण-सम्बन्ध।</li>
+<li><strong>सहारा-अर्थ:</strong> दुर्बल धर्मों को टिकाने वाला आधार।</li>
+</ul>
+<h2 id="section-8">दार्शनिक टिप्पणी</h2>
+<p>यहाँ “आलम्बन” को हर जगह केवल “विषय” कहना उचित नहीं। टीका कारण-प्रत्यय, सहारा और विषयगत सम्बन्ध के अलग-अलग उपयोग दिखाती है; अनुवाद में इन अर्थों को प्रसंगानुसार अलग रखा गया है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p630">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p630–p639, अर्थात <code>[630,640)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="064-jivitindriya-kammahetu.html"><small>← पिछला पाठ</small><span>जीवनिन्द्रिय और कर्म-हेतु</span></a><a class="next" rel="next" href="066-anusaya-nanaramman-vitakka.html"><small>अगला पाठ →</small><span>अनुशय, ज्ञान और वितर्क</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
