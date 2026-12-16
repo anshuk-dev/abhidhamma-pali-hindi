@@ -344,7 +344,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Pañcapakaraṇa-mūlaṭīkā
 
-अगला स्रोत p1397; शेष अनुवाद जारी।
+अगला स्रोत p1410; शेष अनुवाद जारी।
 
 1. [ग्रन्थारम्भ: मारों का भञ्जन और धातुकथा नाम का आशय](hindi/tika-ap-pp/001-dhatukatha-gantharambha.md) — p0–p7।
 2. [मातिका: वर्गीकरण के नय और उनके प्रवेश-द्वार](hindi/tika-ap-pp/002-dhatukatha-matika-nayamukha.md) — p8–p20।
@@ -498,3 +498,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 150. [पटिच्चनी-गणना का समापन और अनुलोम-पटिच्चनी](hindi/tika-ap-pp/150-paccaniya-anuloma-ganana.md) — p1359–p1371।
 151. [पटिच्चनी-अनुलोम और कुशल-तिक की समाप्ति](hindi/tika-ap-pp/151-paccaniya-anuloma-kusalattika.md) — p1372–p1383।
 152. [वेदना-तिक और विपाक-तिक का आरम्भ](hindi/tika-ap-pp/152-vedanattika-vipakattika-arambha.md) — p1384–p1396।
+153. [उपादिन्न-तिक और वितक्क-तिक का विवेचन](hindi/tika-ap-pp/153-upadinnattika-vitakkattika.md) — p1397–p1409।
