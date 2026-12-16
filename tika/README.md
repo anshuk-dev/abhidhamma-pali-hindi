@@ -8,7 +8,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
-| 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 131 |
+| 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 132 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
@@ -585,7 +585,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Pañcapakaraṇa-anuṭīkā
 
-अगला स्रोत p1300; शेष अनुवाद जारी।
+अगला स्रोत p1310; शेष अनुवाद जारी।
 
 1. [धातुकथा-अनुटीका — ग्रन्थारम्भ](hindi/tika2-ap-pp/001-dhatukatha-gandharambha.md) — p0–p9।
 2. [धातुकथा-अनुटीका — मातिका और नयमुख](hindi/tika2-ap-pp/002-dhatukatha-matika-naya.md) — p10–p19।
@@ -718,3 +718,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 129. [पट्ठान-पच्चय: अत्थि, नत्थि और विनिश्चय](hindi/tika2-ap-pp/129-patthana-atthi-natthi-paki-nirnaya.md) — p1270–p1279।
 130. [पट्ठान-पच्चय-विनिश्चय और प्रश्न-वार](hindi/tika2-ap-pp/130-patthana-paki-nirnaya-pucchavara.md) — p1280–p1289।
 131. [पट्ठान प्रश्न-वार: अनुलोम-विवेचन](hindi/tika2-ap-pp/131-patthana-pucchavara-anuloma.md) — p1290–p1299।
+132. [पट्ठान प्रश्न-वार: मूलक-नय और तिक-दुक विन्यास](hindi/tika2-ap-pp/132-patthana-pucchavara-mulakanyaya.md) — p1300–p1309।

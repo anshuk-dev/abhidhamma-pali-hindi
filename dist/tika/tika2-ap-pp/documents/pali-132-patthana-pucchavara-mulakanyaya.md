@@ -1,0 +1,33 @@
+# मूल पाली — पट्ठान प्रश्न-वार: मूलक-नय और तिक-दुक विन्यास
+
+संबंधित टीका-अंश; रोमन पाली।
+
+<span class="unit-anchor" id="p1300"></span>
+> ‘‘Sirīvilāsarūpena, sabbasobhāvibhāvinā;
+
+<span class="unit-anchor" id="p1301"></span>
+> Obhāsetvādito buddho, sataraṃsi yathā paro’’ti. –
+
+<span class="unit-anchor" id="p1302"></span>
+Ca payogā dissanti.
+
+<span class="unit-anchor" id="p1303"></span>
+**Tāsū**ti dukamūlakanaye hetārammaṇaduke ekūnapaññāsapucchā, tāsu. **Hetārammaṇaduke**ti ‘‘hetupaccayā ārammaṇapaccayā’’ti evaṃ hetupaccayaārammaṇapaccayānaṃ vasena āgate paccayaduke. **Dvinnaṃ pucchānaṃ dassitattā**ti yasmiṃ vācanāmagge kusalapadamūlā kusalapadāvasānā, kusalādipadattayamūlā kusalādipadattayāvasānā ca ekūnapaññāsāya pucchānaṃ ādipariyosānabhūtā dve eva pucchā dassitā, taṃ sandhāya vuttaṃ. **Etthā**ti etasmiṃ paṇṇattivāre **pucchānaṃ vutto** na paccayānanti attho. Pucchāya hi vasena hetupaccaye hetupaccayasaṅkhātaṃ ekamūlaṃ etassāti ekamūlako, nayasaddāpekkhāya cāyaṃ pulliṅganiddeso. Evaṃ ārammaṇapaccayamūlakādīsu. Tathā hetuārammaṇapaccayasaṅkhātāni  dve mūlāni etassāti dvimūlakotiādinā yojetabbā. Paccayānaṃ pana vuccamāne paṭhamanayassa ekamūlakatā na siyā. Na hi tattha paccayantaraṃ atthi, yaṃ mūlabhāvena vattabbaṃ siyā. Tenāha **‘‘paccayānaṃ pana vasenā’’**tiādi. **Hetārammaṇadukādīna**nti avayave sāmivacanaṃ, adhipatiādīnanti sambandho. **Tato paraṃ mūlassa abhāvato sabbamūlakaṃ** anavasesānaṃ paccayānaṃ mūlabhāvena gahitattā. Na hi mūlavantabhāvena gahitā paccayā mūlabhāvena gayhanti. **Paccayagamanaṃ pāḷigamananti viññāyati** abhidheyyānurūpaṃ liṅgavacanādīti katvā. **Idhā**ti anulome. **Ca**-saddo upacayattho. So tevīsatimūlassa sabbamūlabhāvaṃ upacayena vuccamānaṃ joteti.
+
+<span class="unit-anchor" id="p1304"></span>
+**Evaṃ satī**ti ‘‘ārammaṇapaccayā hetupaccayā’’ti ārabhitvā ‘‘ārammaṇapaccayā avigatapaccayā, ārammaṇapaccayā hetupaccayā’’ti evaṃ vācanāmagge sati. Cakkabandhanavasena pāḷigati āpajjatu, ko dosoti kadāci vadeyyāti āha **‘‘heṭṭhimasodhanavasena ca idha abhidhamme pāḷi gatā’’**ti. Tathā hi khandhavibhaṅgādīsupi pāḷi heṭṭhimasodhanavasena pavattā. Gaṇanacārena tamatthaṃ sādhetuṃ **‘‘evañca katvā’’**tiādi vuttaṃ. **Ārammaṇādīsū**ti ārammaṇamūlakādīsu nayesu. **Tasmiṃ tasmi**nti tasmiṃ tasmiṃ ārammaṇādipaccaye. **Suddhikato**ti suddhikanayato. **Tasmā**ti ārammaṇamūlakādīsu suddhikanayassa alabbhamānattā. **Ekamūlakanayo daṭṭhabbo** ārammaṇamūlaketi adhippāyo. **‘‘Ārammaṇapaccayā…pe… avigatapaccayāti vā’’**tiādi tādisaṃ vācanāmaggaṃ sandhāya vuttaṃ. Yattha ‘‘ārammaṇapaccayā hetupaccayā, ārammaṇapaccayā adhipatipaccayā, ārammaṇapaccayā…pe… avigatapaccayā’’ti evaṃ ārammaṇamūlake anantarapaccayamūlabhūtā ārammaṇapaccayapariyosānameva ekamūlakaṃ dassetvā upari avasiṭṭhaekamūlakato paṭṭhāya yāva sabbamūlake vigatapaccayā, tāva saṃkhipitvā avigatapaccayova dassito. Tenāha **‘‘ekamūlakesū’’**tiādi. Ito paresupi edisesu ṭhānesu eseva nayo. **Mūlameva dassetvā**ti adhipatimūlake ekamūlakassa ādimeva dassetvā. **Na suddhikadassana**nti na suddhikanayadassanaṃ. ‘‘Suddhikanayo  hi visesābhāvato ārammaṇamūlakādīsu na labbhatī’’ti hi vuttaṃ. **Nāpi sabbamūlake**  **katipayapaccayadassanaṃ** upari sabbamūlake ekamūlakassa āgatattā.
+
+<span class="unit-anchor" id="p1305"></span>
+**Ekasmiñcā**ti avigatamūlakādike ca naye. **Saṅkhepantaragato**ti saṅkhepassa saṅkhipitassa abbhantaragato, saṅkhipitabboti attho. **Majjhimānaṃ dassana**nti majjhimānaṃ nayato dassanaṃ, aññathā saṅkhepo eva na siyā. **Gatidassana**nti antadassanaṃ akatvā pāḷigatiyā dassanaṃ, tañca ādito paṭṭhāya katipayadassanameva. **Tena** vigatapaccayuddhāraṇena **osānacatukkaṃ dasseti** avigatamūlake vigatapaccayassa osānabhāvato. **Sabbamūlakassa avasānena** ‘‘vigatapaccayā’’ti padena.
+
+<span class="unit-anchor" id="p1306"></span>
+Yathā hetuādīnaṃ paccayānaṃ uddesānupubbiyā dukatikādiyojanā katā, evaṃ tattha ārammaṇādipaccaye laṅghitvāpi sakkā yojanaṃ kātuṃ, tathā kasmā na katā? Yadipi anavasesato paccayānaṃ mūlabhāvena gahitattā kesañci kehici yojane atthaviseso natthi, ārammaṇamūlakādīsu pana ārammaṇādhipatidukādīnaṃ hetumūlake ca hetuadhipatianantaratikādīnaṃ taṃtaṃavasiṭṭhapaccayehi yojanāya attheva viseso, evaṃ santepi yasmā uppaṭipāṭiyā yojanā na sukhaggahaṇā, sakkā ca ñāṇuttarena puggalena yathādassitena nayena yojitunti uppaṭipāṭiyā paccaye aggahetvā paṭipāṭiyāva te yojetvā dassitāti imamatthamāha **‘‘ettha cā’’**tiādinā.
+
+<span class="unit-anchor" id="p1307"></span>
+**Tañca gamanaṃ yutta**nti yaṃ sabbehi tikehi ekekassa dukassa yojanāvasena pāḷigamanaṃ, taṃ yuttaṃ tikesu dukānaṃ pakkhepabhāvato. **Tatthā**ti dukesu. **Ekekasmi**nti ekekasmiṃ dukatike. **Nayā**ti anulomanayādayo vāre vāre cattāro nayā, **pucchā** pana sattavīsati. Yadi evaṃ kasmā hetudukena samānāti? Taṃ tikapadesu paccekaṃ hetudukassa labbhamānassa hetudukabhāvasāmaññato vuttaṃ.
+
+<span class="unit-anchor" id="p1308"></span>
+**Vuttanayenā**ti ‘‘na hī’’tiādinā dukatike vuttanayena. Tattha hi na dukassa yojanā atthi, atha kho dukānaṃ ekekena padena tikassa yojanā. Tenāha **‘‘ekeko tiko dukasatena yojito’’**ti. **Ekekasmi**nti ekekasmiṃ tikaduke.
+
+<span class="unit-anchor" id="p1309"></span>
+**Tikādayo**  **cha nayā**ti ‘‘tikañca paṭṭhānavara’’ntiādinā gāthāyaṃ vuttā tikapaṭṭhānādayo cha nayā. **Sattavidhampī**ti vārabhedena sattadhā bhinditvā vuttampi. **Anuloma**nti paccayānulomaṃ anulomabhāvasāmaññena **saha gahetvā**. Tathā **catubbidhampi tikapaṭṭhānaṃ** tikapaṭṭhānatāsāmaññena, **dukapaṭṭhānādīni** ca cattāri cattāri taṃsāmaññena **saha gahetvā. Imamatthaṃ gahetvā** ‘‘tikañca paṭṭhānavara’’nti gāthāya adhippāyavibhāvanavasena **‘‘anulomamhī’’**tiādinā vuttaṃ imamatthaṃ gahetvā. **Sattappabhede**ti paṭiccavārādivasena sattappabhede. **Chapi ete** tikādibhedena catucatuppabhedā dhammānulomādivasena cha uddharitabbāti idaṃ dassetīti yojanā. Ayañhettha saṅkhepattho – dhammānulomādivibhāgabhinnāpi tikādibhāvasāmaññena ekajjhaṃ katvā vuttā tikapaṭṭhānādisaṅkhātā tikādayo cha dhammanayā paṭiccavārādivasena vibhajiyamānā tattha tattha niddhāriyamāne anulomatāsāmaññena anulomanti ekato gahite paccayānulome suṭṭhu ativiya gambhīrāti. Aṭṭhakathāyaṃ pana ‘‘idha pana ayaṃ gāthā tasmiṃ dhammānulome paccayānulomaṃ sandhāya vuttā’’ti dhammānulomo paccayānulomassa visesanabhāvena niyametvā vutto. Esa nayo paccanīyagāthādīsupi. Tikapaṭṭhānassa dukapaṭṭhānassa ca pubbe attho vuttoti āha **‘‘dukatikapaṭṭhānādīsū’’**ti. **Tikehi paṭṭhāna**nti tikehi nānappakārato paccayavibhāvanaṃ, tikehi vā ñāṇassa pavattanaṭṭhānaṃ. Dukasambandhi tikapaṭṭhānaṃ, dukavisiṭṭhānaṃ vā tikānaṃ paṭṭhānaṃ dukatikapaṭṭhānanti imamatthaṃ dassento **‘‘dukāna’’**ntiādimāha. **Dukādivisesitassā**ti dukādipadavisesitassa **dukādibhāvo daṭṭhabbo** ‘‘hetuṃ kusalaṃ dhammaṃ paṭicca, nahetuṃ kusalaṃ dhammaṃ paṭiccā’’tiādivacanato.
