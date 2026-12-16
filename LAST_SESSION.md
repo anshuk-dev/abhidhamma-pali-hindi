@@ -1,5 +1,5 @@
-# Current checkpoint — 17 December 2026 (Pañcapakaraṇa Anuṭīkā batch 100)
-- Latest batch `tika2-ap-pp [1180,1190)` is complete; next boundary is `[1190,1200)`. Coverage: 663 Hindi files / 6,342 source positions; 18,234 remain.
+# Current checkpoint — 17 December 2026 (Pañcapakaraṇa Anuṭīkā batch 101)
+- Latest batch `tika2-ap-pp [1190,1200)` is complete; next boundary is `[1200,1210)`. Coverage: 664 Hindi files / 6,352 source positions; 18,224 remain.
 - Translation batch saved locally; publication is pending because the local build environment lacks `mdit_py_plugins`.
 - Tika translation goal is ACTIVE. Continue from the next safe boundary; do not redo completed files. No new automation, repo or Site.
 - All 9 original Markdown collections remain saved and immutable: 24,576 source positions.
