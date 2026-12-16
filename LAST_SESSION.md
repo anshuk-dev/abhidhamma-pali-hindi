@@ -1,11 +1,11 @@
 # Current checkpoint — 16 December 2026 (batch 019 prepared)
 - Tika translation goal is ACTIVE. Continue from the next safe boundary; do not redo completed files. No new automation, repo or Site.
 - All 9 original Markdown collections remain saved and immutable: 24,576 source positions.
-- Hindi currently covers 547 files and 5,193 source positions: Dhammasaṅgaṇī-mūlaṭīkā 101/722, Vibhaṅga combined 211/2,219, Pañcapakaraṇa-mūlaṭīkā 157/1,487, Dhammasaṅgaṇī-anuṭīkā 74/725, and Pañcapakaraṇa-anuṭīkā 4/1,511 with coverage `[0,40)`.
-- Newly completed batch 078 covers `tika2-ap-pp [30,40)`; next exact source boundary is `tika2-ap-pp [40,50)`.
+- Hindi currently covers 548 files and 5,203 source positions: Dhammasaṅgaṇī-mūlaṭīkā 101/722, Vibhaṅga combined 211/2,219, Pañcapakaraṇa-mūlaṭīkā 157/1,487, Dhammasaṅgaṇī-anuṭīkā 74/725, and Pañcapakaraṇa-anuṭīkā 5/1,511 with coverage `[0,50)`.
+- Newly completed batch 079 covers `tika2-ap-pp [40,50)`; next exact source boundary is `tika2-ap-pp [50,60)`.
 - UI: Devanagari and Roman locally rendered from identical immutable Pali ranges. Devanagari default, saved switch, keyboard tabs; external iframe removed. Explicit source **bold** rendering fixes visible stars; unique source/Hindi heading IDs.
 - Width: Small/Medium/Full buttons; Custom 50–100% in रूप-रंग; saved across reload and theme changes. Full-screen button; equal side-by-side panes on desktop, stacked phone panes. Shared theme/font controls preserved.
 - Validation: full build/check, Tika catalog and live route checks passed; English digits retained. The Mātikā split-reader route was live-verified after refresh. Batch 019 translation is not expert-certified.
-- Publication checkpoint: batch 078 `tika2-ap-pp [30,40)` is published in GitHub commit `291b96ae`; Cloudflare Worker version `183fbf37-3901-470a-a666-ecd4c230f480`. Next translation is `tika2-ap-pp [40,50)`.
+- Publication checkpoint: batch 079 `[40,50)` is prepared locally; next translation is `tika2-ap-pp [50,60)`.
 - Maintenance fix: escaped HTML entities in Devanagari conversion were protected, fixing malformed visible tags in the Paṭṭhāna Pucchāvāro reader. Build/check passed; GitHub commit `b7d57108`; Cloudflare Worker version `2abcdaf0-7c72-44cc-bd85-fa1d03211e21`. Translation checkpoint remains `tika2-ap-dhs [250,725)`.
 - Batches 001–017 are published through GitHub commit `9652ce61`; batch 018 is published in GitHub commit `fdceb173` and Cloudflare Worker version `8147619d-fb85-43b9-9b4f-9bba8d1a2287`. The Worker remains passcode-protected and the pasted malformed-tag issue is fixed in the live build. Next translation boundary is `tika2-ap-dhs [170,725)`.
