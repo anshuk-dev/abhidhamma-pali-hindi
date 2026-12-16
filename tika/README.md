@@ -6,7 +6,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
 | 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
-| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 59 |
+| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 60 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
@@ -344,7 +344,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Pañcapakaraṇa-mūlaṭīkā
 
-अगला स्रोत p570; शेष अनुवाद जारी।
+अगला स्रोत p580; शेष अनुवाद जारी।
 
 1. [ग्रन्थारम्भ: मारों का भञ्जन और धातुकथा नाम का आशय](hindi/tika-ap-pp/001-dhatukatha-gantharambha.md) — p0–p7।
 2. [मातिका: वर्गीकरण के नय और उनके प्रवेश-द्वार](hindi/tika-ap-pp/002-dhatukatha-matika-nayamukha.md) — p8–p20।
@@ -405,3 +405,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 57. [अन्तराभव, कामगुण और रूपधातु-कथा](hindi/tika-ap-pp/057-antarabhava-kamaguṇa-rupadhatu.md) — p540–p549।
 58. [रूपधातु, अरूपधातु, आयतन और अरूप में रूप-कथा](hindi/tika-ap-pp/058-rupadhatu-arupadhatu-ayatanarupa.md) — p550–p559।
 59. [रूप-कर्म, जीवितेन्द्रिय और कर्महेतु-कथा](hindi/tika-ap-pp/059-rupa-kamma-jivitindriya.md) — p560–p569।
+60. [कर्महेतु, आनिसंसदर्शी और अमतारम्मण-कथा](hindi/tika-ap-pp/060-kammahetu-anisamsadassi-amata.md) — p570–p579।
