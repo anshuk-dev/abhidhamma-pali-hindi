@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>कथावत्थु-अनुटीका — अनुपुब्बाभिसमय और वोहार-कथा · कथावत्थु-अनुटीका — अनुपुब्बाभिसमय और वोहार-कथा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">कथावत्थु-अनुटीका — अनुपुब्बाभिसमय और वोहार-कथा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>कथावत्थु-अनुटीका — अनुपुब्बाभिसमय और वोहार-कथा</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-046-anupubbabhisamaya-vohara.html">संबंधित मूल पाली</a><a href="documents/046-anupubbabhisamaya-vohara.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">9. अनुपुब्बाभिसमय-कथा-वर्णन</a></li><li class="toc-h2"><a href="#section-3">10. वोहार-कथा-वर्णन</a></li><li class="toc-h2"><a href="#section-4">11. निरोध-कथा-वर्णन</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-7">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p440"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p440"></span></p>
+<h2 id="roman-section-1">9. Anupubbābhisamayakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p441"></span>
+‘‘Tāni vā cattāripi ñāṇāni eko sotāpattimaggoyevāti paṭijānātī’’ti imaṃ sandhāyāha <strong>‘‘atha vā’’</strong>tiādi. <strong>Catunnaṃ ñāṇāna</strong>nti dukkheñāṇādīnaṃ catunnaṃ ñāṇānaṃ. <strong>Ekamaggabhāvato</strong>ti sotāpattiādiekamaggabhāvato. Kamena pavattamānānipi hi tāni ñāṇāni taṃtaṃmaggakiccassa sādhanato ekoyeva maggo hotīti adhippāyo. Tenāha <strong>‘‘ekamaggassa…pe… paṭijānātī’’</strong>ti.</p>
+<p><span class="unit-anchor" id="roman-p442"></span>
+<strong>Dassane</strong>ti maggadassane.</p>
+<p><span class="unit-anchor" id="roman-p443"></span>
+Dhammatthānaṃ hetuphalabhāvato dhammatthapaṭisambhidānaṃ siyā sotāpattiphalahetutā, tadabhāvato na itarapaṭisambhidānanti āha <strong>‘‘nirutti…pe… vicāretabba’’</strong>nti. Sabbāsampi pana paṭisambhidānaṃ paṭhamaphalasacchikiriyāhetutā vicāretabbā maggādhigameneva laddhabbattā phalānaṃ viya, tasmā ‘‘aṭṭhahi ñāṇehī’’ti ettha nikkhepakaṇḍe āgatanayena dukkhādiñāṇānaṃ pubbantādiñāṇānañca vasena ‘‘aṭṭhahi ñāṇehī’’ti yuttaṃ viya dissati.</p>
+<p><span class="unit-anchor" id="roman-p444"></span>
+Anupubbābhisamayakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p445"></span></p>
+<h2 id="roman-section-2">10. Vohārakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p446"></span>
+<strong>Visayavisayīsū</strong>ti  rūpacakkhādike sandhāyāha. Te hi rūpakkhandhapariyāpannattā ekantena lokiyā. <strong>Visayassevā</strong>ti saddasseva. So hi voharitabbato vohārakaraṇatāya ca ‘‘vohāro’’ti pāḷiyaṃ vutto. <strong>Natthettha kāraṇaṃ</strong> visayīnaṃ visayassapi āsavādianārammaṇatābhāvato. <strong>Asiddhalokuttarabhāvassa</strong> ekantasāsavattā <strong>tassa</strong> saddāyatanassa yathā lokuttaratā tava matenāti adhippāyo.</p>
+<p><span class="unit-anchor" id="roman-p447"></span>
+<strong>Paṭihaññeyyā</strong>ti idaṃ parikappavacanaṃ. Parikappavacanañca ayāthāvanti āha <strong>‘‘na hi…pe… atthī’’</strong>ti. Na hi jalaṃ analanti parikappitaṃ dahati pacati vā. Kiṃ lokiyena ñāṇena jānitabbato lokiyo rūpāyatanādi viya, udāhu lokuttaro paccavekkhiyamānamaggādi viyāti evamettha hetussa <strong>anekantabhāvo</strong> veditabbo. Tenāha <strong>‘‘lokiye lokuttare ca sambhavato’’</strong>ti.</p>
+<p><span class="unit-anchor" id="roman-p448"></span>
+Vohārakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p449"></span></p>
+<h2 id="roman-section-3">11. Nirodhakathāvaṇṇanā</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p440"></span></p>
+<h2 id="deva-section-1">9. अनुपुब्बाभिसमयकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p441"></span>
+‘‘तानि वा चत्तारिपि ञाणानि एको सोतापत्तिमग्गोयेवाति पटिजानाती’’ति इमं सन्धायाह <strong>‘‘अथ वा’’</strong>तिआदि. <strong>चतुन्नं ञाणान</strong>न्ति दुक्खेञाणादीनं चतुन्नं ञाणानं. <strong>एकमग्गभावतो</strong>ति सोतापत्तिआदिएकमग्गभावतो. कमेन पवत्तमानानिपि हि तानि ञाणानि तंतंमग्गकिच्चस्स साधनतो एकोयेव मग्गो होतीति अधिप्पायो. तेनाह <strong>‘‘एकमग्गस्स…पे… पटिजानाती’’</strong>ति.</p>
+<p><span class="unit-anchor" id="deva-p442"></span>
+<strong>दस्सने</strong>ति मग्गदस्सने.</p>
+<p><span class="unit-anchor" id="deva-p443"></span>
+धम्मत्थानं हेतुफलभावतो धम्मत्थपटिसम्भिदानं सिया सोतापत्तिफलहेतुता, तदभावतो न इतरपटिसम्भिदानन्ति आह <strong>‘‘निरुत्ति…पे… विचारेतब्ब’’</strong>न्ति. सब्बासम्पि पन पटिसम्भिदानं पठमफलसच्छिकिरियाहेतुता विचारेतब्बा मग्गाधिगमेनेव लद्धब्बत्ता फलानं विय, तस्मा ‘‘अट्ठहि ञाणेही’’ति एत्थ निक्खेपकण्डे आगतनयेन दुक्खादिञाणानं पुब्बन्तादिञाणानञ्च वसेन ‘‘अट्ठहि ञाणेही’’ति युत्तं विय दिस्सति.</p>
+<p><span class="unit-anchor" id="deva-p444"></span>
+अनुपुब्बाभिसमयकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p445"></span></p>
+<h2 id="deva-section-2">10. वोहारकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p446"></span>
+<strong>विसयविसयीसू</strong>ति  रूपचक्खादिके सन्धायाह. ते हि रूपक्खन्धपरियापन्नत्ता एकन्तेन लोकिया. <strong>विसयस्सेवा</strong>ति सद्दस्सेव. सो हि वोहरितब्बतो वोहारकरणताय च ‘‘वोहारो’’ति पाळियं वुत्तो. <strong>नत्थेत्थ कारणं</strong> विसयीनं विसयस्सपि आसवादिअनारम्मणताभावतो. <strong>असिद्धलोकुत्तरभावस्स</strong> एकन्तसासवत्ता <strong>तस्स</strong> सद्दायतनस्स यथा लोकुत्तरता तव मतेनाति अधिप्पायो.</p>
+<p><span class="unit-anchor" id="deva-p447"></span>
+<strong>पटिहञ्ञेय्या</strong>ति इदं परिकप्पवचनं. परिकप्पवचनञ्च अयाथावन्ति आह <strong>‘‘न हि…पे… अत्थी’’</strong>ति. न हि जलं अनलन्ति परिकप्पितं दहति पचति वा. किं लोकियेन ञाणेन जानितब्बतो लोकियो रूपायतनादि विय, उदाहु लोकुत्तरो पच्चवेक्खियमानमग्गादि वियाति एवमेत्थ हेतुस्स <strong>अनेकन्तभावो</strong> वेदितब्बो. तेनाह <strong>‘‘लोकिये लोकुत्तरे च सम्भवतो’’</strong>ति.</p>
+<p><span class="unit-anchor" id="deva-p448"></span>
+वोहारकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p449"></span></p>
+<h2 id="deva-section-3">11. निरोधकथावण्णना</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h2 id="section-2">9. अनुपुब्बाभिसमय-कथा-वर्णन</h2>
+<p>“या फिर…” यह उस मत के लिए कहा गया है जिसमें प्रतिपक्ष चारों ज्ञानों को एक ही सोतापत्ति-मार्ग मानता है। “चार ज्ञान” से दुःख-ज्ञान आदि चार ज्ञान अभिप्रेत हैं। “एक मार्ग होने के कारण” का अर्थ है—सोतापत्ति आदि में एक ही मार्ग का कार्य।</p>
+<p>यद्यपि ये ज्ञान क्रमशः प्रवृत्त होते हैं, फिर भी वे अपने-अपने मार्ग-कार्य को पूरा करने के कारण एक ही मार्ग माने जाते हैं। इसलिए कहा गया है कि प्रतिपक्ष “एक मार्ग के…” आदि कथन को स्वीकार करता है।</p>
+<p>“दर्शन” से यहाँ मार्ग-दर्शन अभिप्रेत है।</p>
+<p>धर्म और अर्थ के कारण-फल सम्बन्ध के आधार पर धर्म-प्रतिसम्भिदा और अर्थ-प्रतिसम्भिदा सोतापत्ति-फल की उपलब्धि का कारण हो सकती हैं। दूसरी दो प्रतिसम्भिदाओं के लिए ऐसा कारण नहीं है—इसलिए निरुक्ति और प्रतिभान-प्रतिसम्भिदा के सम्बन्ध में अलग से विचार करना चाहिए।</p>
+<p>फिर भी चारों प्रतिसम्भिदाएँ प्रथम फल के साक्षात्कार का कारण हो सकती हैं, क्योंकि वे मार्ग-अधिगम से ही प्राप्त होती हैं, जैसे फल भी मार्ग से प्राप्त होते हैं। इसलिए “आठ ज्ञानों से” वाले कथन को निक्खेपकण्ड में आए क्रम के अनुसार समझना उचित प्रतीत होता है—दुःख आदि चार ज्ञान और पूर्वान्त आदि चार ज्ञान, कुल आठ ज्ञान।</p>
+<p>इस प्रकार अनुपुब्बाभिसमय-कथा-वर्णन समाप्त हुआ।</p>
+<h2 id="section-3">10. वोहार-कथा-वर्णन</h2>
+<p>“विषय और विषय-ज्ञाता में” से रूप, चक्षु आदि अभिप्रेत हैं। वे रूप-स्कन्ध में अन्तर्भूत होने से निश्चित रूप से लौकिक हैं।</p>
+<p>“केवल विषय का” से केवल ध्वनि अभिप्रेत है। पाली में उसे “वोहार” कहा गया है, क्योंकि वह बोलने योग्य है और व्यवहार कराने का साधन बनती है।</p>
+<p>“यहाँ कोई कारण नहीं”—क्योंकि विषय-ज्ञाता की तरह विषय भी आसव आदि का आलम्बन न होने से लोकुत्तर नहीं हो सकता। तुम्हारे मत में वह ध्वनि लोकुत्तर है—इसका कोई सिद्ध कारण नहीं, क्योंकि शब्दायतन सर्वथा आसवयुक्त है।</p>
+<p>“लोकुत्तर होने की सिद्धि नहीं”—अर्थात् ध्वनि का लोकुत्तर होना सिद्ध नहीं; तुम्हारे मत में उसे लोकुत्तर कहना इसी कारण असंगत है।</p>
+<p>“टकरा जाना चाहिए” यह कल्पित कथन है। कल्पित कथन यथार्थ नहीं होता; इसलिए टीका कहती है—“वास्तव में ऐसा नहीं है।” जैसे कल्पना मात्र से जल अग्नि को जला या पका नहीं सकता, वैसे ही केवल कथन से धर्म का स्वभाव नहीं बदलता।</p>
+<p>यहाँ कारण का एकान्त न होना समझना चाहिए। क्या कोई वस्तु इसलिए लौकिक है कि उसे लौकिक ज्ञान से जाना जाता है—जैसे रूपायतन आदि? या वह लोकुत्तर है, जैसे विचार किया जाने वाला मार्ग आदि? दोनों सम्भावनाएँ मिलती हैं। इसलिए कहा गया है कि यह कारण लौकिक और लोकुत्तर दोनों में सम्भव है।</p>
+<p>इस प्रकार वोहार-कथा-वर्णन समाप्त हुआ।</p>
+<h2 id="section-4">11. निरोध-कथा-वर्णन</h2>
+<p>अब निरोध-कथा का वर्णन आरम्भ होता है।</p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>अनुपुब्बाभिसमय में चार ज्ञानों के क्रमिक उदय के बावजूद उन्हें एक ही मार्ग-कार्य से सम्बन्धित माना गया है। आठ ज्ञानों का उल्लेख धर्म-अर्थ तथा पूर्वान्त आदि ज्ञानों के समूह से समझाया गया। वोहार-कथा में ध्वनि और शब्द को लोकुत्तर मानने की सम्भावना खण्डित की गई: रूप, चक्षु और ध्वनि सभी लौकिक विषय-क्षेत्र में हैं, और केवल कल्पित कथन से उनका स्वभाव नहीं बदलता।</p>
+<h2 id="section-6">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>अनुपुब्बाभिसमय:</strong> सत्य या धर्म का क्रमशः प्रत्यक्ष बोध।</li>
+<li><strong>प्रतिसम्भिदा:</strong> धर्म, अर्थ, निरुक्ति और प्रतिभान—चार प्रकार की विश्लेषणात्मक प्रज्ञा।</li>
+<li><strong>वोहार:</strong> बोलचाल, नामकरण और व्यवहार का साधन; यहाँ मुख्यतः शब्द/ध्वनि।</li>
+<li><strong>विषय–विषय-ज्ञाता:</strong> ज्ञेय वस्तु और उसे जानने वाला ज्ञान/इन्द्रिय।</li>
+</ul>
+<h2 id="section-7">दार्शनिक टिप्पणी</h2>
+<p>चार ज्ञान क्रम से उत्पन्न होना और चार स्वतंत्र मार्ग होना एक ही बात नहीं। टीका मार्ग-कार्य की एकता और ज्ञान-क्रम की भिन्नता को अलग रखती है। इसी तरह “लोकुत्तर” का निर्णय केवल किसी शब्द के धार्मिक प्रसंग से नहीं, उसके धर्म-स्वभाव और आलम्बन-सामर्थ्य से होता है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p440">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p440–p449, अर्थात <code>[440,450)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="045-parupahara-vacibheda-cittatthiti.html"><small>← पिछला पाठ</small><span>कथावत्थु-अनुटीका — परूपहार, वाचीभेद और चित्तट्ठिति</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
