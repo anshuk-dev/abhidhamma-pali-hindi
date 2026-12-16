@@ -8,7 +8,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
-| 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 146 |
+| 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 147 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
@@ -585,7 +585,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Pañcapakaraṇa-anuṭīkā
 
-अगला स्रोत p1450; शेष अनुवाद जारी।
+अगला स्रोत p1460; शेष अनुवाद जारी।
 
 1. [धातुकथा-अनुटीका — ग्रन्थारम्भ](hindi/tika2-ap-pp/001-dhatukatha-gandharambha.md) — p0–p9।
 2. [धातुकथा-अनुटीका — मातिका और नयमुख](hindi/tika2-ap-pp/002-dhatukatha-matika-naya.md) — p10–p19।
@@ -733,3 +733,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 144. [पट्ठान-अनुटीका — निस्सय, इन्द्रिय और आहार-पच्चय](hindi/tika2-ap-pp/144-patthana-nissaya-indriya-ahara.md) — p1420–p1429।
 145. [पट्ठान-अनुटीका — पच्चनीक-उद्धार और आहार-इन्द्रिय सम्बन्ध](hindi/tika2-ap-pp/145-patthana-paccaniya-ahara-indriya.md) — p1430–p1439।
 146. [पट्ठान-अनुटीका — पच्चनीक-उद्धार का समापन और नहेतु-मूलक गणना](hindi/tika2-ap-pp/146-patthana-paccaniya-ganana-hetu.md) — p1440–p1449।
+147. [पट्ठान-अनुटीका — नहेतु-मूलक का समापन और पच्चनीक-गणना](hindi/tika2-ap-pp/147-patthana-nahetu-samapana.md) — p1450–p1459।
