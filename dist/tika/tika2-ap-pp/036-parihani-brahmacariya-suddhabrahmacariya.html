@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>कथावत्थु-अनुटीका — परिहानि-कथा-समापन और शुद्ध ब्रह्मचर्य-कथा · कथावत्थु-अनुटीका — परिहानि-कथा-समापन और शुद्ध ब्रह्मचर्य-कथा</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">कथावत्थु-अनुटीका — परिहानि-कथा-समापन और शुद्ध ब्रह्मचर्य-कथा</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>कथावत्थु-अनुटीका — परिहानि-कथा-समापन और शुद्ध ब्रह्मचर्य-कथा</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-036-parihani-brahmacariya-suddhabrahmacariya.html">संबंधित मूल पाली</a><a href="documents/036-parihani-brahmacariya-suddhabrahmacariya.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">3. सुत्त-साधन-परिहानि-कथा-वर्णन</a></li><li class="toc-h2"><a href="#section-3">3. ब्रह्मचर्य-कथा</a></li><li class="toc-h3"><a href="#section-4">1. शुद्ध ब्रह्मचर्य-कथा-वर्णन</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-7">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p340"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p340"></span>
+Ariyapuggalasaṃsandanaparihānikathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p341"></span></p>
+<h2 id="roman-section-1">3. Suttasādhanaparihānikathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p342"></span>
+Puggalapaññattiaṭṭhakathāyaṃ  ‘‘patti, phusanā’’ti ca paccakkhato adhigamo adhippetoti vuttaṃ <strong>‘‘pattabbaṃ vadatīti āha phusanāraha’’</strong>nti.</p>
+<p><span class="unit-anchor" id="roman-p343"></span>
+<strong>Katasanniṭṭhānassā</strong>ti imasmiṃ sattāhe māse utumhi antovasse vā aññaṃ ārādhessāmīti katanicchayassa.</p>
+<p><span class="unit-anchor" id="roman-p344"></span>
+Suttasādhanaparihānikathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p345"></span>
+Parihānikathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p346"></span></p>
+<h2 id="roman-section-2">3. Brahmacariyakathā</h2>
+<p><span class="unit-anchor" id="roman-p347"></span></p>
+<h2 id="roman-section-3">1. Suddhabrahmacariyakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p348"></span>
+<strong>Heṭṭhāpī</strong>ti  paranimmitavasavattidevehi heṭṭhāpi. <strong>Maggabhāvanampi na icchantīti viññāyati</strong> ‘‘idha brahmacariyavāso’’ti iminā ‘‘dvepi brahmacariyavāsā natthi devesūti upaladdhivasenā’’ti vuttattā.</p>
+<p><span class="unit-anchor" id="roman-p349"></span>
+<strong>Tassevā</strong>ti paravādino eva. <strong>Puggalavasenā</strong>ti ‘‘gihīnañceva ekaccānañca devāna’’nti evaṃ puggalavasena. <strong>Tassā</strong>ti paravādino. <strong>Paṭikkhepo na yutto</strong>ti evaṃ puggalavasena atthayojanā na yuttāti adhippāyo. Puggalādhiṭṭhānena pana katāpi atthavaṇṇanā okāsavasena paricchijjatīti nāyaṃ doso. <strong>Tassāyaṃ adhippāyo</strong>ti ayaṃ ‘‘gihīnañcevā’’tiādinā vutto tassa paravādino yadi adhippāyo, evaṃ saññāya paravādino sakavādinā samānādāyoti na niggahāraho siyā. Tenāha <strong>‘‘saka…pe… tabbo’’</strong>ti. Paṭhamaṃ pana anujānitvā pacchā paṭikkhepeneva niggahetabbatā veditabbā. Keci ‘‘yattha natthi pabbajjā, natthi tattha brahmacariyavāsoti pucchāya ekaccānaṃ manussānaṃ maggappaṭivedhaṃ sandhāya paravādino paṭikkhepo. Yadipi so devānaṃ maggappaṭilābhaṃ na icchati, sambhavantaṃ pana sabbaṃ dassetuṃ aṭṭhakathāyaṃ ‘gihīna’micceva avatvā ‘ekaccānañca devāna’nti vutta’’nti vadanti, taṃ na sundaraṃ ‘‘sandhāyā’’ti vuttattā, purimoyevattho yutto.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p340"></span>
+अरियपुग्गलसंसन्दनपरिहानिकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p341"></span></p>
+<h2 id="deva-section-1">3. सुत्तसाधनपरिहानिकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p342"></span>
+पुग्गलपञ्ञत्तिअट्ठकथायं  ‘‘पत्ति, फुसना’’ति च पच्चक्खतो अधिगमो अधिप्पेतोति वुत्तं <strong>‘‘पत्तब्बं वदतीति आह फुसनारह’’</strong>न्ति.</p>
+<p><span class="unit-anchor" id="deva-p343"></span>
+<strong>कतसन्निट्ठानस्सा</strong>ति इमस्मिं सत्ताहे मासे उतुम्हि अन्तोवस्से वा अञ्ञं आराधेस्सामीति कतनिच्छयस्स.</p>
+<p><span class="unit-anchor" id="deva-p344"></span>
+सुत्तसाधनपरिहानिकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p345"></span>
+परिहानिकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p346"></span></p>
+<h2 id="deva-section-2">3. ब्रह्मचरियकथा</h2>
+<p><span class="unit-anchor" id="deva-p347"></span></p>
+<h2 id="deva-section-3">1. सुद्धब्रह्मचरियकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p348"></span>
+<strong>हेट्ठापी</strong>ति  परनिम्मितवसवत्तिदेवेहि हेट्ठापि. <strong>मग्गभावनम्पि न इच्छन्तीति विञ्ञायति</strong> ‘‘इध ब्रह्मचरियवासो’’ति इमिना ‘‘द्वेपि ब्रह्मचरियवासा नत्थि देवेसूति उपलद्धिवसेना’’ति वुत्तत्ता.</p>
+<p><span class="unit-anchor" id="deva-p349"></span>
+<strong>तस्सेवा</strong>ति परवादिनो एव. <strong>पुग्गलवसेना</strong>ति ‘‘गिहीनञ्चेव एकच्चानञ्च देवान’’न्ति एवं पुग्गलवसेन. <strong>तस्सा</strong>ति परवादिनो. <strong>पटिक्खेपो न युत्तो</strong>ति एवं पुग्गलवसेन अत्थयोजना न युत्ताति अधिप्पायो. पुग्गलाधिट्ठानेन पन कतापि अत्थवण्णना ओकासवसेन परिच्छिज्जतीति नायं दोसो. <strong>तस्सायं अधिप्पायो</strong>ति अयं ‘‘गिहीनञ्चेवा’’तिआदिना वुत्तो तस्स परवादिनो यदि अधिप्पायो, एवं सञ्ञाय परवादिनो सकवादिना समानादायोति न निग्गहारहो सिया. तेनाह <strong>‘‘सक…पे… तब्बो’’</strong>ति. पठमं पन अनुजानित्वा पच्छा पटिक्खेपेनेव निग्गहेतब्बता वेदितब्बा. केचि ‘‘यत्थ नत्थि पब्बज्जा, नत्थि तत्थ ब्रह्मचरियवासोति पुच्छाय एकच्चानं मनुस्सानं मग्गप्पटिवेधं सन्धाय परवादिनो पटिक्खेपो. यदिपि सो देवानं मग्गप्पटिलाभं न इच्छति, सम्भवन्तं पन सब्बं दस्सेतुं अट्ठकथायं ‘गिहीन’मिच्चेव अवत्वा ‘एकच्चानञ्च देवान’न्ति वुत्त’’न्ति वदन्ति, तं न सुन्दरं ‘‘सन्धाया’’ति वुत्तत्ता, पुरिमोयेवत्थो युत्तो.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>आर्य-पुग्गल-संसन्दन-परिहानि-कथा-वर्णन समाप्त हुआ।</p>
+<h3 id="section-2">3. सुत्त-साधन-परिहानि-कथा-वर्णन</h3>
+<p>पुग्गलपञ्ञत्ति-अट्ठकथा में “प्राप्ति” और “स्पर्श” से प्रत्यक्ष उपलब्धि अभिप्रेत कही गई है। इसलिए जब कहा जाता है कि “जो प्राप्त किया जाना है, वही वह कहता है”, तो उसका अर्थ है—वह ऐसी उपलब्धि की बात कर रहा है जिसे वास्तव में अनुभव किया जा सकता है।</p>
+<p>“जिसने निश्चय कर लिया है” से उस व्यक्ति का आशय है जिसने इसी सप्ताह, महीने, ऋतु या वर्षावास के भीतर किसी दूसरे लक्ष्य को पूरा करने का दृढ़ संकल्प किया है।</p>
+<p>इस प्रकार सुत्त-साधन-परिहानि-कथा-वर्णन समाप्त हुआ और परिहानि-कथा भी पूरी हुई।</p>
+<h2 id="section-3">3. ब्रह्मचर्य-कथा</h2>
+<h3 id="section-4">1. शुद्ध ब्रह्मचर्य-कथा-वर्णन</h3>
+<p>“नीचे भी” का अर्थ है—परनिर्मितवशवर्ती देवताओं से नीचे के लोकों में भी। “वे मार्ग-भावना को भी स्वीकार नहीं करते”—यह बात इस कारण समझ में आती है कि “यहाँ ब्रह्मचर्य-वास है” इस कथन को उनकी मान्यता के अनुसार “देवताओं में ब्रह्मचर्य-वास के दोनों प्रकार नहीं हैं” ऐसा समझाया गया है।</p>
+<p>“उसी का” से केवल परवादी का अपना मत अभिप्रेत है। “व्यक्तियों के आधार पर” का अर्थ है—“गृहस्थों और कुछ देवताओं” जैसे व्यक्ति-विशेषों को आधार बनाकर।</p>
+<p>परवादी की उस व्याख्या का निषेध उचित नहीं—इसका आशय यह है कि केवल व्यक्तियों के आधार पर अर्थ जोड़ना ठीक नहीं बैठता। लेकिन यदि व्याख्या व्यक्ति को आधार बनाकर की गई हो, तब भी उसका क्षेत्र और प्रसंग से सीमित होना सम्भव है; इसलिए वह दोष नहीं बनता।</p>
+<p>अब यदि “गृहस्थों और कुछ देवताओं” आदि से परवादी का वास्तव में यही आशय हो, तो स्ववादी ने उसी आशय को स्वीकार किया है; ऐसे में परवादी को निग्रह के योग्य नहीं ठहराया जा सकता। इसलिए टीका कहती है कि पहले उस अर्थ को स्वीकार करना चाहिए और बाद में उसी के निषेध से उसे परास्त करना चाहिए।</p>
+<p>कुछ आचार्य कहते हैं कि “जहाँ प्रव्रज्या नहीं है, वहाँ ब्रह्मचर्य-वास भी नहीं”—इस प्रश्न में परवादी कुछ मनुष्यों के मार्ग-प्रतिवेध को लक्ष्य करके निषेध करता है। वे यह भी मानते हैं कि देवताओं को मार्ग-प्राप्ति नहीं होती; फिर भी सम्भव सभी स्थितियाँ दिखाने के लिए अट्ठकथा में केवल “गृहस्थों” न कहकर “कुछ देवताओं” भी कहा गया है। यह व्याख्या उचित नहीं है, क्योंकि मूल में “लक्ष्य करके” जैसा संकेत है; पहले बताई गई व्याख्या ही अधिक संगत है।</p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>पहले परिहानि-कथा के शेष दो छोटे प्रसंग पूरे किए गए हैं। फिर ब्रह्मचर्य-कथा आरम्भ होती है। टीका यह जाँचती है कि “जहाँ प्रव्रज्या नहीं, वहाँ ब्रह्मचर्य भी नहीं” जैसे कथन को व्यक्तियों के आधार पर कैसे पढ़ा जाए। लोक या व्यक्ति-आधारित व्याख्या को सीधे दोषपूर्ण नहीं मानना चाहिए; उसके आशय और सीमा को पहले स्पष्ट करना आवश्यक है।</p>
+<h2 id="section-6">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>सुत्त-साधन:</strong> सूत्र के आधार पर किसी दावे या आध्यात्मिक उपलब्धि को सिद्ध करना।</li>
+<li><strong>ब्रह्मचर्य-वास:</strong> यहाँ केवल नैतिक संयम नहीं, बल्कि उस आध्यात्मिक जीवन का निवास जिसमें प्रव्रज्या और मार्ग-साधना सम्मिलित हैं।</li>
+<li><strong>प्रतिवेध:</strong> मार्ग या सत्य का प्रत्यक्ष बोध।</li>
+<li><strong>परवादी / स्ववादी:</strong> प्रतिपक्ष का मत और अपने पक्ष का मत।</li>
+</ul>
+<h2 id="section-7">दार्शनिक टिप्पणी</h2>
+<p>“गृहस्थ” और “देवता” जैसे शब्द यहाँ पूरे अस्तित्व-वर्ग के लिए अनिवार्य निषेध नहीं बनाते। टीका यह देखती है कि कथन किस व्यक्ति-वर्ग, किस साधना-अवस्था और किस प्रसंग तक सीमित है। इसी सीमा को हटाकर पढ़ने पर ब्रह्मचर्य और मार्ग-प्राप्ति के सम्बन्ध में गलत निष्कर्ष निकल सकता है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p340">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p340–p349, अर्थात <code>[340,350)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="035-parihani-katha-ariya-puggala-sansandana.html"><small>← पिछला पाठ</small><span>कथावत्थु-अनुटीका — परिहानि-कथा और आर्य-पुग्गल-संसन्दन</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
