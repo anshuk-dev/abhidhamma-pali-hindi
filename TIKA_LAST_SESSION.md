@@ -1,9 +1,7 @@
 # Current checkpoint — 16 December 2026
-- User PAUSED the translation goal during PP144 deployment. Do not resume translation without user instruction. Current request is reader UI repair only. No automation.
-- Catalog: 456 Hindi files. Dhs 101 [0,722), Vbh 211 [0,2219), PP 144 [0,1305)/1487. Total source coverage 4246/24576 (17.28%); 20330 positions remain. Coverage is not word/work percentage. Other 6 collections unstarted.
-- PP144 144-panhavara-kusala-paccaya.md [1300,1305) saved in canonical root and private GitHub (7280102a). Next translation p1305, only after explicit resume.
-- UI: Devanagari and Roman locally rendered from identical immutable Pali ranges. Devanagari default, saved switch, keyboard tabs; external iframe removed. Explicit source **bold** rendering fixes visible stars; unique source/Hindi heading IDs.
-- Width: Small/Medium/Full buttons; Custom 50–100% in रूप-रंग; saved across reload and theme changes. Full-screen button; equal side-by-side panes on desktop, stacked phone panes. Shared theme/font controls preserved.
-- Validation: full build/check, 456 page markup audit, Tipitaka.app converter goldens (English digits retained), Chrome desktop/mobile controls, persistence and no horizontal overflow passed. Reference repo pnfo/tipitaka.app inspected; independent local transliteration implementation in scripts/pali_script.py, no added runtime dependency.
-- Publication verified: GitHub 881679e3 pushed; Cloudflare 973fc9cf-1d85-4bff-81d9-700328dc9e15 live. Six routes (catalog, earlier/newest readers, CSS/JS and Markdown) anonymous-locked and authenticated byte-identical. All 456 Hindi Tika pages updated.
-- Preserve PP122 corrections and existing textual notes. Full 9-collection scope remains unfinished and paused; Mula/Atthakatha originals and translations unchanged. Follow TIKA_PLAN.md and skills/pali-hindi-anuvad/SKILL.md on resume.
+- Tika translation goal is ACTIVE. Continue from the next safe boundary; do not redo completed files. No new automation, repo or Site.
+- All 9 original Markdown collections remain saved and immutable: 24,576 source positions.
+- Hindi currently covers 456 files and 4,246 source positions: Dhammasaṅgaṇī-mūlaṭīkā 101/722, Vibhaṅga combined 211/2,219, and Pañcapakaraṇa-mūlaṭīkā 144/1,487 with coverage `[0,1305)`.
+- Newly registered existing coherent batches 135–144 cover Paṭṭhāna-mūlaṭīkā `[1255,1305)`; no translation was repeated. Next exact source boundary is `tika-ap-pp [1305,1487)`.
+- Canonical Hindi remains `tika/hindi/<key>/`; source snapshots remain separate. English numerals 0–9 only. Meaning-first Hindi, separate भावार्थ, and only necessary terminology/commentary follow `pali-hindi-anuvad`.
+- Translation is not expert-certified. Preserve old Mūla/Aṭṭhakathā work and the shared private GitHub/Cloudflare publication workflow. Publish only on coherent batches.

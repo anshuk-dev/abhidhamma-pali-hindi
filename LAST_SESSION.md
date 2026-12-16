@@ -1,9 +1,10 @@
 # Current checkpoint — 16 December 2026
-- User PAUSED the translation goal during PP144 deployment. Do not resume translation without user instruction. Current request is shared reader UI only. No automation.
-- Catalog: 456 Hindi files. Dhs 101 [0,722), Vbh 211 [0,2219), PP 144 [0,1305)/1487. Total source coverage 4246/24576 (17.28%); 20330 positions remain. Coverage is not word/work percentage. Other 6 collections unstarted.
-- PP144 144-panhavara-kusala-paccaya.md [1300,1305) saved in canonical root and private GitHub (7280102a). Next translation p1305, only after explicit resume.
+- Tika translation goal is ACTIVE. Continue from the next safe boundary; do not redo completed files. No new automation, repo or Site.
+- All 9 original Markdown collections remain saved and immutable: 24,576 source positions.
+- Hindi currently covers 457 files and 4,259 source positions: Dhammasaṅgaṇī-mūlaṭīkā 101/722, Vibhaṅga combined 211/2,219, and Pañcapakaraṇa-mūlaṭīkā 145/1,487 with coverage `[0,1318)`.
+- Newly completed coherent batch 145 covers Paṭṭhāna-mūlaṭīkā `[1305,1318)`; next exact source boundary is `tika-ap-pp [1318,1487)`.
 - UI: Devanagari and Roman locally rendered from identical immutable Pali ranges across all translated Mūla, Aṭṭhakathā and Ṭīkā readers (157 + 894 + 456 pages). Devanagari default, saved switch, keyboard tabs; external iframe removed. Explicit source **bold** rendering fixes visible stars; unique source/Hindi heading IDs.
 - Width: Small/Medium/Full buttons; Custom 50–100% in रूप-रंग; saved across reload and theme changes. Full-screen button; equal side-by-side panes on desktop, stacked phone panes. Shared theme/font controls preserved.
 - Validation: full build/check, all 1,507 split-reader pages audited (no iframe or visible **), Tipitaka.app converter goldens (English digits retained), static link checks passed. Browser package was unavailable for this run; previous desktop/mobile controls and persistence checks remain valid. Reference repo pnfo/tipitaka.app inspected; independent local transliteration implementation in scripts/pali_script.py, no added runtime dependency.
 - Publication verified: GitHub `0563e884` pushed; Cloudflare Worker version `36a64ed8-0ebe-4adb-a1f2-27d66a97d988` live. Representative Mūla, Paṭṭhāna, Aṭṭhakathā, Ṭīkā, CSS and JS routes were anonymous-locked and authenticated byte-identical.
-- Preserve PP122 corrections and existing textual notes. Full 9-collection scope remains unfinished and paused. Follow TIKA_PLAN.md and skills/pali-hindi-anuvad/SKILL.md on resume.
+- Publication for the new batch is pending; shared private GitHub/Cloudflare workflow remains authorized. Translation is not expert-certified. Preserve old Mūla/Aṭṭhakathā work and publish only on coherent batches.

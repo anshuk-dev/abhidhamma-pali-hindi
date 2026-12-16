@@ -6,7 +6,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
 | 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
-| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 144 |
+| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 145 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
@@ -344,7 +344,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Pañcapakaraṇa-mūlaṭīkā
 
-अगला स्रोत p1305; शेष अनुवाद जारी।
+अगला स्रोत p1318; शेष अनुवाद जारी।
 
 1. [ग्रन्थारम्भ: मारों का भञ्जन और धातुकथा नाम का आशय](hindi/tika-ap-pp/001-dhatukatha-gantharambha.md) — p0–p7।
 2. [मातिका: वर्गीकरण के नय और उनके प्रवेश-द्वार](hindi/tika-ap-pp/002-dhatukatha-matika-nayamukha.md) — p8–p20।
@@ -490,3 +490,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 142. [निस्सय-वार और संसट्ठ-वार की व्याख्या](hindi/tika-ap-pp/142-nissaya-samsattha-vijatiya.md) — p1290–p1294।
 143. [संसट्ठ-वार का समापन और सम्प्रयुक्त-वार](hindi/tika-ap-pp/143-samsattha-sampayutta-patha-sodhana.md) — p1295–p1299।
 144. [प्रश्न-वार-विभंग और कुशल प्रत्यय](hindi/tika-ap-pp/144-panhavara-kusala-paccaya.md) — p1300–p1304।
+145. [प्रश्न-वार में कुशल, विपाक और उपनिस्सय](hindi/tika-ap-pp/145-panhavara-anuloma-kusala-vipaka.md) — p1305–p1317।
