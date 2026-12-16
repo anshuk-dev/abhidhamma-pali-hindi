@@ -6,7 +6,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
 | 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
-| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 85 |
+| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 86 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
@@ -344,7 +344,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Pañcapakaraṇa-mūlaṭīkā
 
-अगला स्रोत p830; शेष अनुवाद जारी।
+अगला स्रोत p840; शेष अनुवाद जारी।
 
 1. [ग्रन्थारम्भ: मारों का भञ्जन और धातुकथा नाम का आशय](hindi/tika-ap-pp/001-dhatukatha-gantharambha.md) — p0–p7।
 2. [मातिका: वर्गीकरण के नय और उनके प्रवेश-द्वार](hindi/tika-ap-pp/002-dhatukatha-matika-nayamukha.md) — p8–p20।
@@ -431,3 +431,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 83. [नियतता, इन्द्रिय, ज्ञान और नरकपाल](hindi/tika-ap-pp/083-niyama-indriya-nana-niraya.md) — p800–p809।
 84. [नरकपाल, तिर्यक्-योनि, ज्ञान और चौथा पञ्चाशक](hindi/tika-ap-pp/084-niraya-tiracchana-nana-pannasaka.md) — p810–p819।
 85. [शासन, ऋद्धि और धर्म का स्वभाव-नियम](hindi/tika-ap-pp/085-sasana-iddhi-dhamma-niyama.md) — p820–p829।
+86. [कुशलचित्त, आ-नेञ्ज और तीन कथाएँ](hindi/tika-ap-pp/086-kusala-aneñja-tisso-katha.md) — p830–p839।
