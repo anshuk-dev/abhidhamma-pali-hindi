@@ -9,7 +9,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
-| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
+| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 1 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
@@ -740,3 +740,9 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 151. [पट्ठान-अनुटीका — उपादिन्न-तिक का समापन और वितक्क-तिक](hindi/tika2-ap-pp/151-patthana-upadinna-vitakka.md) — p1490–p1499।
 152. [पट्ठान-अनुटीका — वितक्क-तिक और ग्रन्थ-समापन](hindi/tika2-ap-pp/152-patthana-vitakka-dassana-samapti.md) — p1500–p1509।
 153. [पञ्चप्रकरण-पट्ठान-अनुटीका — समापन](hindi/tika2-ap-pp/153-patthana-anutika-samapti.md) — p1510–p1510।
+
+### Abhidhammāvatāro-nāmarūpaparicchedo
+
+अगला स्रोत p10; शेष अनुवाद जारी।
+
+1. [अभिधम्मावतारो — ग्रन्थारम्भकथा](hindi/tika-abhidhammavataro-namarupaparicchedo/154-abhidhammavataro-arambha.md) — p0–p9।
