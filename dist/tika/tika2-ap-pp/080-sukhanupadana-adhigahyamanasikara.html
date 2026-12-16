@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>सुख-प्रदान, मनसिकार और पुण्य-संचय · सुख-प्रदान, मनसिकार और पुण्य-संचय</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">सुख-प्रदान, मनसिकार और पुण्य-संचय</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>सुख-प्रदान, मनसिकार और पुण्य-संचय</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-080-sukhanupadana-adhigahyamanasikara.html">संबंधित मूल पाली</a><a href="documents/080-sukhanupadana-adhigahyamanasikara.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">3. सुख-प्रदान-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-3">4. अधिग्राह्य मनसिकार-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-4">सोलहवें वर्ग का वर्णन — समापन</a></li><li class="toc-h2"><a href="#section-5">सत्रहवाँ वर्ग</a></li><li class="toc-h3"><a href="#section-6">1. अर्हत् में पुण्य-संचय है या नहीं — कथा का वर्णन</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-9">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p780"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p780"></span></p>
+<h2 id="roman-section-1">3. Sukhānuppadānakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p781"></span>
+<strong>Na tassā</strong>ti yassa taṃ anuppadissati, na tassa. Yo hi anuppadeti, yassa ca anuppadeti, tadubhayavinimuttā idha pareti adhippetā.</p>
+<p><span class="unit-anchor" id="roman-p782"></span>
+Sukhānuppadānakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p783"></span></p>
+<h2 id="roman-section-2">4. Adhigayhamanasikārakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p784"></span>
+<strong>Taṃcittatāyā</strong>ti  ettha manasikaronto yadi sabbasaṅkhāre ekato manasi karoti, yena cittena manasi karoti, sabbasaṅkhārantogadhattā tasmiṃyeva khaṇe taṃ cittaṃ manasi kātabbaṃ etassāti taṃcittatā nāma doso āpajjatīti dassento āha <strong>‘‘tadeva ārammaṇabhūta’’</strong>ntiādi. Etena tasseva tena manasikaraṇāsambhavamāha, <strong>taṃ vā</strong>tiādinā pana sasaṃvedanāvādāpattinti ayametesaṃ viseso.</p>
+<p><span class="unit-anchor" id="roman-p785"></span>
+Adhigayhamanasikārakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p786"></span>
+Soḷasamavaggavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p787"></span></p>
+<h2 id="roman-section-3">17. Sattarasamavaggo</h2>
+<p><span class="unit-anchor" id="roman-p788"></span></p>
+<h2 id="roman-section-4">1. Atthiarahatopuññūpacayakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p789"></span>
+<strong>Kiriyacittaṃ</strong>  <strong>abyākataṃ anādiyitvā</strong>ti ‘‘kiriyacittaṃ abyākata’’nti aggahetvā, dānādipavattanena dānamayādipuññattena ca gahetvāti attho.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p780"></span></p>
+<h2 id="deva-section-1">3. सुखानुप्पदानकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p781"></span>
+<strong>न तस्सा</strong>ति यस्स तं अनुप्पदिस्सति, न तस्स. यो हि अनुप्पदेति, यस्स च अनुप्पदेति, तदुभयविनिमुत्ता इध परेति अधिप्पेता.</p>
+<p><span class="unit-anchor" id="deva-p782"></span>
+सुखानुप्पदानकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p783"></span></p>
+<h2 id="deva-section-2">4. अधिगय्हमनसिकारकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p784"></span>
+<strong>तंचित्तताया</strong>ति  एत्थ मनसिकरोन्तो यदि सब्बसङ्खारे एकतो मनसि करोति, येन चित्तेन मनसि करोति, सब्बसङ्खारन्तोगधत्ता तस्मिंयेव खणे तं चित्तं मनसि कातब्बं एतस्साति तंचित्तता नाम दोसो आपज्जतीति दस्सेन्तो आह <strong>‘‘तदेव आरम्मणभूत’’</strong>न्तिआदि. एतेन तस्सेव तेन मनसिकरणासम्भवमाह, <strong>तं वा</strong>तिआदिना पन ससंवेदनावादापत्तिन्ति अयमेतेसं विसेसो.</p>
+<p><span class="unit-anchor" id="deva-p785"></span>
+अधिगय्हमनसिकारकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p786"></span>
+सोळसमवग्गवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p787"></span></p>
+<h2 id="deva-section-3">17. सत्तरसमवग्गो</h2>
+<p><span class="unit-anchor" id="deva-p788"></span></p>
+<h2 id="deva-section-4">1. अत्थिअरहतोपुञ्ञूपचयकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p789"></span>
+<strong>किरियचित्तं</strong>  <strong>अब्याकतं अनादियित्वा</strong>ति ‘‘किरियचित्तं अब्याकत’’न्ति अग्गहेत्वा, दानादिपवत्तनेन दानमयादिपुञ्ञत्तेन च गहेत्वाति अत्थो.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">3. सुख-प्रदान-कथा का वर्णन</h3>
+<p><strong>“उसके लिए नहीं”</strong>—अर्थात् उस व्यक्ति के लिए नहीं, जिसे वह सुख प्रदान करेगा। यहाँ ‘दूसरे’ से ऐसे दोनों व्यक्तियों से भिन्न व्यक्ति अभिप्रेत है—एक, जो सुख प्रदान करता है और दूसरा, जिसे सुख प्रदान किया जाता है।</p>
+<p>इस प्रकार सुख-प्रदान-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-3">4. अधिग्राह्य मनसिकार-कथा का वर्णन</h3>
+<p><strong>“उसी चित्त का होना”</strong>—यदि मनन करने वाला सभी संस्कारों को एक साथ मन में ग्रहण करता है, तो जिस चित्त से वह उनका मनन करता है, वह भी सभी संस्कारों में अन्तर्भूत होने के कारण उसी क्षण मनन का विषय बनना चाहिए। इस प्रकार ‘उसी चित्त का मनन किया जाना चाहिए’—यह दोष उत्पन्न होता है। इसे दिखाने के लिए कहा गया है—<strong>“वही आरम्मण बनने वाला...”</strong> आदि।</p>
+<p>इससे यह कहा गया है कि उसी चित्त को उसी के द्वारा मनन का विषय बनाना सम्भव नहीं है। लेकिन <strong>“या वह”</strong> आदि कथन से एक अलग दोष सामने आता है—इससे यह मानना पड़ जाएगा कि चित्त स्वयं को अनुभव करता है। यही इन दोनों कथनों का अन्तर है।</p>
+<p>इस प्रकार अधिग्राह्य मनसिकार-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-4">सोलहवें वर्ग का वर्णन — समापन</h3>
+<p>इस प्रकार सोलहवें वर्ग का वर्णन समाप्त हुआ।</p>
+<h2 id="section-5">सत्रहवाँ वर्ग</h2>
+<h3 id="section-6">1. अर्हत् में पुण्य-संचय है या नहीं — कथा का वर्णन</h3>
+<p><strong>“क्रिया-चित्त को अव्याकृत मानकर ग्रहण न करना”</strong>—इसका अर्थ है: केवल यह मानकर न चलना कि ‘क्रिया-चित्त अव्याकृत है’; बल्कि दान आदि के प्रवाह और दानमय आदि पुण्य के आधार पर इसे ग्रहण करना—ऐसा अभिप्राय है।</p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>सुख-प्रदान-कथा में देने वाले और पाने वाले दोनों से अलग व्यक्ति के लिए प्रयुक्त निषेध स्पष्ट किया गया है। मनसिकार-कथा में यह दिखाया गया है कि यदि सभी संस्कारों को एक साथ विषय बनाया जाए, तो मनन करने वाला चित्त स्वयं ही अपने विषय में आ जाएगा; इससे आत्म-अनुभव का दोष पैदा होता है। फिर सोलहवाँ वर्ग समाप्त होकर अर्हत् के पुण्य-संचय से सम्बन्धित सत्रहवाँ वर्ग आरम्भ होता है।</p>
+<h2 id="section-8">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>मनसिकार:</strong> चित्त का किसी विषय की ओर व्यवस्थित रूप से प्रवृत्त होना।</li>
+<li><strong>आरम्मण:</strong> चित्त का विषय या आलम्बन।</li>
+<li><strong>संस्कार:</strong> शर्तों से उत्पन्न निर्मित धर्मों का व्यापक वर्ग।</li>
+<li><strong>क्रिया-चित्त:</strong> ऐसा चित्त जो कुशल या अकुशल फल उत्पन्न करने वाला नहीं, केवल कार्य-प्रवाह में सक्रिय है।</li>
+<li><strong>अव्याकृत:</strong> जिसे कुशल या अकुशल के रूप में निर्धारित नहीं किया जाता।</li>
+<li><strong>पुण्य-संचय:</strong> दान आदि से सम्बन्धित कुशल कर्म-सामर्थ्य का संचय।</li>
+</ul>
+<h2 id="section-9">दार्शनिक टिप्पणी</h2>
+<p>मनसिकार के प्रसंग में टीका आत्म-चेतना के सामान्य मनोवैज्ञानिक अर्थ की चर्चा नहीं कर रही, बल्कि यह जाँच रही है कि एक ही क्षण में विषय और विषय-ग्रहण करने वाला चित्त एक ही कैसे हो सकता है। इसी कारण ‘स्वयं को अनुभव करने’ का दोष तर्कगत आपत्ति के रूप में सामने आता है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p780">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p780–p789, अर्थात <code>[780,790)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="079-asanjnasattva-karmopacaya.html"><small>← पिछला पाठ</small><span>असंज्ञसत्त्व और कर्मोपचय</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
