@@ -89,16 +89,32 @@ def build_tika(out):
             provenance = next(p for p in paragraphs if p.startswith('स्रोत: ') and 'SHA-256' in p)
             paragraphs.remove(provenance)
             rendered, headings = render('\n\n'.join(paragraphs), mapping)
+            original_part = source_part(source, start, end, ch['title'])
+            pali_rendered = render(re.sub(r'^# [^\n]+\n', '', original_part, count=1))[0]
             links = ('<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a>'
                      f'<a href="{pali_page}">संबंधित मूल पाली</a>'
                      f'<a href="documents/{src.name}" download>हिंदी Markdown</a></nav>')
             previous = (Path(b['hindi'][index - 1]['file']).stem + '.html', b['hindi'][index - 1]['title']) if index else None
             following = (Path(b['hindi'][index + 1]['file']).stem + '.html', b['hindi'][index + 1]['title']) if index + 1 < len(b['hindi']) else None
-            body = links + theme.contents(headings) + '<article class="reading">' + rendered + '</article>'
+            deva_url = f'https://tipitaka.app/deva/{key}#p{start}'
+            parallel = ('<section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ">'
+                        '<div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2>'
+                        '<div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" '
+                        f'data-devanagari-url="{html.escape(deva_url, quote=True)}">'
+                        '<button type="button" role="tab" aria-selected="true" data-pali-view="roman" class="is-selected">रोमन</button>'
+                        '<button type="button" role="tab" aria-selected="false" data-pali-view="devanagari">देवनागरी</button>'
+                        '</div></div>'
+                        f'<div class="pali-view pali-roman">{pali_rendered}</div>'
+                        '<div class="pali-view pali-devanagari" hidden>'
+                        f'<iframe title="Tipitaka.app देवनागरी पाली स्रोत" data-src="{html.escape(deva_url, quote=True)}" loading="lazy"></iframe>'
+                        f'<p class="pali-external-note"><a href="{html.escape(deva_url, quote=True)}" target="_blank" rel="noopener">Tipitaka.app पर देवनागरी पाठ खोलें</a></p>'
+                        '</div></div><div class="parallel-pane parallel-translation">'
+                        '<div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div>'
+                        f'<article class="reading">{rendered}</article></div></section>')
+            body = links + theme.contents(headings) + parallel
             body += '<details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary>' + render(provenance, mapping)[0] + '</details>'
             body += theme.chapter_nav(previous, following, ('index.html', title + ' की पाठ-सूची'))
             (folder / page).write_text(shell(out, folder, key, ch['title'], body))
-            original_part = source_part(source, start, end, ch['title'])
             (docs / pali_name).write_text(original_part)
             pali_body = ('<nav class="reading-nav" aria-label="मूल और अनुवाद"><a href="index.html">पाठ-सूची</a>'
                          f'<a href="{page}">हिंदी अनुवाद</a><a href="documents/{pali_name}" download>पाली Markdown</a>'

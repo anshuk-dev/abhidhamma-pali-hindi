@@ -13,6 +13,23 @@
   const smooth = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
   const page = location.pathname.split('/').pop();
 
+  // In Tika readers, switch the left source pane between local Roman Pali and
+  // Tipitaka.app's Devanagari view. The iframe is lazy-loaded on first use.
+  document.querySelectorAll('.pali-switch').forEach(switcher => {
+    const buttons = [...switcher.querySelectorAll('[data-pali-view]')];
+    const pane = switcher.closest('.parallel-source');
+    const roman = pane?.querySelector('.pali-roman');
+    const devanagari = pane?.querySelector('.pali-devanagari');
+    const frame = devanagari?.querySelector('iframe[data-src]');
+    buttons.forEach(button => button.addEventListener('click', () => {
+      const selected = button.dataset.paliView === 'devanagari';
+      buttons.forEach(item => { item.setAttribute('aria-selected', String(item === button)); item.classList.toggle('is-selected', item === button); });
+      if (roman) roman.hidden = selected;
+      if (devanagari) devanagari.hidden = !selected;
+      if (selected && frame && !frame.src) frame.src = frame.dataset.src;
+    }));
+  });
+
   // Appearance preferences are shared by the library, Mūla and commentary readers.
   const themeChoice = document.getElementById('theme-choice');
   const fontChoice = document.getElementById('font-choice');
