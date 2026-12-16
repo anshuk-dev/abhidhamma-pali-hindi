@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>दिव्यचक्षु और यथाकर्मोपगतज्ञान · दिव्यचक्षु और यथाकर्मोपगतज्ञान</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">दिव्यचक्षु और यथाकर्मोपगतज्ञान</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>दिव्यचक्षु और यथाकर्मोपगतज्ञान</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-044-dibbacakkhu-yathakamma-nana.html">संबंधित मूल पाली</a><a href="documents/044-dibbacakkhu-yathakamma-nana.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">अट्ठमक की इन्द्रिय-कथा का समापन</a></li><li class="toc-h2"><a href="#section-3">7. दिव्यचक्षु-कथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-4">9. यथाकर्मोपगतज्ञान-कथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-5">10. संवर-कथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">अट्ठमक की इन्द्रिय-कथा का समापन</h3>
+<p>अट्ठमक की इन्द्रिय-कथा की व्याख्या समाप्त हुई।</p>
+<h2 id="section-3">7. दिव्यचक्षु-कथा की व्याख्या</h2>
+<p>“धर्म से समर्थित”—इसका अर्थ है कि किसी आधारभूत शक्ति के कारण वह अपने विषय और अपने ज्ञान-क्षेत्र में सामान्य चक्षु से अधिक विशिष्ट हो जाता है।</p>
+<p>“केवल उतना ही”—इसका अर्थ है कि धर्म से समर्थित होने पर भी पहले वाला मांसचक्षु मात्र ही धर्म से समर्थित नहीं हो जाता।</p>
+<p>“दृष्टि-क्षेत्र में न आया हुआ”—अर्थात् वह स्थान मांसचक्षु की ग्रहण-सीमा में नहीं आया।</p>
+<p>यहाँ विषय के वैभव और ज्ञान-क्षेत्र की असमानता को ही विषय की विशेषता बताकर समझाया गया है। “जिस प्रकार का विषय मांसचक्षु का है” कहने से विषय का अलग प्रकार दिखाना अभिप्रेत नहीं; बल्कि यह दिखाना है कि जिस प्रकार के रूप-विषय में विशेष वैभव और ज्ञान-क्षेत्र होते हैं, उसी प्रकार का विषय यहाँ अभिप्रेत है। या फिर समान विषय में भी वैभव और ज्ञान-क्षेत्र की विशेषता ही उसका अन्तर बनाती है।</p>
+<p>“वह यह नहीं मानता कि मांसचक्षु ही दिव्यचक्षु है”—धर्म से समर्थित अवस्था में वह पहले वाले मांसचक्षु को ही दिव्यचक्षु नहीं मानता—यह इसका आशय है।</p>
+<p>“मांसचक्षु की उत्पत्ति मार्ग है”—यह केवल मांसचक्षु के आधारभूत कारण को दिखाने के लिए कहा गया है; इससे यह सिद्ध करना अभिप्रेत नहीं कि वह अनधिगृहीत या कर्म से असम्बद्ध है।</p>
+<p>“रूपावचर धर्म”—उसकी मान्यता है कि रूपावचर ध्यान के कारण उत्पन्न हुए महाभूत रूपावचर कहलाते हैं। “अरूपावचर धर्म” के विषय में भी यही पद्धति समझनी चाहिए।</p>
+<p>वह इस बात का निषेध करता है कि अरूपावचर क्षण में रूपावचर चित्त भी उसी क्षण उपस्थित हो। आशय यह है कि एक ही क्षण में कोई वस्तु रूपावचर होकर फिर अरूपावचर नहीं बन जाती।</p>
+<p>यद्यपि वह धर्म से समर्थित दिव्यचक्षु को प्रज्ञाचक्षु नहीं मानता, फिर भी यदि कोई तीन चक्षुओं को धर्म-समर्थन से अलग-अलग चक्षु कहे, तो उसके मत में ऐसा निष्कर्ष निकल सकता है—टीका इसी सम्भावना को दिखाती है।</p>
+<p>इस प्रकार दिव्यचक्षु-कथा की व्याख्या समाप्त हुई।</p>
+<h2 id="section-4">9. यथाकर्मोपगतज्ञान-कथा की व्याख्या</h2>
+<p>“दिव्यचक्षु से कर्मानुसार गति प्राप्त प्राणियों को जानता है”—यहाँ करण-निर्देश यथाकर्मोपगतज्ञान के सहायक आधार, अर्थात् दिव्यचक्षु, के लिए है; स्वयं उस ज्ञान के जानने वाले कार्य के लिए नहीं।</p>
+<p>प्रतिपक्षी करण-निर्देश को उसी ज्ञान के कार्य पर लागू मानता है; इसलिए कहा गया है—“अयोनिसो ग्रहण करके।”</p>
+<p>“यथाकर्मोपगतज्ञान ही दिव्यचक्षु है”—इस मान्यता का अर्थ यह होना चाहिए कि दिव्यचक्षु ही यथाकर्मोपगतज्ञान है। यहाँ “ही” शब्द अपने स्थान पर नहीं है; उसे दिव्यचक्षु-शब्द के बाद जोड़कर पढ़ना चाहिए।</p>
+<p>इस “ही” का प्रयोजन यह निषेध करना है कि यथाकर्मोपगतज्ञान दिव्यचक्षु से अर्थतः अलग कोई तीसरी वस्तु है। वास्तव में यथाकर्मोपगतज्ञान को दिव्यचक्षु से अलग मानना उचित नहीं।</p>
+<p>इस प्रकार यथाकर्मोपगतज्ञान-कथा की व्याख्या समाप्त हुई।</p>
+<h2 id="section-5">10. संवर-कथा की व्याख्या</h2>
+<p>अब इन्द्रिय-संवर और उससे सम्बन्धित नियंत्रण की अगली चर्चा आरम्भ होती है।</p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>यह अंश दिव्यचक्षु को मांसचक्षु से अलग उसके विषय-क्षेत्र और धर्म-समर्थन के आधार पर समझाता है। दिव्यचक्षु, प्रज्ञाचक्षु और रूपावचर-अरूपावचर अवस्थाओं को एक ही क्षण या एक ही सत्ता मानने से उत्पन्न भ्रमों को स्पष्ट किया गया है। यथाकर्मोपगतज्ञान के विषय में करण-निर्देश का सम्बन्ध दिव्यचक्षु से है, ज्ञान-कार्य से नहीं। अन्त में संवर-कथा का आरम्भ होता है।</p>
+<h2 id="section-7">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>दिव्यचक्षु:</strong> सामान्य मांसचक्षु से परे सूक्ष्म रूपों और गतियों को जानने की विशिष्ट क्षमता।</li>
+<li><strong>धर्म-समर्थित:</strong> किसी आधारभूत धर्म या शक्ति से विशेष कार्य में समर्थ हुआ।</li>
+<li><strong>यथाकर्मोपगतज्ञान:</strong> प्राणियों की कर्मानुसार गति को जानने वाला ज्ञान।</li>
+<li><strong>संवर:</strong> इन्द्रियों और चित्त को अनुचित विषय-प्रवृत्ति से रोकना।</li>
+</ul>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-pp">Tipitaka.app</a>। मूल: <a href="../originals/03-tika-ap-pp.md#p410">सहेजी गई पाली</a>। स्रोत-सीमा: p410–p419, अर्थात <code>[410,420)</code>।
+स्रोत SHA-256: <code>0a569a48341c394ea78333f952aa1242707065735fecad63ffa5a1edc013e205</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="043-ariya-vimuccamana-atthamaka.html"><small>← पिछला पाठ</small><span>आर्यन्तिक, विमुच्यमान और अट्ठमक-कथा</span></a><a class="up" href="index.html">पञ्चप्रकरण-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
