@@ -46,6 +46,8 @@
   --font-text: "Noto Serif Devanagari", "Kohinoor Devanagari", "Nirmala UI", "Devanagari Sangam MN", Georgia, serif;
   --font-ui: "Noto Sans Devanagari", "Kohinoor Devanagari", "Nirmala UI", system-ui, sans-serif;
   --reading-size: 20px;
+  --source-surface: var(--surface);
+  --translation-surface: var(--surface);
   --measure: 50rem;
   --gutter: 1.5rem;
 }
@@ -440,6 +442,8 @@ main > .start-reading { margin: 0 0 2.5rem; }
 .reading { font-family: var(--font-text); font-size: var(--reading-size); line-height: 1.9; overflow-wrap: break-word; }
 .parallel-reader { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1px; margin: 1rem 0 0; background: var(--line); border: 1px solid var(--line); }
 .parallel-pane { min-width: 0; padding: clamp(1rem, 2.5vw, 2rem); background: var(--surface); }
+.parallel-source { background: var(--source-surface); }
+.parallel-translation { background: var(--translation-surface); }
 .parallel-source { background: var(--sunken); }
 .parallel-pane-head { display: flex; align-items: center; justify-content: space-between; gap: .8rem; margin: 0 0 1rem; padding-bottom: .7rem; border-bottom: 1px solid var(--line); }
 .parallel-pane-head h2 { margin: 0; color: var(--ink); font-size: 1.05rem; }

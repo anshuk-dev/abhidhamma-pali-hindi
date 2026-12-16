@@ -75,6 +75,8 @@
   const themeChoice = document.getElementById('theme-choice');
   const fontChoice = document.getElementById('font-choice');
   const accentChoice = document.getElementById('accent-choice');
+  const sourcePaneChoice = document.getElementById('source-pane-color');
+  const translationPaneChoice = document.getElementById('translation-pane-color');
   const systemDark = matchMedia('(prefers-color-scheme: dark)');
   const darkThemes = new Set([...themeChoice?.options || []].filter(option => option.dataset.mode === 'dark').map(option => option.value));
   const syncAppearance = () => {
@@ -96,6 +98,21 @@
     save(key, select.value);
     syncAppearance();
   });
+  const paneColors = {
+    source: { default: '', slate: '#eef3f6', sand: '#f5efe2', sage: '#edf4ef', lavender: '#f1eff8' },
+    translation: { default: '', cream: '#fbf5e8', blue: '#eef5fa', peach: '#fbf0eb', mint: '#edf7f2' },
+  };
+  const applyPaneColor = (which, value) => {
+    const varName = which === 'source' ? '--source-surface' : '--translation-surface';
+    root.style.setProperty(varName, paneColors[which][value] || '');
+    save(`abhidhamma-${which}-pane-color`, value);
+  };
+  for (const [select, which] of [[sourcePaneChoice, 'source'], [translationPaneChoice, 'translation']]) {
+    const value = read(`abhidhamma-${which}-pane-color`) || 'default';
+    if (select) select.value = value;
+    applyPaneColor(which, value);
+    select?.addEventListener('change', () => applyPaneColor(which, select.value));
+  }
 
   // Reading size: shared across books, applied to the reading column only.
   // Without a saved size the stylesheet decides (smaller on phones).
@@ -126,6 +143,12 @@
     save('abhidhamma-theme', 'system');
     save('abhidhamma-font', 'serif');
     save('abhidhamma-accent', 'default');
+    save('abhidhamma-source-pane-color', 'default');
+    save('abhidhamma-translation-pane-color', 'default');
+    applyPaneColor('source', 'default');
+    applyPaneColor('translation', 'default');
+    if (sourcePaneChoice) sourcePaneChoice.value = 'default';
+    if (translationPaneChoice) translationPaneChoice.value = 'default';
     save('abhidhamma-font-size', '0');
     size = null;
     setSize();
