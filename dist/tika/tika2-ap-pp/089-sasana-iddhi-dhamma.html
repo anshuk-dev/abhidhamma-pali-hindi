@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>शासन, ऋद्धि और धर्म · शासन, ऋद्धि और धर्म</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">शासन, ऋद्धि और धर्म</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>शासन, ऋद्धि और धर्म</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-089-sasana-iddhi-dhamma.html">संबंधित मूल पाली</a><a href="documents/089-sasana-iddhi-dhamma.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">चौथा पञ्चाशक — समापन</a></li><li class="toc-h2"><a href="#section-3">इक्कीसवाँ वर्ग</a></li><li class="toc-h3"><a href="#section-4">1. शासन-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-5">4. ऋद्धि-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-6">7. धर्म-कथा का वर्णन</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-9">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p870"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p870"></span>
+Catuttho paṇṇāsako samatto.</p>
+<p><span class="unit-anchor" id="roman-p871"></span></p>
+<h2 id="roman-section-1">21. Ekavīsatimavaggo</h2>
+<p><span class="unit-anchor" id="roman-p872"></span></p>
+<h2 id="roman-section-2">1. Sāsanakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p873"></span>
+<strong>Samudāyā</strong>ti  ‘‘sāsanaṃ navaṃ kata’’ntiādinā pucchāvasena pavattā vacanasamudāyā. <strong>Ekadesāna</strong>nti tadavayavānaṃ. ‘‘Tīsupi pucchāsū’’ti evaṃ <strong>adhikaraṇabhāvena vuttā</strong>.</p>
+<p><span class="unit-anchor" id="roman-p874"></span>
+Sāsanakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p875"></span></p>
+<h2 id="roman-section-3">4. Iddhikathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p876"></span>
+<strong>Adhippāyavasenā</strong>ti tathā tathā adhimuccanādhippāyavasena.</p>
+<p><span class="unit-anchor" id="roman-p877"></span>
+Iddhikathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p878"></span></p>
+<h2 id="roman-section-4">7. Dhammakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p879"></span>
+Rūpasabhāvo rūpaṭṭhoti āha <strong>‘‘rūpaṭṭho nāma koci rūpato añño natthī’’</strong>ti. Yaṃ pana yato aññaṃ, na taṃ taṃsabhāvanti āha <strong>‘‘rūpaṭṭhato aññaṃ rūpañca na hotī’’</strong>ti, rūpameva na hotīti attho. Etena byatirekato tamatthaṃ sādheti. <strong>Tasmā</strong>ti yasmā rūpato añño rūpaṭṭho natthi, rūpaṭṭhato ca aññaṃ rūpaṃ, tasmā <strong>rūpaṃ rūpameva</strong> rūpasabhāvamevāti  <strong>eva</strong>-kārena nivattitaṃ dasseti <strong>‘‘na vedanādisabhāva’’</strong>nti. <strong>Adhippāyenā</strong>ti rūparūpaṭṭhānaṃ anaññattādhippāyena. <strong>Aññathā</strong>ti tesaṃ aññatte rūpaṭṭhena niyamena rūpaṃ niyatanti vattabbanti yojanā. <strong>Dassitoyeva hoti</strong> atthato āpannattā. Na hi abhinne vatthusmiṃ pariyāyantarabhedaṃ karoti. <strong>Aññatta</strong>nti rūpasabhāvānaṃ rūparūpaṭṭhānañca. Sasāminiddesasiddhābhedā ‘‘silāputtakassa sarīra’’nti  viya, kappanāmattato cāyaṃ bhedo, na paramatthatoti āha <strong>‘‘gahetvā viya pavatto’’</strong>ti. <strong>Vedanādīhi nānattamevā</strong>ti vedanādīhi aññattameva. <strong>So sabhāvo</strong>ti so rūpasabhāvo. <strong>Nānattasaññāpanattha</strong>nti rūpassa sabhāvo, na vedanādīnanti evaṃ bhedassa ñāpanatthaṃ. <strong>Tañca vacana</strong>nti ‘‘rūpaṃ rūpaṭṭhena na niyata’’nti vacanaṃ. <strong>Vuttappakārenā</strong>ti ‘‘rūpaṭṭhato aññassa rūpassa abhāvā’’tiādinā vuttākārena. Yadi sadosaṃ, atha kasmā paṭijānātīti yojanā.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p870"></span>
+चतुत्थो पण्णासको समत्तो.</p>
+<p><span class="unit-anchor" id="deva-p871"></span></p>
+<h2 id="deva-section-1">21. एकवीसतिमवग्गो</h2>
+<p><span class="unit-anchor" id="deva-p872"></span></p>
+<h2 id="deva-section-2">1. सासनकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p873"></span>
+<strong>समुदाया</strong>ति  ‘‘सासनं नवं कत’’न्तिआदिना पुच्छावसेन पवत्ता वचनसमुदाया. <strong>एकदेसान</strong>न्ति तदवयवानं. ‘‘तीसुपि पुच्छासू’’ति एवं <strong>अधिकरणभावेन वुत्ता</strong>.</p>
+<p><span class="unit-anchor" id="deva-p874"></span>
+सासनकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p875"></span></p>
+<h2 id="deva-section-3">4. इद्धिकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p876"></span>
+<strong>अधिप्पायवसेना</strong>ति तथा तथा अधिमुच्चनाधिप्पायवसेन.</p>
+<p><span class="unit-anchor" id="deva-p877"></span>
+इद्धिकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p878"></span></p>
+<h2 id="deva-section-4">7. धम्मकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p879"></span>
+रूपसभावो रूपट्ठोति आह <strong>‘‘रूपट्ठो नाम कोचि रूपतो अञ्ञो नत्थी’’</strong>ति. यं पन यतो अञ्ञं, न तं तंसभावन्ति आह <strong>‘‘रूपट्ठतो अञ्ञं रूपञ्च न होती’’</strong>ति, रूपमेव न होतीति अत्थो. एतेन ब्यतिरेकतो तमत्थं साधेति. <strong>तस्मा</strong>ति यस्मा रूपतो अञ्ञो रूपट्ठो नत्थि, रूपट्ठतो च अञ्ञं रूपं, तस्मा <strong>रूपं रूपमेव</strong> रूपसभावमेवाति  <strong>एव</strong>-कारेन निवत्तितं दस्सेति <strong>‘‘न वेदनादिसभाव’’</strong>न्ति. <strong>अधिप्पायेना</strong>ति रूपरूपट्ठानं अनञ्ञत्ताधिप्पायेन. <strong>अञ्ञथा</strong>ति तेसं अञ्ञत्ते रूपट्ठेन नियमेन रूपं नियतन्ति वत्तब्बन्ति योजना. <strong>दस्सितोयेव होति</strong> अत्थतो आपन्नत्ता. न हि अभिन्ने वत्थुस्मिं परियायन्तरभेदं करोति. <strong>अञ्ञत्त</strong>न्ति रूपसभावानं रूपरूपट्ठानञ्च. ससामिनिद्देससिद्धाभेदा ‘‘सिलापुत्तकस्स सरीर’’न्ति  विय, कप्पनामत्ततो चायं भेदो, न परमत्थतोति आह <strong>‘‘गहेत्वा विय पवत्तो’’</strong>ति. <strong>वेदनादीहि नानत्तमेवा</strong>ति वेदनादीहि अञ्ञत्तमेव. <strong>सो सभावो</strong>ति सो रूपसभावो. <strong>नानत्तसञ्ञापनत्थ</strong>न्ति रूपस्स सभावो, न वेदनादीनन्ति एवं भेदस्स ञापनत्थं. <strong>तञ्च वचन</strong>न्ति ‘‘रूपं रूपट्ठेन न नियत’’न्ति वचनं. <strong>वुत्तप्पकारेना</strong>ति ‘‘रूपट्ठतो अञ्ञस्स रूपस्स अभावा’’तिआदिना वुत्ताकारेन. यदि सदोसं, अथ कस्मा पटिजानातीति योजना.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">चौथा पञ्चाशक — समापन</h3>
+<p>इस प्रकार चौथा पञ्चाशक समाप्त हुआ।</p>
+<h2 id="section-3">इक्कीसवाँ वर्ग</h2>
+<h3 id="section-4">1. शासन-कथा का वर्णन</h3>
+<p><strong>“समुदाय”</strong> से उन वाक्य-समूहों का अभिप्राय है जो “शासन नया बनाया गया है” आदि प्रश्नों के रूप में प्रवृत्त होते हैं। <strong>“एकदेश”</strong> से उनके अवयवों का निर्देश है। “तीनों प्रश्नों में”—यहाँ इन पदों को अधिकरण के रूप में कहा गया है।</p>
+<p>इस प्रकार शासन-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-5">4. ऋद्धि-कथा का वर्णन</h3>
+<p><strong>“अभिप्राय के आधार पर”</strong>—अर्थात् किसी वस्तु को बार-बार दृढ़ निश्चय से ग्रहण करने के अभिप्राय के अनुसार।</p>
+<p>इस प्रकार ऋद्धि-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-6">7. धर्म-कथा का वर्णन</h3>
+<p>रूप का स्वभाव ही ‘रूपत्व’ है। इसलिए कहा गया है—<strong>“रूपत्व नाम का रूप से भिन्न कोई पदार्थ नहीं है।”</strong></p>
+<p>जो किसी वस्तु से भिन्न है, वह उस वस्तु का स्वभाव नहीं होता; इसलिए कहा गया है—<strong>“रूपत्व से भिन्न कोई रूप भी नहीं है।”</strong> इसका अर्थ है कि वह रूप ही नहीं है। इस प्रकार व्यतिरेक के द्वारा यह अर्थ सिद्ध किया गया है।</p>
+<p><strong>“इसलिए”</strong>—क्योंकि रूप से भिन्न कोई रूपत्व नहीं है और रूपत्व से भिन्न कोई रूप नहीं है; अतः <strong>“रूप रूप ही है”</strong>—इस कथन में ‘ही’ शब्द यह निषेध करता है कि रूप वेदना आदि का स्वभाव हो।</p>
+<p><strong>“अभिप्राय से”</strong>—रूप और ‘रूपत्व’ की अभिन्नता के अभिप्राय से। <strong>“अन्यथा”</strong>—यदि दोनों को भिन्न माना जाए, तो कहना पड़ेगा कि रूपत्व के कारण रूप निश्चित रूप से रूप है। यह अर्थ तो पहले ही सिद्ध हो जाता है, क्योंकि वस्तु अभिन्न होने पर केवल पर्यायों का भेद नहीं बनाया जा सकता।</p>
+<p><strong>“भिन्नता”</strong> से रूप के स्वभाव और रूपत्व की भिन्नता अभिप्रेत है। “शिलापुत्र के शरीर” जैसे स्वामित्व-सूचक प्रयोग में जो भेद दिखता है, वह केवल कल्पना से है, परमार्थ से नहीं। इसलिए कहा गया है—<strong>“मानो ग्रहण करके प्रवृत्त होता है।”</strong></p>
+<p><strong>“वेदना आदि से ही भिन्नता”</strong>—अर्थात् वेदना आदि से उसका भिन्न होना ही। <strong>“वह स्वभाव”</strong>—वह रूप का स्वभाव है। <strong>“भिन्नता का बोध कराने के लिए”</strong>—यह बताने के लिए कि स्वभाव रूप का है, वेदना आदि का नहीं।</p>
+<p>और <strong>“रूप रूपत्व से निश्चित नहीं है”</strong>—यह वचन भी पहले बताए गए ढंग से समझना चाहिए, अर्थात् “रूपत्व से भिन्न रूप का अभाव” आदि तर्क के आधार पर। यदि यह कथन दोषपूर्ण है, तो फिर उसे स्वीकार क्यों किया गया—यह प्रश्न आगे विचारणीय है।</p>
+<p>इस प्रकार धर्म-कथा का वर्णन समाप्त हुआ।</p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>शासन-कथा में प्रश्नों और उनके अवयवों की रचना स्पष्ट की गई है। ऋद्धि-कथा में अभिप्राय और दृढ़ मानसिक ग्रहण की भूमिका बताई गई है। धर्म-कथा रूप और रूपत्व के सम्बन्ध का सूक्ष्म विश्लेषण करती है: रूप का स्वभाव रूप से अलग कोई वस्तु नहीं, और रूप वेदना आदि का स्वभाव भी नहीं है।</p>
+<h2 id="section-8">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>शासन:</strong> बुद्ध-वचन या शिक्षण-परम्परा।</li>
+<li><strong>अधिकरण:</strong> जिस आधार या प्रसंग में कथन स्थित हो।</li>
+<li><strong>ऋद्धि:</strong> विशेष मानसिक या आध्यात्मिक सामर्थ्य।</li>
+<li><strong>रूपत्व:</strong> रूप का अपना स्वभाव या ‘रूप होने’ का पक्ष।</li>
+<li><strong>परमार्थ:</strong> वस्तु का वास्तविक, विश्लेषणातीत स्वरूप।</li>
+<li><strong>व्यतिरेक:</strong> किसी वस्तु से भिन्नता के आधार पर निष्कर्ष निकालना।</li>
+</ul>
+<h2 id="section-9">दार्शनिक टिप्पणी</h2>
+<p>रूप और रूपत्व का भेद यहाँ दो स्वतंत्र पदार्थों का भेद नहीं है। यह नाम और स्वभाव के स्तर पर किया गया विश्लेषण है; परमार्थतः रूप का स्वभाव रूप से अलग नहीं माना गया।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p870">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p870–p879, अर्थात <code>[870,880)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="088-narakapal-tiryak-jnana.html"><small>← पिछला पाठ</small><span>नरकपाल, तिर्यक् और ज्ञान</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
