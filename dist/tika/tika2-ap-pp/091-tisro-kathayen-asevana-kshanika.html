@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>तीन कथाएँ, आसेवन-प्रत्यय और क्षणिकता · तीन कथाएँ, आसेवन-प्रत्यय और क्षणिकता</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">तीन कथाएँ, आसेवन-प्रत्यय और क्षणिकता</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>तीन कथाएँ, आसेवन-प्रत्यय और क्षणिकता</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-091-tisro-kathayen-asevana-kshanika.html">संबंधित मूल पाली</a><a href="documents/091-tisro-kathayen-asevana-kshanika.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">5–7. तीन कथाओं का वर्णन</a></li><li class="toc-h3"><a href="#section-3">9. आसेवन-प्रत्यय-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-4">10. क्षणिक-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-5">बाईसवें वर्ग का वर्णन — समापन</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-8">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p890"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p890"></span></p>
+<h2 id="roman-section-1">5-7. Tissopikathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p891"></span>
+Arahattappattipi gabbheyeva atthīti maññati. Sattavassikā hi sopākasāmaṇerādayo arahattaṃ pattā. Sattavassikopi gabbho atthīti paravādino adhippāyo. Ākāsena gacchanto viya supinaṃ <strong>ākāsasupinaṃ</strong>. Taṃ abhiññānibbattaṃ maññatīti nidassanaṃ katvā dassento āha <strong>‘‘ākāsagamanādiabhiññā viyā’’</strong>ti. Heṭṭhimānaṃ catunnaṃ vā maggānaṃ adhigamena dhammābhisamayo aggaphalādhigamena arahattappatti ca supine atthīti maññatīti yojanā.</p>
+<p><span class="unit-anchor" id="roman-p892"></span>
+Tissopikathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p893"></span></p>
+<h2 id="roman-section-2">9. Āsevanapaccayakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p894"></span>
+<strong>Bījaṃ catumadhurabhāvaṃ na gaṇhātī</strong>ti idaṃ sakasamayavasena vuttaṃ, parasamaye pana rūpadhammāpi arūpadhammehi samānakkhaṇā eva icchitā. Tenevāha <strong>‘‘sabbe dhammā khaṇikā’’</strong>ti. Khaṇikattepi vā acetanesupi anindriyabaddharūpesu bhāvanāviseso labbhati, kimaṅgaṃ pana sacetanesūti dassetuṃ <strong>‘‘yathā bījaṃ catumadhurabhāvaṃ na gaṇhātī’’</strong>ti nidassananti daṭṭhabbaṃ. <strong>Āsevento nāma koci dhammo natthi</strong> ittaratāya anavaṭṭhānatoti adhippāyo. Ittarakhaṇatāya eva pana āsevanaṃ labbhati. Kusalādibhāvena hi attasadisassa payogena karaṇīyassa  punappunaṃ karaṇappavattanaṃ attasadisatāpādanaṃ vāsanaṃ vā āsevanaṃ pure paricitagantho viya pacchimassāti.</p>
+<p><span class="unit-anchor" id="roman-p895"></span>
+Āsevanapaccayakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p896"></span></p>
+<h2 id="roman-section-3">10. Khaṇikakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p897"></span>
+<strong>Pathaviyādirūpesū</strong>ti  anekakalāpasamudāyabhūtesu sasambhārapathavīādirūpesu. Tattha hi kesuci purimuppannesu ṭhitesu kesañci tadaññesaṃ uppādo, tato purimantaruppannānaṃ kesañci nirodho hoti ekekakalāparūpesu samānuppādanirodhattā tesaṃ. <strong>Evaṃ patiṭṭhāna</strong>nti evaṃ vuttappakārena asamānuppādanirodhena pabandhena patiṭṭhānapavattīti attho. Sā panāyaṃ yathāvuttā pavatti kasmā rūpasantatiyā evāti āha <strong>‘‘na hi rūpāna’’</strong>ntiādi. Tassattho – yadi sabbe saṅkhatadhammā samānakkhaṇā, tathā sati arūpasantatiyā viya rūpasantatiyāpi anantarādipaccayena vidhinā pavatti siyā, na cetaṃ atthi. Yadi siyā, cittakkhaṇe cittakkhaṇe pathavīādīnaṃ uppādanirodhehi bhavitabbanti.</p>
+<p><span class="unit-anchor" id="roman-p898"></span>
+Khaṇikakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p899"></span>
+Bāvīsatimavaggavaṇṇanā niṭṭhitā.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p890"></span></p>
+<h2 id="deva-section-1">5-7. तिस्सोपिकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p891"></span>
+अरहत्तप्पत्तिपि गब्भेयेव अत्थीति मञ्ञति. सत्तवस्सिका हि सोपाकसामणेरादयो अरहत्तं पत्ता. सत्तवस्सिकोपि गब्भो अत्थीति परवादिनो अधिप्पायो. आकासेन गच्छन्तो विय सुपिनं <strong>आकाससुपिनं</strong>. तं अभिञ्ञानिब्बत्तं मञ्ञतीति निदस्सनं कत्वा दस्सेन्तो आह <strong>‘‘आकासगमनादिअभिञ्ञा विया’’</strong>ति. हेट्ठिमानं चतुन्नं वा मग्गानं अधिगमेन धम्माभिसमयो अग्गफलाधिगमेन अरहत्तप्पत्ति च सुपिने अत्थीति मञ्ञतीति योजना.</p>
+<p><span class="unit-anchor" id="deva-p892"></span>
+तिस्सोपिकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p893"></span></p>
+<h2 id="deva-section-2">9. आसेवनपच्चयकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p894"></span>
+<strong>बीजं चतुमधुरभावं न गण्हाती</strong>ति इदं सकसमयवसेन वुत्तं, परसमये पन रूपधम्मापि अरूपधम्मेहि समानक्खणा एव इच्छिता. तेनेवाह <strong>‘‘सब्बे धम्मा खणिका’’</strong>ति. खणिकत्तेपि वा अचेतनेसुपि अनिन्द्रियबद्धरूपेसु भावनाविसेसो लब्भति, किमङ्गं पन सचेतनेसूति दस्सेतुं <strong>‘‘यथा बीजं चतुमधुरभावं न गण्हाती’’</strong>ति निदस्सनन्ति दट्ठब्बं. <strong>आसेवेन्तो नाम कोचि धम्मो नत्थि</strong> इत्तरताय अनवट्ठानतोति अधिप्पायो. इत्तरखणताय एव पन आसेवनं लब्भति. कुसलादिभावेन हि अत्तसदिसस्स पयोगेन करणीयस्स  पुनप्पुनं करणप्पवत्तनं अत्तसदिसतापादनं वासनं वा आसेवनं पुरे परिचितगन्थो विय पच्छिमस्साति.</p>
+<p><span class="unit-anchor" id="deva-p895"></span>
+आसेवनपच्चयकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p896"></span></p>
+<h2 id="deva-section-3">10. खणिककथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p897"></span>
+<strong>पथवियादिरूपेसू</strong>ति  अनेककलापसमुदायभूतेसु ससम्भारपथवीआदिरूपेसु. तत्थ हि केसुचि पुरिमुप्पन्नेसु ठितेसु केसञ्चि तदञ्ञेसं उप्पादो, ततो पुरिमन्तरुप्पन्नानं केसञ्चि निरोधो होति एकेककलापरूपेसु समानुप्पादनिरोधत्ता तेसं. <strong>एवं पतिट्ठान</strong>न्ति एवं वुत्तप्पकारेन असमानुप्पादनिरोधेन पबन्धेन पतिट्ठानपवत्तीति अत्थो. सा पनायं यथावुत्ता पवत्ति कस्मा रूपसन्ततिया एवाति आह <strong>‘‘न हि रूपान’’</strong>न्तिआदि. तस्सत्थो – यदि सब्बे सङ्खतधम्मा समानक्खणा, तथा सति अरूपसन्ततिया विय रूपसन्ततियापि अनन्तरादिपच्चयेन विधिना पवत्ति सिया, न चेतं अत्थि. यदि सिया, चित्तक्खणे चित्तक्खणे पथवीआदीनं उप्पादनिरोधेहि भवितब्बन्ति.</p>
+<p><span class="unit-anchor" id="deva-p898"></span>
+खणिककथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p899"></span>
+बावीसतिमवग्गवण्णना निट्ठिता.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">5–7. तीन कथाओं का वर्णन</h3>
+<p>परपक्षी मानता है कि अर्हत्प्राप्ति गर्भ में ही सम्भव है। वास्तव में सात वर्ष की आयु वाले सोपाक-सामणेर आदि ने अर्हत्-पद प्राप्त किया था; इसलिए उसके मत में सात वर्ष का गर्भ भी सम्भव होना चाहिए।</p>
+<p>जैसे आकाश में चलने वाले व्यक्ति का स्वप्न होता है, वैसे ही <strong>“आकाश-स्वप्न”</strong> कहा गया है। वह इसे अभिज्ञा से उत्पन्न मानता है; उदाहरण देकर इसे स्पष्ट करते हुए कहा गया है—<strong>“आकाश-गमन आदि अभिज्ञाओं के समान।”</strong></p>
+<p>इस कथन का आशय यह है कि स्वप्न में नीचे के चार मार्गों में से किसी एक का अधिगम, धर्म का प्रत्यक्षाभिसमय और अग्रफल के अधिगम से अर्हत्प्राप्ति—सब कुछ सम्भव माना जाता है।</p>
+<p>इस प्रकार तीनों कथाओं का वर्णन समाप्त हुआ।</p>
+<h3 id="section-3">9. आसेवन-प्रत्यय-कथा का वर्णन</h3>
+<p><strong>“बीज चार मधुर रसों का स्वभाव ग्रहण नहीं करता”</strong>—यह कथन अपने मत के अनुसार है। परपक्षी के मत में रूपधर्म भी अरूपधर्मों के साथ उसी क्षण में उत्पन्न होते हैं। इसी कारण कहा गया है—<strong>“सभी धर्म क्षणिक हैं।”</strong></p>
+<p>क्षणिक होने पर भी अचेतन और अनिन्द्रियबद्ध रूपों में अभ्यास से उत्पन्न विशेषता देखी जाती है; फिर चेतन धर्मों में तो और भी अधिक होनी चाहिए। इसे दिखाने के लिए “जैसे बीज चार मधुर रसों का स्वभाव ग्रहण नहीं करता” यह उदाहरण दिया गया है।</p>
+<p><strong>“आसेवन करने वाला कोई धर्म नहीं है”</strong>—इसका आशय है कि सब कुछ अत्यन्त अल्पकालिक होने से स्थायी रूप से आसेवन करने वाला कोई धर्म नहीं हो सकता। फिर भी इसी क्षणिकता के कारण आसेवन सम्भव होता है।</p>
+<p>कुशल आदि स्वभाव वाले, अपने समान धर्म को उत्पन्न करने वाले प्रयत्न द्वारा किसी कार्य को बार-बार करना, उसे अपने समान बनाना या उसकी वासना डालना ही आसेवन है—जैसे पहले से अभ्यास किया हुआ ग्रन्थ बाद के पाठ को सुगम बनाता है।</p>
+<p>इस प्रकार आसेवन-प्रत्यय-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-4">10. क्षणिक-कथा का वर्णन</h3>
+<p><strong>“पृथ्वी आदि रूपों में”</strong>—अर्थात् अनेक कलापों के समूह से बने हुए, सामग्री सहित पृथ्वी आदि रूपों में। उनमें कुछ रूप पहले उत्पन्न होकर टिके रहते हैं, उसी समय दूसरे रूप उत्पन्न होते हैं और पहले के बीच में उत्पन्न कुछ रूप निरुद्ध हो जाते हैं; क्योंकि प्रत्येक रूप-कलाप में उत्पत्ति और निरोध साथ-साथ होते हैं।</p>
+<p><strong>“इस प्रकार प्रतिष्ठित होना”</strong>—इस प्रकार असमान उत्पत्ति-निरोध के क्रम से रूप-सन्तति का प्रवाह और स्थापना होती है।</p>
+<p>लेकिन यह प्रवाह केवल रूप-सन्तति में ही क्यों माना जाए? इसका उत्तर है—<strong>“रूपों के विषय में ऐसा नहीं है...”</strong>। यदि सभी संस्कृत धर्म एक ही क्षण में उत्पन्न और नष्ट होते, तो रूप-सन्तति भी अरूप-सन्तति की तरह अनन्तर आदि प्रत्यय-क्रम से चलती। ऐसा नहीं है। यदि ऐसा होता, तो प्रत्येक चित्त-क्षण में पृथ्वी आदि रूपों की उत्पत्ति और निरोध होना चाहिए था।</p>
+<p>इस प्रकार क्षणिक-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-5">बाईसवें वर्ग का वर्णन — समापन</h3>
+<p>इस प्रकार बाईसवें वर्ग का वर्णन समाप्त हुआ।</p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>तीन कथाओं में गर्भावस्था, स्वप्न और अर्हत्प्राप्ति के परपक्षीय दावे का विवेचन है। आसेवन-प्रत्यय में क्षणिक धर्मों के बीच भी अभ्यास और समान प्रवृत्ति की पुनरावृत्ति सम्भव बताई गई है। क्षणिक-कथा रूप-सन्तति की असमान उत्पत्ति-निरोध प्रक्रिया को अरूप चित्त-प्रवाह से अलग करती है।</p>
+<h2 id="section-7">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>अभिज्ञा:</strong> असाधारण ज्ञान-सामर्थ्य।</li>
+<li><strong>धर्माभिसमय:</strong> धर्म का प्रत्यक्ष और निर्णायक बोध।</li>
+<li><strong>आसेवन-प्रत्यय:</strong> पुनरावृत्ति द्वारा समान धर्म की शक्ति बढ़ाने वाला सम्बन्ध।</li>
+<li><strong>कलाप:</strong> परस्पर जुड़े रूपों का समूह।</li>
+<li><strong>रूप-सन्तति:</strong> रूपधर्मों का क्रमिक प्रवाह।</li>
+<li><strong>क्षणिक:</strong> क्षण-विशेष में उत्पन्न होकर नष्ट होने वाला।</li>
+</ul>
+<h2 id="section-8">दार्शनिक टिप्पणी</h2>
+<p>आसेवन का अर्थ किसी स्थायी धर्म का बार-बार बने रहना नहीं है। क्षणिक धर्मों की श्रृंखला में पूर्व क्षण का प्रभाव बाद के समान धर्म में प्रवृत्ति या वासना के रूप में कार्य करता है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p890">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p890–p899, अर्थात <code>[890,900)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="090-dhamma-kushalachitta-anenjaka.html"><small>← पिछला पाठ</small><span>धर्म, कुशल-चित्त और आनेञ्जक</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
