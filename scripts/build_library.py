@@ -47,6 +47,9 @@ def add_static_parallel_readers(out):
  """Upgrade the completed static Mūla readers using their sibling Pāḷi pages."""
  article_re = re.compile(r'<article class="reading[^\"]*"[^>]*>.*?</article>', re.S)
  def dev_text(html_text):
+  # Convert only visible source text.  Running the Pāli converter over the
+  # complete HTML string turns tags/attributes (for example ``<span
+  # class="unit-anchor">``) into visible Devanagari text in the reader.
   return re.sub(r'>([^<>]+)<', lambda m: '>' + devanagari(m.group(1)) + '<', html_text)
  for book in COMPLETE:
   folder = out / 'books' / book
