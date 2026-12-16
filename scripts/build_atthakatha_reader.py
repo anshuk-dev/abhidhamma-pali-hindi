@@ -53,7 +53,17 @@ def render(text, chapter_links=None):
 
 def devanagari_markup(text):
     """Convert only visible Pali text; keep HTML tags and attributes intact."""
-    return re.sub(r'>([^<>]+)<', lambda m: '>' + devanagari(m.group(1)) + '<', text)
+    def convert(m):
+        entities = []
+        def hold(e):
+            entities.append(e.group(0))
+            return f'\x00E{len(entities)-1}\x00'
+        safe = re.sub(r'&(?:lt|gt|amp|quot|apos);', hold, m.group(1))
+        out = devanagari(safe)
+        for i, value in enumerate(entities):
+            out = out.replace(f'\x00E{i}\x00', value)
+        return '>' + out + '<'
+    return re.sub(r'>([^<>]+)<', convert, text)
 
 
 def shell(out, folder, collection=None, **kwargs):
