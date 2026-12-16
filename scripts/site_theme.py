@@ -51,7 +51,7 @@ THEME_INIT = ("<script>try{var d=document.documentElement,s=localStorage,"
               f"d.dataset.colorMode={DARK_IDS}.includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';"
               f"if({FONT_IDS}.includes(f))d.dataset.font=f;"
               "if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;"
-              "if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')"
+              "if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')"
               "}catch(e){}</script>")
 
 
