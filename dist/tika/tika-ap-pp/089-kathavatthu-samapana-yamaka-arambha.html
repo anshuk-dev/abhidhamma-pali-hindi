@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>कथावत्थु का समापन और यमक-मूलटीका का आरम्भ · कथावत्थु का समापन और यमक-मूलटीका का आरम्भ</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">कथावत्थु का समापन और यमक-मूलटीका का आरम्भ</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>कथावत्थु का समापन और यमक-मूलटीका का आरम्भ</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-089-kathavatthu-samapana-yamaka-arambha.html">संबंधित मूल पाली</a><a href="documents/089-kathavatthu-samapana-yamaka-arambha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">ग्रन्थारम्भ की व्याख्या</a></li><li class="toc-h2"><a href="#section-3">1. मूल-यमक</a></li><li class="toc-h2"><a href="#section-4">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-5">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-6">दार्शनिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>अपारिनिष्पन्न-कथा की व्याख्या समाप्त।</p>
+<p>तेईसवें वर्ग की व्याख्या समाप्त।</p>
+<p>कथावत्थु-प्रकरण की मूलटीका समाप्त।</p>
+<p>भगवान् अर्हत् सम्यक्सम्बुद्ध को नमस्कार।</p>
+<h1>यमक-प्रकरण-मूलटीका</h1>
+<h2 id="section-2">ग्रन्थारम्भ की व्याख्या</h2>
+<p>कथावत्थु-प्रकरण में धर्मों का संक्षेप में ही उपदेश किया गया था। उन धर्मों के सम्बन्ध में होने वाली विपरीत ग्रहण-प्रवृत्ति को रोकने और धर्मसंग्रह आदि ग्रन्थों में उन्हीं धर्मों को विस्तार से स्पष्ट करने के बाद, धर्म, व्यक्ति और लोक आदि आधारों के विषय में उत्पन्न होने वाले निश्चय और संदेह के अनेक प्रकारों को सूक्ष्मता से समझने के लिए यमक-प्रकरण आरम्भ किया गया। अब टीका उस आरम्भ को समय, स्थान और उपदेशक के क्रम से दिखाती है। साथ ही, “जो भार सामने आ गया है, उसे अवश्य उठाना चाहिए”—इस वचन के अनुसार इस ग्रन्थ की व्याख्या करने का दायित्व स्वीकार करते हुए “संक्षेप में ही…” आदि कहा गया है।</p>
+<p>यहाँ “यम के विषय से परे”—इसका एक अर्थ है: जन्म होने पर मृत्यु होती है; अथवा पाँच उपादानस्कन्ध ही यम का विषय हैं, और उनके समुदय का प्रहाण कर लेने से वह उनसे परे हो जाता है। दूसरा अर्थ यह है कि राजा यम का विषय मृत्यु है; उससे अथवा उसके आदेश के प्रवर्तन-स्थान से परे हो जाना।</p>
+<p>“छठे स्थान का देशक”—छः ऐसे स्थानों का उपदेशक, जिन्हें “छः बातों को करने में असमर्थ” कहा गया है।</p>
+<p>“एक-एक होकर घूमने वाला, नीला, निर्मल और रोमों वाला”—यह उस व्यक्ति या विशेषण-समूह का वर्णन है जिसमें ये गुण एक साथ माने गए हैं।</p>
+<p>ग्रन्थारम्भ की व्याख्या समाप्त।</p>
+<h2 id="section-3">1. मूल-यमक</h2>
+<h2 id="section-4">संक्षिप्त भावार्थ</h2>
+<p>पहले कथावत्थु-मूलटीका का समापन घोषित होता है। फिर यमक-प्रकरण की मूलटीका आरम्भ होती है। यमक का उद्देश्य पहले संक्षेप में बताए गए धर्मों के सम्बन्ध में होने वाले भ्रम को दूर करना और धर्म, व्यक्ति तथा लोक आदि के आधार पर निश्चयपूर्वक विचार करने की अनेक पद्धतियाँ प्रस्तुत करना है। ‘यम के विषय से परे’ वाक्य के कई सम्भव अर्थ दिए गए हैं—उपादानस्कन्धों के समुदय का प्रहाण और मृत्यु के अधीन क्षेत्र से परे जाना।</p>
+<h2 id="section-5">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>विपरीतग्रहण:</strong> धर्मों को उनके वास्तविक अर्थ के विपरीत पकड़ना या समझना।</li>
+<li><strong>यमक:</strong> युग्मित प्रश्नोत्तर और परस्पर उलटकर जाँचने की पद्धति वाला प्रकरण।</li>
+<li><strong>उपादानस्कन्ध:</strong> आसक्ति के आधार बनने वाले पाँच स्कन्ध।</li>
+<li><strong>मूलटीका:</strong> मूल ग्रन्थ के अर्थ और विन्यास को खोलने वाली प्रधान टीका।</li>
+</ul>
+<h2 id="section-6">दार्शनिक टिप्पणी</h2>
+<p>यमक को केवल पुनरुक्ति नहीं समझना चाहिए। यह कथावत्थु में संक्षेप से रखे गए धर्मों को युग्मित प्रश्नों, निषेधों और उलटी जाँच के द्वारा अधिक सूक्ष्म बनाता है। इस अंश में एक ग्रन्थ का समापन और दूसरे का आरम्भ इसी निरन्तर शिक्षण-क्रम में दिखाया गया है।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-pp">Tipitaka.app</a>। मूल: <a href="../originals/03-tika-ap-pp.md#p860">सहेजी गई पाली</a>। स्रोत-सीमा: p860–p869, अर्थात <code>[860,870)</code>।
+स्रोत SHA-256: <code>0a569a48341c394ea78333f952aa1242707065735fecad63ffa5a1edc013e205</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="088-ekadhippaya-issariya-patirupa-aparinipphanna.html"><small>← पिछला पाठ</small><span>एक-अभिप्राय, ऐश्वर्य-कामचार, प्रतिरूप और अपारिनिष्पन्न</span></a><a class="up" href="index.html">पञ्चप्रकरण-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
