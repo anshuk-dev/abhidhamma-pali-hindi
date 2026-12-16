@@ -506,7 +506,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-anuṭīkā
 
-धम्मसंगणी-अनुटीका का अनुवाद जारी है; अभी p0–p229 तक `[0,230)` उपलब्ध है।
+धम्मसंगणी-अनुटीका का अनुवाद जारी है; अभी p0–p239 तक `[0,240)` उपलब्ध है।
 
 1. [20 गाथाओं की व्याख्या का आरम्भ](hindi/tika2-ap-dhs/001-visatigatha-vannana-arambha.md) — p0–p8।
 2. [करुणा, प्रज्ञा और बुद्ध-देशना की विशिष्टता](hindi/tika2-ap-dhs/002-visatigatha-vannana-karuna-panna.md) — p9–p15।
@@ -532,3 +532,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 22. [सौमनस्य, चित्तोत्पत्ति, द्वार और कर्म](hindi/tika2-ap-dhs/022-somanassa-vatthu-dvara-kamma.md) — p200–p209।
 23. [काय-कर्म-द्वार और काय-विज्ञप्ति](hindi/tika2-ap-dhs/023-kayakammadvara-vinnatti.md) — p210–p219।
 24. [वाणी-कर्म-द्वार और मनो-कर्म-द्वार](hindi/tika2-ap-dhs/024-vacikamma-manokamma-dvara.md) — p220–p229।
+25. [कर्मकथा और कर्म-द्वारों का भेद](hindi/tika2-ap-dhs/025-kammakatha-dvara-bheda.md) — p230–p239।
