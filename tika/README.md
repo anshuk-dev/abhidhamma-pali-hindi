@@ -6,8 +6,8 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
 | 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
-| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 145 |
-| 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
+| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
+| 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 2 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
@@ -503,3 +503,10 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 155. [प्रश्न-गणना की राशि और अनुलोम-पटिच्चनी](hindi/tika-ap-pp/155-pucchaganana-rasi-gatha.md) — p1423–p1435।
 156. [तिक-पट्ठान और प्रश्न-गणना का विस्तार](hindi/tika-ap-pp/156-tikapatthana-ganana.md) — p1436–p1448।
 157. [पट्ठान-मूलटीका: दुक-पट्ठान से प्रश्न-गणना और ग्रन्थ-समापन](hindi/tika-ap-pp/157-patthana-pucchaganana-samapti.md) — p1449–p1486।
+
+### Dhammasaṅgaṇī-anuṭīkā
+
+धम्मसंगणी-अनुटीका का अनुवाद जारी है; अभी p0–p15 तक `[0,16)` उपलब्ध है।
+
+1. [20 गाथाओं की व्याख्या का आरम्भ](hindi/tika2-ap-dhs/001-visatigatha-vannana-arambha.md) — p0–p8।
+2. [करुणा, प्रज्ञा और बुद्ध-देशना की विशिष्टता](hindi/tika2-ap-dhs/002-visatigatha-vannana-karuna-panna.md) — p9–p15।

@@ -4268,12 +4268,31 @@
     "original_title": "Dhammasaṅgaṇī-anuṭīkā",
     "source_total": 725,
     "source_sha256": "23e0f9f7d5ba1adf067b5fe558110b577da42de93642f2b3ec0fe23aa6c162db",
-    "translated_to": 0,
-    "hindi_files": 0,
+    "translated_to": 16,
+    "hindi_files": 2,
     "complete": false,
     "reader": "tika2-ap-dhs/index.html",
     "original": "originals/04-tika2-ap-dhs.md",
-    "chapters": []
+    "chapters": [
+      {
+        "file": "hindi/tika2-ap-dhs/001-visatigatha-vannana-arambha.md",
+        "title": "20 गाथाओं की व्याख्या का आरम्भ",
+        "source_from": 0,
+        "source_to": 9,
+        "status": "translated",
+        "reader": "001-visatigatha-vannana-arambha.html",
+        "pali_reader": "pali-001-visatigatha-vannana-arambha.html"
+      },
+      {
+        "file": "hindi/tika2-ap-dhs/002-visatigatha-vannana-karuna-panna.md",
+        "title": "करुणा, प्रज्ञा और बुद्ध-देशना की विशिष्टता",
+        "source_from": 9,
+        "source_to": 16,
+        "status": "translated",
+        "reader": "002-visatigatha-vannana-karuna-panna.html",
+        "pali_reader": "pali-002-visatigatha-vannana-karuna-panna.html"
+      }
+    ]
   },
   {
     "key": "tika2-ap-pp",
