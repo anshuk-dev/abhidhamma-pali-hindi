@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>पटिच्चनी-गणना का समापन और अनुलोम-पटिच्चनी · पटिच्चनी-गणना का समापन और अनुलोम-पटिच्चनी</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=183aaa9ee399"><script src="reader.js?v=c01a2f756a11" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">पटिच्चनी-गणना का समापन और अनुलोम-पटिच्चनी</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>पटिच्चनी-गणना का समापन और अनुलोम-पटिच्चनी</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-150-paccaniya-anuloma-ganana.html">संबंधित मूल पाली</a><a href="documents/150-paccaniya-anuloma-ganana.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">सहजात-प्रत्यय को हटाने का आशय</a></li><li class="toc-h3"><a href="#section-3">चार स्कन्धों का केवल एक अंश</a></li><li class="toc-h3"><a href="#section-4">द्वि-मूलक आदि नहीं, पटिच्चनी-गणना</a></li><li class="toc-h3"><a href="#section-5">विपाक और उपनिस्सय का सम्बन्ध</a></li><li class="toc-h3"><a href="#section-6">न-हेतु-मूलक समाप्त</a></li><li class="toc-h2"><a href="#section-7">पटिच्चनी-गणना-वर्णना</a></li><li class="toc-h3"><a href="#section-8">अव्याकृत के सहजात और विप्पयुक्त सम्बन्ध</a></li><li class="toc-h3"><a href="#section-9">न-अत्थि और न-हेतु की गणना</a></li><li class="toc-h3"><a href="#section-10">पटिच्चनी-गणना-वर्णना समाप्त</a></li><li class="toc-h2"><a href="#section-11">अनुलोम-पटिच्चनी-वर्णना</a></li><li class="toc-h3"><a href="#section-12">सदृश वार</a></li><li class="toc-h3"><a href="#section-13">प्रतिसन्धि के नाम-रूप का आशय</a></li><li class="toc-h2"><a href="#section-14">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-15">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-16">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-pp#p1359"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p1359"></span>
+<strong>Ṭhapetvā sahajātapaccaya</strong>nti etena nissayādibhūtañca sahajātapaccayaṃ ṭhapetvāti vuttanti daṭṭhabbaṃ. Kusalato pavattamānesu kusalābyākatesu kusalassa kusalo aññamaññapaccayo hotīti  imamatthaṃ sandhāyāha <strong>‘‘aññamaññapaccayadhammavasena pavattisabbhāvato’’</strong>ti. <strong>Ye dhammā aññamaññapaccayasaṅgahaṃ gatā</strong>ti tesaṃ tesaṃ paccayuppannānaṃ paccayabhāvena vuccamānā ye dhammā attano paccayuppannabhāvena vuccamānānaṃ aññamaññapaccayoti saṅgahaṃ gatāti attho. Kusalo ca kusalassa aññamaññapaccayoti katvā kusalābyākatānaṃ aññamaññapaccayasaṅgahaṃ gateheva dhammehi paccayo hoti, samudāyabhūto ekadesabhūtehīti ayamettha adhippāyo. Kusalo pana kusalassa aññamaññapaccayabhūteheva kusalābyākatānaṃ sahajātādīhi, na aññathāti aññamaññe paṭikkhitte so vāro parihāyatīti vattabbaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1360"></span>
+<strong>Catunnaṃ khandhānaṃ ekadesovā</strong>ti sahajāte sandhāya vuttaṃ. Asahajātā hi āhārindriyā rūpakkhandhekadesova honti. <strong>Te</strong>ti te vippayuttapaccayadhammā.</p>
+<p><span class="unit-anchor" id="roman-p1361"></span>
+<strong>‘‘Dumūlakādivasena paccayagaṇanaṃ dassetu’’</strong>nti likhitaṃ, ‘‘paccanīyagaṇanaṃ dassetu’’nti pana vattabbaṃ. Paccanīyavāragaṇanā hi dassitāti.</p>
+<p><span class="unit-anchor" id="roman-p1362"></span>
+<strong>‘‘Vipākaṃ panettha naupanissayapaccayena saddhiṃ ghaṭitattā na labbhatī’’</strong>ti vuttaṃ, vipākassapi pana kammaṃ upanissayo ahutvāpi kammapaccayo hotīti vipākattike dassitametanti.</p>
+<p><span class="unit-anchor" id="roman-p1363"></span>
+Nahetumūlakavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p1364"></span>
+<strong>Satta pañca tīṇi dve ekanti paricchinnagaṇanānī</strong>ti sattādiparicchedehi paricchinnagaṇanāni vissajjanāni hetumūlake dassitānīti āha.</p>
+<p><span class="unit-anchor" id="roman-p1365"></span>
+<strong>Nanissayapaccayā</strong>  <strong>naupanissayapaccayā napacchājāte tīṇī</strong>ti mūlakaṃ saṅkhipitvā dasamūlake ‘‘napacchājāte tīṇī’’ti vuttaṃ gaṇanaṃ uddharati. <strong>‘‘Tesu kaṭattārūpañca āhārasamuṭṭhānañca paccayuppanna’’</strong>nti vuttaṃ, dvīsu pana vipāko tatiye tesamuṭṭhānikakāyo ca paccayuppanno hotiyeva.</p>
+<p><span class="unit-anchor" id="roman-p1366"></span>
+<strong>Abyākato ca sahajātaabyākatassā</strong>ti ‘‘arūpābyākato arūpābyākatassa, rūpābyākato  ca rūpābyākatassā’’ti etaṃ dvayaṃ sandhāya vuttaṃ. Rūpābyākato pana arūpābyākatassa, arūpābyākato ca rūpābyākatassa sahajātapaccayo honto vippayuttapaccayo hotiyeva. ‘‘Abyākato sahajātāhārindriyavasena abyākatassāti evaṃ pañcā’’ti pana vattabbaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1367"></span>
+<strong>Noatthipaccayā nahetuyā navā</strong>ti ettha ‘‘ekamūlakekāvasānā anantarapakatūpanissayavasena labbhantī’’ti vuttaṃ, atthipaccaye pana paṭikkhitte aṭṭhasu paccayesu sahajātapurejātapacchājātāhārindriyāni paṭikkhittāni, ārammaṇaupanissayakammāni ṭhitānīti tesaṃ tiṇṇaṃ ṭhitānaṃ vasena labbhantīti vattabbaṃ. Sabbattha hi aṭṭhasu paccayesu ye ye paṭikkhittā, te te apanetvā ye ye ṭhitā, tesaṃ vasena te te vārā labbhantīti idamettha lakkhaṇanti. <strong>Yāva nissayampī</strong>ti na kevalaṃ nārammaṇeyeva ṭhatvā, atha kho yāva nissayaṃ, tāva ṭhatvāpi naupanissaye dve kātabbāti attho. Naupanissayato hi purimesu ca navapi labbhanti, naupanissaye pana pavatte atthiārammaṇaupanissayapaṭikkhepena satta paccayā paṭikkhittāti avasiṭṭhassa kammassa vasena dveyevāti.</p>
+<p><span class="unit-anchor" id="roman-p1368"></span>
+Paccanīyagaṇanavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p1369"></span></p>
+<h2 id="roman-section-1">Anulomapaccanīyavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1370"></span>
+<strong>Sadisavārā</strong>ti anurūpavārāti attho. Naaññamaññe laddhesu hi ekādasasu ‘‘kusalo kusalassa akusalo akusalassā’’ti ime hetuyā laddhesu sattasu imeheva dvīhi samānā honti, atthābhāvato  pana na anurūpāti. Atha vā vacanato atthato ca uddesato yathāyogaṃ niddesato cāti sabbathā samānataṃ sandhāya <strong>‘‘sadisavārā’’</strong>ti āha.</p>
+<p><span class="unit-anchor" id="roman-p1371"></span>
+<strong>Paṭisandhināmarūpaṃ sandhāyā</strong>ti paṭisandhiyaṃ hetunāmapaccayaṃ vatthurūpañca paccayuppannaṃ sandhāya. <strong>Tīṇi kusalādīni cittasamuṭṭhānarūpassā</strong>ti ettha ‘‘abyākato kaṭattārūpassa cā’’ti idampi vattabbaṃ.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p1359"></span>
+<strong>ठपेत्वा सहजातपच्चय</strong>न्ति एतेन निस्सयादिभूतञ्च सहजातपच्चयं ठपेत्वाति वुत्तन्ति दट्ठब्बं. कुसलतो पवत्तमानेसु कुसलाब्याकतेसु कुसलस्स कुसलो अञ्ञमञ्ञपच्चयो होतीति  इममत्थं सन्धायाह <strong>‘‘अञ्ञमञ्ञपच्चयधम्मवसेन पवत्तिसब्भावतो’’</strong>ति. <strong>ये धम्मा अञ्ञमञ्ञपच्चयसङ्गहं गता</strong>ति तेसं तेसं पच्चयुप्पन्नानं पच्चयभावेन वुच्चमाना ये धम्मा अत्तनो पच्चयुप्पन्नभावेन वुच्चमानानं अञ्ञमञ्ञपच्चयोति सङ्गहं गताति अत्थो. कुसलो च कुसलस्स अञ्ञमञ्ञपच्चयोति कत्वा कुसलाब्याकतानं अञ्ञमञ्ञपच्चयसङ्गहं गतेहेव धम्मेहि पच्चयो होति, समुदायभूतो एकदेसभूतेहीति अयमेत्थ अधिप्पायो. कुसलो पन कुसलस्स अञ्ञमञ्ञपच्चयभूतेहेव कुसलाब्याकतानं सहजातादीहि, न अञ्ञथाति अञ्ञमञ्ञे पटिक्खित्ते सो वारो परिहायतीति वत्तब्बं.</p>
+<p><span class="unit-anchor" id="deva-p1360"></span>
+<strong>चतुन्नं खन्धानं एकदेसोवा</strong>ति सहजाते सन्धाय वुत्तं. असहजाता हि आहारिन्द्रिया रूपक्खन्धेकदेसोव होन्ति. <strong>ते</strong>ति ते विप्पयुत्तपच्चयधम्मा.</p>
+<p><span class="unit-anchor" id="deva-p1361"></span>
+<strong>‘‘दुमूलकादिवसेन पच्चयगणनं दस्सेतु’’</strong>न्ति लिखितं, ‘‘पच्चनीयगणनं दस्सेतु’’न्ति पन वत्तब्बं. पच्चनीयवारगणना हि दस्सिताति.</p>
+<p><span class="unit-anchor" id="deva-p1362"></span>
+<strong>‘‘विपाकं पनेत्थ नउपनिस्सयपच्चयेन सद्धिं घटितत्ता न लब्भती’’</strong>ति वुत्तं, विपाकस्सपि पन कम्मं उपनिस्सयो अहुत्वापि कम्मपच्चयो होतीति विपाकत्तिके दस्सितमेतन्ति.</p>
+<p><span class="unit-anchor" id="deva-p1363"></span>
+नहेतुमूलकवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1364"></span>
+<strong>सत्त पञ्च तीणि द्वे एकन्ति परिच्छिन्नगणनानी</strong>ति सत्तादिपरिच्छेदेहि परिच्छिन्नगणनानि विस्सज्जनानि हेतुमूलके दस्सितानीति आह.</p>
+<p><span class="unit-anchor" id="deva-p1365"></span>
+<strong>ननिस्सयपच्चया</strong>  <strong>नउपनिस्सयपच्चया नपच्छाजाते तीणी</strong>ति मूलकं सङ्खिपित्वा दसमूलके ‘‘नपच्छाजाते तीणी’’ति वुत्तं गणनं उद्धरति. <strong>‘‘तेसु कटत्तारूपञ्च आहारसमुट्ठानञ्च पच्चयुप्पन्न’’</strong>न्ति वुत्तं, द्वीसु पन विपाको ततिये तेसमुट्ठानिककायो च पच्चयुप्पन्नो होतियेव.</p>
+<p><span class="unit-anchor" id="deva-p1366"></span>
+<strong>अब्याकतो च सहजातअब्याकतस्सा</strong>ति ‘‘अरूपाब्याकतो अरूपाब्याकतस्स, रूपाब्याकतो  च रूपाब्याकतस्सा’’ति एतं द्वयं सन्धाय वुत्तं. रूपाब्याकतो पन अरूपाब्याकतस्स, अरूपाब्याकतो च रूपाब्याकतस्स सहजातपच्चयो होन्तो विप्पयुत्तपच्चयो होतियेव. ‘‘अब्याकतो सहजाताहारिन्द्रियवसेन अब्याकतस्साति एवं पञ्चा’’ति पन वत्तब्बं.</p>
+<p><span class="unit-anchor" id="deva-p1367"></span>
+<strong>नोअत्थिपच्चया नहेतुया नवा</strong>ति एत्थ ‘‘एकमूलकेकावसाना अनन्तरपकतूपनिस्सयवसेन लब्भन्ती’’ति वुत्तं, अत्थिपच्चये पन पटिक्खित्ते अट्ठसु पच्चयेसु सहजातपुरेजातपच्छाजाताहारिन्द्रियानि पटिक्खित्तानि, आरम्मणउपनिस्सयकम्मानि ठितानीति तेसं तिण्णं ठितानं वसेन लब्भन्तीति वत्तब्बं. सब्बत्थ हि अट्ठसु पच्चयेसु ये ये पटिक्खित्ता, ते ते अपनेत्वा ये ये ठिता, तेसं वसेन ते ते वारा लब्भन्तीति इदमेत्थ लक्खणन्ति. <strong>याव निस्सयम्पी</strong>ति न केवलं नारम्मणेयेव ठत्वा, अथ खो याव निस्सयं, ताव ठत्वापि नउपनिस्सये द्वे कातब्बाति अत्थो. नउपनिस्सयतो हि पुरिमेसु च नवपि लब्भन्ति, नउपनिस्सये पन पवत्ते अत्थिआरम्मणउपनिस्सयपटिक्खेपेन सत्त पच्चया पटिक्खित्ताति अवसिट्ठस्स कम्मस्स वसेन द्वेयेवाति.</p>
+<p><span class="unit-anchor" id="deva-p1368"></span>
+पच्चनीयगणनवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1369"></span></p>
+<h2 id="deva-section-1">अनुलोमपच्चनीयवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1370"></span>
+<strong>सदिसवारा</strong>ति अनुरूपवाराति अत्थो. नअञ्ञमञ्ञे लद्धेसु हि एकादससु ‘‘कुसलो कुसलस्स अकुसलो अकुसलस्सा’’ति इमे हेतुया लद्धेसु सत्तसु इमेहेव द्वीहि समाना होन्ति, अत्थाभावतो  पन न अनुरूपाति. अथ वा वचनतो अत्थतो च उद्देसतो यथायोगं निद्देसतो चाति सब्बथा समानतं सन्धाय <strong>‘‘सदिसवारा’’</strong>ति आह.</p>
+<p><span class="unit-anchor" id="deva-p1371"></span>
+<strong>पटिसन्धिनामरूपं सन्धाया</strong>ति पटिसन्धियं हेतुनामपच्चयं वत्थुरूपञ्च पच्चयुप्पन्नं सन्धाय. <strong>तीणि कुसलादीनि चित्तसमुट्ठानरूपस्सा</strong>ति एत्थ ‘‘अब्याकतो कटत्तारूपस्स चा’’ति इदम्पि वत्तब्बं.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">सहजात-प्रत्यय को हटाने का आशय</h3>
+<p>“सहजात-प्रत्यय को छोड़कर”—इसका अर्थ केवल शुद्ध सहजात-प्रत्यय को छोड़ना नहीं है। यहाँ निस्सय आदि के रूप में आने वाले सहजात-प्रत्यय को भी छोड़ना अभिप्रेत है।</p>
+<p>कुशल से प्रवाहित होने वाले कुशल और अव्याकृत धर्मों में कुशल धर्म, कुशल धर्म का अञ्ञमञ्ञ-प्रत्यय होता है। इसी तथ्य को ध्यान में रखकर कहा गया है—“कुशल धर्मों के अञ्ञमञ्ञ-प्रत्यय-धर्मों के रूप में उनका प्रवाह उपलब्ध है।”</p>
+<p>“जो धर्म अञ्ञमञ्ञ-प्रत्यय के समावेश में आए हैं”—इसका अर्थ है: जो धर्म अपने प्रत्यय-उत्पन्न धर्मों के लिए प्रत्यय होने के कारण अञ्ञमञ्ञ-प्रत्यय कहे जाते हैं, और स्वयं भी प्रत्यय-उत्पन्न धर्म होने के कारण उसी समावेश में आते हैं।</p>
+<p>कुशल धर्म कुशल धर्म का अञ्ञमञ्ञ-प्रत्यय है; इसलिए अञ्ञमञ्ञ-प्रत्यय में आए हुए धर्म ही कुशल और अव्याकृत धर्मों के लिए प्रत्यय होते हैं—कभी पूरे समूह के रूप में, कभी उसके किसी एक अंश के रूप में। यही यहाँ का आशय है।</p>
+<p>अतः कुशल धर्म, कुशल धर्म के अञ्ञमञ्ञ-प्रत्यय बने हुए धर्मों के द्वारा ही कुशल और अव्याकृत धर्मों के लिए सहजात आदि प्रत्यय होता है, किसी अन्य ढंग से नहीं। इसलिए जब अञ्ञमञ्ञ-प्रत्यय को निषिद्ध किया जाता है, तो वह पूरा प्रश्न भी समाप्त हो जाता है।</p>
+<h3 id="section-3">चार स्कन्धों का केवल एक अंश</h3>
+<p>“चार स्कन्धों का केवल एक अंश”—यह बात सहजात के प्रसंग में कही गई है। जो धर्म सहजात नहीं हैं—आहार और इन्द्रिय—वे केवल रूप-स्कन्ध के एक अंश होते हैं। “वे” से यहाँ विप्पयुक्त-प्रत्यय-धर्म अभिप्रेत हैं।</p>
+<h3 id="section-4">द्वि-मूलक आदि नहीं, पटिच्चनी-गणना</h3>
+<p>किसी पाठ में “द्वि-मूलक आदि के आधार पर प्रत्यय-गणना दिखाएँ” लिखा गया है। इसे “पटिच्चनी-गणना दिखाएँ” पढ़ना चाहिए, क्योंकि यहाँ वास्तव में पटिच्चनी-वारों की गणना बताई गई है।</p>
+<h3 id="section-5">विपाक और उपनिस्सय का सम्बन्ध</h3>
+<p>“यहाँ विपाक उपनिस्सय-प्रत्यय के साथ संयोजित नहीं होने से उपलब्ध नहीं है”—ऐसा कहा गया है। लेकिन यह बात ध्यान में रखनी चाहिए कि कोई कर्म विपाक के लिए उपनिस्सय न होकर भी कर्म-प्रत्यय हो सकता है। यह बात विपाक-तिक में पहले ही दिखाई गई है। इसलिए विपाक को उपनिस्सय के साथ न जोड़े जाने का अर्थ यह नहीं कि कर्म-प्रत्यय का सम्बन्ध भी असम्भव है।</p>
+<h3 id="section-6">न-हेतु-मूलक समाप्त</h3>
+<p><strong>न-हेतु-मूलक की व्याख्या समाप्त।</strong></p>
+<h2 id="section-7">पटिच्चनी-गणना-वर्णना</h2>
+<p>“सात, पाँच, तीन, दो और एक”—ये निश्चित गणनाएँ हैं। इसका अर्थ है कि हेतु-मूलक में उत्तरों को सात आदि सीमित संख्याओं के अनुसार विभाजित करके दिखाया गया है।</p>
+<p>“न निस्सय-प्रत्यय, न उपनिस्सय-प्रत्यय और न पश्चाजात में तीन”—यह मूलक को संक्षेप में कहकर दश-मूलक में दी गई “न पश्चाजात में तीन” संख्या को उद्धृत करता है।</p>
+<p>“इनमें कर्मज रूप और आहार-समुत्थान रूप प्रत्यय-उत्पन्न हैं”—यह दो प्रसंगों के विषय में कहा गया है। तीसरे में विपाक, और तीसरे प्रकार में उन तीनों से उत्पन्न शरीर, प्रत्यय-उत्पन्न होता ही है।</p>
+<h3 id="section-8">अव्याकृत के सहजात और विप्पयुक्त सम्बन्ध</h3>
+<p>“अव्याकृत, सहजात अव्याकृत के लिए”—यह वाक्य दो बातों को लेकर है: अरूपी अव्याकृत, अरूपी अव्याकृत का; और रूपी अव्याकृत, रूपी अव्याकृत का सहजात-प्रत्यय है।</p>
+<p>लेकिन रूपी अव्याकृत, अरूपी अव्याकृत के लिए, और अरूपी अव्याकृत, रूपी अव्याकृत के लिए सहजात-प्रत्यय होते हुए विप्पयुक्त-प्रत्यय भी होता है। इसलिए इसे केवल दो रूपों में नहीं, पाँच रूपों में कहना चाहिए—“अव्याकृत, सहजात, आहार और इन्द्रिय के आधार पर अव्याकृत के लिए”—यह पाँच की गणना है।</p>
+<h3 id="section-9">न-अत्थि और न-हेतु की गणना</h3>
+<p>“न-अत्थि-प्रत्यय से न-हेतु में नौ”—यहाँ कहा गया है कि एक-मूलक के अन्त में आने वाले प्रश्न अनन्तर और प्रकृत-उपनिस्सय के आधार पर उपलब्ध होते हैं।</p>
+<p>लेकिन अत्थि-प्रत्यय निषिद्ध होने पर आठ प्रत्ययों में सहजात, पुरेजात, पश्चाजात, आहार और इन्द्रिय भी निषिद्ध हो जाते हैं। आलम्बन, उपनिस्सय और कर्म—ये तीन प्रत्यय शेष रहते हैं। इसलिए इन तीन बचे हुए प्रत्ययों के आधार पर ही गणना करनी चाहिए।</p>
+<p>सभी स्थानों पर यही लक्षण है: आठ प्रत्ययों में जिन-जिन का निषेध किया गया हो, उन्हें हटाकर जो-जो प्रत्यय शेष रहें, उन्हीं के आधार पर सम्बद्ध वार उपलब्ध होते हैं।</p>
+<p>“निस्सय तक भी”—इसका अर्थ है कि केवल “न आलम्बन” पर रुकना नहीं, बल्कि निस्सय तक के क्रम में भी “न उपनिस्सय” के दो प्रश्न बनाने चाहिए। न उपनिस्सय से पहले के क्रम में नौ प्रश्न मिलते हैं। लेकिन न उपनिस्सय को भी निषिद्ध करने पर अत्थि, आलम्बन और उपनिस्सय—इनके निषेध से सात प्रत्यय हट जाते हैं; कर्म के आधार पर केवल दो प्रश्न शेष रहते हैं।</p>
+<h3 id="section-10">पटिच्चनी-गणना-वर्णना समाप्त</h3>
+<p><strong>पटिच्चनी-गणना-वर्णना समाप्त।</strong></p>
+<h2 id="section-11">अनुलोम-पटिच्चनी-वर्णना</h2>
+<h3 id="section-12">सदृश वार</h3>
+<p>“सदृश वार”—इसका अर्थ है: अनुरूप वार।</p>
+<p>अञ्ञमञ्ञ-प्रत्यय प्राप्त न होने वाले ग्यारह प्रश्नों में “कुशल कुशल का, अकुशल अकुशल का” आदि जो सात प्रश्न हेतु-प्रत्यय में मिलते हैं, वे इन्हीं दो प्रश्नों के समान होते हैं। फिर भी अर्थ की दृष्टि से उन्हें पूरी तरह अनुरूप नहीं कहा जा सकता, क्योंकि उनमें प्रत्यय-भाव का आधार अलग है।</p>
+<p>दूसरे अर्थ में “सदृश” शब्द पाठ और अर्थ—दोनों में समानता के कारण कहा गया है: उद्धेश में समानता, यथायोग्य निर्देश में समानता, और वचन तथा अर्थ—हर दृष्टि से साम्य।</p>
+<h3 id="section-13">प्रतिसन्धि के नाम-रूप का आशय</h3>
+<p>“प्रतिसन्धि के नाम-रूप को ध्यान में रखकर”—इसका अर्थ है कि प्रतिसन्धि में हेतु के रूप में आने वाला नाम-प्रत्यय और वस्तु-रूप—इन दोनों को प्रत्यय-उत्पन्न माना गया है।</p>
+<p>“चित्त-समुत्थान रूप के लिए तीन कुशल आदि”—यहाँ एक और बात भी जोड़नी चाहिए: अव्याकृत, कर्मज रूप के लिए भी प्रत्यय होता है।</p>
+<h2 id="section-14">संक्षिप्त भावार्थ</h2>
+<p>यह अंश न-हेतु-मूलक की समाप्ति के बाद पटिच्चनी-गणना की सीमित संख्याओं को स्पष्ट करता है। अञ्ञमञ्ञ-प्रत्यय को हटाने पर उससे जुड़े सहजात और अन्य सम्बन्ध भी उसी प्रश्न से हटते हैं; केवल संख्या घटाना पर्याप्त नहीं, यह देखना होता है कि कौन-से धर्म उस प्रत्यय-समावेश में आए थे। अत्थि और हेतु के निषेध से बचे प्रत्ययों के आधार पर प्रश्नों की नई गणना बनती है। अन्त में अनुलोम-पटिच्चनी में सदृश वार और प्रतिसन्धि के नाम-रूप का अर्थ स्पष्ट किया गया है।</p>
+<h2 id="section-15">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>अञ्ञमञ्ञ-प्रत्यय:</strong> परस्पर एक-दूसरे के लिए सहायक प्रत्यय-भाव।</li>
+<li><strong>पटिच्चनी-वार:</strong> किसी प्रत्यय को निषिद्ध करके बची हुई प्रत्यय-सम्बन्धी गणना।</li>
+<li><strong>अनुलोम-पटिच्चनी:</strong> मूल अनुलोम-क्रम और पटिच्चनी-निषेध को साथ रखकर की गई गणना।</li>
+<li><strong>नाम-रूप:</strong> प्रतिसन्धि में नाम-पक्ष और रूप-पक्ष; यहाँ इसे केवल सामान्य “नाम और आकृति” न समझें।</li>
+</ul>
+<h2 id="section-16">दार्शनिक टिप्पणी</h2>
+<p>इस अंश में गणना का परिणाम उस प्रत्यय-सम्बन्ध पर निर्भर है जिसमें धर्म को रखा गया है। किसी एक प्रत्यय का निषेध उसके भीतर समाहित सहजात या विप्पयुक्त सम्बन्धों को भी प्रभावित कर सकता है; इसलिए “दो”, “पाँच” या “नौ” केवल अंक नहीं, प्रत्यय-सम्बन्धों की संरचनात्मक सीमा हैं।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika-ap-pp#p1359">tipitaka.app — पट्ठान-मूलटीका</a>। स्रोत-सीमा: p1359–p1371, अर्थात <code>[1359,1372)</code>। स्रोत SHA-256: <code>0a569a48341c394ea78333f952aa1242707065735fecad63ffa5a1edc013e205</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="149-paccaniya-uddhara-ganana.html"><small>← पिछला पाठ</small><span>पटिच्चनी-उद्धार और गणना का विस्तार</span></a><a class="up" href="index.html">पञ्चप्रकरण-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
