@@ -5,5 +5,5 @@
 - PP122 corrected: restored omitted p1192 (four aggregates, wrong speech/action/livelihood, doubt); corrected p1193 life-faculty reasoning and p1194 double negation. Canonical and export synchronized. Independent expert review pending.
 - PP104–121 catalog titles now Hindi; filenames unchanged. README regenerated from catalog. English digits 0–9 throughout Hindi; immutable Pali preserved.
 - Preserve existing textual notes PP004 p29, PP008 p58, PP009–012 counts/uddana, Vbh208 p2143, Vbh211 p2192, Vbh180 p1818. Follow skills/pali-hindi-anuvad/SKILL.md and TIKA_PLAN.md.
-- Last verified live publication: 446 files, GitHub 152b8e16; Worker 5bf5d612-dbfd-4674-9b12-58f284e2463a. Batch 446 affected routes passed anonymous lock and authenticated exact-byte checks.
-- Current publication is synchronized: corrected PP122, PP123–134, catalog/README and build output are live. Next p1255.
+- Last verified live publication: 446 files, GitHub a12a1a8b; Worker 265529da-7062-4b37-bb09-9ba08184af3d. Batch 446 and descriptive-title update passed authenticated exact-byte checks.
+- Current publication is synchronized: corrected PP122, PP123–134, catalog/README and build output are live. Visible Markdown titles no longer include serial prefixes; filenames/order remain unchanged. Next p1255.
