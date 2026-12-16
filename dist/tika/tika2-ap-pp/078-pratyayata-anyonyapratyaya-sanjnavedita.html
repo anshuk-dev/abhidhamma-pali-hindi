@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>प्रत्ययता, अन्योन्य-प्रत्यय और संज्ञा-वेदित · प्रत्ययता, अन्योन्य-प्रत्यय और संज्ञा-वेदित</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">प्रत्ययता, अन्योन्य-प्रत्यय और संज्ञा-वेदित</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>प्रत्ययता, अन्योन्य-प्रत्यय और संज्ञा-वेदित</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-078-pratyayata-anyonyapratyaya-sanjnavedita.html">संबंधित मूल पाली</a><a href="documents/078-pratyayata-anyonyapratyaya-sanjnavedita.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">1. प्रत्ययता-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-3">2. अन्योन्य-प्रत्यय-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-4">9. तृतीय-संज्ञा-वेदित-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-5">10. असंज्ञसत्त्वोपपातिक-कथा का वर्णन</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-8">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p760"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p760"></span>
+<strong>Vavatthito</strong>ti  asaṃkiṇṇo. Yo hi dhammo yena paccayabhāvena paccayo hoti, tassa tato aññenapi paccayabhāve sati paccayatā saṃkiṇṇā nāma bhaveyya. Viruddhāsambhavīnaṃ viya tabbidhurānaṃ paccayabhāvānaṃ sahabhāvaṃ paṭikkhipati.</p>
+<p><span class="unit-anchor" id="roman-p761"></span>
+Paccayatākathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p762"></span></p>
+<h2 id="roman-section-1">2. Aññamaññapaccayakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p763"></span>
+<strong>Sahajātāti vuttattā</strong> na saṅkhārapaccayā ca avijjāti vuttattāti adhippāyo. Anantarādināpi hi saṅkhārā avijjāya paccayā hontiyeva. Aññamaññānantaraṃ avatvā avigatānantaraṃ sampayuttassa vacanaṃ <strong>kamabhedo, atthiggahaṇeneva gahito</strong> atthipaccayabhūtoyeva dhammo nissayapaccayo hotīti. <strong>Asādhāraṇatāyā</strong>ti padantarāsādhāraṇatāya. Tenāha <strong>‘‘vakkhati hī’’</strong>tiādi.</p>
+<p><span class="unit-anchor" id="roman-p764"></span>
+Aññamaññapaccayakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p765"></span></p>
+<h2 id="roman-section-2">9. Tatiyasaññāvedayitakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p766"></span>
+Yadipi sesaṃ nāma gahitato aññaṃ, tathāpi pakaraṇaparicchinnamevettha taṃ gayhatīti dassento <strong>‘‘yesaṃ…pe… adhippāyo’’</strong>ti vatvā puna anavasesameva saṅgaṇhanto <strong>‘‘asaññasattānampi</strong>  <strong>cā’’</strong>tiādimāha. Tattha sabbasatte sandhāyāti adhippāyoti yojanā. Pāṇisamphassāpi kamantītiādikaṃ sarīrapakatīti sambandho.</p>
+<p><span class="unit-anchor" id="roman-p767"></span>
+Pañcahi viññāṇehi na cavati, na upapajjatīti vādaṃ paravādī nānujānātīti āha <strong>‘‘sutta…pe… vattabba’’</strong>nti.</p>
+<p><span class="unit-anchor" id="roman-p768"></span>
+Tatiyasaññāvedayitakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p769"></span></p>
+<h2 id="roman-section-3">10. Asaññasattupikākathāvaṇṇanā</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p760"></span>
+<strong>ववत्थितो</strong>ति  असंकिण्णो. यो हि धम्मो येन पच्चयभावेन पच्चयो होति, तस्स ततो अञ्ञेनपि पच्चयभावे सति पच्चयता संकिण्णा नाम भवेय्य. विरुद्धासम्भवीनं विय तब्बिधुरानं पच्चयभावानं सहभावं पटिक्खिपति.</p>
+<p><span class="unit-anchor" id="deva-p761"></span>
+पच्चयताकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p762"></span></p>
+<h2 id="deva-section-1">2. अञ्ञमञ्ञपच्चयकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p763"></span>
+<strong>सहजाताति वुत्तत्ता</strong> न सङ्खारपच्चया च अविज्जाति वुत्तत्ताति अधिप्पायो. अनन्तरादिनापि हि सङ्खारा अविज्जाय पच्चया होन्तियेव. अञ्ञमञ्ञानन्तरं अवत्वा अविगतानन्तरं सम्पयुत्तस्स वचनं <strong>कमभेदो, अत्थिग्गहणेनेव गहितो</strong> अत्थिपच्चयभूतोयेव धम्मो निस्सयपच्चयो होतीति. <strong>असाधारणताया</strong>ति पदन्तरासाधारणताय. तेनाह <strong>‘‘वक्खति ही’’</strong>तिआदि.</p>
+<p><span class="unit-anchor" id="deva-p764"></span>
+अञ्ञमञ्ञपच्चयकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p765"></span></p>
+<h2 id="deva-section-2">9. ततियसञ्ञावेदयितकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p766"></span>
+यदिपि सेसं नाम गहिततो अञ्ञं, तथापि पकरणपरिच्छिन्नमेवेत्थ तं गय्हतीति दस्सेन्तो <strong>‘‘येसं…पे… अधिप्पायो’’</strong>ति वत्वा पुन अनवसेसमेव सङ्गण्हन्तो <strong>‘‘असञ्ञसत्तानम्पि</strong>  <strong>चा’’</strong>तिआदिमाह. तत्थ सब्बसत्ते सन्धायाति अधिप्पायोति योजना. पाणिसम्फस्सापि कमन्तीतिआदिकं सरीरपकतीति सम्बन्धो.</p>
+<p><span class="unit-anchor" id="deva-p767"></span>
+पञ्चहि विञ्ञाणेहि न चवति, न उपपज्जतीति वादं परवादी नानुजानातीति आह <strong>‘‘सुत्त…पे… वत्तब्ब’’</strong>न्ति.</p>
+<p><span class="unit-anchor" id="deva-p768"></span>
+ततियसञ्ञावेदयितकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p769"></span></p>
+<h2 id="deva-section-3">10. असञ्ञसत्तुपिकाकथावण्णना</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">1. प्रत्ययता-कथा का वर्णन</h3>
+<p><strong>“अविनिश्चित नहीं, निश्चित है”</strong>—इसका अर्थ है: वह धर्म अपने प्रत्यय-स्वभाव से किसी एक निश्चित प्रकार का ही प्रत्यय बनता है; उसमें दूसरे, भिन्न प्रत्यय-स्वभाव का भी समावेश नहीं होता। यदि कोई धर्म जिस प्रकार का प्रत्यय है, उसके अतिरिक्त किसी दूसरे प्रकार से भी प्रत्यय बन सकता, तो उसकी प्रत्ययता मिश्रित कहलाती। यहाँ परस्पर-विरोधी और असम्भव प्रत्यय-स्वभावों के सह-अस्तित्व का निषेध किया गया है।</p>
+<p>इस प्रकार प्रत्ययता-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-3">2. अन्योन्य-प्रत्यय-कथा का वर्णन</h3>
+<p><strong>“सहजात कहा गया है”</strong>—इस कथन का आशय यह है कि अविद्या को ‘संस्कार-प्रत्यय’ कहा गया है, ऐसा नहीं समझना चाहिए। अनन्तर आदि सम्बन्धों से भी संस्कार अविद्या के प्रत्यय होते ही हैं।</p>
+<p>यहाँ ‘अन्योन्य’ और ‘अनन्तर’ को अलग-अलग कहने के बजाय ‘अविगत’ के बाद ‘सम्पयुक्त’ कहा गया है। इसका कारण क्रम-भेद है; ‘अस्तित्व’ ग्रहण करने से यह बात पहले ही स्पष्ट हो जाती है कि जो धर्म अस्ति-प्रत्यय है, वही आश्रय-प्रत्यय भी हो सकता है। <strong>“असाधारणता के कारण”</strong> का अर्थ है—दूसरे पदों में न मिलने वाली विशेषता के कारण। इसलिए आगे कहा जाएगा—“वह बताएगा ही।”</p>
+<p>इस प्रकार अन्योन्य-प्रत्यय-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-4">9. तृतीय-संज्ञा-वेदित-कथा का वर्णन</h3>
+<p>यद्यपि ‘शेष’ से सामान्यतः ग्रहण की गई वस्तु से भिन्न वस्तु समझी जा सकती है, फिर भी यहाँ प्रसंग द्वारा निश्चित वस्तु ही ग्रहण की जानी चाहिए। इसे स्पष्ट करने के लिए कहा गया है—<strong>“जिनका यह अभिप्राय है...”</strong>। इसके बाद किसी को भी न छोड़ते हुए कहा गया है—<strong>“असंज्ञसत्त्वों का भी...”</strong>।</p>
+<p><strong>“सभी सत्त्वों को लेकर”</strong>—इसका सम्बन्ध उस अभिप्राय से है। “हाथ के स्पर्श से भी वे चलते हैं” आदि कथन शरीर की प्रकृति से सम्बन्धित हैं।</p>
+<p>परपक्षी इस मत को स्वीकार नहीं करता कि कोई व्यक्ति पाँच विज्ञानों के द्वारा न मरता है और न पुनर्जन्म लेता है। इसलिए कहा गया है—<strong>“सूत्र आदि के आधार पर यह कहना चाहिए।”</strong></p>
+<p>इस प्रकार तृतीय-संज्ञा-वेदित-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-5">10. असंज्ञसत्त्वोपपातिक-कथा का वर्णन</h3>
+<p>अब असंज्ञसत्त्वों में उपपत्ति से सम्बन्धित कथा का वर्णन आरम्भ होता है।</p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>प्रत्ययता-कथा में प्रत्येक प्रत्यय-सम्बन्ध की निश्चित प्रकृति पर बल है; एक ही धर्म को असंगत ढंग से परस्पर-विरोधी प्रत्यय नहीं बना दिया जा सकता। अन्योन्य-प्रत्यय-कथा में सहजात, अनन्तर, अविगत और सम्पयुक्त जैसे सम्बन्धों के पद-चयन का कारण समझाया गया है। तृतीय-संज्ञा-वेदित-कथा में प्रसंग से निश्चित अर्थ ग्रहण करने और परपक्ष के दावे को सूत्र-सम्मत प्रमाण से जाँचने की बात आती है।</p>
+<h2 id="section-7">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>प्रत्ययता:</strong> किसी धर्म का किसी अन्य धर्म के उत्पन्न होने में कारण-शर्त बनना।</li>
+<li><strong>अन्योन्य-प्रत्यय:</strong> परस्पर एक-दूसरे को सहारा देने वाला सम्बन्ध।</li>
+<li><strong>सहजात:</strong> एक ही क्षण में साथ उत्पन्न होने वाला।</li>
+<li><strong>अविगत:</strong> जिसका अभाव या विनाश अभी नहीं हुआ है।</li>
+<li><strong>संज्ञा-वेदित:</strong> संज्ञा और अनुभूति से सम्बन्धित विशिष्ट प्रसंग।</li>
+<li><strong>असंज्ञसत्त्व:</strong> ऐसा देव-समूह जहाँ संज्ञा-चित्त का अभाव माना जाता है।</li>
+</ul>
+<h2 id="section-8">दार्शनिक टिप्पणी</h2>
+<p>टीका में प्रयुक्त प्रत्येक प्रत्यय-पद को केवल समानार्थी शब्द न समझना चाहिए। सहजात और अनन्तर काल-सम्बन्ध बताते हैं, जबकि अविगत और अस्ति जैसे पद उपस्थित रहने या सहारा देने की स्थिति स्पष्ट करते हैं। इसी सूक्ष्म भेद से अभिधम्म का कारण-विश्लेषण सुसंगत रहता है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p760">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p760–p769, अर्थात <code>[760,770)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="077-pariyapanna-avyakrta-apariyapanna.html"><small>← पिछला पाठ</small><span>पर्यापन्न, अव्याकृत और अपर्यापन्न</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
