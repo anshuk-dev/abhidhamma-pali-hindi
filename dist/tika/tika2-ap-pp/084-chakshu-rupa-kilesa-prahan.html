@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>चक्षु से रूप-दर्शन और क्लेश-प्रहाण · चक्षु से रूप-दर्शन और क्लेश-प्रहाण</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">चक्षु से रूप-दर्शन और क्लेश-प्रहाण</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>चक्षु से रूप-दर्शन और क्लेश-प्रहाण</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-084-chakshu-rupa-kilesa-prahan.html">संबंधित मूल पाली</a><a href="documents/084-chakshu-rupa-kilesa-prahan.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">7. ध्यानान्तर-कथा का वर्णन — समापन</a></li><li class="toc-h3"><a href="#section-3">9. “चक्षु से रूप देखता है” — कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-4">अठारहवें वर्ग का वर्णन — समापन</a></li><li class="toc-h2"><a href="#section-5">उन्नीसवाँ वर्ग</a></li><li class="toc-h3"><a href="#section-6">1. क्लेश-प्रहाण-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-7">2. शून्यता-कथा का वर्णन</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-10">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p820"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p820"></span>
+Jhānantarikakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p821"></span></p>
+<h2 id="roman-section-1">9. Cakkhunārūpaṃpassatītikathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p822"></span>
+‘‘Cakkhunā rūpaṃ disvā’’ti iminā cakkhuviññāṇena paṭijānanassa aggahaṇe aruciṃ sūcento āha <strong>‘‘manoviññāṇapaṭijānanaṃ kira sandhāyā’’</strong>ti. Tenevāha <strong>‘‘manoviññāṇapaṭijānanaṃ panā’’</strong>tiādi. <strong>Tasmā</strong>ti manoviññāṇapaṭijānanasseva adhippetattāti attho. <strong>Evaṃ sante</strong>ti yadi rūpena rūpaṃ paṭivijānāti, rūpaṃ paṭivijānantampi manoviññāṇaṃ rūpavijānanaṃ hoti, na rūpadassananti āha <strong>‘‘manoviññāṇapaṭijānanaṃ pana rūpadassanaṃ kathaṃ hotī’’</strong>ti.</p>
+<p><span class="unit-anchor" id="roman-p823"></span>
+Cakkhunārūpaṃpassatītikathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p824"></span>
+Aṭṭhārasamavaggavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p825"></span></p>
+<h2 id="roman-section-2">19. Ekūnavīsatimavaggo</h2>
+<p><span class="unit-anchor" id="roman-p826"></span></p>
+<h2 id="roman-section-3">1. Kilesapajahanakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p827"></span>
+<strong>Te panā</strong>ti ye ariyamaggena pahīnā kilesā, te pana. Kāmañcettha maggena pahātabbakilesā maggabhāvanāya asati uppajjanārahā khaṇattayaṃ na āgatāti ca anāgatā nāma  siyuṃ, yasmā pana te na uppajjissanti, tasmā tathā na vuccantīti daṭṭhabbaṃ. Tenevāha <strong>‘‘nāpi bhavissantī’’</strong>ti.</p>
+<p><span class="unit-anchor" id="roman-p828"></span>
+Kilesapajahanakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p829"></span></p>
+<h2 id="roman-section-4">2. Suññatakathāvaṇṇanā</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p820"></span>
+झानन्तरिककथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p821"></span></p>
+<h2 id="deva-section-1">9. चक्खुनारूपंपस्सतीतिकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p822"></span>
+‘‘चक्खुना रूपं दिस्वा’’ति इमिना चक्खुविञ्ञाणेन पटिजाननस्स अग्गहणे अरुचिं सूचेन्तो आह <strong>‘‘मनोविञ्ञाणपटिजाननं किर सन्धाया’’</strong>ति. तेनेवाह <strong>‘‘मनोविञ्ञाणपटिजाननं पना’’</strong>तिआदि. <strong>तस्मा</strong>ति मनोविञ्ञाणपटिजाननस्सेव अधिप्पेतत्ताति अत्थो. <strong>एवं सन्ते</strong>ति यदि रूपेन रूपं पटिविजानाति, रूपं पटिविजानन्तम्पि मनोविञ्ञाणं रूपविजाननं होति, न रूपदस्सनन्ति आह <strong>‘‘मनोविञ्ञाणपटिजाननं पन रूपदस्सनं कथं होती’’</strong>ति.</p>
+<p><span class="unit-anchor" id="deva-p823"></span>
+चक्खुनारूपंपस्सतीतिकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p824"></span>
+अट्ठारसमवग्गवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p825"></span></p>
+<h2 id="deva-section-2">19. एकूनवीसतिमवग्गो</h2>
+<p><span class="unit-anchor" id="deva-p826"></span></p>
+<h2 id="deva-section-3">1. किलेसपजहनकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p827"></span>
+<strong>ते पना</strong>ति ये अरियमग्गेन पहीना किलेसा, ते पन. कामञ्चेत्थ मग्गेन पहातब्बकिलेसा मग्गभावनाय असति उप्पज्जनारहा खणत्तयं न आगताति च अनागता नाम  सियुं, यस्मा पन ते न उप्पज्जिस्सन्ति, तस्मा तथा न वुच्चन्तीति दट्ठब्बं. तेनेवाह <strong>‘‘नापि भविस्सन्ती’’</strong>ति.</p>
+<p><span class="unit-anchor" id="deva-p828"></span>
+किलेसपजहनकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p829"></span></p>
+<h2 id="deva-section-4">2. सुञ्ञतकथावण्णना</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">7. ध्यानान्तर-कथा का वर्णन — समापन</h3>
+<p>इस प्रकार ध्यानान्तर-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-3">9. “चक्षु से रूप देखता है” — कथा का वर्णन</h3>
+<p><strong>“चक्षु से रूप देखकर”</strong>—इस वाक्य में चक्षु-विज्ञान द्वारा होने वाली स्वीकृति को ग्रहण न करने की अनिच्छा प्रकट करते हुए कहा गया है—<strong>“शायद मनोविज्ञान द्वारा की जाने वाली स्वीकृति के सम्बन्ध में...”</strong>। इसी कारण आगे कहा गया है—<strong>“लेकिन मनोविज्ञान द्वारा की जाने वाली स्वीकृति...”</strong> आदि।</p>
+<p><strong>“इसलिए”</strong>—इसका अर्थ है कि अभिप्रेत केवल मनोविज्ञान द्वारा की जाने वाली स्वीकृति है।</p>
+<p><strong>“यदि ऐसा हो”</strong>—यदि रूप ही रूप को जानता है, तो रूप को जानने वाला मनोविज्ञान भी ‘रूप को जानना’ कहलाएगा, ‘रूप को देखना’ नहीं। इसलिए प्रश्न उठता है—<strong>“मनोविज्ञान द्वारा की गई स्वीकृति रूप-दर्शन कैसे हो सकती है?”</strong></p>
+<p>इस प्रकार “चक्षु से रूप देखता है” — इस कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-4">अठारहवें वर्ग का वर्णन — समापन</h3>
+<p>इस प्रकार अठारहवें वर्ग का वर्णन समाप्त हुआ।</p>
+<h2 id="section-5">उन्नीसवाँ वर्ग</h2>
+<h3 id="section-6">1. क्लेश-प्रहाण-कथा का वर्णन</h3>
+<p><strong>“लेकिन वे”</strong>—जिन क्लेशों को आर्य-मार्ग ने प्रहाण किया है, उन्हीं का निर्देश है।</p>
+<p>यहाँ कहा जा सकता है कि जिन क्लेशों का मार्ग द्वारा प्रहाण होना है, वे मार्ग-भावना के अभाव में अभी उत्पन्न होने योग्य हैं और तीनों क्षणों में प्रकट नहीं हुए; इसलिए उन्हें ‘अनागत’ कहा जाना चाहिए। लेकिन वे आगे उत्पन्न होंगे ही नहीं; इस कारण उन्हें उस अर्थ में ‘अनागत’ नहीं कहा जाता—इसे ऐसे समझना चाहिए। इसी कारण कहा गया है—<strong>“और न ही वे भविष्य में होंगे।”</strong></p>
+<p>इस प्रकार क्लेश-प्रहाण-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-7">2. शून्यता-कथा का वर्णन</h3>
+<p>अब शून्यता-कथा का वर्णन आरम्भ होता है।</p>
+<h2 id="section-8">संक्षिप्त भावार्थ</h2>
+<p>चक्षु से रूप-दर्शन के प्रसंग में टीका चक्षु-विज्ञान और मनोविज्ञान की भूमिकाओं को अलग करती है। किसी विषय को मन से स्वीकार करना उसी अर्थ में ‘देखना’ नहीं है। क्लेश-प्रहाण-कथा में मार्ग द्वारा नष्ट किए गए क्लेशों को केवल भविष्य में आने वाले क्लेश नहीं कहा जा सकता, क्योंकि वे अब उत्पन्न होने वाले नहीं हैं। इसके बाद शून्यता-कथा आरम्भ होती है।</p>
+<h2 id="section-9">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>चक्षु-विज्ञान:</strong> दृश्य रूप से सम्बन्धित इन्द्रिय-विज्ञान।</li>
+<li><strong>मनोविज्ञान:</strong> मन के आधार पर विषय को ग्रहण करने वाला चित्त।</li>
+<li><strong>रूप-दर्शन:</strong> चक्षु और दृश्य-विषय के आधार पर होने वाली प्रत्यक्ष ज्ञान-प्रक्रिया।</li>
+<li><strong>आर्य-मार्ग:</strong> क्लेशों का प्रहाण करने वाला आध्यात्मिक मार्ग।</li>
+<li><strong>क्लेश-प्रहाण:</strong> अशुद्ध मानसिक प्रवृत्तियों का मार्ग द्वारा छेदन।</li>
+<li><strong>अनागत:</strong> अभी उत्पन्न न हुआ; यहाँ टीका इस पद के प्रयोग की सीमा स्पष्ट करती है।</li>
+</ul>
+<h2 id="section-10">दार्शनिक टिप्पणी</h2>
+<p>टीका ‘जानना’, ‘स्वीकार करना’ और ‘देखना’ को एक ही प्रक्रिया नहीं मानती। इसी तरह काल-विभाजन में ‘भविष्य में उत्पन्न न हुआ’ और ‘भविष्य में कभी उत्पन्न नहीं होगा’—इन दोनों को अलग रखना आवश्यक है; अन्यथा प्रहाण किए जा चुके क्लेशों का वर्गीकरण भ्रमित हो जाएगा।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p820">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p820–p829, अर्थात <code>[820,830)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="083-manushyalok-dharmadeshana-jhana.html"><small>← पिछला पाठ</small><span>मनुष्यलोक, धर्मदेशना और ध्यान</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
