@@ -13,21 +13,62 @@
   const smooth = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
   const page = location.pathname.split('/').pop();
 
-  // In Tika readers, switch the left source pane between local Roman Pali and
-  // Tipitaka.app's Devanagari view. The iframe is lazy-loaded on first use.
+  const widthChoice = document.getElementById('width-choice');
+  const customWidth = document.getElementById('custom-width');
+  const widthButtons = [...document.querySelectorAll('[data-reader-width]')];
+  const parallel = document.querySelector('.parallel-reader');
+  const applyWidth = value => {
+    const width = ['small', 'medium', 'full', 'custom'].includes(value) ? value : (parallel ? 'full' : 'small');
+    root.dataset.readerWidth = width;
+    if (widthChoice) widthChoice.value = width;
+    const custom = Math.min(100, Math.max(50, Number(read('abhidhamma-custom-width')) || 90));
+    root.style.setProperty('--custom-reader-width', custom + 'vw');
+    if (customWidth) customWidth.value = custom;
+    const output = document.getElementById('width-value');
+    if (output) output.textContent = custom + '%';
+    const field = document.getElementById('custom-width-field');
+    if (field) field.hidden = width !== 'custom';
+    widthButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.readerWidth === width)));
+  };
+  applyWidth(read('abhidhamma-reader-width'));
+  widthChoice?.addEventListener('change', () => { save('abhidhamma-reader-width', widthChoice.value); applyWidth(widthChoice.value); });
+  widthButtons.forEach(button => button.addEventListener('click', () => { save('abhidhamma-reader-width', button.dataset.readerWidth); applyWidth(button.dataset.readerWidth); }));
+  customWidth?.addEventListener('input', () => { save('abhidhamma-custom-width', customWidth.value); applyWidth('custom'); });
+  const fullscreen = document.getElementById('reader-fullscreen');
+  if (fullscreen) {
+    fullscreen.hidden = !document.fullscreenEnabled;
+    fullscreen.addEventListener('click', async () => {
+      try { await (document.fullscreenElement ? document.exitFullscreen() : document.getElementById('main').requestFullscreen()); }
+      catch { fullscreen.textContent = 'ब्राउज़र में पूर्ण स्क्रीन उपलब्ध नहीं'; }
+    });
+    document.addEventListener('fullscreenchange', () => { fullscreen.textContent = document.fullscreenElement ? 'पूर्ण स्क्रीन बंद करें' : 'पूर्ण स्क्रीन'; });
+  }
+
+  // Both source scripts are rendered locally from the same archived paragraphs.
   document.querySelectorAll('.pali-switch').forEach(switcher => {
     const buttons = [...switcher.querySelectorAll('[data-pali-view]')];
     const pane = switcher.closest('.parallel-source');
     const roman = pane?.querySelector('.pali-roman');
     const devanagari = pane?.querySelector('.pali-devanagari');
-    const frame = devanagari?.querySelector('iframe[data-src]');
-    buttons.forEach(button => button.addEventListener('click', () => {
+    const activate = button => {
       const selected = button.dataset.paliView === 'devanagari';
-      buttons.forEach(item => { item.setAttribute('aria-selected', String(item === button)); item.classList.toggle('is-selected', item === button); });
+      buttons.forEach(item => { item.setAttribute('aria-selected', String(item === button)); item.tabIndex = item === button ? 0 : -1; item.classList.toggle('is-selected', item === button); });
       if (roman) roman.hidden = selected;
       if (devanagari) devanagari.hidden = !selected;
-      if (selected && frame && !frame.src) frame.src = frame.dataset.src;
-    }));
+      save('abhidhamma-pali-script', button.dataset.paliView);
+    };
+    const saved = read('abhidhamma-pali-script') || 'devanagari';
+    activate(buttons.find(button => button.dataset.paliView === saved) || buttons[1]);
+    buttons.forEach((button, index) => {
+      button.addEventListener('click', () => activate(button));
+      button.addEventListener('keydown', event => {
+        let next;
+        if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') next = buttons[(index + 1) % buttons.length];
+        if (event.key === 'Home') next = buttons[0];
+        if (event.key === 'End') next = buttons[buttons.length - 1];
+        if (next) { event.preventDefault(); activate(next); next.focus(); }
+      });
+    });
   });
 
   // Appearance preferences are shared by the library, Mūla and commentary readers.
@@ -54,6 +95,9 @@
     else root.dataset[attribute] = select.value;
     save(key, select.value);
     syncAppearance();
+    save('abhidhamma-reader-width', parallel ? 'full' : 'small');
+    save('abhidhamma-custom-width', '90');
+    applyWidth(parallel ? 'full' : 'small');
   });
 
   // Reading size: shared across books, applied to the reading column only.

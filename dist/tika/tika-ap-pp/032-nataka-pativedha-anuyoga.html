@@ -3,7 +3,7 @@
 <meta name="color-scheme" content="light dark">
 <title>ज्ञातक और प्रतिवेध-अनुयोग · ज्ञातक और प्रतिवेध-अनुयोग</title>
 <script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
-<link rel="stylesheet" href="style.css?v=51c268e92149"><script src="reader.js?v=e4761a59802a" defer></script></head>
+<link rel="stylesheet" href="style.css?v=419192b035a9"><script src="reader.js?v=bde0b069c51a" defer></script></head>
 <body><a class="skip" href="#main">पाठ पर जाएँ</a>
 <header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">ज्ञातक और प्रतिवेध-अनुयोग</a></nav>
 <details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
@@ -11,34 +11,58 @@
 <select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
 <label for="font-choice">पाठ का फ़ॉन्ट</label>
 <select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
 <div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
 <select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
 </div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
 <div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
 <button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
 <main id="main" tabindex="-1"><div class="page-heading"><h1>ज्ञातक और प्रतिवेध-अनुयोग</h1></div>
-<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-032-nataka-pativedha-anuyoga.html">संबंधित मूल पाली</a><a href="documents/032-nataka-pativedha-anuyoga.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">अभिज्ञा-अनुयोग की व्याख्या का समापन</a></li><li class="toc-h2"><a href="#section-3">15–18. ज्ञातक आदि-अनुयोगों की व्याख्या</a></li><li class="toc-h2"><a href="#section-4">19. प्रतिवेध-अनुयोग आदि की व्याख्या</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li></ol></details><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-pp#p290"><button type="button" role="tab" aria-selected="true" data-pali-view="roman" class="is-selected">रोमन</button><button type="button" role="tab" aria-selected="false" data-pali-view="devanagari">देवनागरी</button></div></div><div class="pali-view pali-roman"><p>संबंधित टीका-अंश; रोमन पाली।</p>
-<p><span class="unit-anchor" id="p290"></span>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-032-nataka-pativedha-anuyoga.html">संबंधित मूल पाली</a><a href="documents/032-nataka-pativedha-anuyoga.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">अभिज्ञा-अनुयोग की व्याख्या का समापन</a></li><li class="toc-h2"><a href="#section-3">15–18. ज्ञातक आदि-अनुयोगों की व्याख्या</a></li><li class="toc-h2"><a href="#section-4">19. प्रतिवेध-अनुयोग आदि की व्याख्या</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-pp#p290"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p290"></span>
 Abhiññānuyogavaṇṇanā niṭṭhitā.</p>
-<p><span class="unit-anchor" id="p291"></span></p>
-<h2 id="section-1">15-18. Ñātakānuyogādivaṇṇanā</h2>
-<p><span class="unit-anchor" id="p292"></span>
+<p><span class="unit-anchor" id="roman-p291"></span></p>
+<h2 id="roman-section-1">15-18. Ñātakānuyogādivaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p292"></span>
 <strong>Tathārūpassā</strong>ti  tatiyakoṭibhūtassa saccikaṭṭhassa abhāvāti adhippāyo. Evaṃ pana paṭikkhipanto asaccikaṭṭhaṃ tatiyakoṭibhūtaṃ puggalaṃ vadeyyāti tādisaṃ puggalaṃ icchanto hi suttena niggahetabbo siyā. Kasmā? <strong>Tathārūpassa saccikaṭṭhassa abhāvato</strong>ti, tathārūpassa kassaci sabhāvassa abhāvato paṭikkhepārahattā attano laddhiṃ nigūhitvā paṭikkhepo paravādissāti ayamattho daṭṭhabbo.</p>
-<p><span class="unit-anchor" id="p293"></span>
+<p><span class="unit-anchor" id="roman-p293"></span>
 Ñātakānuyogādivaṇṇanā niṭṭhitā.</p>
-<p><span class="unit-anchor" id="p294"></span></p>
-<h2 id="section-2">19. Paṭivedhānuyogādivaṇṇanā</h2>
-<p><span class="unit-anchor" id="p295"></span>
+<p><span class="unit-anchor" id="roman-p294"></span></p>
+<h2 id="roman-section-2">19. Paṭivedhānuyogādivaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p295"></span>
 <strong>Pariggahitavedano</strong>ti vacanena apariggahitavedanassa ‘‘sukhitosmi, dukkhitosmī’’ti jānanaṃ pajānanaṃ nāma na hotīti dasseti yogāvacarassa sukhumānampi vedanānaṃ paricchedanasamatthatañca.</p>
-<p><span class="unit-anchor" id="p296"></span>
+<p><span class="unit-anchor" id="roman-p296"></span>
 <strong>Lakkhaṇavacana</strong>nti rūpabbhantaragamanaṃ saharūpabhāvo, bahiddhā nikkhamanaṃ vinārūpabhāvoti adhippāyo.</p>
-<p><span class="unit-anchor" id="p297"></span>
+<p><span class="unit-anchor" id="roman-p297"></span>
 <strong>Imā kho</strong>ti oḷāriko attapaṭilābho manomayo attapaṭilābho arūpo attapaṭilābhoti imā lokassa samaññā, yāhi tathāgato voharati aparāmasaṃ, yo sacco mogho vā siyā, tasmiṃ anupalabbhamānepi attani tadanupalabbhatoyeva parāmāsaṃ attadiṭṭhiṃ anuppādento loke attapaṭilābhoti pavattavohāravaseneva voharatīti ayamettha attho. Ettha ca paccattasāmaññalakkhaṇavasena puggalassa atthitaṃ paṭikkhipitvā lokavohārena atthitaṃ vadantena puggaloti koci sabhāvo natthīti vuttaṃ hoti. Sati hi tasmiṃ attano sabhāveneva atthitā vattabbā siyā, na lokavohārenāti. Iminā pana yathā sameti, yathā ca  parāmāso na hoti, evaṃ ito purimā ca atthavaṇṇanā yojetabbā.</p>
-<p><span class="unit-anchor" id="p298"></span>
+<p><span class="unit-anchor" id="roman-p298"></span>
 <strong>Lokasammutikāraṇa</strong>nti  yasmā lokasammutivasena pavattaṃ, tasmā saccanti vuttaṃ hoti. <strong>Tathalakkhaṇa</strong>nti tathakāraṇaṃ. Yasmā dhammānaṃ tathatāya pavattaṃ, tasmā saccanti dasseti.</p>
-<p><span class="unit-anchor" id="p299"></span>
+<p><span class="unit-anchor" id="roman-p299"></span>
 Paṭivedhānuyogādivaṇṇanā niṭṭhitā.</p>
-</div><div class="pali-view pali-devanagari" hidden><iframe title="Tipitaka.app देवनागरी पाली स्रोत" data-src="https://tipitaka.app/deva/tika-ap-pp#p290" loading="lazy"></iframe><p class="pali-external-note"><a href="https://tipitaka.app/deva/tika-ap-pp#p290" target="_blank" rel="noopener">Tipitaka.app पर देवनागरी पाठ खोलें</a></p></div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p290"></span>
+अभिञ्ञानुयोगवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p291"></span></p>
+<h2 id="deva-section-1">15-18. ञातकानुयोगादिवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p292"></span>
+<strong>तथारूपस्सा</strong>ति  ततियकोटिभूतस्स सच्चिकट्ठस्स अभावाति अधिप्पायो. एवं पन पटिक्खिपन्तो असच्चिकट्ठं ततियकोटिभूतं पुग्गलं वदेय्याति तादिसं पुग्गलं इच्छन्तो हि सुत्तेन निग्गहेतब्बो सिया. कस्मा? <strong>तथारूपस्स सच्चिकट्ठस्स अभावतो</strong>ति, तथारूपस्स कस्सचि सभावस्स अभावतो पटिक्खेपारहत्ता अत्तनो लद्धिं निगूहित्वा पटिक्खेपो परवादिस्साति अयमत्थो दट्ठब्बो.</p>
+<p><span class="unit-anchor" id="deva-p293"></span>
+ञातकानुयोगादिवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p294"></span></p>
+<h2 id="deva-section-2">19. पटिवेधानुयोगादिवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p295"></span>
+<strong>परिग्गहितवेदनो</strong>ति वचनेन अपरिग्गहितवेदनस्स ‘‘सुखितोस्मि, दुक्खितोस्मी’’ति जाननं पजाननं नाम न होतीति दस्सेति योगावचरस्स सुखुमानम्पि वेदनानं परिच्छेदनसमत्थतञ्च.</p>
+<p><span class="unit-anchor" id="deva-p296"></span>
+<strong>लक्खणवचन</strong>न्ति रूपब्भन्तरगमनं सहरूपभावो, बहिद्धा निक्खमनं विनारूपभावोति अधिप्पायो.</p>
+<p><span class="unit-anchor" id="deva-p297"></span>
+<strong>इमा खो</strong>ति ओळारिको अत्तपटिलाभो मनोमयो अत्तपटिलाभो अरूपो अत्तपटिलाभोति इमा लोकस्स समञ्ञा, याहि तथागतो वोहरति अपरामसं, यो सच्चो मोघो वा सिया, तस्मिं अनुपलब्भमानेपि अत्तनि तदनुपलब्भतोयेव परामासं अत्तदिट्ठिं अनुप्पादेन्तो लोके अत्तपटिलाभोति पवत्तवोहारवसेनेव वोहरतीति अयमेत्थ अत्थो. एत्थ च पच्चत्तसामञ्ञलक्खणवसेन पुग्गलस्स अत्थितं पटिक्खिपित्वा लोकवोहारेन अत्थितं वदन्तेन पुग्गलोति कोचि सभावो नत्थीति वुत्तं होति. सति हि तस्मिं अत्तनो सभावेनेव अत्थिता वत्तब्बा सिया, न लोकवोहारेनाति. इमिना पन यथा समेति, यथा च  परामासो न होति, एवं इतो पुरिमा च अत्थवण्णना योजेतब्बा.</p>
+<p><span class="unit-anchor" id="deva-p298"></span>
+<strong>लोकसम्मुतिकारण</strong>न्ति  यस्मा लोकसम्मुतिवसेन पवत्तं, तस्मा सच्चन्ति वुत्तं होति. <strong>तथलक्खण</strong>न्ति तथकारणं. यस्मा धम्मानं तथताय पवत्तं, तस्मा सच्चन्ति दस्सेति.</p>
+<p><span class="unit-anchor" id="deva-p299"></span>
+पटिवेधानुयोगादिवण्णना निट्ठिता.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
 <h3 id="section-2">अभिज्ञा-अनुयोग की व्याख्या का समापन</h3>
 <p>अभिज्ञा-अनुयोग की व्याख्या समाप्त हुई।</p>
 <h2 id="section-3">15–18. ज्ञातक आदि-अनुयोगों की व्याख्या</h2>

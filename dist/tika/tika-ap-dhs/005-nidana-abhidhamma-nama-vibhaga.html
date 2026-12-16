@@ -3,7 +3,7 @@
 <meta name="color-scheme" content="light dark">
 <title>निदानकथा: अभिधम्म नाम और विवेचन का विस्तार · निदानकथा: अभिधम्म नाम और विवेचन का विस्तार</title>
 <script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
-<link rel="stylesheet" href="style.css?v=51c268e92149"><script src="reader.js?v=e4761a59802a" defer></script></head>
+<link rel="stylesheet" href="style.css?v=419192b035a9"><script src="reader.js?v=bde0b069c51a" defer></script></head>
 <body><a class="skip" href="#main">पाठ पर जाएँ</a>
 <header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">निदानकथा: अभिधम्म नाम और विवेचन का विस्तार</a></nav>
 <details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
@@ -11,66 +11,122 @@
 <select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
 <label for="font-choice">पाठ का फ़ॉन्ट</label>
 <select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
 <div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
 <select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
 </div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
 <div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
 <button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
 <main id="main" tabindex="-1"><div class="page-heading"><h1>निदानकथा: अभिधम्म नाम और विवेचन का विस्तार</h1></div>
-<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-005-nidana-abhidhamma-nama-vibhaga.html">संबंधित मूल पाली</a><a href="documents/005-nidana-abhidhamma-nama-vibhaga.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">निदानकथा की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">पहले ‘अभिधम्म’ का अर्थ क्यों?</a></li><li class="toc-h3"><a href="#section-4">क्या ‘अभि’ केवल क्रिया के साथ लग सकता है?</a></li><li class="toc-h3"><a href="#section-5">सुत्तन्त के विवेचन से क्या अतिरिक्त है?</a></li><li class="toc-h3"><a href="#section-6">प्रकरणों की सीमा और शेष सामग्री</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">आवश्यक शब्दार्थ एवं टिप्पणी</a></li></ol></details><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-dhs#p32"><button type="button" role="tab" aria-selected="true" data-pali-view="roman" class="is-selected">रोमन</button><button type="button" role="tab" aria-selected="false" data-pali-view="devanagari">देवनागरी</button></div></div><div class="pali-view pali-roman"><p>संबंधित टीका-अंश; रोमन पाली।</p>
-<p><span class="unit-anchor" id="p32"></span></p>
-<h2 id="section-1">Nidānakathāvaṇṇanā</h2>
-<p><span class="unit-anchor" id="p33"></span>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-005-nidana-abhidhamma-nama-vibhaga.html">संबंधित मूल पाली</a><a href="documents/005-nidana-abhidhamma-nama-vibhaga.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">निदानकथा की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">पहले ‘अभिधम्म’ का अर्थ क्यों?</a></li><li class="toc-h3"><a href="#section-4">क्या ‘अभि’ केवल क्रिया के साथ लग सकता है?</a></li><li class="toc-h3"><a href="#section-5">सुत्तन्त के विवेचन से क्या अतिरिक्त है?</a></li><li class="toc-h3"><a href="#section-6">प्रकरणों की सीमा और शेष सामग्री</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">आवश्यक शब्दार्थ एवं टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-dhs#p32"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p32"></span></p>
+<h2 id="roman-section-1">Nidānakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p33"></span>
 Aṭṭhasāliniṃ tāva vaṇṇentehi ācariyehi tassā sanniveso vibhāvetabbo. Tasmā idaṃ vuccati –</p>
-<p><span class="unit-anchor" id="p34"></span></p>
+<p><span class="unit-anchor" id="roman-p34"></span></p>
 <blockquote>
 <p>‘‘Vacanattho paricchedo, sanniveso ca pāḷiyā;</p>
 </blockquote>
-<p><span class="unit-anchor" id="p35"></span></p>
+<p><span class="unit-anchor" id="roman-p35"></span></p>
 <blockquote>
 <p>Sāgarehi tathā cintā, desanāhi gambhīratā.</p>
 </blockquote>
-<p><span class="unit-anchor" id="p36"></span></p>
+<p><span class="unit-anchor" id="roman-p36"></span></p>
 <blockquote>
 <p>‘‘Desanāya  sarīrassa, pavattiggahaṇaṃ tathā;</p>
 </blockquote>
-<p><span class="unit-anchor" id="p37"></span></p>
+<p><span class="unit-anchor" id="roman-p37"></span></p>
 <blockquote>
 <p>Therassa vācanāmagga-tappabhāvitatāpi ca.</p>
 </blockquote>
-<p><span class="unit-anchor" id="p38"></span></p>
+<p><span class="unit-anchor" id="roman-p38"></span></p>
 <blockquote>
 <p>‘‘Paṭivedhā tathā buddha-vacanādīhi ādito;</p>
 </blockquote>
-<p><span class="unit-anchor" id="p39"></span></p>
+<p><span class="unit-anchor" id="roman-p39"></span></p>
 <blockquote>
 <p>Ābhidhammikabhāvassa, sādhanaṃ sabbadassino.</p>
 </blockquote>
-<p><span class="unit-anchor" id="p40"></span></p>
+<p><span class="unit-anchor" id="roman-p40"></span></p>
 <blockquote>
 <p>‘‘Vinayenātha  gosiṅga-suttena ca mahesinā;</p>
 </blockquote>
-<p><span class="unit-anchor" id="p41"></span></p>
+<p><span class="unit-anchor" id="roman-p41"></span></p>
 <blockquote>
 <p>Bhāsitattassa saṃsiddhi, nidānena ca dīpitā.</p>
 </blockquote>
-<p><span class="unit-anchor" id="p42"></span></p>
+<p><span class="unit-anchor" id="roman-p42"></span></p>
 <blockquote>
 <p>‘‘Pakāsetvā imaṃ sabbaṃ, paṭiññātakathā katā;</p>
 </blockquote>
-<p><span class="unit-anchor" id="p43"></span></p>
+<p><span class="unit-anchor" id="roman-p43"></span></p>
 <blockquote>
 <p>Aṭṭhasāliniyā etaṃ, sannivesaṃ vibhāvaye’’ti.</p>
 </blockquote>
-<p><span class="unit-anchor" id="p44"></span>
-Vacanatthavijānanena viditābhidhammasāmaññatthassa abhidhammakathā vuccamānā sobheyyāti abhidhammaparijānanameva ādimhi yuttarūpanti tadatthaṃ pucchati **‘‘tattha kenaṭṭhena abhidhammo’’**ti. Tattha <strong>tatthā</strong>ti ‘‘abhidhammassa atthaṃ pakāsayissāmī’’ti yadidaṃ vuttaṃ, tasmiṃ. ‘‘Yassa atthaṃ pakāsayissāmī’’ti paṭiññātaṃ, so abhidhammo kenaṭṭhena abhidhammoti attho. <strong>Tatthā</strong>ti vā ‘‘abhidhammakatha’’nti etasmiṃ vacane yo abhidhammo vutto, so kenaṭṭhena abhidhammoti attho. <strong>Dhammātirekadhammavisesaṭṭhenā</strong>ti ettha dhammo atireko dhammātireko, suttantādhikā pāḷīti attho. Dhammo viseso dhammaviseso dhammātisayo, vicittā pāḷīti attho, dhammātirekadhammavisesā eva attho <strong>dhammātirekadhammavisesaṭṭho</strong>. Dvinnampi atthānaṃ abhidhammasaddassa atthabhāvena sāmaññato ekavacananiddeso kato. <strong>Tasmā</strong>ti yasmā ‘‘abhikkamanti, abhikkantavaṇṇā’’tiādīsu viya atirekavisesaṭṭhadīpako abhisaddo, tasmā ayampi dhammo dhammātirekadhammavisesaṭṭhena ‘‘abhidhammo’’ti vuccatīti sambandho.</p>
-<p><span class="unit-anchor" id="p45"></span>
-Tattha siyā – ‘‘abhikkamanti, abhikkantavaṇṇā’’ti ettha dhātusaddassa purato payujjamāno abhisaddo kiriyāya atirekavisesabhāvadīpako hotīti yuttaṃ upasaggabhāvato, dhammasaddo pana na dhātusaddoti etasmā purato abhisaddo payogameva nārahati. Athāpi payujjeyya, kiriyāvisesakā upasaggā, na ca dhammo kiriyāti dhammassa atirekavisesabhāvadīpanaṃ na yuttanti? No na yuttaṃ. Aññassapi hi upasaggassa adhātusaddā  purato payujjamānassa akiriyāyapi atirekavisesabhāvadīpakassa dassanatoti etamatthaṃ vibhāvetuṃ atichattādiudāharaṇaṃ dassento āha **‘‘yathā’’**tiādi. <strong>Evamevā</strong>ti yathā chattātirekachattavisesādiatthena atichattādayo honti atisaddassa upasaggassa adhātusaddassapi purato payujjamānassa akiriyāya ca tabbhāvadīpakattā, evamayampi dhammo dhammātirekadhammavisesaṭṭhena  **‘‘abhidhammo’’**ti vuccati abhi-saddassa upasaggassa adhātusaddassapi purato payujjamānassa akiriyāya ca tabbhāvadīpakattāti adhippāyo.</p>
-<p><span class="unit-anchor" id="p46"></span>
-<strong>Ekadeseneva vibhattā</strong>ti ‘‘katame ca, bhikkhave, pañcakkhandhā? Rūpakkhandho…pe… viññāṇakkhandho. Katamo ca, bhikkhave, rūpakkhandho? Yaṃ kiñci rūpaṃ atītā…pe… santike vā, ayaṃ vuccati rūpakkhandho’’tievamādinā (saṃ. ni. 3.48; vibha. 2) uddesaniddesamatteneva vibhattā, ‘‘tattha katamaṃ rūpaṃ atīta’’ntievamādinā (vibha. 3) paṭiniddesassa abhidhammabhājanīyassa pañhapucchakassa ca abhāvā na nippadesena. Abhidhammaṃ patvā pana…pe… nippadesatova vibhattā, tasmā ayampi dhammo dhammātirekadhammavisesaṭṭhena **‘‘abhidhammo’’**ti vuccati nippadesānaṃ tiṇṇampi nayānaṃ atirekapāḷibhāvato visesapāḷibhāvato cāti adhippāyo. Suttante bāvīsatiyā indriyānaṃ ekato anāgatattā indriyavibhaṅge suttantabhājanīyaṃ natthi. ‘‘Avijjāpaccayā saṅkhārā sambhavantī’’tiādinā paṭiccasamuppāde tassa tassa paccayadhammassa paccayuppannadhammānaṃ paccayabhāvo uddiṭṭho, uddiṭṭhadhammānañca kusalādibhāvo pucchitvā vissajjetabbo, na cettha ‘‘avijjāsaṅkhārā’’ti evaṃ vutto uddeso atthīti pañhapucchakaṃ natthi. Suttante pañca sikkhāpadāni uddiṭṭhāni pāṇātipātā veramaṇītiādīni. Sā pana veramaṇī yadi sabhāvakiccādivasena vibhajīyeyya, ‘‘ārati viratī’’tiādinā abhidhammabhājanīyameva hoti. Athāpi cittuppādavasena vibhajīyeyya, tathāpi abhidhammabhājanīyameva hoti. Añño pana veramaṇīnaṃ vibhajitabbappakāro natthi, yena pakārena suttantabhājanīyaṃ vattabbaṃ siyā. Tasmā sikkhāpadavibhaṅge suttantabhājanīyaṃ natthi.</p>
-<p><span class="unit-anchor" id="p47"></span>
-Vacanatthato abhidhamme ñāte paricchedato ñāpetuṃ āha **‘‘pakaraṇaparicchedato’’**tiādi. <strong>Katipayāva pañhavārā avasesā</strong>ti dhammahadayavibhaṅge anāgatā hutvā mahādhammahadaye āgatā dhammahadayavibhaṅgavacanavasena  avasesā katipayāva pañhavārāti attho. Ettheva saṅgahitāti **‘‘apubbaṃ natthī’’**ti vuttaṃ. <strong>Appamattikāva tanti avasesā</strong>ti dhammahadayavibhaṅge anāgantvā mahādhammahadaye āgatatantito yadi pathavīādīnaṃ vitthārakathā mahādhātukathā rūpakaṇḍadhātuvibhaṅgādīsu, atha dhātukathāya vitthārakathā dhātukathāya anāgantvā mahādhātukathāya āgatatanti appamattikāvāti adhippāyo.</p>
-</div><div class="pali-view pali-devanagari" hidden><iframe title="Tipitaka.app देवनागरी पाली स्रोत" data-src="https://tipitaka.app/deva/tika-ap-dhs#p32" loading="lazy"></iframe><p class="pali-external-note"><a href="https://tipitaka.app/deva/tika-ap-dhs#p32" target="_blank" rel="noopener">Tipitaka.app पर देवनागरी पाठ खोलें</a></p></div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p><span class="unit-anchor" id="roman-p44"></span>
+Vacanatthavijānanena viditābhidhammasāmaññatthassa abhidhammakathā vuccamānā sobheyyāti abhidhammaparijānanameva ādimhi yuttarūpanti tadatthaṃ pucchati <strong>‘‘tattha kenaṭṭhena abhidhammo’’</strong>ti. Tattha <strong>tatthā</strong>ti ‘‘abhidhammassa atthaṃ pakāsayissāmī’’ti yadidaṃ vuttaṃ, tasmiṃ. ‘‘Yassa atthaṃ pakāsayissāmī’’ti paṭiññātaṃ, so abhidhammo kenaṭṭhena abhidhammoti attho. <strong>Tatthā</strong>ti vā ‘‘abhidhammakatha’’nti etasmiṃ vacane yo abhidhammo vutto, so kenaṭṭhena abhidhammoti attho. <strong>Dhammātirekadhammavisesaṭṭhenā</strong>ti ettha dhammo atireko dhammātireko, suttantādhikā pāḷīti attho. Dhammo viseso dhammaviseso dhammātisayo, vicittā pāḷīti attho, dhammātirekadhammavisesā eva attho <strong>dhammātirekadhammavisesaṭṭho</strong>. Dvinnampi atthānaṃ abhidhammasaddassa atthabhāvena sāmaññato ekavacananiddeso kato. <strong>Tasmā</strong>ti yasmā ‘‘abhikkamanti, abhikkantavaṇṇā’’tiādīsu viya atirekavisesaṭṭhadīpako abhisaddo, tasmā ayampi dhammo dhammātirekadhammavisesaṭṭhena ‘‘abhidhammo’’ti vuccatīti sambandho.</p>
+<p><span class="unit-anchor" id="roman-p45"></span>
+Tattha siyā – ‘‘abhikkamanti, abhikkantavaṇṇā’’ti ettha dhātusaddassa purato payujjamāno abhisaddo kiriyāya atirekavisesabhāvadīpako hotīti yuttaṃ upasaggabhāvato, dhammasaddo pana na dhātusaddoti etasmā purato abhisaddo payogameva nārahati. Athāpi payujjeyya, kiriyāvisesakā upasaggā, na ca dhammo kiriyāti dhammassa atirekavisesabhāvadīpanaṃ na yuttanti? No na yuttaṃ. Aññassapi hi upasaggassa adhātusaddā  purato payujjamānassa akiriyāyapi atirekavisesabhāvadīpakassa dassanatoti etamatthaṃ vibhāvetuṃ atichattādiudāharaṇaṃ dassento āha <strong>‘‘yathā’’</strong>tiādi. <strong>Evamevā</strong>ti yathā chattātirekachattavisesādiatthena atichattādayo honti atisaddassa upasaggassa adhātusaddassapi purato payujjamānassa akiriyāya ca tabbhāvadīpakattā, evamayampi dhammo dhammātirekadhammavisesaṭṭhena  <strong>‘‘abhidhammo’’</strong>ti vuccati abhi-saddassa upasaggassa adhātusaddassapi purato payujjamānassa akiriyāya ca tabbhāvadīpakattāti adhippāyo.</p>
+<p><span class="unit-anchor" id="roman-p46"></span>
+<strong>Ekadeseneva vibhattā</strong>ti ‘‘katame ca, bhikkhave, pañcakkhandhā? Rūpakkhandho…pe… viññāṇakkhandho. Katamo ca, bhikkhave, rūpakkhandho? Yaṃ kiñci rūpaṃ atītā…pe… santike vā, ayaṃ vuccati rūpakkhandho’’tievamādinā (saṃ. ni. 3.48; vibha. 2) uddesaniddesamatteneva vibhattā, ‘‘tattha katamaṃ rūpaṃ atīta’’ntievamādinā (vibha. 3) paṭiniddesassa abhidhammabhājanīyassa pañhapucchakassa ca abhāvā na nippadesena. Abhidhammaṃ patvā pana…pe… nippadesatova vibhattā, tasmā ayampi dhammo dhammātirekadhammavisesaṭṭhena <strong>‘‘abhidhammo’’</strong>ti vuccati nippadesānaṃ tiṇṇampi nayānaṃ atirekapāḷibhāvato visesapāḷibhāvato cāti adhippāyo. Suttante bāvīsatiyā indriyānaṃ ekato anāgatattā indriyavibhaṅge suttantabhājanīyaṃ natthi. ‘‘Avijjāpaccayā saṅkhārā sambhavantī’’tiādinā paṭiccasamuppāde tassa tassa paccayadhammassa paccayuppannadhammānaṃ paccayabhāvo uddiṭṭho, uddiṭṭhadhammānañca kusalādibhāvo pucchitvā vissajjetabbo, na cettha ‘‘avijjāsaṅkhārā’’ti evaṃ vutto uddeso atthīti pañhapucchakaṃ natthi. Suttante pañca sikkhāpadāni uddiṭṭhāni pāṇātipātā veramaṇītiādīni. Sā pana veramaṇī yadi sabhāvakiccādivasena vibhajīyeyya, ‘‘ārati viratī’’tiādinā abhidhammabhājanīyameva hoti. Athāpi cittuppādavasena vibhajīyeyya, tathāpi abhidhammabhājanīyameva hoti. Añño pana veramaṇīnaṃ vibhajitabbappakāro natthi, yena pakārena suttantabhājanīyaṃ vattabbaṃ siyā. Tasmā sikkhāpadavibhaṅge suttantabhājanīyaṃ natthi.</p>
+<p><span class="unit-anchor" id="roman-p47"></span>
+Vacanatthato abhidhamme ñāte paricchedato ñāpetuṃ āha <strong>‘‘pakaraṇaparicchedato’’</strong>tiādi. <strong>Katipayāva pañhavārā avasesā</strong>ti dhammahadayavibhaṅge anāgatā hutvā mahādhammahadaye āgatā dhammahadayavibhaṅgavacanavasena  avasesā katipayāva pañhavārāti attho. Ettheva saṅgahitāti <strong>‘‘apubbaṃ natthī’’</strong>ti vuttaṃ. <strong>Appamattikāva tanti avasesā</strong>ti dhammahadayavibhaṅge anāgantvā mahādhammahadaye āgatatantito yadi pathavīādīnaṃ vitthārakathā mahādhātukathā rūpakaṇḍadhātuvibhaṅgādīsu, atha dhātukathāya vitthārakathā dhātukathāya anāgantvā mahādhātukathāya āgatatanti appamattikāvāti adhippāyo.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p32"></span></p>
+<h2 id="deva-section-1">निदानकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p33"></span>
+अट्ठसालिनिं ताव वण्णेन्तेहि आचरियेहि तस्सा सन्निवेसो विभावेतब्बो. तस्मा इदं वुच्चति –</p>
+<p><span class="unit-anchor" id="deva-p34"></span></p>
+<blockquote>
+<p>‘‘वचनत्थो परिच्छेदो, सन्निवेसो च पाळिया;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p35"></span></p>
+<blockquote>
+<p>सागरेहि तथा चिन्ता, देसनाहि गम्भीरता.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p36"></span></p>
+<blockquote>
+<p>‘‘देसनाय  सरीरस्स, पवत्तिग्गहणं तथा;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p37"></span></p>
+<blockquote>
+<p>थेरस्स वाचनामग्ग-तप्पभाविततापि च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p38"></span></p>
+<blockquote>
+<p>‘‘पटिवेधा तथा बुद्ध-वचनादीहि आदितो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p39"></span></p>
+<blockquote>
+<p>आभिधम्मिकभावस्स, साधनं सब्बदस्सिनो.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p40"></span></p>
+<blockquote>
+<p>‘‘विनयेनाथ  गोसिङ्ग-सुत्तेन च महेसिना;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p41"></span></p>
+<blockquote>
+<p>भासितत्तस्स संसिद्धि, निदानेन च दीपिता.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p42"></span></p>
+<blockquote>
+<p>‘‘पकासेत्वा इमं सब्बं, पटिञ्ञातकथा कता;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p43"></span></p>
+<blockquote>
+<p>अट्ठसालिनिया एतं, सन्निवेसं विभावये’’ति.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p44"></span>
+वचनत्थविजाननेन विदिताभिधम्मसामञ्ञत्थस्स अभिधम्मकथा वुच्चमाना सोभेय्याति अभिधम्मपरिजाननमेव आदिम्हि युत्तरूपन्ति तदत्थं पुच्छति <strong>‘‘तत्थ केनट्ठेन अभिधम्मो’’</strong>ति. तत्थ <strong>तत्था</strong>ति ‘‘अभिधम्मस्स अत्थं पकासयिस्सामी’’ति यदिदं वुत्तं, तस्मिं. ‘‘यस्स अत्थं पकासयिस्सामी’’ति पटिञ्ञातं, सो अभिधम्मो केनट्ठेन अभिधम्मोति अत्थो. <strong>तत्था</strong>ति वा ‘‘अभिधम्मकथ’’न्ति एतस्मिं वचने यो अभिधम्मो वुत्तो, सो केनट्ठेन अभिधम्मोति अत्थो. <strong>धम्मातिरेकधम्मविसेसट्ठेना</strong>ति एत्थ धम्मो अतिरेको धम्मातिरेको, सुत्तन्ताधिका पाळीति अत्थो. धम्मो विसेसो धम्मविसेसो धम्मातिसयो, विचित्ता पाळीति अत्थो, धम्मातिरेकधम्मविसेसा एव अत्थो <strong>धम्मातिरेकधम्मविसेसट्ठो</strong>. द्विन्नम्पि अत्थानं अभिधम्मसद्दस्स अत्थभावेन सामञ्ञतो एकवचननिद्देसो कतो. <strong>तस्मा</strong>ति यस्मा ‘‘अभिक्कमन्ति, अभिक्कन्तवण्णा’’तिआदीसु विय अतिरेकविसेसट्ठदीपको अभिसद्दो, तस्मा अयम्पि धम्मो धम्मातिरेकधम्मविसेसट्ठेन ‘‘अभिधम्मो’’ति वुच्चतीति सम्बन्धो.</p>
+<p><span class="unit-anchor" id="deva-p45"></span>
+तत्थ सिया – ‘‘अभिक्कमन्ति, अभिक्कन्तवण्णा’’ति एत्थ धातुसद्दस्स पुरतो पयुज्जमानो अभिसद्दो किरियाय अतिरेकविसेसभावदीपको होतीति युत्तं उपसग्गभावतो, धम्मसद्दो पन न धातुसद्दोति एतस्मा पुरतो अभिसद्दो पयोगमेव नारहति. अथापि पयुज्जेय्य, किरियाविसेसका उपसग्गा, न च धम्मो किरियाति धम्मस्स अतिरेकविसेसभावदीपनं न युत्तन्ति? नो न युत्तं. अञ्ञस्सपि हि उपसग्गस्स अधातुसद्दा  पुरतो पयुज्जमानस्स अकिरियायपि अतिरेकविसेसभावदीपकस्स दस्सनतोति एतमत्थं विभावेतुं अतिछत्तादिउदाहरणं दस्सेन्तो आह <strong>‘‘यथा’’</strong>तिआदि. <strong>एवमेवा</strong>ति यथा छत्तातिरेकछत्तविसेसादिअत्थेन अतिछत्तादयो होन्ति अतिसद्दस्स उपसग्गस्स अधातुसद्दस्सपि पुरतो पयुज्जमानस्स अकिरियाय च तब्भावदीपकत्ता, एवमयम्पि धम्मो धम्मातिरेकधम्मविसेसट्ठेन  <strong>‘‘अभिधम्मो’’</strong>ति वुच्चति अभि-सद्दस्स उपसग्गस्स अधातुसद्दस्सपि पुरतो पयुज्जमानस्स अकिरियाय च तब्भावदीपकत्ताति अधिप्पायो.</p>
+<p><span class="unit-anchor" id="deva-p46"></span>
+<strong>एकदेसेनेव विभत्ता</strong>ति ‘‘कतमे च, भिक्खवे, पञ्चक्खन्धा? रूपक्खन्धो…पे… विञ्ञाणक्खन्धो. कतमो च, भिक्खवे, रूपक्खन्धो? यं किञ्चि रूपं अतीता…पे… सन्तिके वा, अयं वुच्चति रूपक्खन्धो’’तिएवमादिना (सं. नि. 3.48; विभ. 2) उद्देसनिद्देसमत्तेनेव विभत्ता, ‘‘तत्थ कतमं रूपं अतीत’’न्तिएवमादिना (विभ. 3) पटिनिद्देसस्स अभिधम्मभाजनीयस्स पञ्हपुच्छकस्स च अभावा न निप्पदेसेन. अभिधम्मं पत्वा पन…पे… निप्पदेसतोव विभत्ता, तस्मा अयम्पि धम्मो धम्मातिरेकधम्मविसेसट्ठेन <strong>‘‘अभिधम्मो’’</strong>ति वुच्चति निप्पदेसानं तिण्णम्पि नयानं अतिरेकपाळिभावतो विसेसपाळिभावतो चाति अधिप्पायो. सुत्तन्ते बावीसतिया इन्द्रियानं एकतो अनागतत्ता इन्द्रियविभङ्गे सुत्तन्तभाजनीयं नत्थि. ‘‘अविज्जापच्चया सङ्खारा सम्भवन्ती’’तिआदिना पटिच्चसमुप्पादे तस्स तस्स पच्चयधम्मस्स पच्चयुप्पन्नधम्मानं पच्चयभावो उद्दिट्ठो, उद्दिट्ठधम्मानञ्च कुसलादिभावो पुच्छित्वा विस्सज्जेतब्बो, न चेत्थ ‘‘अविज्जासङ्खारा’’ति एवं वुत्तो उद्देसो अत्थीति पञ्हपुच्छकं नत्थि. सुत्तन्ते पञ्च सिक्खापदानि उद्दिट्ठानि पाणातिपाता वेरमणीतिआदीनि. सा पन वेरमणी यदि सभावकिच्चादिवसेन विभजीयेय्य, ‘‘आरति विरती’’तिआदिना अभिधम्मभाजनीयमेव होति. अथापि चित्तुप्पादवसेन विभजीयेय्य, तथापि अभिधम्मभाजनीयमेव होति. अञ्ञो पन वेरमणीनं विभजितब्बप्पकारो नत्थि, येन पकारेन सुत्तन्तभाजनीयं वत्तब्बं सिया. तस्मा सिक्खापदविभङ्गे सुत्तन्तभाजनीयं नत्थि.</p>
+<p><span class="unit-anchor" id="deva-p47"></span>
+वचनत्थतो अभिधम्मे ञाते परिच्छेदतो ञापेतुं आह <strong>‘‘पकरणपरिच्छेदतो’’</strong>तिआदि. <strong>कतिपयाव पञ्हवारा अवसेसा</strong>ति धम्महदयविभङ्गे अनागता हुत्वा महाधम्महदये आगता धम्महदयविभङ्गवचनवसेन  अवसेसा कतिपयाव पञ्हवाराति अत्थो. एत्थेव सङ्गहिताति <strong>‘‘अपुब्बं नत्थी’’</strong>ति वुत्तं. <strong>अप्पमत्तिकाव तन्ति अवसेसा</strong>ति धम्महदयविभङ्गे अनागन्त्वा महाधम्महदये आगततन्तितो यदि पथवीआदीनं वित्थारकथा महाधातुकथा रूपकण्डधातुविभङ्गादीसु, अथ धातुकथाय वित्थारकथा धातुकथाय अनागन्त्वा महाधातुकथाय आगततन्ति अप्पमत्तिकावाति अधिप्पायो.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
 <h3 id="section-2">निदानकथा की व्याख्या</h3>
 <p>अट्ठसालिनी की व्याख्या करने वाले आचार्यों को पहले उसकी रचना का विन्यास स्पष्ट करना चाहिए। इसलिए यह कहा जाता है:</p>
 <blockquote>

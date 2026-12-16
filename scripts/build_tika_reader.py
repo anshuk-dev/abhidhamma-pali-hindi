@@ -8,6 +8,7 @@ import shutil
 from urllib.parse import quote
 
 import site_theme as theme
+from pali_script import devanagari, source_markup
 from build_atthakatha_reader import render, search
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -29,10 +30,12 @@ def shell(out, folder, book, title, body, kind='reading'):
                       kind=kind, body=body, note=NOTE).replace(theme.LIBRARY_SLOT, crumb, 1)
 
 
-def source_part(source, start, end, title):
-    lines = ['# मूल पाली — ' + title, '', 'संबंधित टीका-अंश; रोमन पाली।', '']
+def source_part(source, start, end, title, deva=False):
+    lines = ['# मूल पाली — ' + title, '', 'संबंधित टीका-अंश; ' + ('देवनागरी' if deva else 'रोमन') + ' पाली।', '']
     for p in source['paras'][start:end]:
         text = re.sub(r'\|[^|]+\|', '', p['t'])
+        if deva:
+            text = devanagari(text)
         if p['r'] in ('title', 'chapter', 'subhead', 'subsubhead', 'book', 'nikaya'):
             text = '## ' + text
         elif p['r'].startswith('gatha'):
@@ -90,7 +93,13 @@ def build_tika(out):
             paragraphs.remove(provenance)
             rendered, headings = render('\n\n'.join(paragraphs), mapping)
             original_part = source_part(source, start, end, ch['title'])
-            pali_rendered = render(re.sub(r'^# [^\n]+\n', '', original_part, count=1))[0]
+            pali_rendered = render(source_markup(re.sub(r'^# [^\n]+\n', '', original_part, count=1)))[0]
+            deva_part = source_part(source, start, end, ch['title'], deva=True)
+            deva_rendered = render(source_markup(re.sub(r'^# [^\n]+\n', '', deva_part, count=1)))[0]
+            # Both panes share a document; source heading IDs must not collide
+            # with Hindi's table-of-contents targets.
+            pali_rendered = re.sub(r'id="(section-|p)(\d+)"', r'id="roman-\1\2"', pali_rendered)
+            deva_rendered = re.sub(r'id="(section-|p)(\d+)"', r'id="deva-\1\2"', deva_rendered)
             links = ('<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a>'
                      f'<a href="{pali_page}">संबंधित मूल पाली</a>'
                      f'<a href="documents/{src.name}" download>हिंदी Markdown</a></nav>')
@@ -101,17 +110,21 @@ def build_tika(out):
                         '<div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2>'
                         '<div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" '
                         f'data-devanagari-url="{html.escape(deva_url, quote=True)}">'
-                        '<button type="button" role="tab" aria-selected="true" data-pali-view="roman" class="is-selected">रोमन</button>'
-                        '<button type="button" role="tab" aria-selected="false" data-pali-view="devanagari">देवनागरी</button>'
+                        '<button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button>'
+                        '<button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button>'
                         '</div></div>'
-                        f'<div class="pali-view pali-roman">{pali_rendered}</div>'
-                        '<div class="pali-view pali-devanagari" hidden>'
-                        f'<iframe title="Tipitaka.app देवनागरी पाली स्रोत" data-src="{html.escape(deva_url, quote=True)}" loading="lazy"></iframe>'
-                        f'<p class="pali-external-note"><a href="{html.escape(deva_url, quote=True)}" target="_blank" rel="noopener">Tipitaka.app पर देवनागरी पाठ खोलें</a></p>'
+                        f'<div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden>{pali_rendered}</div>'
+                        f'<div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari">{deva_rendered}'
                         '</div></div><div class="parallel-pane parallel-translation">'
                         '<div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div>'
                         f'<article class="reading">{rendered}</article></div></section>')
-            body = links + theme.contents(headings) + parallel
+            width_tools = ('<div class="reader-layout-tools" aria-label="पढ़ने की जगह">'
+                           '<span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई">'
+                           '<button type="button" data-reader-width="small">Small</button>'
+                           '<button type="button" data-reader-width="medium">Medium</button>'
+                           '<button type="button" data-reader-width="full">Full</button></div>'
+                           '<button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div>')
+            body = links + theme.contents(headings) + width_tools + parallel
             body += '<details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary>' + render(provenance, mapping)[0] + '</details>'
             body += theme.chapter_nav(previous, following, ('index.html', title + ' की पाठ-सूची'))
             (folder / page).write_text(shell(out, folder, key, ch['title'], body))
@@ -119,7 +132,7 @@ def build_tika(out):
             pali_body = ('<nav class="reading-nav" aria-label="मूल और अनुवाद"><a href="index.html">पाठ-सूची</a>'
                          f'<a href="{page}">हिंदी अनुवाद</a><a href="documents/{pali_name}" download>पाली Markdown</a>'
                          f'<a href="https://tipitaka.app/deva/{key}#p{start}">Tipitaka.app पर स्रोत</a></nav>')
-            pali_body += '<article class="reading pali">' + render(re.sub(r'^# [^\n]+\n', '', original_part, count=1))[0] + '</article>'
+            pali_body += '<article class="reading pali">' + render(source_markup(re.sub(r'^# [^\n]+\n', '', original_part, count=1)))[0] + '</article>'
             (folder / pali_page).write_text(shell(out, folder, key, 'मूल पाली — ' + ch['title'], pali_body, 'pali'))
             rows.append(theme.row(page, theme.devanagari(index + 1), html.escape(ch['title'])))
             chapters.append({**ch, 'reader': page, 'pali_reader': pali_page})

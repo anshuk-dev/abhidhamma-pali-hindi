@@ -3,7 +3,7 @@
 <meta name="color-scheme" content="light dark">
 <title>कायानुपश्यना: नाम-व्यवहार की सीमा और प्रहाण के प्रसंग · कायानुपश्यना: नाम-व्यवहार की सीमा और प्रहाण के प्रसंग</title>
 <script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
-<link rel="stylesheet" href="style.css?v=51c268e92149"><script src="reader.js?v=e4761a59802a" defer></script></head>
+<link rel="stylesheet" href="style.css?v=419192b035a9"><script src="reader.js?v=bde0b069c51a" defer></script></head>
 <body><a class="skip" href="#main">पाठ पर जाएँ</a>
 <header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">कायानुपश्यना: नाम-व्यवहार की सीमा और प्रहाण के प्रसंग</a></nav>
 <details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
@@ -11,42 +11,74 @@
 <select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
 <label for="font-choice">पाठ का फ़ॉन्ट</label>
 <select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
 <div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
 <select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
 </div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
 <div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
 <button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
 <main id="main" tabindex="-1"><div class="page-heading"><h1>कायानुपश्यना: नाम-व्यवहार की सीमा और प्रहाण के प्रसंग</h1></div>
-<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-173-kayanupassana-samanna-pahana.html">संबंधित मूल पाली</a><a href="documents/173-kayanupassana-samanna-pahana.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">कायानुपस्सनाउद्देसवण्णना — कायानुपश्यना के प्रारम्भिक निर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">आन्तरिक और बाहरी काय का आलम्बन</a></li><li class="toc-h3"><a href="#section-4">वेदनानुपस्सनादिउद्देसवण्णना — वेदना आदि की अनुपश्यना के उद्देश की व्याख्या</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">आवश्यक पारिभाषिक शब्द</a></li></ol></details><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-vbh#p1731"><button type="button" role="tab" aria-selected="true" data-pali-view="roman" class="is-selected">रोमन</button><button type="button" role="tab" aria-selected="false" data-pali-view="devanagari">देवनागरी</button></div></div><div class="pali-view pali-roman"><p>संबंधित टीका-अंश; रोमन पाली।</p>
-<p><span class="unit-anchor" id="p1731"></span></p>
-<h2 id="section-1">Kāyānupassanāuddesavaṇṇanā</h2>
-<p><span class="unit-anchor" id="p1732"></span>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-173-kayanupassana-samanna-pahana.html">संबंधित मूल पाली</a><a href="documents/173-kayanupassana-samanna-pahana.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">कायानुपस्सनाउद्देसवण्णना — कायानुपश्यना के प्रारम्भिक निर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">आन्तरिक और बाहरी काय का आलम्बन</a></li><li class="toc-h3"><a href="#section-4">वेदनानुपस्सनादिउद्देसवण्णना — वेदना आदि की अनुपश्यना के उद्देश की व्याख्या</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">आवश्यक पारिभाषिक शब्द</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-vbh#p1731"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p1731"></span></p>
+<h2 id="roman-section-1">Kāyānupassanāuddesavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1732"></span>
 <strong>Etthā</strong>ti kāye. Avayavā assa atthīti avayavī, samudāyo, samūhoti attho, so pana avayavavinimuttaṃ drabyantaranti gāho laddhi <strong>avayavīgāho</strong>. Hatthapādādiaṅgulinakhādiaṅgapaccaṅge sannivesavisiṭṭhe upādāya yāyaṃ aṅgapaccaṅgasamaññā ceva kāyasamaññā ca, taṃ atikkamitvā itthipurisarathaghaṭādidrabyantiparikappanaṃ <strong>samaññātidhāvanaṃ</strong>. Atha vā yathāvuttasamaññaṃ atikkamitvā pakatiādidrabyādijīvādikāyādipadatthantaraparikappanaṃ <strong>samaññātidhāvanaṃ</strong>. Niccasārādigāhabhūto abhiniveso <strong>sārādānābhiniveso</strong>.</p>
-<p><span class="unit-anchor" id="p1733"></span>
+<p><span class="unit-anchor" id="roman-p1733"></span>
 <strong>Na taṃ diṭṭha</strong>nti taṃ itthipurisādi diṭṭhaṃ na hoti. Diṭṭhaṃ vā itthipurisādi na hotīti yojanā. <strong>Yathāvutta</strong>nti kesādibhūtupādāyasamūhasaṅkhātaṃ.</p>
-<p><span class="unit-anchor" id="p1734"></span>
+<p><span class="unit-anchor" id="roman-p1734"></span>
 <strong>Kesādipathavi</strong>nti kesādisaññitaṃ sasambhārapathaviṃ. <strong>Pubbāpariyabhāvenā</strong>ti santānavasena. <strong>Aññatthā</strong>ti ‘‘āpokāya’’nti evamādīsu.</p>
-<p><span class="unit-anchor" id="p1735"></span>
-<strong>Ajjhattabahiddhā</strong>ti saparasantāne kāyo vuttoti. **‘‘Kāyo’’**ti cettha sammasanupagā rūpadhammā adhippetāti āha **‘‘ajjhattabahiddhādhammāna’’**nti. Ghaṭitaṃ ekābaddhaṃ ārammaṇaṃ <strong>ghaṭitārammaṇaṃ,</strong> ekārammaṇabhūtanti attho. Tenāha **‘‘ekato ārammaṇabhāvo natthī’’**ti.</p>
-<p><span class="unit-anchor" id="p1736"></span>
+<p><span class="unit-anchor" id="roman-p1735"></span>
+<strong>Ajjhattabahiddhā</strong>ti saparasantāne kāyo vuttoti. <strong>‘‘Kāyo’’</strong>ti cettha sammasanupagā rūpadhammā adhippetāti āha <strong>‘‘ajjhattabahiddhādhammāna’’</strong>nti. Ghaṭitaṃ ekābaddhaṃ ārammaṇaṃ <strong>ghaṭitārammaṇaṃ,</strong> ekārammaṇabhūtanti attho. Tenāha <strong>‘‘ekato ārammaṇabhāvo natthī’’</strong>ti.</p>
+<p><span class="unit-anchor" id="roman-p1736"></span>
 <strong>Antoolīyanā</strong>  antosaṅkoco antarāvosānaṃ.</p>
-<p><span class="unit-anchor" id="p1737"></span>
+<p><span class="unit-anchor" id="roman-p1737"></span>
 <strong>Dvīhī</strong>ti abhijjhāvinayadomanassavinayehi.</p>
-<p><span class="unit-anchor" id="p1738"></span>
+<p><span class="unit-anchor" id="roman-p1738"></span>
 Sati ca sampajaññañca <strong>satisampajaññaṃ,</strong> tena. <strong>Etena</strong> karaṇabhūtena. Vipakkhadhammehi anantaritattā <strong>avicchinnassa</strong>. <strong>Tassa</strong> sabbatthikakammaṭṭhānassa.</p>
-<p><span class="unit-anchor" id="p1739"></span>
+<p><span class="unit-anchor" id="roman-p1739"></span>
 Kāyānupassanāuddesavaṇṇanā niṭṭhitā.</p>
-<p><span class="unit-anchor" id="p1740"></span></p>
-<h2 id="section-2">Vedanānupassanādiuddesavaṇṇanā</h2>
-<p><span class="unit-anchor" id="p1741"></span>
+<p><span class="unit-anchor" id="roman-p1740"></span></p>
+<h2 id="roman-section-2">Vedanānupassanādiuddesavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1741"></span>
 <strong>Sukhādīna</strong>nti  sukhadukkhādukkhamasukhānaṃ.</p>
-<p><span class="unit-anchor" id="p1742"></span>
-Rūpādiārammaṇanānattabhedānaṃ vasena yojetabbanti sambandho. Tathā ca sesesupi. <strong>Savatthukāvatthukādī</strong>ti <strong>ādi</strong>-saddena hīnādiyoniādibhedaṃ saṅgaṇhāti. Visuṃ visuṃ na vattabbanti codanaṃ dassetīti yojanā. <strong>Ekatthā</strong>ti kāyādīsu ekasmiṃ. <strong>Purimacodanāyā</strong>ti ‘‘pubbe pahīnattā puna pahānaṃ na vattabba’’nti codanāya. <strong>Pahīna</strong>nti vikkhambhitaṃ. <strong>Paṭipakkhabhāvanāyā</strong>ti maggabhāvanāya. <strong>Ubhayatthā</strong>ti ubhayacodanāya. <strong>Ubhaya</strong>nti parihāradvayaṃ. Yasmā purimacodanāya nānāpuggalaparihāro, nānācittakkhaṇikaparihāro ca sambhavati, dutiyacodanāya pana nānācittakkhaṇikaparihāroyeva, tasmā vuttaṃ **‘‘sambhavato yojetabba’’**nti. Maggasatipaṭṭhānabhāvanaṃ sandhāya vuttaṃ. <strong>Sabbatthā</strong>ti sabbesu kāyādīsu.</p>
-<p><span class="unit-anchor" id="p1743"></span>
+<p><span class="unit-anchor" id="roman-p1742"></span>
+Rūpādiārammaṇanānattabhedānaṃ vasena yojetabbanti sambandho. Tathā ca sesesupi. <strong>Savatthukāvatthukādī</strong>ti <strong>ādi</strong>-saddena hīnādiyoniādibhedaṃ saṅgaṇhāti. Visuṃ visuṃ na vattabbanti codanaṃ dassetīti yojanā. <strong>Ekatthā</strong>ti kāyādīsu ekasmiṃ. <strong>Purimacodanāyā</strong>ti ‘‘pubbe pahīnattā puna pahānaṃ na vattabba’’nti codanāya. <strong>Pahīna</strong>nti vikkhambhitaṃ. <strong>Paṭipakkhabhāvanāyā</strong>ti maggabhāvanāya. <strong>Ubhayatthā</strong>ti ubhayacodanāya. <strong>Ubhaya</strong>nti parihāradvayaṃ. Yasmā purimacodanāya nānāpuggalaparihāro, nānācittakkhaṇikaparihāro ca sambhavati, dutiyacodanāya pana nānācittakkhaṇikaparihāroyeva, tasmā vuttaṃ <strong>‘‘sambhavato yojetabba’’</strong>nti. Maggasatipaṭṭhānabhāvanaṃ sandhāya vuttaṃ. <strong>Sabbatthā</strong>ti sabbesu kāyādīsu.</p>
+<p><span class="unit-anchor" id="roman-p1743"></span>
 Vedanānupassanādiuddesavaṇṇanā niṭṭhitā.</p>
-<p><span class="unit-anchor" id="p1744"></span>
+<p><span class="unit-anchor" id="roman-p1744"></span>
 Uddesavāravaṇṇanā niṭṭhitā.</p>
-</div><div class="pali-view pali-devanagari" hidden><iframe title="Tipitaka.app देवनागरी पाली स्रोत" data-src="https://tipitaka.app/deva/tika-ap-vbh#p1731" loading="lazy"></iframe><p class="pali-external-note"><a href="https://tipitaka.app/deva/tika-ap-vbh#p1731" target="_blank" rel="noopener">Tipitaka.app पर देवनागरी पाठ खोलें</a></p></div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p1731"></span></p>
+<h2 id="deva-section-1">कायानुपस्सनाउद्देसवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1732"></span>
+<strong>एत्था</strong>ति काये. अवयवा अस्स अत्थीति अवयवी, समुदायो, समूहोति अत्थो, सो पन अवयवविनिमुत्तं द्रब्यन्तरन्ति गाहो लद्धि <strong>अवयवीगाहो</strong>. हत्थपादादिअङ्गुलिनखादिअङ्गपच्चङ्गे सन्निवेसविसिट्ठे उपादाय यायं अङ्गपच्चङ्गसमञ्ञा चेव कायसमञ्ञा च, तं अतिक्कमित्वा इत्थिपुरिसरथघटादिद्रब्यन्तिपरिकप्पनं <strong>समञ्ञातिधावनं</strong>. अथ वा यथावुत्तसमञ्ञं अतिक्कमित्वा पकतिआदिद्रब्यादिजीवादिकायादिपदत्थन्तरपरिकप्पनं <strong>समञ्ञातिधावनं</strong>. निच्चसारादिगाहभूतो अभिनिवेसो <strong>सारादानाभिनिवेसो</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1733"></span>
+<strong>न तं दिट्ठ</strong>न्ति तं इत्थिपुरिसादि दिट्ठं न होति. दिट्ठं वा इत्थिपुरिसादि न होतीति योजना. <strong>यथावुत्त</strong>न्ति केसादिभूतुपादायसमूहसङ्खातं.</p>
+<p><span class="unit-anchor" id="deva-p1734"></span>
+<strong>केसादिपथवि</strong>न्ति केसादिसञ्ञितं ससम्भारपथविं. <strong>पुब्बापरियभावेना</strong>ति सन्तानवसेन. <strong>अञ्ञत्था</strong>ति ‘‘आपोकाय’’न्ति एवमादीसु.</p>
+<p><span class="unit-anchor" id="deva-p1735"></span>
+<strong>अज्झत्तबहिद्धा</strong>ति सपरसन्ताने कायो वुत्तोति. <strong>‘‘कायो’’</strong>ति चेत्थ सम्मसनुपगा रूपधम्मा अधिप्पेताति आह <strong>‘‘अज्झत्तबहिद्धाधम्मान’’</strong>न्ति. घटितं एकाबद्धं आरम्मणं <strong>घटितारम्मणं,</strong> एकारम्मणभूतन्ति अत्थो. तेनाह <strong>‘‘एकतो आरम्मणभावो नत्थी’’</strong>ति.</p>
+<p><span class="unit-anchor" id="deva-p1736"></span>
+<strong>अन्तोओलीयना</strong>  अन्तोसङ्कोचो अन्तरावोसानं.</p>
+<p><span class="unit-anchor" id="deva-p1737"></span>
+<strong>द्वीही</strong>ति अभिज्झाविनयदोमनस्सविनयेहि.</p>
+<p><span class="unit-anchor" id="deva-p1738"></span>
+सति च सम्पजञ्ञञ्च <strong>सतिसम्पजञ्ञं,</strong> तेन. <strong>एतेन</strong> करणभूतेन. विपक्खधम्मेहि अनन्तरितत्ता <strong>अविच्छिन्नस्स</strong>. <strong>तस्स</strong> सब्बत्थिककम्मट्ठानस्स.</p>
+<p><span class="unit-anchor" id="deva-p1739"></span>
+कायानुपस्सनाउद्देसवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1740"></span></p>
+<h2 id="deva-section-2">वेदनानुपस्सनादिउद्देसवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1741"></span>
+<strong>सुखादीन</strong>न्ति  सुखदुक्खादुक्खमसुखानं.</p>
+<p><span class="unit-anchor" id="deva-p1742"></span>
+रूपादिआरम्मणनानत्तभेदानं वसेन योजेतब्बन्ति सम्बन्धो. तथा च सेसेसुपि. <strong>सवत्थुकावत्थुकादी</strong>ति <strong>आदि</strong>-सद्देन हीनादियोनिआदिभेदं सङ्गण्हाति. विसुं विसुं न वत्तब्बन्ति चोदनं दस्सेतीति योजना. <strong>एकत्था</strong>ति कायादीसु एकस्मिं. <strong>पुरिमचोदनाया</strong>ति ‘‘पुब्बे पहीनत्ता पुन पहानं न वत्तब्ब’’न्ति चोदनाय. <strong>पहीन</strong>न्ति विक्खम्भितं. <strong>पटिपक्खभावनाया</strong>ति मग्गभावनाय. <strong>उभयत्था</strong>ति उभयचोदनाय. <strong>उभय</strong>न्ति परिहारद्वयं. यस्मा पुरिमचोदनाय नानापुग्गलपरिहारो, नानाचित्तक्खणिकपरिहारो च सम्भवति, दुतियचोदनाय पन नानाचित्तक्खणिकपरिहारोयेव, तस्मा वुत्तं <strong>‘‘सम्भवतो योजेतब्ब’’</strong>न्ति. मग्गसतिपट्ठानभावनं सन्धाय वुत्तं. <strong>सब्बत्था</strong>ति सब्बेसु कायादीसु.</p>
+<p><span class="unit-anchor" id="deva-p1743"></span>
+वेदनानुपस्सनादिउद्देसवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1744"></span>
+उद्देसवारवण्णना निट्ठिता.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
 <h3 id="section-2">कायानुपस्सनाउद्देसवण्णना — कायानुपश्यना के प्रारम्भिक निर्देश की व्याख्या</h3>
 <p>‘यहाँ’ का अर्थ काय में है। जिसके अवयव हों, वह ‘अवयवी’ है—अर्थात समुदाय या समूह। किन्तु अवयवों से अलग कोई दूसरी द्रव्य-सत्ता ही वह अवयवी है, ऐसा ग्रहण या मत ‘अवयवी-ग्रहण’ है।</p>
 <p>हाथ, पाँव, अँगुली, नख आदि अंग-प्रत्यंगों की विशिष्ट व्यवस्था को आधार बनाकर अंग-प्रत्यंग और काय की संज्ञाएँ चलती हैं। उस नाम-व्यवहार को लाँघकर स्त्री, पुरुष, रथ और घट आदि को अलग द्रव्य मानकर कल्पना करना ‘संज्ञा का अतिक्रमण’ है।</p>

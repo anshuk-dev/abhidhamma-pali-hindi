@@ -3,7 +3,7 @@
 <meta name="color-scheme" content="light dark">
 <title>उपनिस्सय और पुरेजात-प्रत्यय · उपनिस्सय और पुरेजात-प्रत्यय</title>
 <script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
-<link rel="stylesheet" href="style.css?v=51c268e92149"><script src="reader.js?v=e4761a59802a" defer></script></head>
+<link rel="stylesheet" href="style.css?v=419192b035a9"><script src="reader.js?v=bde0b069c51a" defer></script></head>
 <body><a class="skip" href="#main">पाठ पर जाएँ</a>
 <header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">उपनिस्सय और पुरेजात-प्रत्यय</a></nav>
 <details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
@@ -11,38 +11,66 @@
 <select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
 <label for="font-choice">पाठ का फ़ॉन्ट</label>
 <select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
 <div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
 <select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
 </div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
 <div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
 <button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
 <main id="main" tabindex="-1"><div class="page-heading"><h1>उपनिस्सय और पुरेजात-प्रत्यय</h1></div>
-<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-117-upanissaya-purejata.html">संबंधित मूल पाली</a><a href="documents/117-upanissaya-purejata.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">उपनिस्सय-प्रत्यय का विस्तार</a></li><li class="toc-h3"><a href="#section-3">10. पुरेजात-प्रत्यय-निद्देस</a></li><li class="toc-h3"><a href="#section-4">11. पश्चाजात-प्रत्यय-निद्देस</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-7">दार्शनिक टिप्पणी</a></li></ol></details><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-pp#p1140"><button type="button" role="tab" aria-selected="true" data-pali-view="roman" class="is-selected">रोमन</button><button type="button" role="tab" aria-selected="false" data-pali-view="devanagari">देवनागरी</button></div></div><div class="pali-view pali-roman"><p>संबंधित टीका-अंश; रोमन पाली।</p>
-<p><span class="unit-anchor" id="p1140"></span>
-Kiriyaatthapaṭisambhidādimpi patthetvā dānādikusalaṃ karontassa tebhūmakakiriyāpi catubhūmakassapi kusalassa upanissayapaccayena paccayo. Yonisomanasikāre vattabbameva natthi, taṃ upanissāya rāgādiuppādane akusalassa, kusalākusalūpanissayabhāvamukhena catubhūmakavipākassa. Evaṃ kiriyassapi yojetabbaṃ. Tenāha **‘‘kiriyasaṅkhātopi pakatūpanissayo catubhūmakānaṃ kusalādikhandhānaṃ hotiyevā’’**ti. Nevavipākanavipākadhammadhammesu pana utubhojanasenāsanānameva tiṇṇaṃ rāsīnaṃ pakatūpanissayabhāvadassanaṃ nayadassanamevāti. <strong>Imasmiṃ paṭṭhānamahāpakaraṇe āgatanayenā</strong>ti idaṃ ‘‘kusalaṃ dhammaṃ paṭicca abyākato dhammo uppajjati na upanissayapaccayā, kusale khandhe paṭicca cittasamuṭṭhānaṃ rūpa’’nti  (paṭṭhā. 1.1.91) evamādikaṃ upanissayapaṭikkhepaṃ, anulome ca anāgamanaṃ sandhāya vuttaṃ. <strong>Suttantikapariyāyenā</strong>ti ‘‘viññāṇūpanisaṃ nāmarūpaṃ, nāmarūpanisaṃ saḷāyatana’’ntiādikena (saṃ. ni. 2.23),</p>
-<p><span class="unit-anchor" id="p1141"></span></p>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-117-upanissaya-purejata.html">संबंधित मूल पाली</a><a href="documents/117-upanissaya-purejata.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">उपनिस्सय-प्रत्यय का विस्तार</a></li><li class="toc-h3"><a href="#section-3">10. पुरेजात-प्रत्यय-निद्देस</a></li><li class="toc-h3"><a href="#section-4">11. पश्चाजात-प्रत्यय-निद्देस</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-7">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-pp#p1140"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p1140"></span>
+Kiriyaatthapaṭisambhidādimpi patthetvā dānādikusalaṃ karontassa tebhūmakakiriyāpi catubhūmakassapi kusalassa upanissayapaccayena paccayo. Yonisomanasikāre vattabbameva natthi, taṃ upanissāya rāgādiuppādane akusalassa, kusalākusalūpanissayabhāvamukhena catubhūmakavipākassa. Evaṃ kiriyassapi yojetabbaṃ. Tenāha <strong>‘‘kiriyasaṅkhātopi pakatūpanissayo catubhūmakānaṃ kusalādikhandhānaṃ hotiyevā’’</strong>ti. Nevavipākanavipākadhammadhammesu pana utubhojanasenāsanānameva tiṇṇaṃ rāsīnaṃ pakatūpanissayabhāvadassanaṃ nayadassanamevāti. <strong>Imasmiṃ paṭṭhānamahāpakaraṇe āgatanayenā</strong>ti idaṃ ‘‘kusalaṃ dhammaṃ paṭicca abyākato dhammo uppajjati na upanissayapaccayā, kusale khandhe paṭicca cittasamuṭṭhānaṃ rūpa’’nti  (paṭṭhā. 1.1.91) evamādikaṃ upanissayapaṭikkhepaṃ, anulome ca anāgamanaṃ sandhāya vuttaṃ. <strong>Suttantikapariyāyenā</strong>ti ‘‘viññāṇūpanisaṃ nāmarūpaṃ, nāmarūpanisaṃ saḷāyatana’’ntiādikena (saṃ. ni. 2.23),</p>
+<p><span class="unit-anchor" id="roman-p1141"></span></p>
 <blockquote>
 <p>‘‘Yathāpi  pabbato selo, araññasmiṃ brahāvane;</p>
 </blockquote>
-<p><span class="unit-anchor" id="p1142"></span></p>
+<p><span class="unit-anchor" id="roman-p1142"></span></p>
 <blockquote>
 <p>Taṃ rukkhā upanissāya, vaḍḍhante te vanappatī’’ti (a. ni. 3.49). –</p>
 </blockquote>
-<p><span class="unit-anchor" id="p1143"></span>
+<p><span class="unit-anchor" id="roman-p1143"></span>
 Ādikena ca.</p>
-<p><span class="unit-anchor" id="p1144"></span>
+<p><span class="unit-anchor" id="roman-p1144"></span>
 Upanissayapaccayaniddesavaṇṇanā niṭṭhitā.</p>
-<p><span class="unit-anchor" id="p1145"></span></p>
-<h2 id="section-1">10. Purejātapaccayaniddesavaṇṇanā</h2>
-<p><span class="unit-anchor" id="p1146"></span>
-Nayadassanavasena yāni vinā ārammaṇapurejātena na vattanti, tesaṃ cakkhuviññāṇādīnaṃ ārammaṇapurejātadassanena manodvārepi yaṃ yadārammaṇapurejātena vattati, tassa tadālambitaṃ sabbampi rūparūpaṃ ārammaṇapurejātanti dassitameva hoti, sarūpena pana adassitattā **‘‘sāvasesavasena desanā katā’’**ti āha. Cittavasena kāyaṃ pariṇāmayato iddhividhābhiññāya ca aṭṭhārasasu yaṃkiñci ārammaṇapurejātaṃ hotīti daṭṭhabbaṃ.</p>
-<p><span class="unit-anchor" id="p1147"></span>
+<p><span class="unit-anchor" id="roman-p1145"></span></p>
+<h2 id="roman-section-1">10. Purejātapaccayaniddesavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1146"></span>
+Nayadassanavasena yāni vinā ārammaṇapurejātena na vattanti, tesaṃ cakkhuviññāṇādīnaṃ ārammaṇapurejātadassanena manodvārepi yaṃ yadārammaṇapurejātena vattati, tassa tadālambitaṃ sabbampi rūparūpaṃ ārammaṇapurejātanti dassitameva hoti, sarūpena pana adassitattā <strong>‘‘sāvasesavasena desanā katā’’</strong>ti āha. Cittavasena kāyaṃ pariṇāmayato iddhividhābhiññāya ca aṭṭhārasasu yaṃkiñci ārammaṇapurejātaṃ hotīti daṭṭhabbaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1147"></span>
 <strong>Tadārammaṇabhāvino</strong>ti ettha paṭisandhibhāvino vatthupurejātābhāvena itarassapi abhāvā aggahaṇaṃ. Bhavaṅgabhāvino pana gahaṇaṃ kātabbaṃ na vā kātabbaṃ paṭisandhiyā viya aparibyattassa ārammaṇassa ārammaṇamattabhāvato, ‘‘manodhātūnañcā’’ti ettha santīraṇabhāvino manoviññāṇadhātuyāpi.</p>
-<p><span class="unit-anchor" id="p1148"></span>
+<p><span class="unit-anchor" id="roman-p1148"></span>
 Purejātapaccayaniddesavaṇṇanā niṭṭhitā.</p>
-<p><span class="unit-anchor" id="p1149"></span></p>
-<h2 id="section-2">11. Pacchājātapaccayaniddesavaṇṇanā</h2>
-</div><div class="pali-view pali-devanagari" hidden><iframe title="Tipitaka.app देवनागरी पाली स्रोत" data-src="https://tipitaka.app/deva/tika-ap-pp#p1140" loading="lazy"></iframe><p class="pali-external-note"><a href="https://tipitaka.app/deva/tika-ap-pp#p1140" target="_blank" rel="noopener">Tipitaka.app पर देवनागरी पाठ खोलें</a></p></div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p><span class="unit-anchor" id="roman-p1149"></span></p>
+<h2 id="roman-section-2">11. Pacchājātapaccayaniddesavaṇṇanā</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p1140"></span>
+किरियअत्थपटिसम्भिदादिम्पि पत्थेत्वा दानादिकुसलं करोन्तस्स तेभूमककिरियापि चतुभूमकस्सपि कुसलस्स उपनिस्सयपच्चयेन पच्चयो. योनिसोमनसिकारे वत्तब्बमेव नत्थि, तं उपनिस्साय रागादिउप्पादने अकुसलस्स, कुसलाकुसलूपनिस्सयभावमुखेन चतुभूमकविपाकस्स. एवं किरियस्सपि योजेतब्बं. तेनाह <strong>‘‘किरियसङ्खातोपि पकतूपनिस्सयो चतुभूमकानं कुसलादिखन्धानं होतियेवा’’</strong>ति. नेवविपाकनविपाकधम्मधम्मेसु पन उतुभोजनसेनासनानमेव तिण्णं रासीनं पकतूपनिस्सयभावदस्सनं नयदस्सनमेवाति. <strong>इमस्मिं पट्ठानमहापकरणे आगतनयेना</strong>ति इदं ‘‘कुसलं धम्मं पटिच्च अब्याकतो धम्मो उप्पज्जति न उपनिस्सयपच्चया, कुसले खन्धे पटिच्च चित्तसमुट्ठानं रूप’’न्ति  (पट्ठा. 1.1.91) एवमादिकं उपनिस्सयपटिक्खेपं, अनुलोमे च अनागमनं सन्धाय वुत्तं. <strong>सुत्तन्तिकपरियायेना</strong>ति ‘‘विञ्ञाणूपनिसं नामरूपं, नामरूपनिसं सळायतन’’न्तिआदिकेन (सं. नि. 2.23),</p>
+<p><span class="unit-anchor" id="deva-p1141"></span></p>
+<blockquote>
+<p>‘‘यथापि  पब्बतो सेलो, अरञ्ञस्मिं ब्रहावने;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1142"></span></p>
+<blockquote>
+<p>तं रुक्खा उपनिस्साय, वड्ढन्ते ते वनप्पती’’ति (अ. नि. 3.49). –</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1143"></span>
+आदिकेन च.</p>
+<p><span class="unit-anchor" id="deva-p1144"></span>
+उपनिस्सयपच्चयनिद्देसवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1145"></span></p>
+<h2 id="deva-section-1">10. पुरेजातपच्चयनिद्देसवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1146"></span>
+नयदस्सनवसेन यानि विना आरम्मणपुरेजातेन न वत्तन्ति, तेसं चक्खुविञ्ञाणादीनं आरम्मणपुरेजातदस्सनेन मनोद्वारेपि यं यदारम्मणपुरेजातेन वत्तति, तस्स तदालम्बितं सब्बम्पि रूपरूपं आरम्मणपुरेजातन्ति दस्सितमेव होति, सरूपेन पन अदस्सितत्ता <strong>‘‘सावसेसवसेन देसना कता’’</strong>ति आह. चित्तवसेन कायं परिणामयतो इद्धिविधाभिञ्ञाय च अट्ठारससु यंकिञ्चि आरम्मणपुरेजातं होतीति दट्ठब्बं.</p>
+<p><span class="unit-anchor" id="deva-p1147"></span>
+<strong>तदारम्मणभाविनो</strong>ति एत्थ पटिसन्धिभाविनो वत्थुपुरेजाताभावेन इतरस्सपि अभावा अग्गहणं. भवङ्गभाविनो पन गहणं कातब्बं न वा कातब्बं पटिसन्धिया विय अपरिब्यत्तस्स आरम्मणस्स आरम्मणमत्तभावतो, ‘‘मनोधातूनञ्चा’’ति एत्थ सन्तीरणभाविनो मनोविञ्ञाणधातुयापि.</p>
+<p><span class="unit-anchor" id="deva-p1148"></span>
+पुरेजातपच्चयनिद्देसवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1149"></span></p>
+<h2 id="deva-section-2">11. पच्छाजातपच्चयनिद्देसवण्णना</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
 <h3 id="section-2">उपनिस्सय-प्रत्यय का विस्तार</h3>
 <p>जो व्यक्ति किरियात्थ-पटिसम्भिदा आदि प्राप्त करने की इच्छा करके दान आदि कुशल कर्म करता है, उसके लिए त्रिभूमिक क्रियाधर्म भी चतुभूमिक कुशल के उपनिस्सय-प्रत्यय बनते हैं। योनिसो-मनसिकार के विषय में तो अलग से कहना ही नहीं; उसे आधार बनाकर राग आदि उत्पन्न करने पर वह अकुशल का, और कुशल-अकुशल के उपनिस्सय-भाव के माध्यम से चतुभूमिक विपाक का उपनिस्सय बनता है। इसी प्रकार क्रिया के लिए भी योजना करनी चाहिए।</p>
 <p>इसलिए कहा गया है: “क्रिया कहे जाने वाला प्रकृत-उपनिस्सय भी चतुभूमिक कुशल आदि खंधों के लिए होता ही है।”</p>

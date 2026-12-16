@@ -310,6 +310,16 @@ input::placeholder { color: var(--muted); opacity: 1; }
 
 /* Page heading and introductions */
 main { display: block; max-width: calc(var(--measure) + 2 * var(--gutter)); margin: 0 auto; padding: 3.5rem var(--gutter) 5rem; }
+html[data-reader-width=small] { --measure: 50rem; }
+html[data-reader-width=medium] { --measure: 80rem; }
+html[data-reader-width=full] { --measure: 100%; --gutter: clamp(1rem, 2vw, 2rem); }
+html[data-reader-width=custom] main, html[data-reader-width=custom] .bar { max-width: var(--custom-reader-width, 90vw); }
+#custom-width-field input { display: block; width: 100%; padding-inline: 0; }
+.reader-layout-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: 1rem; }
+.reader-layout-tools > div { display: flex; gap: .3rem; }
+.reader-layout-tools button[aria-pressed=true] { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
+#reader-fullscreen { margin-left: auto; }
+main:fullscreen { width: 100%; max-width: none; overflow: auto; background: var(--paper); padding-top: 1rem; }
 main:focus { outline: none; }
 .page-heading { margin: 0 0 2.5rem; padding: 0 0 2rem; border-bottom: 1px solid var(--line); }
 .page-meta { margin: .9rem 0 0; color: var(--muted); font-size: .88rem; }
@@ -428,7 +438,7 @@ main > .start-reading { margin: 0 0 2.5rem; }
 .contents a:hover { text-decoration: underline; }
 
 .reading { font-family: var(--font-text); font-size: var(--reading-size); line-height: 1.9; overflow-wrap: break-word; }
-.parallel-reader { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1px; margin: 1.5rem calc(var(--gutter) * -1) 0; background: var(--line); border: 1px solid var(--line); }
+.parallel-reader { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1px; margin: 1rem 0 0; background: var(--line); border: 1px solid var(--line); }
 .parallel-pane { min-width: 0; padding: clamp(1rem, 2.5vw, 2rem); background: var(--surface); }
 .parallel-source { background: var(--sunken); }
 .parallel-pane-head { display: flex; align-items: center; justify-content: space-between; gap: .8rem; margin: 0 0 1rem; padding-bottom: .7rem; border-bottom: 1px solid var(--line); }
@@ -436,11 +446,17 @@ main > .start-reading { margin: 0 0 2.5rem; }
 .pali-switch { display: inline-flex; gap: .2rem; padding: .2rem; background: var(--surface); border: 1px solid var(--control); border-radius: 999px; }
 .pali-switch button { min-height: 34px; padding: .2rem .7rem; border: 0; border-radius: 999px; background: transparent; font-size: .82rem; }
 .pali-switch button.is-selected, .pali-switch button[aria-selected=true] { color: var(--accent-ink); background: var(--accent); }
-.pali-view iframe { display: block; width: 100%; min-height: 42rem; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); }
-.pali-external-note { margin: .75rem 0 0; font-size: .86rem; }
-.parallel-source .reading { font-size: clamp(1rem, 1.25vw, 1.2rem); line-height: 1.85; }
+.parallel-source .reading { font-size: var(--reading-size); line-height: 1.9; }
 .parallel-translation .reading { font-size: var(--reading-size); }
 .parallel-reader + .source-details { margin-inline: 0; }
+@media (min-width: 801px) {
+  .parallel-pane { max-height: 80vh; max-height: 80dvh; overflow-y: auto; scrollbar-gutter: stable; }
+  .parallel-pane-head { position: sticky; top: -2rem; z-index: 1; padding-block: .7rem; background: inherit; }
+}
+@media (max-width: 800px) {
+  .parallel-reader { grid-template-columns: 1fr; }
+  .parallel-pane { max-height: 65vh; max-height: 65dvh; overflow-y: auto; }
+}
 .reading > :first-child { margin-top: 0; }
 .reading p { margin: 0 0 1.1em; }
 .reading p:has(> .unit-anchor) { margin: 0; }
@@ -523,9 +539,8 @@ td:last-child, th:last-child { font-variant-numeric: tabular-nums; }
 /* Small screens */
 @media (max-width: 600px) {
   :root { --gutter: 1rem; --reading-size: 19px; }
-  .parallel-reader { grid-template-columns: 1fr; margin-inline: calc(var(--gutter) * -1); }
+  .parallel-reader { grid-template-columns: 1fr; margin-inline: 0; }
   .parallel-pane { padding: 1rem var(--gutter); }
-  .pali-view iframe { min-height: 32rem; }
   .site-header .bar { min-height: 3.5rem; }
   main { padding-top: 2rem; padding-bottom: 3.5rem; }
   .page-heading { margin-bottom: 1.5rem; }

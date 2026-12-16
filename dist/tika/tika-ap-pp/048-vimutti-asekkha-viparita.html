@@ -3,7 +3,7 @@
 <meta name="color-scheme" content="light dark">
 <title>विमुक्ति, असेख-ज्ञान और विपरीत-कथा · विमुक्ति, असेख-ज्ञान और विपरीत-कथा</title>
 <script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
-<link rel="stylesheet" href="style.css?v=51c268e92149"><script src="reader.js?v=e4761a59802a" defer></script></head>
+<link rel="stylesheet" href="style.css?v=419192b035a9"><script src="reader.js?v=bde0b069c51a" defer></script></head>
 <body><a class="skip" href="#main">पाठ पर जाएँ</a>
 <header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">विमुक्ति, असेख-ज्ञान और विपरीत-कथा</a></nav>
 <details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
@@ -11,34 +11,58 @@
 <select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
 <label for="font-choice">पाठ का फ़ॉन्ट</label>
 <select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
 <div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
 <select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
 </div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
 <div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
 <button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
 <main id="main" tabindex="-1"><div class="page-heading"><h1>विमुक्ति, असेख-ज्ञान और विपरीत-कथा</h1></div>
-<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-048-vimutti-asekkha-viparita.html">संबंधित मूल पाली</a><a href="documents/048-vimutti-asekkha-viparita.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">1. विमुक्ति-कथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-3">2. असेख-ज्ञान-कथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-4">3. विपरीत-कथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-5">4. नियामक-कथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द</a></li></ol></details><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-pp#p450"><button type="button" role="tab" aria-selected="true" data-pali-view="roman" class="is-selected">रोमन</button><button type="button" role="tab" aria-selected="false" data-pali-view="devanagari">देवनागरी</button></div></div><div class="pali-view pali-roman"><p>संबंधित टीका-अंश; रोमन पाली।</p>
-<p><span class="unit-anchor" id="p450"></span></p>
-<h2 id="section-1">1. Vimuttikathāvaṇṇanā</h2>
-<p><span class="unit-anchor" id="p451"></span>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-048-vimutti-asekkha-viparita.html">संबंधित मूल पाली</a><a href="documents/048-vimutti-asekkha-viparita.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">1. विमुक्ति-कथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-3">2. असेख-ज्ञान-कथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-4">3. विपरीत-कथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-5">4. नियामक-कथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-pp#p450"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p450"></span></p>
+<h2 id="roman-section-1">1. Vimuttikathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p451"></span>
 Phalañāṇaṃ na hotīti <strong>‘‘vimuttānī’’ti vā</strong> tadaṅgavimuttiyādibhāvato maggena pahīnānaṃ puna anuppattito ca <strong>‘‘avimuttānī’’ti vā</strong>  na vattabbānīti adhippāyo. Gotrabhuñāṇañcettha vipassanāggahaṇena gahitanti daṭṭhabbaṃ.</p>
-<p><span class="unit-anchor" id="p452"></span>
+<p><span class="unit-anchor" id="roman-p452"></span>
 Vimuttikathāvaṇṇanā niṭṭhitā.</p>
-<p><span class="unit-anchor" id="p453"></span></p>
-<h2 id="section-2">2. Asekhañāṇakathāvaṇṇanā</h2>
-<p><span class="unit-anchor" id="p454"></span>
+<p><span class="unit-anchor" id="roman-p453"></span></p>
+<h2 id="roman-section-2">2. Asekhañāṇakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p454"></span>
 <strong>Na</strong>  <strong>panetaṃ asekha</strong>nti etena asekhavisayattā asekhameva ñāṇanti parassa laddhi, na pana asekhassāti imamatthaṃ dasseti.</p>
-<p><span class="unit-anchor" id="p455"></span>
+<p><span class="unit-anchor" id="roman-p455"></span>
 Asekhañāṇakathāvaṇṇanā niṭṭhitā.</p>
-<p><span class="unit-anchor" id="p456"></span></p>
-<h2 id="section-3">3. Viparītakathāvaṇṇanā</h2>
-<p><span class="unit-anchor" id="p457"></span>
+<p><span class="unit-anchor" id="roman-p456"></span></p>
+<h2 id="roman-section-3">3. Viparītakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p457"></span>
 <strong>Na pathavīyevā</strong>ti lakkhaṇapathavīyeva, sasambhārapathavīyeva vā na hotīti attho. <strong>Anicce niccantiādivipariyeso pana viparītañāṇaṃ nāmā</strong>ti aññāṇepi ñāṇavohāraṃ āropetvā vadatīti daṭṭhabbaṃ.</p>
-<p><span class="unit-anchor" id="p458"></span>
+<p><span class="unit-anchor" id="roman-p458"></span>
 Viparītakathāvaṇṇanā niṭṭhitā.</p>
-<p><span class="unit-anchor" id="p459"></span></p>
-<h2 id="section-4">4. Niyāmakathāvaṇṇanā</h2>
-</div><div class="pali-view pali-devanagari" hidden><iframe title="Tipitaka.app देवनागरी पाली स्रोत" data-src="https://tipitaka.app/deva/tika-ap-pp#p450" loading="lazy"></iframe><p class="pali-external-note"><a href="https://tipitaka.app/deva/tika-ap-pp#p450" target="_blank" rel="noopener">Tipitaka.app पर देवनागरी पाठ खोलें</a></p></div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p><span class="unit-anchor" id="roman-p459"></span></p>
+<h2 id="roman-section-4">4. Niyāmakathāvaṇṇanā</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p450"></span></p>
+<h2 id="deva-section-1">1. विमुत्तिकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p451"></span>
+फलञाणं न होतीति <strong>‘‘विमुत्तानी’’ति वा</strong> तदङ्गविमुत्तियादिभावतो मग्गेन पहीनानं पुन अनुप्पत्तितो च <strong>‘‘अविमुत्तानी’’ति वा</strong>  न वत्तब्बानीति अधिप्पायो. गोत्रभुञाणञ्चेत्थ विपस्सनाग्गहणेन गहितन्ति दट्ठब्बं.</p>
+<p><span class="unit-anchor" id="deva-p452"></span>
+विमुत्तिकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p453"></span></p>
+<h2 id="deva-section-2">2. असेखञाणकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p454"></span>
+<strong>न</strong>  <strong>पनेतं असेख</strong>न्ति एतेन असेखविसयत्ता असेखमेव ञाणन्ति परस्स लद्धि, न पन असेखस्साति इममत्थं दस्सेति.</p>
+<p><span class="unit-anchor" id="deva-p455"></span>
+असेखञाणकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p456"></span></p>
+<h2 id="deva-section-3">3. विपरीतकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p457"></span>
+<strong>न पथवीयेवा</strong>ति लक्खणपथवीयेव, ससम्भारपथवीयेव वा न होतीति अत्थो. <strong>अनिच्चे निच्चन्तिआदिविपरियेसो पन विपरीतञाणं नामा</strong>ति अञ्ञाणेपि ञाणवोहारं आरोपेत्वा वदतीति दट्ठब्बं.</p>
+<p><span class="unit-anchor" id="deva-p458"></span>
+विपरीतकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p459"></span></p>
+<h2 id="deva-section-4">4. नियामकथावण्णना</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
 <h2 id="section-2">1. विमुक्ति-कथा की व्याख्या</h2>
 <p>“विमुक्त” भी नहीं कहा जा सकता और “अविमुक्त” भी नहीं—इसका कारण यह है कि फलज्ञान को यहाँ विमुक्ति नहीं कहा गया। मार्ग से जिन क्लेशों का त्याग हो चुका है, वे पुनः उत्पन्न नहीं होते; इसलिए उसे केवल तदङ्ग-विमुक्ति आदि के अर्थ में “विमुक्त” कहना भी उचित नहीं, और “अविमुक्त” कहना भी नहीं।</p>
 <p>यहाँ गोत्रभू-ज्ञान को “विपश्यना” शब्द के ग्रहण में सम्मिलित समझना चाहिए।</p>

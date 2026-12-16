@@ -3,7 +3,7 @@
 <meta name="color-scheme" content="light dark">
 <title>भव और जाति: कर्म-चेतना, उपपत्ति और जन्म का भेद · भव और जाति: कर्म-चेतना, उपपत्ति और जन्म का भेद</title>
 <script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
-<link rel="stylesheet" href="style.css?v=51c268e92149"><script src="reader.js?v=e4761a59802a" defer></script></head>
+<link rel="stylesheet" href="style.css?v=419192b035a9"><script src="reader.js?v=bde0b069c51a" defer></script></head>
 <body><a class="skip" href="#main">पाठ पर जाएँ</a>
 <header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">भव और जाति: कर्म-चेतना, उपपत्ति और जन्म का भेद</a></nav>
 <details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
@@ -11,44 +11,78 @@
 <select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
 <label for="font-choice">पाठ का फ़ॉन्ट</label>
 <select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
 <div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
 <select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
 </div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
 <div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
 <button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
 <main id="main" tabindex="-1"><div class="page-heading"><h1>भव और जाति: कर्म-चेतना, उपपत्ति और जन्म का भेद</h1></div>
-<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-165-bhava-jati-kamma-cetana.html">संबंधित मूल पाली</a><a href="documents/165-bhava-jati-kamma-cetana.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">भवपदनिद्देसवण्णना — भव-पद की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">सीधे अर्थ में कर्म-भव चेतना है</a></li><li class="toc-h3"><a href="#section-4">उपादान के भेद और भव के प्रत्यय</a></li><li class="toc-h3"><a href="#section-5">जातिजरामरणादिपदनिद्देसवण्णना — जाति, जरा, मरण आदि पदों की व्याख्या</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-vbh#p1630"><button type="button" role="tab" aria-selected="true" data-pali-view="roman" class="is-selected">रोमन</button><button type="button" role="tab" aria-selected="false" data-pali-view="devanagari">देवनागरी</button></div></div><div class="pali-view pali-roman"><p>संबंधित टीका-अंश; रोमन पाली।</p>
-<p><span class="unit-anchor" id="p1630"></span></p>
-<h2 id="section-1">Bhavapadaniddesavaṇṇanā</h2>
-<p><span class="unit-anchor" id="p1631"></span>
-**‘‘Bhavatī’’**ti  idaṃ upapattibhavanibbacanaṃ. <strong>Dvayassā</strong>ti kammupapattibhavadvayassa. <strong>Nipphādanaphalaṃ</strong> phalassa uppādanasamatthatā. <strong>Nibbattanaṃ</strong> nipphādanaṃ.</p>
-<p><span class="unit-anchor" id="p1632"></span>
-‘‘Bhagavaṃmūlakā’’ti (a. ni. 8.83; 9.1; 10.58; 11.19) viya ‘‘saññāvaṃbhavo’’ti vattabbe atthi-atthe vā <strong>vaṃ</strong>-saddo luttaniddiṭṭhoti āha **‘‘saññābhavo’’**ti. <strong>Tassa vā atthe</strong>ti tassa vantusaddassa atthe, atthi-attheti attho. <strong>Akāraṃ katvā</strong>ti yathā ‘‘pītisukhaṃ assa atthī’’ti atthe akāraṃ katvā uppādetvā jhānaṃ pītisukhanti vuccati, evaṃ saññā assa atthīti sañño, bhavo, sova <strong>saññabhavo</strong>. <strong>Ekasmi</strong>nti rūpakkhandhe eva. <strong>Pavattattā</strong>ti pavattakapavattanaṭṭhānānaṃ abhedepi upacāravasena bhinnaṃ viya katvā dasseti.</p>
-<p><span class="unit-anchor" id="p1633"></span>
-<strong>Kammasaṅkhātata</strong>nti  ‘‘kamma’’nti vattabbataṃ, kammakoṭṭhāsataṃ vā. ‘‘Cetanāhaṃ, bhikkhave, kammaṃ vadāmī’’tiādinā (a. ni. 6.63) suttepi cetanāya kammabhāvo āgatova. Nippariyāyena pana cetanāva kammabhavoti vuttamatthaṃ abhidhammapāḷiyāva sādhento **‘‘vuttañhī’’**tiādimāha. Imāya hi vedanāsaññāviññāṇakkhandhehi, manāyatanamanoviññāṇadhātūhi, saṅkhārakkhandhadhammāyatanadhammadhātuekadesena ca kammabhavassa sampayuttataṃ vadantiyā dhātukathāpāḷiyā tassa cetanābhāvo dīpitoti.</p>
-<p><span class="unit-anchor" id="p1634"></span>
-<strong>Dhammabhedato</strong>ti cetanācetanāsampayuttabhāvena, kusalākusalābyākatabhāvena ca dhammavibhāgato. ‘‘Punavacana’’nti imināva punaruttidosāpatti paṭiññātāti parassa āsaṅkaṃ dassento **‘‘sātthakamevidaṃ punavacananti etaṃ na yuttanti ce’’**ti āha. <strong>Bhavekadesabhāvenā</strong>ti kammabhavassa ekadesattā saṅkhārānaṃ. Tena yesaṃ dhammānaṃ samudāyo bhavo vutto, tadekadesā saṅkhārā, samudāyekadesā ca atthato bhinnā evāti vuttamevetanti dasseti. Puna yathāvuttameva bhedaṃ manasi katvā atthato punavacanābhāvaṃ dassento **‘‘parena vā’’**tiādimāha.</p>
-<p><span class="unit-anchor" id="p1635"></span>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-165-bhava-jati-kamma-cetana.html">संबंधित मूल पाली</a><a href="documents/165-bhava-jati-kamma-cetana.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">भवपदनिद्देसवण्णना — भव-पद की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">सीधे अर्थ में कर्म-भव चेतना है</a></li><li class="toc-h3"><a href="#section-4">उपादान के भेद और भव के प्रत्यय</a></li><li class="toc-h3"><a href="#section-5">जातिजरामरणादिपदनिद्देसवण्णना — जाति, जरा, मरण आदि पदों की व्याख्या</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-vbh#p1630"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p1630"></span></p>
+<h2 id="roman-section-1">Bhavapadaniddesavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1631"></span>
+<strong>‘‘Bhavatī’’</strong>ti  idaṃ upapattibhavanibbacanaṃ. <strong>Dvayassā</strong>ti kammupapattibhavadvayassa. <strong>Nipphādanaphalaṃ</strong> phalassa uppādanasamatthatā. <strong>Nibbattanaṃ</strong> nipphādanaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1632"></span>
+‘‘Bhagavaṃmūlakā’’ti (a. ni. 8.83; 9.1; 10.58; 11.19) viya ‘‘saññāvaṃbhavo’’ti vattabbe atthi-atthe vā <strong>vaṃ</strong>-saddo luttaniddiṭṭhoti āha <strong>‘‘saññābhavo’’</strong>ti. <strong>Tassa vā atthe</strong>ti tassa vantusaddassa atthe, atthi-attheti attho. <strong>Akāraṃ katvā</strong>ti yathā ‘‘pītisukhaṃ assa atthī’’ti atthe akāraṃ katvā uppādetvā jhānaṃ pītisukhanti vuccati, evaṃ saññā assa atthīti sañño, bhavo, sova <strong>saññabhavo</strong>. <strong>Ekasmi</strong>nti rūpakkhandhe eva. <strong>Pavattattā</strong>ti pavattakapavattanaṭṭhānānaṃ abhedepi upacāravasena bhinnaṃ viya katvā dasseti.</p>
+<p><span class="unit-anchor" id="roman-p1633"></span>
+<strong>Kammasaṅkhātata</strong>nti  ‘‘kamma’’nti vattabbataṃ, kammakoṭṭhāsataṃ vā. ‘‘Cetanāhaṃ, bhikkhave, kammaṃ vadāmī’’tiādinā (a. ni. 6.63) suttepi cetanāya kammabhāvo āgatova. Nippariyāyena pana cetanāva kammabhavoti vuttamatthaṃ abhidhammapāḷiyāva sādhento <strong>‘‘vuttañhī’’</strong>tiādimāha. Imāya hi vedanāsaññāviññāṇakkhandhehi, manāyatanamanoviññāṇadhātūhi, saṅkhārakkhandhadhammāyatanadhammadhātuekadesena ca kammabhavassa sampayuttataṃ vadantiyā dhātukathāpāḷiyā tassa cetanābhāvo dīpitoti.</p>
+<p><span class="unit-anchor" id="roman-p1634"></span>
+<strong>Dhammabhedato</strong>ti cetanācetanāsampayuttabhāvena, kusalākusalābyākatabhāvena ca dhammavibhāgato. ‘‘Punavacana’’nti imināva punaruttidosāpatti paṭiññātāti parassa āsaṅkaṃ dassento <strong>‘‘sātthakamevidaṃ punavacananti etaṃ na yuttanti ce’’</strong>ti āha. <strong>Bhavekadesabhāvenā</strong>ti kammabhavassa ekadesattā saṅkhārānaṃ. Tena yesaṃ dhammānaṃ samudāyo bhavo vutto, tadekadesā saṅkhārā, samudāyekadesā ca atthato bhinnā evāti vuttamevetanti dasseti. Puna yathāvuttameva bhedaṃ manasi katvā atthato punavacanābhāvaṃ dassento <strong>‘‘parena vā’’</strong>tiādimāha.</p>
+<p><span class="unit-anchor" id="roman-p1635"></span>
 <strong>Antogadhe</strong>ti kāmabhavādiantogadhe saññābhavādike. <strong>Kāmabhavādike</strong>ti kāmarūpārūpabhave.</p>
-<p><span class="unit-anchor" id="p1636"></span>
+<p><span class="unit-anchor" id="roman-p1636"></span>
 <strong>Upādānabheda</strong>nti kāmupādānādiupādānavisesaṃ.</p>
-<p><span class="unit-anchor" id="p1637"></span>
+<p><span class="unit-anchor" id="roman-p1637"></span>
 <strong>Tenā</strong>ti  sīlabbatupādānena. <strong>Vakkhamānenā</strong>ti ‘‘idaṃ sīlabbataṃ nāmā’’tiādinā (vibha. aṭṭha. 234) <strong>aṭṭhakathāyaṃ</strong> vakkhamānena pakārena. <strong>Purāṇaṃ</strong> brahmaṇḍaliṅgakhandapurāṇādi. ‘‘Setavadhayajjaṃ ārabhate bhūtikāmo’’tiādinā (visuddhi. mahāṭī. 2.650) pasumāraṇavidhānayutto yaññavidhi <strong>pasubandhavidhi</strong>.</p>
-<p><span class="unit-anchor" id="p1638"></span>
+<p><span class="unit-anchor" id="roman-p1638"></span>
 Attano suddhimaggaparāmāsamattattā sīlabbatupādānassa attavādupādānanimittaṃ vuttaṃ.</p>
-<p><span class="unit-anchor" id="p1639"></span>
+<p><span class="unit-anchor" id="roman-p1639"></span>
 <strong>Maggapaccayā honti</strong> micchāniyyānasabhāvattā. Anantarassa pana kāmakammabhavassa anantarasamanantaraanantarūpanissayanatthivigatāsevanapaccayehi upādānassa paccayabhāvo pākaṭoyevāti na vutto.</p>
-<p><span class="unit-anchor" id="p1640"></span>
+<p><span class="unit-anchor" id="roman-p1640"></span>
 Bhavapadaniddesavaṇṇanā niṭṭhitā.</p>
-<p><span class="unit-anchor" id="p1641"></span></p>
-<h2 id="section-2">Jātijarāmaraṇādipadaniddesavaṇṇanā</h2>
-<p><span class="unit-anchor" id="p1642"></span>
-<strong>Upapattibhavuppattī</strong>ti  upapattibhave, upapattibhavabhāvena vā upādinnakkhandhānaṃ uppatti. <strong>Jāyamānassa</strong> khandhassa. <strong>Jāti</strong> nibbattivikāro. Upapattibhavopi jātiyā paccayo. Kasmā? Upapattibhave asati jātiyā abhāvāti yojanā. **‘‘Jāyamānarūpapadaṭṭhānatā’’**tiādināpi tassa jātiyā paccayabhāvaṃyeva vibhāveti.</p>
-<p><span class="unit-anchor" id="p1643"></span>
-Satipi sukkasoṇitādike pitugatavisesādikāraṇe bāhire paccaye tassa pana aniyatattā, hīnapaṇītādivisesassa ca adhippetattā vuttaṃ **‘‘ajjhatta…pe… abhāvā’’**ti.</p>
-<p><span class="unit-anchor" id="p1644"></span>
+<p><span class="unit-anchor" id="roman-p1641"></span></p>
+<h2 id="roman-section-2">Jātijarāmaraṇādipadaniddesavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1642"></span>
+<strong>Upapattibhavuppattī</strong>ti  upapattibhave, upapattibhavabhāvena vā upādinnakkhandhānaṃ uppatti. <strong>Jāyamānassa</strong> khandhassa. <strong>Jāti</strong> nibbattivikāro. Upapattibhavopi jātiyā paccayo. Kasmā? Upapattibhave asati jātiyā abhāvāti yojanā. <strong>‘‘Jāyamānarūpapadaṭṭhānatā’’</strong>tiādināpi tassa jātiyā paccayabhāvaṃyeva vibhāveti.</p>
+<p><span class="unit-anchor" id="roman-p1643"></span>
+Satipi sukkasoṇitādike pitugatavisesādikāraṇe bāhire paccaye tassa pana aniyatattā, hīnapaṇītādivisesassa ca adhippetattā vuttaṃ <strong>‘‘ajjhatta…pe… abhāvā’’</strong>ti.</p>
+<p><span class="unit-anchor" id="roman-p1644"></span>
 Jātijarāmaraṇādipadaniddesavaṇṇanā niṭṭhitā.</p>
-</div><div class="pali-view pali-devanagari" hidden><iframe title="Tipitaka.app देवनागरी पाली स्रोत" data-src="https://tipitaka.app/deva/tika-ap-vbh#p1630" loading="lazy"></iframe><p class="pali-external-note"><a href="https://tipitaka.app/deva/tika-ap-vbh#p1630" target="_blank" rel="noopener">Tipitaka.app पर देवनागरी पाठ खोलें</a></p></div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p1630"></span></p>
+<h2 id="deva-section-1">भवपदनिद्देसवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1631"></span>
+<strong>‘‘भवती’’</strong>ति  इदं उपपत्तिभवनिब्बचनं. <strong>द्वयस्सा</strong>ति कम्मुपपत्तिभवद्वयस्स. <strong>निप्फादनफलं</strong> फलस्स उप्पादनसमत्थता. <strong>निब्बत्तनं</strong> निप्फादनं.</p>
+<p><span class="unit-anchor" id="deva-p1632"></span>
+‘‘भगवंमूलका’’ति (अ. नि. 8.83; 9.1; 10.58; 11.19) विय ‘‘सञ्ञावंभवो’’ति वत्तब्बे अत्थि-अत्थे वा <strong>वं</strong>-सद्दो लुत्तनिद्दिट्ठोति आह <strong>‘‘सञ्ञाभवो’’</strong>ति. <strong>तस्स वा अत्थे</strong>ति तस्स वन्तुसद्दस्स अत्थे, अत्थि-अत्थेति अत्थो. <strong>अकारं कत्वा</strong>ति यथा ‘‘पीतिसुखं अस्स अत्थी’’ति अत्थे अकारं कत्वा उप्पादेत्वा झानं पीतिसुखन्ति वुच्चति, एवं सञ्ञा अस्स अत्थीति सञ्ञो, भवो, सोव <strong>सञ्ञभवो</strong>. <strong>एकस्मि</strong>न्ति रूपक्खन्धे एव. <strong>पवत्तत्ता</strong>ति पवत्तकपवत्तनट्ठानानं अभेदेपि उपचारवसेन भिन्नं विय कत्वा दस्सेति.</p>
+<p><span class="unit-anchor" id="deva-p1633"></span>
+<strong>कम्मसङ्खातत</strong>न्ति  ‘‘कम्म’’न्ति वत्तब्बतं, कम्मकोट्ठासतं वा. ‘‘चेतनाहं, भिक्खवे, कम्मं वदामी’’तिआदिना (अ. नि. 6.63) सुत्तेपि चेतनाय कम्मभावो आगतोव. निप्परियायेन पन चेतनाव कम्मभवोति वुत्तमत्थं अभिधम्मपाळियाव साधेन्तो <strong>‘‘वुत्तञ्ही’’</strong>तिआदिमाह. इमाय हि वेदनासञ्ञाविञ्ञाणक्खन्धेहि, मनायतनमनोविञ्ञाणधातूहि, सङ्खारक्खन्धधम्मायतनधम्मधातुएकदेसेन च कम्मभवस्स सम्पयुत्ततं वदन्तिया धातुकथापाळिया तस्स चेतनाभावो दीपितोति.</p>
+<p><span class="unit-anchor" id="deva-p1634"></span>
+<strong>धम्मभेदतो</strong>ति चेतनाचेतनासम्पयुत्तभावेन, कुसलाकुसलाब्याकतभावेन च धम्मविभागतो. ‘‘पुनवचन’’न्ति इमिनाव पुनरुत्तिदोसापत्ति पटिञ्ञाताति परस्स आसङ्कं दस्सेन्तो <strong>‘‘सात्थकमेविदं पुनवचनन्ति एतं न युत्तन्ति चे’’</strong>ति आह. <strong>भवेकदेसभावेना</strong>ति कम्मभवस्स एकदेसत्ता सङ्खारानं. तेन येसं धम्मानं समुदायो भवो वुत्तो, तदेकदेसा सङ्खारा, समुदायेकदेसा च अत्थतो भिन्ना एवाति वुत्तमेवेतन्ति दस्सेति. पुन यथावुत्तमेव भेदं मनसि कत्वा अत्थतो पुनवचनाभावं दस्सेन्तो <strong>‘‘परेन वा’’</strong>तिआदिमाह.</p>
+<p><span class="unit-anchor" id="deva-p1635"></span>
+<strong>अन्तोगधे</strong>ति कामभवादिअन्तोगधे सञ्ञाभवादिके. <strong>कामभवादिके</strong>ति कामरूपारूपभवे.</p>
+<p><span class="unit-anchor" id="deva-p1636"></span>
+<strong>उपादानभेद</strong>न्ति कामुपादानादिउपादानविसेसं.</p>
+<p><span class="unit-anchor" id="deva-p1637"></span>
+<strong>तेना</strong>ति  सीलब्बतुपादानेन. <strong>वक्खमानेना</strong>ति ‘‘इदं सीलब्बतं नामा’’तिआदिना (विभ. अट्ठ. 234) <strong>अट्ठकथायं</strong> वक्खमानेन पकारेन. <strong>पुराणं</strong> ब्रह्मण्डलिङ्गखन्दपुराणादि. ‘‘सेतवधयज्जं आरभते भूतिकामो’’तिआदिना (विसुद्धि. महाटी. 2.650) पसुमारणविधानयुत्तो यञ्ञविधि <strong>पसुबन्धविधि</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1638"></span>
+अत्तनो सुद्धिमग्गपरामासमत्तत्ता सीलब्बतुपादानस्स अत्तवादुपादाननिमित्तं वुत्तं.</p>
+<p><span class="unit-anchor" id="deva-p1639"></span>
+<strong>मग्गपच्चया होन्ति</strong> मिच्छानिय्यानसभावत्ता. अनन्तरस्स पन कामकम्मभवस्स अनन्तरसमनन्तरअनन्तरूपनिस्सयनत्थिविगतासेवनपच्चयेहि उपादानस्स पच्चयभावो पाकटोयेवाति न वुत्तो.</p>
+<p><span class="unit-anchor" id="deva-p1640"></span>
+भवपदनिद्देसवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1641"></span></p>
+<h2 id="deva-section-2">जातिजरामरणादिपदनिद्देसवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1642"></span>
+<strong>उपपत्तिभवुप्पत्ती</strong>ति  उपपत्तिभवे, उपपत्तिभवभावेन वा उपादिन्नक्खन्धानं उप्पत्ति. <strong>जायमानस्स</strong> खन्धस्स. <strong>जाति</strong> निब्बत्तिविकारो. उपपत्तिभवोपि जातिया पच्चयो. कस्मा? उपपत्तिभवे असति जातिया अभावाति योजना. <strong>‘‘जायमानरूपपदट्ठानता’’</strong>तिआदिनापि तस्स जातिया पच्चयभावंयेव विभावेति.</p>
+<p><span class="unit-anchor" id="deva-p1643"></span>
+सतिपि सुक्कसोणितादिके पितुगतविसेसादिकारणे बाहिरे पच्चये तस्स पन अनियतत्ता, हीनपणीतादिविसेसस्स च अधिप्पेतत्ता वुत्तं <strong>‘‘अज्झत्त…पे… अभावा’’</strong>ति.</p>
+<p><span class="unit-anchor" id="deva-p1644"></span>
+जातिजरामरणादिपदनिद्देसवण्णना निट्ठिता.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
 <h3 id="section-2">भवपदनिद्देसवण्णना — भव-पद की व्याख्या</h3>
 <p>‘होता है’ यह उपपत्ति-भव की निरुक्ति है। ‘दोनों का’ में कर्म-भव और उपपत्ति-भव—ये 2 लिए गए हैं। ‘निष्पादन-फल’ का अर्थ फल को उत्पन्न करने की सामर्थ्य है। ‘निर्वर्तन’ का अर्थ निष्पन्न करना है।</p>
 <p>‘संज्ञा-भव’ की शब्द-सिद्धि इस प्रकार समझाई गई है। “भगवान्-मूलक हैं” जैसे पद-प्रयोग की तरह यहाँ ‘संज्ञावान् भव’ कहना था; अथवा ‘विद्यमान होने’ के अर्थ वाला ‘वं’ पद लुप्त रूप में निर्दिष्ट है। इसीलिए ‘संज्ञा-भव’ कहा जाता है। “अथवा उसके अर्थ में” का आशय ‘वन्तु’ प्रत्यय के अर्थ से है, अर्थात किसी वस्तु के विद्यमान होने के अर्थ से। “भगवान्-मूलक” प्रयोग के सन्दर्भ अङ्गुत्तरनिकाय 8.83, 9.1, 10.58 और 11.19 हैं।</p>

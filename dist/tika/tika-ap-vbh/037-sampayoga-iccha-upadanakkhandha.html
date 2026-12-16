@@ -3,7 +3,7 @@
 <meta name="color-scheme" content="light dark">
 <title>अप्रियसंयोग, प्रियवियोग और दुःख का संक्षेप · अप्रियसंयोग, प्रियवियोग और दुःख का संक्षेप</title>
 <script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
-<link rel="stylesheet" href="style.css?v=51c268e92149"><script src="reader.js?v=e4761a59802a" defer></script></head>
+<link rel="stylesheet" href="style.css?v=419192b035a9"><script src="reader.js?v=bde0b069c51a" defer></script></head>
 <body><a class="skip" href="#main">पाठ पर जाएँ</a>
 <header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">अप्रियसंयोग, प्रियवियोग और दुःख का संक्षेप</a></nav>
 <details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
@@ -11,48 +11,86 @@
 <select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
 <label for="font-choice">पाठ का फ़ॉन्ट</label>
 <select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
 <div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
 <select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
 </div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
 <div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
 <button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
 <main id="main" tabindex="-1"><div class="page-heading"><h1>अप्रियसंयोग, प्रियवियोग और दुःख का संक्षेप</h1></div>
-<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-037-sampayoga-iccha-upadanakkhandha.html">संबंधित मूल पाली</a><a href="documents/037-sampayoga-iccha-upadanakkhandha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">अप्रियसंयोगनिर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">प्रियवियोगनिर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-4">इच्छा के निर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-5">उपादानस्कन्धनिर्देश की व्याख्या</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</a></li></ol></details><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-vbh#p255"><button type="button" role="tab" aria-selected="true" data-pali-view="roman" class="is-selected">रोमन</button><button type="button" role="tab" aria-selected="false" data-pali-view="devanagari">देवनागरी</button></div></div><div class="pali-view pali-roman"><p>संबंधित टीका-अंश; रोमन पाली।</p>
-<p><span class="unit-anchor" id="p255"></span></p>
-<h2 id="section-1">Appiyasampayoganiddesavaṇṇanā</h2>
-<p><span class="unit-anchor" id="p256"></span>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-037-sampayoga-iccha-upadanakkhandha.html">संबंधित मूल पाली</a><a href="documents/037-sampayoga-iccha-upadanakkhandha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">अप्रियसंयोगनिर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">प्रियवियोगनिर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-4">इच्छा के निर्देश की व्याख्या</a></li><li class="toc-h3"><a href="#section-5">उपादानस्कन्धनिर्देश की व्याख्या</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द और आवश्यक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-vbh#p255"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p255"></span></p>
+<h2 id="roman-section-1">Appiyasampayoganiddesavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p256"></span>
 <strong>Na appiyantī</strong>ti na gamiyanti, na pavesīyantīti attho. <strong>Anattha</strong>nti byasanaṃ, dukkhaṃ vā. <strong>Ahita</strong>nti tassa hetuṃ. Dutiye atthavikappe atthaṃ na kāmentīti  <strong>anatthakāmā</strong>tiādi asamatthasamāsopi yojito. ‘‘Asūriyapassāni mukhānī’’tiādīsu viya hi yena samāso, na tassāyaṃ paṭisedhako <strong>a</strong>-kāroti. Yasmiṃ kismiñci nibbhaye yogakkhema-saddo niruḷho dukkhayogato khemattā.</p>
-<p><span class="unit-anchor" id="p257"></span>
+<p><span class="unit-anchor" id="roman-p257"></span>
 <strong>Saṅgati</strong>ādīsu saṅkhāravasena yaṃ labbhati, taṃ gahetabbaṃ. Na hi saṅkhārānaṃ ṭhānanisajjādayo bhojanādikiccesu vā sahakaraṇaṃ vijjatīti pacchimadvayaṃ tadatthavasena labbhatīti na sakkā vattunti. <strong>Yaṃ labbhatī</strong>ti vā yaṃ atthajātaṃ labbhatīti attho. Tena yathā labbhati saṅgatiādīsu attho, tathā yojetabbo. Puggalassa hi saṅgati gantvā saṅkhārehi saṃyogo  hoti, āgatehi ca tehi, puggalassa ca attano ṭhānādīsu saṅkhārehi sahabhāvo hoti, sabbakiriyāsu ca missībhāvoti. <strong>Anatthabhāvo</strong> upaddavabhāvo.</p>
-<p><span class="unit-anchor" id="p258"></span>
-Aniṭṭhānaṃ āpāthagamanamattaṃ taṃgahaṇamattañca <strong>appiyasampayogo,</strong> na pana pathaviphassādayo viya appiyasampayogo nāma eko dhammo atthīti āha **‘‘so atthato eko dhammo nāma natthī’’**ti. Aniṭṭhāni kaṇṭakādīni amittā ca usuādīhi vijjhanādidukkhaṃ uppādenti.</p>
-<p><span class="unit-anchor" id="p259"></span>
+<p><span class="unit-anchor" id="roman-p258"></span>
+Aniṭṭhānaṃ āpāthagamanamattaṃ taṃgahaṇamattañca <strong>appiyasampayogo,</strong> na pana pathaviphassādayo viya appiyasampayogo nāma eko dhammo atthīti āha <strong>‘‘so atthato eko dhammo nāma natthī’’</strong>ti. Aniṭṭhāni kaṇṭakādīni amittā ca usuādīhi vijjhanādidukkhaṃ uppādenti.</p>
+<p><span class="unit-anchor" id="roman-p259"></span>
 <strong>Idhā</strong>ti imasmiṃ loke dukkhaṃ hotīti vā idha imasmiṃ dukkhasaccaniddese dukkho vuttoti vā yojetabbaṃ.</p>
-<p><span class="unit-anchor" id="p260"></span></p>
-<h2 id="section-2">Piyavippayoganiddesavaṇṇanā</h2>
-<p><span class="unit-anchor" id="p261"></span>
+<p><span class="unit-anchor" id="roman-p260"></span></p>
+<h2 id="roman-section-2">Piyavippayoganiddesavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p261"></span>
 <strong>Minantī</strong>ti nāḷiyādīsu dhaññaṃ viya anto pakkhipanti, na bahi karontīti attho. <strong>Amā</strong>-saddo sahabhāvadīpako. <strong>Ñāyanti vā</strong> ajjhattikāicceva. Ñātibyasanādiko hutvā upaṭṭhātīti <strong>byasanapaccupaṭṭhāno</strong>. Sokuppādaneneva sarīraṃ sosenti, kisaṃ karonti, akisampi nirojatākaraṇena milāpenti, tato ca kāyikaṃ dukkhaṃ uppajjatīti taduppādakatā vuttā.</p>
-<p><span class="unit-anchor" id="p262"></span>
+<p><span class="unit-anchor" id="roman-p262"></span>
 <strong>Sokasarasamappitā</strong>ti etena cetasikadukkhaṃ dasseti, <strong>vitujjantī</strong>ti etena kāyikaṃ dukkhaṃ.</p>
-<p><span class="unit-anchor" id="p263"></span></p>
-<h2 id="section-3">Icchāniddesavaṇṇanā</h2>
-<p><span class="unit-anchor" id="p264"></span>
-Yasmiṃ  kāle jātiyā na āgantabbaṃ, taṃ kālaṃ gahetvā āha **‘‘parinibbutesu ca vijjamānaṃ jātiyā anāgamana’’**nti. <strong>Yampī</strong>ti yenapīti attho vutto. Yadāpi pana <strong>yaṃ</strong>-saddo ‘‘iccha’’nti etaṃ apekkhati, tadāpi alābhavisiṭṭhā icchā vuttā hoti. Yadā ‘‘na labhatī’’ti etaṃ apekkhati, tadā icchāvisiṭṭho alābho vutto hoti. So panatthato añño dhammo natthi, tathāpi alabbhaneyyaicchāva vuttā hoti. Apāpuṇitabbesu pavattattā eva **‘‘appattipaccupaṭṭhānā’’**ti vuttā. Yattha hi sā icchā pavattā, taṃ vatthuṃ apāpuṇantī hutvā gayhatīti.</p>
-<p><span class="unit-anchor" id="p265"></span>
+<p><span class="unit-anchor" id="roman-p263"></span></p>
+<h2 id="roman-section-3">Icchāniddesavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p264"></span>
+Yasmiṃ  kāle jātiyā na āgantabbaṃ, taṃ kālaṃ gahetvā āha <strong>‘‘parinibbutesu ca vijjamānaṃ jātiyā anāgamana’’</strong>nti. <strong>Yampī</strong>ti yenapīti attho vutto. Yadāpi pana <strong>yaṃ</strong>-saddo ‘‘iccha’’nti etaṃ apekkhati, tadāpi alābhavisiṭṭhā icchā vuttā hoti. Yadā ‘‘na labhatī’’ti etaṃ apekkhati, tadā icchāvisiṭṭho alābho vutto hoti. So panatthato añño dhammo natthi, tathāpi alabbhaneyyaicchāva vuttā hoti. Apāpuṇitabbesu pavattattā eva <strong>‘‘appattipaccupaṭṭhānā’’</strong>ti vuttā. Yattha hi sā icchā pavattā, taṃ vatthuṃ apāpuṇantī hutvā gayhatīti.</p>
+<p><span class="unit-anchor" id="roman-p265"></span>
 <strong>Chinnabhinnagaṇenā</strong>ti nillajjena dhuttagaṇena, kappaṭikagaṇena vā.</p>
-<p><span class="unit-anchor" id="p266"></span>
+<p><span class="unit-anchor" id="roman-p266"></span>
 <strong>Vighātamaya</strong>nti  cittavighātamayaṃ domanassaṃ cittavighātato eva uppannaṃ ubbandhanajarātisārādikāyikaṃ dukkhañca. <strong>Icchitālābha</strong>nti alabbhaneyyaicchameva vadati.</p>
-<p><span class="unit-anchor" id="p267"></span></p>
-<h2 id="section-4">Upādānakkhandhaniddesavaṇṇanā</h2>
-<p><span class="unit-anchor" id="p268"></span>
+<p><span class="unit-anchor" id="roman-p267"></span></p>
+<h2 id="roman-section-4">Upādānakkhandhaniddesavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p268"></span>
 Vitthiṇṇassa dukkhassa ettakanti dassanaṃ dukkhassa saṅkhepo, taṃ kātuṃ na sakkā vitthārassa anantattā. Dukkhavitthāragataṃ pana desanāvitthāraṃ pahāya yattha sabbo dukkhavitthāro samodhānaṃ gacchati, tattha desanāya vavatthānaṃ saṅkhepo, taṃ kātuṃ sakkā tādisassa vatthuno sabbhāvā.</p>
-<p><span class="unit-anchor" id="p269"></span>
-Desaṃ jānanto maggakkhāyikapuriso <strong>desako</strong>. Bhagavāpi <strong>dukkhassa desako</strong>. **‘‘Dukkhantadesakenā’’**ti vā pāṭho, dukkhantakkhāyikoti attho.</p>
-<p><span class="unit-anchor" id="p270"></span>
+<p><span class="unit-anchor" id="roman-p269"></span>
+Desaṃ jānanto maggakkhāyikapuriso <strong>desako</strong>. Bhagavāpi <strong>dukkhassa desako</strong>. <strong>‘‘Dukkhantadesakenā’’</strong>ti vā pāṭho, dukkhantakkhāyikoti attho.</p>
+<p><span class="unit-anchor" id="roman-p270"></span>
 Pāvakādayo yathā indhanādīni bādhenti, evaṃ <strong>bādhayamānā</strong>. <strong>Māraṇantikadukkhābhighātenā</strong>ti iminā atipākaṭena jātijarādukkhavighātajasokādayo dasseti. <strong>Tato</strong>ti paridevato uddhaṃ. Kaṇṭha sosādi sandhi bandhacchedanādi janaka dhātukkhobha samāyogato <strong>kāyassa ābādhanadukkhaṃ dukkhaṃ</strong>. <strong>Yesu kesucī</strong>ti tissassa vā phussassa vā upādānakkhandhesu sabbampi cakkhurogādidukkhaṃ sabbasattagataṃ evaṃpakāramevāti saṅkhipitvā dassentoti attho.</p>
-<p><span class="unit-anchor" id="p271"></span>
+<p><span class="unit-anchor" id="roman-p271"></span>
 Dukkhasaccaniddesavaṇṇanā niṭṭhitā.</p>
-</div><div class="pali-view pali-devanagari" hidden><iframe title="Tipitaka.app देवनागरी पाली स्रोत" data-src="https://tipitaka.app/deva/tika-ap-vbh#p255" loading="lazy"></iframe><p class="pali-external-note"><a href="https://tipitaka.app/deva/tika-ap-vbh#p255" target="_blank" rel="noopener">Tipitaka.app पर देवनागरी पाठ खोलें</a></p></div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p255"></span></p>
+<h2 id="deva-section-1">अप्पियसम्पयोगनिद्देसवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p256"></span>
+<strong>न अप्पियन्ती</strong>ति न गमियन्ति, न पवेसीयन्तीति अत्थो. <strong>अनत्थ</strong>न्ति ब्यसनं, दुक्खं वा. <strong>अहित</strong>न्ति तस्स हेतुं. दुतिये अत्थविकप्पे अत्थं न कामेन्तीति  <strong>अनत्थकामा</strong>तिआदि असमत्थसमासोपि योजितो. ‘‘असूरियपस्सानि मुखानी’’तिआदीसु विय हि येन समासो, न तस्सायं पटिसेधको <strong>अ</strong>-कारोति. यस्मिं किस्मिञ्चि निब्भये योगक्खेम-सद्दो निरुळ्हो दुक्खयोगतो खेमत्ता.</p>
+<p><span class="unit-anchor" id="deva-p257"></span>
+<strong>सङ्गति</strong>आदीसु सङ्खारवसेन यं लब्भति, तं गहेतब्बं. न हि सङ्खारानं ठाननिसज्जादयो भोजनादिकिच्चेसु वा सहकरणं विज्जतीति पच्छिमद्वयं तदत्थवसेन लब्भतीति न सक्का वत्तुन्ति. <strong>यं लब्भती</strong>ति वा यं अत्थजातं लब्भतीति अत्थो. तेन यथा लब्भति सङ्गतिआदीसु अत्थो, तथा योजेतब्बो. पुग्गलस्स हि सङ्गति गन्त्वा सङ्खारेहि संयोगो  होति, आगतेहि च तेहि, पुग्गलस्स च अत्तनो ठानादीसु सङ्खारेहि सहभावो होति, सब्बकिरियासु च मिस्सीभावोति. <strong>अनत्थभावो</strong> उपद्दवभावो.</p>
+<p><span class="unit-anchor" id="deva-p258"></span>
+अनिट्ठानं आपाथगमनमत्तं तंगहणमत्तञ्च <strong>अप्पियसम्पयोगो,</strong> न पन पथविफस्सादयो विय अप्पियसम्पयोगो नाम एको धम्मो अत्थीति आह <strong>‘‘सो अत्थतो एको धम्मो नाम नत्थी’’</strong>ति. अनिट्ठानि कण्टकादीनि अमित्ता च उसुआदीहि विज्झनादिदुक्खं उप्पादेन्ति.</p>
+<p><span class="unit-anchor" id="deva-p259"></span>
+<strong>इधा</strong>ति इमस्मिं लोके दुक्खं होतीति वा इध इमस्मिं दुक्खसच्चनिद्देसे दुक्खो वुत्तोति वा योजेतब्बं.</p>
+<p><span class="unit-anchor" id="deva-p260"></span></p>
+<h2 id="deva-section-2">पियविप्पयोगनिद्देसवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p261"></span>
+<strong>मिनन्ती</strong>ति नाळियादीसु धञ्ञं विय अन्तो पक्खिपन्ति, न बहि करोन्तीति अत्थो. <strong>अमा</strong>-सद्दो सहभावदीपको. <strong>ञायन्ति वा</strong> अज्झत्तिकाइच्चेव. ञातिब्यसनादिको हुत्वा उपट्ठातीति <strong>ब्यसनपच्चुपट्ठानो</strong>. सोकुप्पादनेनेव सरीरं सोसेन्ति, किसं करोन्ति, अकिसम्पि निरोजताकरणेन मिलापेन्ति, ततो च कायिकं दुक्खं उप्पज्जतीति तदुप्पादकता वुत्ता.</p>
+<p><span class="unit-anchor" id="deva-p262"></span>
+<strong>सोकसरसमप्पिता</strong>ति एतेन चेतसिकदुक्खं दस्सेति, <strong>वितुज्जन्ती</strong>ति एतेन कायिकं दुक्खं.</p>
+<p><span class="unit-anchor" id="deva-p263"></span></p>
+<h2 id="deva-section-3">इच्छानिद्देसवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p264"></span>
+यस्मिं  काले जातिया न आगन्तब्बं, तं कालं गहेत्वा आह <strong>‘‘परिनिब्बुतेसु च विज्जमानं जातिया अनागमन’’</strong>न्ति. <strong>यम्पी</strong>ति येनपीति अत्थो वुत्तो. यदापि पन <strong>यं</strong>-सद्दो ‘‘इच्छ’’न्ति एतं अपेक्खति, तदापि अलाभविसिट्ठा इच्छा वुत्ता होति. यदा ‘‘न लभती’’ति एतं अपेक्खति, तदा इच्छाविसिट्ठो अलाभो वुत्तो होति. सो पनत्थतो अञ्ञो धम्मो नत्थि, तथापि अलब्भनेय्यइच्छाव वुत्ता होति. अपापुणितब्बेसु पवत्तत्ता एव <strong>‘‘अप्पत्तिपच्चुपट्ठाना’’</strong>ति वुत्ता. यत्थ हि सा इच्छा पवत्ता, तं वत्थुं अपापुणन्ती हुत्वा गय्हतीति.</p>
+<p><span class="unit-anchor" id="deva-p265"></span>
+<strong>छिन्नभिन्नगणेना</strong>ति निल्लज्जेन धुत्तगणेन, कप्पटिकगणेन वा.</p>
+<p><span class="unit-anchor" id="deva-p266"></span>
+<strong>विघातमय</strong>न्ति  चित्तविघातमयं दोमनस्सं चित्तविघाततो एव उप्पन्नं उब्बन्धनजरातिसारादिकायिकं दुक्खञ्च. <strong>इच्छितालाभ</strong>न्ति अलब्भनेय्यइच्छमेव वदति.</p>
+<p><span class="unit-anchor" id="deva-p267"></span></p>
+<h2 id="deva-section-4">उपादानक्खन्धनिद्देसवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p268"></span>
+वित्थिण्णस्स दुक्खस्स एत्तकन्ति दस्सनं दुक्खस्स सङ्खेपो, तं कातुं न सक्का वित्थारस्स अनन्तत्ता. दुक्खवित्थारगतं पन देसनावित्थारं पहाय यत्थ सब्बो दुक्खवित्थारो समोधानं गच्छति, तत्थ देसनाय ववत्थानं सङ्खेपो, तं कातुं सक्का तादिसस्स वत्थुनो सब्भावा.</p>
+<p><span class="unit-anchor" id="deva-p269"></span>
+देसं जानन्तो मग्गक्खायिकपुरिसो <strong>देसको</strong>. भगवापि <strong>दुक्खस्स देसको</strong>. <strong>‘‘दुक्खन्तदेसकेना’’</strong>ति वा पाठो, दुक्खन्तक्खायिकोति अत्थो.</p>
+<p><span class="unit-anchor" id="deva-p270"></span>
+पावकादयो यथा इन्धनादीनि बाधेन्ति, एवं <strong>बाधयमाना</strong>. <strong>मारणन्तिकदुक्खाभिघातेना</strong>ति इमिना अतिपाकटेन जातिजरादुक्खविघातजसोकादयो दस्सेति. <strong>ततो</strong>ति परिदेवतो उद्धं. कण्ठ सोसादि सन्धि बन्धच्छेदनादि जनक धातुक्खोभ समायोगतो <strong>कायस्स आबाधनदुक्खं दुक्खं</strong>. <strong>येसु केसुची</strong>ति तिस्सस्स वा फुस्सस्स वा उपादानक्खन्धेसु सब्बम्पि चक्खुरोगादिदुक्खं सब्बसत्तगतं एवंपकारमेवाति सङ्खिपित्वा दस्सेन्तोति अत्थो.</p>
+<p><span class="unit-anchor" id="deva-p271"></span>
+दुक्खसच्चनिद्देसवण्णना निट्ठिता.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
 <h3 id="section-2">अप्रियसंयोगनिर्देश की व्याख्या</h3>
 <p>‘न अप्पियन्ति’ का अर्थ है कि उनकी ओर गमन नहीं होता, उन्हें भीतर प्रवेश नहीं दिया जाता। ‘अनर्थ’ विपत्ति अथवा दुःख है और ‘अहित’ उसका हेतु।</p>
 <p>दूसरे अर्थ-विकल्प में “अर्थ नहीं चाहते” से ‘अनर्थकामा’ आदि की योजना है। इस प्रकार असमर्थ-समास की योजना भी की गई है। जैसे “सूर्य को न देखने वाले मुख” आदि में जिस दूसरे पद के साथ समास है, यह अकार उसी का निषेध नहीं करता।</p>

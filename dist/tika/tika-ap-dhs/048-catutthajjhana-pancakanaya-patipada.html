@@ -3,7 +3,7 @@
 <meta name="color-scheme" content="light dark">
 <title>चौथा झान, पञ्चकनय और प्रतिपदा के भेद · चौथा झान, पञ्चकनय और प्रतिपदा के भेद</title>
 <script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
-<link rel="stylesheet" href="style.css?v=51c268e92149"><script src="reader.js?v=e4761a59802a" defer></script></head>
+<link rel="stylesheet" href="style.css?v=419192b035a9"><script src="reader.js?v=bde0b069c51a" defer></script></head>
 <body><a class="skip" href="#main">पाठ पर जाएँ</a>
 <header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">चौथा झान, पञ्चकनय और प्रतिपदा के भेद</a></nav>
 <details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
@@ -11,40 +11,70 @@
 <select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
 <label for="font-choice">पाठ का फ़ॉन्ट</label>
 <select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
 <div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
 <select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
 </div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
 <div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
 <button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
 <main id="main" tabindex="-1"><div class="page-heading"><h1>चौथा झान, पञ्चकनय और प्रतिपदा के भेद</h1></div>
-<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-048-catutthajjhana-pancakanaya-patipada.html">संबंधित मूल पाली</a><a href="documents/048-catutthajjhana-pancakanaya-patipada.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">चतुत्थज्झानकथावण्णना — चौथे झान की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">पञ्चकनयवण्णना — 5 झानों वाले नय की व्याख्या</a></li><li class="toc-h3"><a href="#section-4">पटिपदाचतुक्कवण्णना — प्रतिपदा के 4 भेदों की व्याख्या</a></li><li class="toc-h3"><a href="#section-5">आरम्मणचतुक्कवण्णना — आलम्बन के 4 भेदों की व्याख्या</a></li><li class="toc-h3"><a href="#section-6">आरम्मणपटिपदामिस्सकवण्णना — आलम्बन और प्रतिपदा के मिश्रित क्रम की व्याख्या</a></li><li class="toc-h3"><a href="#section-7">कसिणकथावण्णना — कसिणकथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-dhs#p342"><button type="button" role="tab" aria-selected="true" data-pali-view="roman" class="is-selected">रोमन</button><button type="button" role="tab" aria-selected="false" data-pali-view="devanagari">देवनागरी</button></div></div><div class="pali-view pali-roman"><p>संबंधित टीका-अंश; रोमन पाली।</p>
-<p><span class="unit-anchor" id="p342"></span></p>
-<h2 id="section-1">Catutthajjhānakathāvaṇṇanā</h2>
-<p><span class="unit-anchor" id="p343"></span>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-048-catutthajjhana-pancakanaya-patipada.html">संबंधित मूल पाली</a><a href="documents/048-catutthajjhana-pancakanaya-patipada.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">चतुत्थज्झानकथावण्णना — चौथे झान की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">पञ्चकनयवण्णना — 5 झानों वाले नय की व्याख्या</a></li><li class="toc-h3"><a href="#section-4">पटिपदाचतुक्कवण्णना — प्रतिपदा के 4 भेदों की व्याख्या</a></li><li class="toc-h3"><a href="#section-5">आरम्मणचतुक्कवण्णना — आलम्बन के 4 भेदों की व्याख्या</a></li><li class="toc-h3"><a href="#section-6">आरम्मणपटिपदामिस्सकवण्णना — आलम्बन और प्रतिपदा के मिश्रित क्रम की व्याख्या</a></li><li class="toc-h3"><a href="#section-7">कसिणकथावण्णना — कसिणकथा की व्याख्या</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">आवश्यक पारिभाषिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-ap-dhs#p342"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p342"></span></p>
+<h2 id="roman-section-1">Catutthajjhānakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p343"></span>
 <strong>Avibhūtapaccupaṭṭhānā</strong>ti  sukhadukkhāni viya avibhūtākārā piṭṭhipāsāṇagatamigamaggo viya tadanumātabbāvibhūtākāropaṭṭhānā.</p>
-<p><span class="unit-anchor" id="p344"></span>
+<p><span class="unit-anchor" id="roman-p344"></span>
 Catukkanayavaṇṇanā niṭṭhitā.</p>
-<p><span class="unit-anchor" id="p345"></span></p>
-<h2 id="section-2">Pañcakanayavaṇṇanā</h2>
-<p><span class="unit-anchor" id="p346"></span>
+<p><span class="unit-anchor" id="roman-p345"></span></p>
+<h2 id="roman-section-2">Pañcakanayavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p346"></span>
 <strong>Yassā pana dhammadhātuyā</strong>ti sabbaññutaññāṇassa. Tena hi dhammānaṃ ākārabhedaṃ ñatvā tadanurūpaṃ desanaṃ niyāmetīti. Ettha ca pañcakanaye dutiyajjhānaṃ catukkanaye dutiyajjhānapakkhikaṃ  katvā vibhattaṃ ‘‘yasmiṃ…pe… maggaṃ bhāveti avitakkaṃ vicāramattaṃ samādhijaṃ pītisukhaṃ dutiyajjhānaṃ upasampajja viharatī’’ti. Kasmā? Ekattakāyanānattasaññīsattāvāsaphalatāya dutiyajjhānena samānaphalattā paṭhamajjhānasamādhito jātattā ca. Paṭhamajjhānameva hi kāmehi akusalehi ca vivittanti tadabhāvā na idha ‘‘vivicceva kāmehi vivicca akusalehī’’ti sakkā vattuṃ, nāpi ‘‘vivekaja’’nti. Suttantadesanāsu ca pañcakanaye dutiyatatiyajjhānāni dutiyajjhānameva bhajanti vitakkavūpasamā vicāravūpasamā avitakkattā avicārattā cāti.</p>
-<p><span class="unit-anchor" id="p347"></span></p>
-<h2 id="section-3">Paṭipadācatukkavaṇṇanā</h2>
-<p><span class="unit-anchor" id="p348"></span>
-<strong>Tassa tassa jhānassa upacāra</strong>nti nīvaraṇavitakkavicāranikantiyādīnaṃ vūpasamā thirabhūto kāmāvacarasamādhi. <strong>Tadanudhammatā</strong>ti tadanurūpatābhūtā, sā pana tadassādasaṅkhātā tadassādasampayuttakkhandhasaṅkhātā vā micchāsatīti vadanti. Avigatanikantikā taṃtaṃpariharaṇasatītipi vattuṃ vaṭṭatīti evañca katvā **‘‘satiyā vā nikantiyā vā’’**ti vikappo kato. <strong>Āgamanavasenāpi ca paṭipadā hontiyevā</strong>ti idaṃ kadāci dutiyādīnaṃ paṭhamādiāgamanakatapaṭipadataṃ sandhāya vuttaṃ. <strong>Api</strong>-saddo hi anekantikataṃ dīpeti, etassa anekantikattā eva ca pāḷiyaṃ ekekasmiṃ jhāne catasso paṭipadā cattāri ārammaṇāni soḷasakkhattukañca visuṃ visuṃ yojitaṃ. Aññathā ekekasmiṃ paṭipadādimhi nava nava jhānāni yojetabbāni siyunti.</p>
-<p><span class="unit-anchor" id="p349"></span></p>
-<h2 id="section-4">Ārammaṇacatukkavaṇṇanā</h2>
-<p><span class="unit-anchor" id="p350"></span>
+<p><span class="unit-anchor" id="roman-p347"></span></p>
+<h2 id="roman-section-3">Paṭipadācatukkavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p348"></span>
+<strong>Tassa tassa jhānassa upacāra</strong>nti nīvaraṇavitakkavicāranikantiyādīnaṃ vūpasamā thirabhūto kāmāvacarasamādhi. <strong>Tadanudhammatā</strong>ti tadanurūpatābhūtā, sā pana tadassādasaṅkhātā tadassādasampayuttakkhandhasaṅkhātā vā micchāsatīti vadanti. Avigatanikantikā taṃtaṃpariharaṇasatītipi vattuṃ vaṭṭatīti evañca katvā <strong>‘‘satiyā vā nikantiyā vā’’</strong>ti vikappo kato. <strong>Āgamanavasenāpi ca paṭipadā hontiyevā</strong>ti idaṃ kadāci dutiyādīnaṃ paṭhamādiāgamanakatapaṭipadataṃ sandhāya vuttaṃ. <strong>Api</strong>-saddo hi anekantikataṃ dīpeti, etassa anekantikattā eva ca pāḷiyaṃ ekekasmiṃ jhāne catasso paṭipadā cattāri ārammaṇāni soḷasakkhattukañca visuṃ visuṃ yojitaṃ. Aññathā ekekasmiṃ paṭipadādimhi nava nava jhānāni yojetabbāni siyunti.</p>
+<p><span class="unit-anchor" id="roman-p349"></span></p>
+<h2 id="roman-section-4">Ārammaṇacatukkavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p350"></span>
 <strong>Appaguṇa</strong>nti  pañcahi vasitāhi avasīkataṃ.</p>
-<p><span class="unit-anchor" id="p351"></span></p>
-<h2 id="section-5">Ārammaṇapaṭipadāmissakavaṇṇanā</h2>
-<p><span class="unit-anchor" id="p352"></span>
+<p><span class="unit-anchor" id="roman-p351"></span></p>
+<h2 id="roman-section-5">Ārammaṇapaṭipadāmissakavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p352"></span>
 <strong>Heṭṭhā</strong>ti soḷasakkhattukato pubbe. <strong>Ye keci jhānaṃ uppādenti nāmā</strong>ti vacanena ye katādhikārā sekkhā maggeneva uppāditajjhānā, tesaṃ jhānāni maggapaṭibaddhatāya suddhikanavakasaṅgahitānīti veditabbāni. Na hi te uppādenti nāmāti.</p>
-<p><span class="unit-anchor" id="p353"></span></p>
-<h2 id="section-6">Kasiṇakathāvaṇṇanā</h2>
-<p><span class="unit-anchor" id="p354"></span>
+<p><span class="unit-anchor" id="roman-p353"></span></p>
+<h2 id="roman-section-6">Kasiṇakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p354"></span>
 Nirodhapādakatāvacanena  āruppapādakatā ca dassitā. Khippadassanaṃ khippābhiññatā <strong>khippanisantibhāvo</strong>.</p>
-</div><div class="pali-view pali-devanagari" hidden><iframe title="Tipitaka.app देवनागरी पाली स्रोत" data-src="https://tipitaka.app/deva/tika-ap-dhs#p342" loading="lazy"></iframe><p class="pali-external-note"><a href="https://tipitaka.app/deva/tika-ap-dhs#p342" target="_blank" rel="noopener">Tipitaka.app पर देवनागरी पाठ खोलें</a></p></div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p342"></span></p>
+<h2 id="deva-section-1">चतुत्थज्झानकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p343"></span>
+<strong>अविभूतपच्चुपट्ठाना</strong>ति  सुखदुक्खानि विय अविभूताकारा पिट्ठिपासाणगतमिगमग्गो विय तदनुमातब्बाविभूताकारोपट्ठाना.</p>
+<p><span class="unit-anchor" id="deva-p344"></span>
+चतुक्कनयवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p345"></span></p>
+<h2 id="deva-section-2">पञ्चकनयवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p346"></span>
+<strong>यस्सा पन धम्मधातुया</strong>ति सब्बञ्ञुतञ्ञाणस्स. तेन हि धम्मानं आकारभेदं ञत्वा तदनुरूपं देसनं नियामेतीति. एत्थ च पञ्चकनये दुतियज्झानं चतुक्कनये दुतियज्झानपक्खिकं  कत्वा विभत्तं ‘‘यस्मिं…पे… मग्गं भावेति अवितक्कं विचारमत्तं समाधिजं पीतिसुखं दुतियज्झानं उपसम्पज्ज विहरती’’ति. कस्मा? एकत्तकायनानत्तसञ्ञीसत्तावासफलताय दुतियज्झानेन समानफलत्ता पठमज्झानसमाधितो जातत्ता च. पठमज्झानमेव हि कामेहि अकुसलेहि च विवित्तन्ति तदभावा न इध ‘‘विविच्चेव कामेहि विविच्च अकुसलेही’’ति सक्का वत्तुं, नापि ‘‘विवेकज’’न्ति. सुत्तन्तदेसनासु च पञ्चकनये दुतियततियज्झानानि दुतियज्झानमेव भजन्ति वितक्कवूपसमा विचारवूपसमा अवितक्कत्ता अविचारत्ता चाति.</p>
+<p><span class="unit-anchor" id="deva-p347"></span></p>
+<h2 id="deva-section-3">पटिपदाचतुक्कवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p348"></span>
+<strong>तस्स तस्स झानस्स उपचार</strong>न्ति नीवरणवितक्कविचारनिकन्तियादीनं वूपसमा थिरभूतो कामावचरसमाधि. <strong>तदनुधम्मता</strong>ति तदनुरूपताभूता, सा पन तदस्सादसङ्खाता तदस्सादसम्पयुत्तक्खन्धसङ्खाता वा मिच्छासतीति वदन्ति. अविगतनिकन्तिका तंतंपरिहरणसतीतिपि वत्तुं वट्टतीति एवञ्च कत्वा <strong>‘‘सतिया वा निकन्तिया वा’’</strong>ति विकप्पो कतो. <strong>आगमनवसेनापि च पटिपदा होन्तियेवा</strong>ति इदं कदाचि दुतियादीनं पठमादिआगमनकतपटिपदतं सन्धाय वुत्तं. <strong>अपि</strong>-सद्दो हि अनेकन्तिकतं दीपेति, एतस्स अनेकन्तिकत्ता एव च पाळियं एकेकस्मिं झाने चतस्सो पटिपदा चत्तारि आरम्मणानि सोळसक्खत्तुकञ्च विसुं विसुं योजितं. अञ्ञथा एकेकस्मिं पटिपदादिम्हि नव नव झानानि योजेतब्बानि सियुन्ति.</p>
+<p><span class="unit-anchor" id="deva-p349"></span></p>
+<h2 id="deva-section-4">आरम्मणचतुक्कवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p350"></span>
+<strong>अप्पगुण</strong>न्ति  पञ्चहि वसिताहि अवसीकतं.</p>
+<p><span class="unit-anchor" id="deva-p351"></span></p>
+<h2 id="deva-section-5">आरम्मणपटिपदामिस्सकवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p352"></span>
+<strong>हेट्ठा</strong>ति सोळसक्खत्तुकतो पुब्बे. <strong>ये केचि झानं उप्पादेन्ति नामा</strong>ति वचनेन ये कताधिकारा सेक्खा मग्गेनेव उप्पादितज्झाना, तेसं झानानि मग्गपटिबद्धताय सुद्धिकनवकसङ्गहितानीति वेदितब्बानि. न हि ते उप्पादेन्ति नामाति.</p>
+<p><span class="unit-anchor" id="deva-p353"></span></p>
+<h2 id="deva-section-6">कसिणकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p354"></span>
+निरोधपादकतावचनेन  आरुप्पपादकता च दस्सिता. खिप्पदस्सनं खिप्पाभिञ्ञता <strong>खिप्पनिसन्तिभावो</strong>.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
 <h3 id="section-2">चतुत्थज्झानकथावण्णना — चौथे झान की व्याख्या</h3>
 <p>“अविभूत-प्रत्युपस्थान” का अर्थ है सुख और दुःख की तरह स्पष्ट आकार में प्रकट न होना। जैसे चट्टान की पीठ पर गया मृग जिस मार्ग से निकला, उसका मार्ग अनुमान से जाना जाता है, वैसे ही इसका अस्पष्ट आकार में उपस्थित होना है।</p>
 <p>चतुष्कनय की व्याख्या समाप्त।</p>
