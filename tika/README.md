@@ -344,7 +344,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Pañcapakaraṇa-mūlaṭīkā
 
-अगला स्रोत p1318; शेष अनुवाद जारी।
+अगला स्रोत p1327; शेष अनुवाद जारी।
 
 1. [ग्रन्थारम्भ: मारों का भञ्जन और धातुकथा नाम का आशय](hindi/tika-ap-pp/001-dhatukatha-gantharambha.md) — p0–p7।
 2. [मातिका: वर्गीकरण के नय और उनके प्रवेश-द्वार](hindi/tika-ap-pp/002-dhatukatha-matika-nayamukha.md) — p8–p20।
@@ -491,3 +491,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 143. [संसट्ठ-वार का समापन और सम्प्रयुक्त-वार](hindi/tika-ap-pp/143-samsattha-sampayutta-patha-sodhana.md) — p1295–p1299।
 144. [प्रश्न-वार-विभंग और कुशल प्रत्यय](hindi/tika-ap-pp/144-panhavara-kusala-paccaya.md) — p1300–p1304।
 145. [प्रश्न-वार में कुशल, विपाक और उपनिस्सय](hindi/tika-ap-pp/145-panhavara-anuloma-kusala-vipaka.md) — p1305–p1317।
+146. [प्रश्न-वार की संयोजना और हेतु-मूलक का समापन](hindi/tika-ap-pp/146-panhavara-ghatana-hetumula.md) — p1318–p1326।
