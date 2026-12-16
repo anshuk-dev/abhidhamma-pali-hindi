@@ -89,6 +89,13 @@ def generate(out):
   # keep it in sync with the shared reader theme (including split panes).
   if target.is_dir():
    theme.install(target)
+   # Bust stale browser/CDN cache keys after syncing the book stylesheet.
+   style_version=theme.version('style.css')
+   for page in target.rglob('*.html'):
+    text=page.read_text()
+    updated=re.sub(r'style\.css\?v=[0-9a-f]+', f'style.css?v={style_version}', text)
+    if updated != text:
+     page.write_text(updated)
   hindi=source/'3-Abhidhammapiṭaka'/(stem+'-Hindi')
   done=len([p for p in hindi.glob('*.md') if p.name!='README.md'])
   entries.append({'slug':slug,'title':title,'description':desc,'progress':progress,'complete':ready,'hindi_files':done,'reader':f'books/{slug}/index.html' if ready or reader_units.get(slug) else None})
