@@ -6,7 +6,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
 | 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
-| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 121 |
+| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 122 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
@@ -344,7 +344,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Pañcapakaraṇa-mūlaṭīkā
 
-अगला स्रोत p1190; शेष अनुवाद जारी।
+अगला स्रोत p1195; शेष अनुवाद जारी।
 
 1. [ग्रन्थारम्भ: मारों का भञ्जन और धातुकथा नाम का आशय](hindi/tika-ap-pp/001-dhatukatha-gantharambha.md) — p0–p7।
 2. [मातिका: वर्गीकरण के नय और उनके प्रवेश-द्वार](hindi/tika-ap-pp/002-dhatukatha-matika-nayamukha.md) — p8–p20।
@@ -467,3 +467,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 119. [Vipaka-ahara-indriya](hindi/tika-ap-pp/119-vipaka-ahara-indriya.md) — p1160–p1169।
 120. [Jhana-magga-vippayutta](hindi/tika-ap-pp/120-jhana-magga-vippayutta.md) — p1170–p1179।
 121. [Vippayutta-atthi-natthi-vigata](hindi/tika-ap-pp/121-vippayutta-atthi-natthi-vigata.md) — p1180–p1189।
+122. [प्रत्यय-निर्देश के विविध निर्णय](hindi/tika-ap-pp/122-paccayaniddesa-pakinnaka-vinicchaya.md) — p1190–p1194।
