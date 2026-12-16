@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-dhs" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>अकुशल चित्त के 9वें से 12वें प्रकार · अकुशल चित्त के 9वें से 12वें प्रकार</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=183aaa9ee399"><script src="reader.js?v=c01a2f756a11" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">अकुशल चित्त के 9वें से 12वें प्रकार</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>अकुशल चित्त के 9वें से 12वें प्रकार</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-045-akusala-citta-navama-dvadasha.html">संबंधित मूल पाली</a><a href="documents/045-akusala-citta-navama-dvadasha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">अकुशल चित्त की व्याख्या</a></li><li class="toc-h3"><a href="#section-3">9वें चित्त की व्याख्या</a></li><li class="toc-h3"><a href="#section-4">केवल वचनार्थ</a></li><li class="toc-h3"><a href="#section-5">11वें चित्त की व्याख्या</a></li><li class="toc-h3"><a href="#section-6">12वें चित्त की व्याख्या</a></li><li class="toc-h3"><a href="#section-7">अपायगमनीय धर्म</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-10">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-dhs#p430"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p430"></span>
+<strong>Ussāhaṃ janentā</strong>ti ettha cittapayogasaṅkhāto saṅkhāro eva ussāho, na vīriyussāhoti.</p>
+<p><span class="unit-anchor" id="roman-p431"></span></p>
+<h2 id="roman-section-1">Navamacittavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p432"></span>
+<strong>Visappanāniṭṭharūpasamuṭṭhānaṃ</strong> yena kupitassa sakalasarīraṃ kampati, kupitākāro paññāyati. Etena sampattiattho raso dassito hoti, pavattiākāravasena vā visappanaraso. Tathā hi yassa kuppati, tassa amittassa sampatti yebhuyyena paṭighuppattihetu hotīti. Etena kiccattho raso vutto hotīti.</p>
+<p><span class="unit-anchor" id="roman-p433"></span>
+<strong>Vacanatthameva</strong>  vacanapariyāyameva.</p>
+<p><span class="unit-anchor" id="roman-p434"></span></p>
+<h2 id="roman-section-2">Ekādasamacittavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p435"></span>
+<strong>Nicchayābhāvā</strong>ti  adhimokkhābhāvā. <strong>Asaṇṭhahanato</strong>ti santānavasena ekasmiṃ ārammaṇe anavaṭṭhānato.</p>
+<p><span class="unit-anchor" id="roman-p436"></span></p>
+<h2 id="roman-section-3">Dvādasamacittavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p437"></span>
+Sahajātādhipati natthi ‘‘chandavato ce vicikicchā uppajjati, sā mayhaṃ uppajjeyyā’’tiādippavattiyā abhāvā. <strong>Anuddhaṭattā paṭisiddhatā,</strong> yathādhammasāsane avacanampi abhāvaṃ dīpeti.</p>
+<p><span class="unit-anchor" id="roman-p438"></span>
+<strong>Avacanato</strong>ti <strong>a</strong>-kārassa tadaññavacanataṃ dasseti. Etena ca dassanena pahātabbesu abhāvavacanena kāraṇasiddhiyā phalasiddhīti tattha abhāvassa kāraṇameva tāva dassetuṃ <strong>‘‘paṭisandhianākaḍḍhanato’’</strong>ti vuttaṃ. Tena taṃsabhāvatā tassa cittuppādassa vuttā hoti. Tato ca ‘‘balavaṃ paṭisandhiṃ ākaḍḍhati, dubbalaṃ nākaḍḍhatī’’ti idaṃ paṭisandhidānasabhāvesu. Yassa pana paṭisandhidānasabhāvo eva natthi, na tassa balavabhāvo paṭisandhiākaḍḍhane kāraṇanti ayamattho dassito hoti. Anākaḍḍhanaṃ sādheti ‘‘yadi hi ākaḍḍheyyā’’tiādinā. Yasmā ca nāgataṃ, tasmā nākaḍḍhatīti adhippāyo. ‘‘Yasmā pana taṃ paṭisandhidānaṃ natthi, tasmā nāgata’’nti vuttattā <strong>‘‘anākaḍḍhanato anāgamanaṃ sādhetu’’</strong>nti vuttaṃ.</p>
+<p><span class="unit-anchor" id="roman-p439"></span>
+<strong>Apāyagamanīyassā</strong>ti apāyaṃ gametīti apāyagamanīyaṃ, taṃsabhāvanti attho. Paṭisandhiākaḍḍhane sati uddhaccasahagataṃ ekantena apāyagamanīyaṃ siyā. Tena vuttaṃ <strong>aṭṭhakathāyaṃ</strong> (dha. sa. aṭṭha. 429) ‘‘itarassāpi ettheva paṭisandhidānaṃ bhaveyyā’’ti. Na hi akusalapaṭisandhi sugatiyaṃ sambhavatīti. ‘‘Catūhi apāyehi ca vippamutto (khu. pā. 6.11; su. ni. 234) avinipātadhammo’’ti (sa. ni. 2.41; 5.998, 1004) vacanato apāyagamanīyañca dassanena pahātabbaṃ. Tenāha ‘‘apāyagamanīyassa dassanena pahātabbattā’’ti. Na cetaṃ dassanena pahātabbaṃ, na so tassa apāyagamanīyo rāgo doso  moho tadekaṭṭhā ca kilesāti etena saṅgahoti sakkā vattuṃ niyogato bhāvanāya pahātabbabhāvena vuttattā. Vuttañhetaṃ ‘‘katame dhammā bhāvanāya pahātabbā, uddhaccasahagato cittuppādo’’ti (dha. sa. 1406).</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p430"></span>
+<strong>उस्साहं जनेन्ता</strong>ति एत्थ चित्तपयोगसङ्खातो सङ्खारो एव उस्साहो, न वीरियुस्साहोति.</p>
+<p><span class="unit-anchor" id="deva-p431"></span></p>
+<h2 id="deva-section-1">नवमचित्तवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p432"></span>
+<strong>विसप्पनानिट्ठरूपसमुट्ठानं</strong> येन कुपितस्स सकलसरीरं कम्पति, कुपिताकारो पञ्ञायति. एतेन सम्पत्तिअत्थो रसो दस्सितो होति, पवत्तिआकारवसेन वा विसप्पनरसो. तथा हि यस्स कुप्पति, तस्स अमित्तस्स सम्पत्ति येभुय्येन पटिघुप्पत्तिहेतु होतीति. एतेन किच्चत्थो रसो वुत्तो होतीति.</p>
+<p><span class="unit-anchor" id="deva-p433"></span>
+<strong>वचनत्थमेव</strong>  वचनपरियायमेव.</p>
+<p><span class="unit-anchor" id="deva-p434"></span></p>
+<h2 id="deva-section-2">एकादसमचित्तवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p435"></span>
+<strong>निच्छयाभावा</strong>ति  अधिमोक्खाभावा. <strong>असण्ठहनतो</strong>ति सन्तानवसेन एकस्मिं आरम्मणे अनवट्ठानतो.</p>
+<p><span class="unit-anchor" id="deva-p436"></span></p>
+<h2 id="deva-section-3">द्वादसमचित्तवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p437"></span>
+सहजाताधिपति नत्थि ‘‘छन्दवतो चे विचिकिच्छा उप्पज्जति, सा मय्हं उप्पज्जेय्या’’तिआदिप्पवत्तिया अभावा. <strong>अनुद्धटत्ता पटिसिद्धता,</strong> यथाधम्मसासने अवचनम्पि अभावं दीपेति.</p>
+<p><span class="unit-anchor" id="deva-p438"></span>
+<strong>अवचनतो</strong>ति <strong>अ</strong>-कारस्स तदञ्ञवचनतं दस्सेति. एतेन च दस्सनेन पहातब्बेसु अभाववचनेन कारणसिद्धिया फलसिद्धीति तत्थ अभावस्स कारणमेव ताव दस्सेतुं <strong>‘‘पटिसन्धिअनाकड्ढनतो’’</strong>ति वुत्तं. तेन तंसभावता तस्स चित्तुप्पादस्स वुत्ता होति. ततो च ‘‘बलवं पटिसन्धिं आकड्ढति, दुब्बलं नाकड्ढती’’ति इदं पटिसन्धिदानसभावेसु. यस्स पन पटिसन्धिदानसभावो एव नत्थि, न तस्स बलवभावो पटिसन्धिआकड्ढने कारणन्ति अयमत्थो दस्सितो होति. अनाकड्ढनं साधेति ‘‘यदि हि आकड्ढेय्या’’तिआदिना. यस्मा च नागतं, तस्मा नाकड्ढतीति अधिप्पायो. ‘‘यस्मा पन तं पटिसन्धिदानं नत्थि, तस्मा नागत’’न्ति वुत्तत्ता <strong>‘‘अनाकड्ढनतो अनागमनं साधेतु’’</strong>न्ति वुत्तं.</p>
+<p><span class="unit-anchor" id="deva-p439"></span>
+<strong>अपायगमनीयस्सा</strong>ति अपायं गमेतीति अपायगमनीयं, तंसभावन्ति अत्थो. पटिसन्धिआकड्ढने सति उद्धच्चसहगतं एकन्तेन अपायगमनीयं सिया. तेन वुत्तं <strong>अट्ठकथायं</strong> (ध. स. अट्ठ. 429) ‘‘इतरस्सापि एत्थेव पटिसन्धिदानं भवेय्या’’ति. न हि अकुसलपटिसन्धि सुगतियं सम्भवतीति. ‘‘चतूहि अपायेहि च विप्पमुत्तो (खु. पा. 6.11; सु. नि. 234) अविनिपातधम्मो’’ति (स. नि. 2.41; 5.998, 1004) वचनतो अपायगमनीयञ्च दस्सनेन पहातब्बं. तेनाह ‘‘अपायगमनीयस्स दस्सनेन पहातब्बत्ता’’ति. न चेतं दस्सनेन पहातब्बं, न सो तस्स अपायगमनीयो रागो दोसो  मोहो तदेकट्ठा च किलेसाति एतेन सङ्गहोति सक्का वत्तुं नियोगतो भावनाय पहातब्बभावेन वुत्तत्ता. वुत्तञ्हेतं ‘‘कतमे धम्मा भावनाय पहातब्बा, उद्धच्चसहगतो चित्तुप्पादो’’ति (ध. स. 1406).</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">अकुशल चित्त की व्याख्या</h3>
+<p><strong>“उत्साह उत्पन्न करते हुए”</strong>—यहाँ उत्साह से आशय चित्त का प्रयत्नरूप संस्कार है; इसे केवल वीर्य-उत्साह नहीं समझना चाहिए।</p>
+<h3 id="section-3">9वें चित्त की व्याख्या</h3>
+<p><strong>“विसर्पण और अनिष्ट रूप को उत्पन्न करने वाला”</strong>—जिसके कारण क्रोध से पूरा शरीर काँप उठता है और क्रोधित व्यक्ति की अवस्था स्पष्ट दिखाई देती है। इससे “सम्पत्ति” अर्थात कार्य-फल का अर्थ भी दिखता है; अथवा प्रवृत्ति के ढंग से विसर्पण ही उसका कार्य है। जिस व्यक्ति पर क्रोध किया जाता है, उस शत्रु की हानि या विपत्ति प्रायः प्रतिघ की उत्पत्ति का कारण बनती है। इस प्रकार यहाँ उसके कार्य का अर्थ बताया गया है।</p>
+<h3 id="section-4">केवल वचनार्थ</h3>
+<p><strong>“वचनार्थ ही”</strong> का अर्थ केवल उसी शब्द का पर्याय या वाक्यगत अर्थ है; इससे अलग कोई नया तात्पर्य नहीं लेना चाहिए।</p>
+<h3 id="section-5">11वें चित्त की व्याख्या</h3>
+<p><strong>“निश्चय के अभाव से”</strong> का अर्थ अधिमोक्ष के अभाव से है। <strong>“स्थिर न होने से”</strong> का अर्थ है—चित्त-सन्तति का किसी एक आलम्बन में टिककर न रहना।</p>
+<h3 id="section-6">12वें चित्त की व्याख्या</h3>
+<p>इस चित्त में सहजात अधिपति नहीं है, क्योंकि “यदि छन्दयुक्त व्यक्ति में विचिकिच्छा उत्पन्न हो तो वह मेरे भीतर उत्पन्न हो” जैसी प्रवृत्ति यहाँ नहीं होती। <strong>“उद्धृत न किए जाने से निषिद्ध”</strong>—किसी धर्म का यथार्थ-धर्म-शासन में उल्लेख न होना भी उसके अभाव का संकेत देता है।</p>
+<p><strong>“न कहे जाने से”</strong>—यहाँ “अ” उपसर्ग का अर्थ उस पद से भिन्नता बताना है। दर्शन से प्रहाण किए जाने वाले धर्मों के अभाव का वचन जिस कारण से सिद्ध होता है, उसका फल भी उसी से सिद्ध होता है। पहले कारण बताने के लिए कहा गया—<strong>“प्रतिसन्धि को न खींचने के कारण”</strong>। इससे इस चित्तोत्पाद का स्वभाव स्पष्ट होता है।</p>
+<p>“बलवान चित्त प्रतिसन्धि खींचता है, दुर्बल नहीं”—यह कथन उन चित्तों के विषय में है जिनका स्वभाव ही प्रतिसन्धि देना है। जिस चित्त का प्रतिसन्धि देने का स्वभाव ही नहीं है, उसके बलवान या दुर्बल होने का प्रतिसन्धि खींचने से कोई सम्बन्ध नहीं।</p>
+<p>“यदि वह खींचता…” आदि से प्रतिसन्धि न खींचने की बात सिद्ध की जाती है। और क्योंकि वह भविष्य में उत्पन्न होने वाली प्रतिसन्धि को नहीं लाता, इसलिए वह खींचता नहीं—यही आशय है। जब कहा गया कि “उसमें प्रतिसन्धि देने का अभाव है, इसलिए वह भविष्य में नहीं लाता”, तब यह कहा गया—<strong>“न खींचने के कारण भविष्य में न आने की सिद्धि”</strong>।</p>
+<h3 id="section-7">अपायगमनीय धर्म</h3>
+<p><strong>“अपायगमनीय”</strong> का अर्थ है—जो अपाय की ओर ले जाता है; अर्थात जिसका स्वभाव अपाय-गमन कराने वाला है। यदि यह चित्त प्रतिसन्धि खींच सकता, तो औद्धत्य-सहित चित्त निश्चित रूप से अपायगमनीय होता। इसलिए अट्ठकथा में कहा गया—“दूसरे चित्त को भी यहीं प्रतिसन्धि देने की सम्भावना होती।” अकुशल प्रतिसन्धि सुगति में उत्पन्न नहीं होती।</p>
+<p>“4 अपायों से मुक्त और अविनिपात-धर्म वाला” आदि वचनों से यह स्पष्ट है कि अपायगमनीय धर्म दर्शन द्वारा प्रहाण किए जाने योग्य है। इसलिए कहा गया—<strong>“अपायगमनीय होने के कारण दर्शन से प्रहाण किया जाना चाहिए।”</strong></p>
+<p>कोई यह कह सकता है कि यह धर्म दर्शन से प्रहाण किए जाने योग्य नहीं; उसके अपायगमनीय राग, द्वेष, मोह और उनसे एक साथ स्थित क्लेशों का भी यहाँ समावेश नहीं किया जा सकता, क्योंकि उन्हें तो भावना से प्रहाण किए जाने योग्य कहा गया है। इसका उत्तर यह है कि यहाँ उसे अनिवार्य रूप से भावना से प्रहाण किए जाने योग्य कहा गया है। धम्मसंगणी में स्पष्ट वचन है—“कौन-से धर्म भावना से प्रहाण किए जाने योग्य हैं? औद्धत्य-सहित चित्तोत्पाद।”</p>
+<h2 id="section-8">संक्षिप्त भावार्थ</h2>
+<p>इस अंश में अकुशल चित्त के विभिन्न प्रकारों में “उत्साह”, क्रोध से शरीर का काँपना, निश्चय और स्थिरता का अभाव तथा सहजात अधिपति की अनुपस्थिति समझाई गई है। 12वें चित्त के प्रसंग में यह दिखाया गया है कि वह प्रतिसन्धि नहीं खींचता; इसलिए उसे अपायगमनीय धर्मों के वर्गीकरण में किस प्रकार समझना चाहिए, और कौन-से क्लेश दर्शन से तथा कौन-से भावना से प्रहाण किए जाते हैं—यह भेद सुरक्षित रखना आवश्यक है।</p>
+<h2 id="section-9">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>विसर्पण:</strong> क्रोध के कारण शरीर और व्यवहार में प्रकट होने वाला कम्पन या फैलाव।</li>
+<li><strong>अधिमोक्ष:</strong> किसी आलम्बन पर निश्चयपूर्वक ठहरना।</li>
+<li><strong>प्रतिसन्धि:</strong> एक जीवन-प्रवाह को अगले जीवन-प्रवाह से जोड़ने वाला पुनर्जन्म-चित्त।</li>
+<li><strong>अपायगमनीय:</strong> अपाय-गति की ओर ले जाने वाला धर्म।</li>
+<li><strong>दर्शन-प्रहाण / भावना-प्रहाण:</strong> क्रमशः सम्यक्-दृष्टि के उदय से और बार-बार भावना से दूर किए जाने वाले क्लेश।</li>
+</ul>
+<h2 id="section-10">दार्शनिक टिप्पणी</h2>
+<p>टीका 12वें अकुशल चित्त को समझाते हुए “बलवान-दुर्बल” और “प्रतिसन्धि देने का स्वभाव”—इन दोनों को अलग करती है। किसी चित्त का तीव्र होना अपने आप यह सिद्ध नहीं करता कि वह पुनर्जन्म-सम्बन्ध बना सकता है। इसी तरह दर्शन और भावना से प्रहाण का वर्गीकरण चित्त के विशिष्ट स्वभाव पर निर्भर है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-dhs#p430">tipitaka.app — धम्मसंगणी-अनुटीका</a>। स्रोत-सीमा: p430–p439, अर्थात <code>[430,440)</code>। स्रोत SHA-256: <code>23e0f9f7d5ba1adf067b5fe558110b577da42de93642f2b3ec0fe23aa6c162db</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="044-akusala-dhamma-niddesa.html"><small>← पिछला पाठ</small><span>अकुशल धर्म और निद्देस-वारा</span></a><a class="up" href="index.html">धम्मसंगणी-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
