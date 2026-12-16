@@ -1,6 +1,6 @@
-# Current checkpoint — 16 December 2026 (Kathavatthu Anutika batch 012)
-- Latest batch `tika2-ap-pp [300,310)` is complete; next boundary is `[310,320)`. Coverage: 575 Hindi files / 5,462 source positions; 19,114 remain.
-- Build/check passed. Published GitHub commit `715e0920`; Cloudflare Worker version `ba9d2971-5a27-4c4e-a596-4c79193d9405`.
+# Current checkpoint — 16 December 2026 (Kathavatthu Anutika batch 013)
+- Latest batch `tika2-ap-pp [310,320)` is complete; next boundary is `[320,330)`. Coverage: 576 Hindi files / 5,472 source positions; 19,104 remain.
+- Build/check passed. Published GitHub commit `f276ef19`; Cloudflare Worker version `32d7c37d-3ecc-46b8-bb72-b7089a572d18`.
 - Tika translation goal is ACTIVE. Continue from the next safe boundary; do not redo completed files. No new automation, repo or Site.
 - All 9 original Markdown collections remain saved and immutable: 24,576 source positions.
 - Hindi currently covers 556 files and 5,282 source positions: Dhammasaṅgaṇī-mūlaṭīkā 101/722, Vibhaṅga combined 211/2,219, Pañcapakaraṇa-mūlaṭīkā 157/1,487, Dhammasaṅgaṇī-anuṭīkā 74/725, and Pañcapakaraṇa-anuṭīkā 13/1,511 with coverage `[0,129)`; Dhātukathā portion `[0,99)` complete.
