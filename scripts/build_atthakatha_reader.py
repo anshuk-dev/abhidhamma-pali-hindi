@@ -51,6 +51,11 @@ def render(text, chapter_links=None):
     return MD.renderer.render(tokens, MD.options, {}), headings
 
 
+def devanagari_markup(text):
+    """Convert only visible Pali text; keep HTML tags and attributes intact."""
+    return re.sub(r'>([^<>]+)<', lambda m: '>' + devanagari(m.group(1)) + '<', text)
+
+
 def shell(out, folder, collection=None, **kwargs):
     text = theme.page(**kwargs)
     crumb = theme.library_crumb(os.path.relpath(out / 'index.html', folder))
@@ -147,7 +152,7 @@ def build_atthakatha(out):
             following = (quote(book_chapters[book_position + 1]['file'].removesuffix('.md') + '.html'), book_chapters[book_position + 1]['title']) if book_position + 1 < len(book_chapters) else None
             original = chapter_source(source, start, end, chapter['title'])
             roman_content = render(source_markup(re.sub(r'^# [^\n]+\n', '', original, count=1)))[0]
-            deva_content = render(devanagari(source_markup(re.sub(r'^# [^\n]+\n', '', original, count=1))))[0]
+            deva_content = render(devanagari_markup(source_markup(re.sub(r'^# [^\n]+\n', '', original, count=1))))[0]
             roman_content = re.sub(r'id="(source-|section-)', r'id="pali-\1', roman_content)
             deva_content = re.sub(r'id="(source-|section-)', r'id="deva-\1', deva_content)
             body = tools + theme.contents(headings) + theme.parallel_reader(roman_content, deva_content, f'<span class="unit-anchor" id="unit-{start}"></span>{content}') + details
