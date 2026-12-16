@@ -7,7 +7,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
 | 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
-| 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 2 |
+| 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 27 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
@@ -344,7 +344,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Pañcapakaraṇa-mūlaṭīkā
 
-पञ्चप्रकरण-मूलटीका पूर्ण (p1487 तक); अगला सक्रिय संग्रह विभंग-अनुटीका है।
+पूरा उपलब्ध पाठ अनूदित।
 
 1. [ग्रन्थारम्भ: मारों का भञ्जन और धातुकथा नाम का आशय](hindi/tika-ap-pp/001-dhatukatha-gantharambha.md) — p0–p7।
 2. [मातिका: वर्गीकरण के नय और उनके प्रवेश-द्वार](hindi/tika-ap-pp/002-dhatukatha-matika-nayamukha.md) — p8–p20।
@@ -506,7 +506,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-anuṭīkā
 
-धम्मसंगणी-अनुटीका का अनुवाद जारी है; अभी p0–p249 तक `[0,250)` उपलब्ध है।
+अगला स्रोत p260; शेष अनुवाद जारी।
 
 1. [20 गाथाओं की व्याख्या का आरम्भ](hindi/tika2-ap-dhs/001-visatigatha-vannana-arambha.md) — p0–p8।
 2. [करुणा, प्रज्ञा और बुद्ध-देशना की विशिष्टता](hindi/tika2-ap-dhs/002-visatigatha-vannana-karuna-panna.md) — p9–p15।
@@ -534,3 +534,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 24. [वाणी-कर्म-द्वार और मनो-कर्म-द्वार](hindi/tika2-ap-dhs/024-vacikamma-manokamma-dvara.md) — p220–p229।
 25. [कर्मकथा और कर्म-द्वारों का भेद](hindi/tika2-ap-dhs/025-kammakatha-dvara-bheda.md) — p230–p239।
 26. [अकुशल कर्मपथ और उसके अंग](hindi/tika2-ap-dhs/026-akusala-kammapatha-pancanga.md) — p240–p249।
+27. [कर्मपथ-संसन्दन और द्वारकथा का समापन](hindi/tika2-ap-dhs/027-kammapatha-sansandana-dvara-samapana.md) — p250–p259।
