@@ -107,10 +107,12 @@
   const current = () => size ?? ((reading.length ? parseFloat(getComputedStyle(reading[0]).fontSize) : parseFloat(getComputedStyle(root).getPropertyValue('--reading-size'))) || 20);
   const setSize = () => {
     if (size !== null) {
-      size = Math.max(16, Math.min(30, Math.round(size)));
+      // Mobile readers may need a compact 12px setting; keep the lower bound
+      // readable while allowing the user's explicit choice to persist.
+      size = Math.max(12, Math.min(30, Math.round(size)));
       root.style.setProperty('--reading-size', size + 'px');
     } else root.style.removeProperty('--reading-size');
-    if (dec) dec.disabled = current() <= 16;
+    if (dec) dec.disabled = current() <= 12;
     if (inc) inc.disabled = current() >= 30;
     const output = document.getElementById('font-size');
     if (output) output.textContent = devanagari(Math.round(current())) + ' px';
