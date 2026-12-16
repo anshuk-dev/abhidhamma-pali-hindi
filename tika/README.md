@@ -8,7 +8,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
-| 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 5 |
+| 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 119 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
@@ -585,10 +585,124 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Pañcapakaraṇa-anuṭīkā
 
-अगला स्रोत p50; शेष अनुवाद जारी।
+अगला स्रोत p1180; शेष अनुवाद जारी।
 
 1. [धातुकथा-अनुटीका — ग्रन्थारम्भ](hindi/tika2-ap-pp/001-dhatukatha-gandharambha.md) — p0–p9।
 2. [धातुकथा-अनुटीका — मातिका और नयमुख](hindi/tika2-ap-pp/002-dhatukatha-matika-naya.md) — p10–p19।
 3. [धातुकथा-अनुटीका — सम्प्रयोग, लक्षण और बाह्य-मातिका](hindi/tika2-ap-pp/003-dhatukatha-sampayoga-lakkhana-bahiramatika.md) — p20–p29।
 4. [धातुकथा-अनुटीका — मातिका-समापन और खन्ध-पद](hindi/tika2-ap-pp/004-dhatukatha-matika-niddesa-khandha.md) — p30–p39।
 5. [धातुकथा-अनुटीका — द्वितीय नय और संग्रह-विनिश्चय](hindi/tika2-ap-pp/005-dhatukatha-dutiya-naya-sangaha.md) — p40–p49।
+6. [धातुकथा-अनुटीका — तृतीय नय: असंगृहीत से संगृहीत](hindi/tika2-ap-pp/006-dhatukatha-tatiya-naya-asangahita-sangahita.md) — p50–p59।
+7. [धातुकथा-अनुटीका — चतुर्थ और पंचम नय](hindi/tika2-ap-pp/007-dhatukatha-caturtha-pancama-naya.md) — p60–p69।
+8. [धातुकथा-अनुटीका — षष्ठ नय: सम्प्रयोग और विप्रयोग](hindi/tika2-ap-pp/008-dhatukatha-sasth-naya-sampayoga-vippayoga.md) — p70–p79।
+9. [धातुकथा-अनुटीका — सप्तम नय: सम्प्रयुक्त से विप्रयुक्त](hindi/tika2-ap-pp/009-dhatukatha-saptam-naya-sampayukta-vippayukta.md) — p80–p89।
+10. [धातुकथा-अनुटीका — नवम और दशम नय का समापन](hindi/tika2-ap-pp/010-dhatukatha-navam-dasavam-naya-samapan.md) — p90–p98।
+11. [पञ्चप्रकरण-अनुटीका — पुग्गलपञ्ञत्ति-खंड का प्रारम्भ](hindi/tika2-ap-pp/011-puggalapannatti-prarambhik-naya.md) — p99–p108।
+12. [पञ्चप्रकरण-अनुटीका — धातुकथा-समाप्ति और पुग्गलपञ्ञत्ति-मातिका](hindi/tika2-ap-pp/012-dhatukatha-samapti-puggalapannatti-matika.md) — p109–p118।
+13. [पुग्गलपञ्ञत्ति-अनुटीका — मातिका और पञ्ञत्ति के भेद](hindi/tika2-ap-pp/013-puggalapannatti-pannatti-bheda.md) — p119–p128।
+14. [पुग्गलपञ्ञत्ति-अनुटीका — मातिका का समापन और एकक-निर्देश](hindi/tika2-ap-pp/014-puggalapannatti-matika-ekaka-niddesa.md) — p129–p138।
+15. [पुग्गलपञ्ञत्ति-अनुटीका — एकक-निर्देश का विस्तार](hindi/tika2-ap-pp/015-puggalapannatti-ekaka-vimukta-bheda.md) — p139–p148।
+16. [पुग्गलपञ्ञत्ति-अनुटीका — विमुक्त व्यक्तियों का आगे का भेद](hindi/tika2-ap-pp/016-puggalapannatti-dve-bhag-vimukta.md) — p149–p158।
+17. [पुग्गलपञ्ञत्ति-अनुटीका — सोतापन्न और अनागामी के भेद](hindi/tika2-ap-pp/017-puggalapannatti-sotapanna-anagami.md) — p159–p168।
+18. [पुग्गलपञ्ञत्ति-अनुटीका — द्विक का समापन और त्रिक का आरम्भ](hindi/tika2-ap-pp/018-puggalapannatti-duka-tika-arambha.md) — p169–p178।
+19. [पुग्गलपञ्ञत्ति-अनुटीका — त्रिक का समापन और चतुष्क का आरम्भ](hindi/tika2-ap-pp/019-puggalapannatti-trika-catukka.md) — p179–p188।
+20. [पुग्गलपञ्ञत्ति-अनुटीका — चतुष्क का समापन और पंचक का आरम्भ](hindi/tika2-ap-pp/020-puggalapannatti-catukka-pancaka.md) — p189–p198।
+21. [पुग्गलपञ्ञत्ति-अनुटीका — पंचक का समापन](hindi/tika2-ap-pp/021-puggalapannatti-samapan.md) — p199–p199।
+22. [कथावत्थु-अनुटीका — आरम्भ, षट्क और सप्तक](hindi/tika2-ap-pp/022-kathavatthu-arambha-pancaka-chakka-sattaka.md) — p200–p209।
+23. [कथावत्थु-अनुटीका — ग्रन्थारम्भ और निदान](hindi/tika2-ap-pp/023-kathavatthu-gandharambha-nidana.md) — p210–p219।
+24. [कथावत्थु-अनुटीका — निदान का समापन और पुग्गलकथा](hindi/tika2-ap-pp/024-kathavatthu-puggalakatha-suddhasaccikattha.md) — p220–p229।
+25. [कथावत्थु-अनुटीका — निग्रह-स्थान और पुग्गलवाद की परीक्षा](hindi/tika2-ap-pp/025-kathavatthu-niggahathana-puggalavad.md) — p230–p239।
+26. [कथावत्थु-अनुटीका — पुग्गलकथा का प्रतिपक्ष और बुद्ध का व्यवहार](hindi/tika2-ap-pp/026-kathavatthu-puggalakatha-paccanika.md) — p240–p249।
+27. [कथावत्थु-अनुटीका — अनुलोम-पच्चनीक का समापन](hindi/tika2-ap-pp/027-kathavatthu-anuloma-paccanika-samapan.md) — p250–p259।
+28. [कथावत्थु-अनुटीका — स्थान, काल और अवयव-सच्चिकट्ठ](hindi/tika2-ap-pp/028-kathavatthu-okasa-kala-avayava.md) — p260–p269।
+29. [कथावत्थु-अनुटीका — शुद्धिक-संसन्दन और उपमा-संसन्दन](hindi/tika2-ap-pp/029-kathavatthu-suddhika-opamma-sansandana.md) — p270–p279।
+30. [कथावत्थु-अनुटीका — चतुष्क-संसन्दन, लक्षणयुक्ति और वचनशोधन](hindi/tika2-ap-pp/030-kathavatthu-catukkanaya-lakkhana-vacanasodhana.md) — p280–p289।
+31. [कथावत्थु-अनुटीका — पञ्ञत्तानुयोग और गत्यानुयोग](hindi/tika2-ap-pp/031-kathavatthu-pannattanuyoga-gatianuyoga.md) — p290–p299।
+32. [कथावत्थु-अनुटीका — उपादान-पञ्ञत्ति और पुरुषकारानुयोग](hindi/tika2-ap-pp/032-kathavatthu-upadapannatta-purisakar-anuyoga.md) — p300–p309।
+33. [कथावत्थु-अनुटीका — पुरुषकार, अभिज्ञा और सम्बन्धित अनुयोग](hindi/tika2-ap-pp/033-kathavatthu-purisakar-abhinna-anuyoga.md) — p310–p319।
+34. [कथावत्थु-अनुटीका — प्रतिवेधानुयोग और पुग्गलकथा-समापन](hindi/tika2-ap-pp/034-kathavatthu-patisedha-pativedha-samapan.md) — p320–p329।
+35. [कथावत्थु-अनुटीका — परिहानि-कथा और आर्य-पुग्गल-संसन्दन](hindi/tika2-ap-pp/035-parihani-katha-ariya-puggala-sansandana.md) — p330–p339।
+36. [कथावत्थु-अनुटीका — परिहानि-कथा-समापन और शुद्ध ब्रह्मचर्य-कथा](hindi/tika2-ap-pp/036-parihani-brahmacariya-suddhabrahmacariya.md) — p340–p349।
+37. [कथावत्थु-अनुटीका — ब्रह्मचर्य-संसन्दन और ओधिसो-कथा](hindi/tika2-ap-pp/037-brahmacariya-odhiso-katha.md) — p350–p359।
+38. [कथावत्थु-अनुटीका — जहति-कथा, सर्वमस्ति-कथा और काल-संसन्दन](hindi/tika2-ap-pp/038-jahati-sabbamatthi-kala-sansandana.md) — p360–p369।
+39. [कथावत्थु-अनुटीका — सर्वमस्ति-वचनशोधन और अतीतज्ञान-कथा](hindi/tika2-ap-pp/039-sabbamatthi-vacanasodhana-atitajnana.md) — p370–p379।
+40. [कथावत्थु-अनुटीका — अतीतज्ञान, अर्हत्-कथा और सर्वास्तिवाद](hindi/tika2-ap-pp/040-atitajnana-arahant-padasodhana-sabbatthivada.md) — p380–p389।
+41. [कथावत्थु-अनुटीका — सर्वास्तिवाद-पदशोधन और कथा-समापन](hindi/tika2-ap-pp/041-sabbatthivada-padasodhana-samapan.md) — p390–p399।
+42. [कथावत्थु-अनुटीका — अतीत-स्कन्ध आदि-कथा](hindi/tika2-ap-pp/042-atitakkhandha-nasutta-sutta-sadhana.md) — p400–p409।
+43. [कथावत्थु-अनुटीका — एकच्चं-अस्ति और सतिपट्ठान-कथा](hindi/tika2-ap-pp/043-ekaccatthi-satipatthana-katha.md) — p410–p419।
+44. [कथावत्थु-अनुटीका — हेवत्थिकथा और परूपहार](hindi/tika2-ap-pp/044-hevatthika-parupahara.md) — p420–p429।
+45. [कथावत्थु-अनुटीका — परूपहार, वाचीभेद और चित्तट्ठिति](hindi/tika2-ap-pp/045-parupahara-vacibheda-cittatthiti.md) — p430–p439।
+46. [कथावत्थु-अनुटीका — अनुपुब्बाभिसमय और वोहार-कथा](hindi/tika2-ap-pp/046-anupubbabhisamaya-vohara.md) — p440–p449।
+47. [कथावत्थु-अनुटीका — निरोध, बल और अरियन्त-कथा](hindi/tika2-ap-pp/047-nirodha-bala-ariyanta.md) — p450–p459।
+48. [कथावत्थु-अनुटीका — विमुच्चमान, अट्ठमक और इन्द्रिय-कथा](hindi/tika2-ap-pp/048-vimuccamana-atthamak-indriya.md) — p460–p469।
+49. [कथावत्थु-अनुटीका — दिब्बचक्षु, यथाकम्मूपगत ज्ञान और संवर](hindi/tika2-ap-pp/049-dibbacakkhu-yathakamma-samvara.md) — p470–p479।
+50. [कथावत्थु-अनुटीका — संवर-कथा और गृहस्थ-अर्हत्-कथा](hindi/tika2-ap-pp/050-samvara-gihi-arahat-katha.md) — p480–p489।
+51. [कथावत्थु-अनुटीका — समन्नागत, उपेक्षा और बोधि-कथा](hindi/tika2-ap-pp/051-samannagata-upekkha-bodhiya.md) — p490–p499।
+52. [लक्षण, नियाम में प्रवेश और सभी संयोजनों का प्रहाण](hindi/tika2-ap-pp/052-lakkhana-niyamokkanti-sabbasannojana.md) — p500–p509।
+53. [विमुक्ति-ज्ञान, अशैक्ष-ज्ञान और विपरीत-कथा](hindi/tika2-ap-pp/053-vimuttisekha-viparita.md) — p510–p519।
+54. [नियामक-ज्ञान, प्रतिसम्भिदा और चित्तारम्मण](hindi/tika2-ap-pp/054-niyama-patisambhida-cittarammana.md) — p520–p529।
+55. [अनागत, वर्तमान और फल-ज्ञान](hindi/tika2-ap-pp/055-anagata-paccuppanna-phala.md) — p530–p539।
+56. [नियाम, प्रतीत्यसमुत्पाद और निरोधसमापत्ति](hindi/tika2-ap-pp/056-niyama-paticcasamuppada-nirodha.md) — p540–p549।
+57. [संगृहीत, सम्पयुक्त और चैतसिक-कथा](hindi/tika2-ap-pp/057-sangahita-sampayutta-cetasika.md) — p550–p559।
+58. [दान और परिभोगमय पुण्य](hindi/tika2-ap-pp/058-dana-paribhogamaya.md) — p560–p569।
+59. [इतोदिन्न, पृथ्वी-कर्म-विपाक और जरामरण](hindi/tika2-ap-pp/059-itodinna-pathavi-jaramarana.md) — p570–p579।
+60. [जरामरण-विपाक, विपाकधर्म और छह गतियाँ](hindi/tika2-ap-pp/060-jaramarana-vipaka-vipaka-dhamma-chagati.md) — p580–p589।
+61. [अन्तराभव और धर्म-सन्तति](hindi/tika2-ap-pp/061-antarabhava-santati.md) — p590–p599।
+62. [अन्तराभव का निषेध, कामगुण और रूपधातु](hindi/tika2-ap-pp/062-antarabhava-kamaguṇa-rupadhatu.md) — p600–p609।
+63. [अरूपधातु, रूपधातु का आयतन और रूप-कर्म](hindi/tika2-ap-pp/063-arupadhatu-rupayatana.md) — p610–p619।
+64. [जीवनिन्द्रिय और कर्म-हेतु](hindi/tika2-ap-pp/064-jivitindriya-kammahetu.md) — p620–p629।
+65. [आनिसंस, अमत और रूप-आलम्बन](hindi/tika2-ap-pp/065-anisamsa-amata-rupa-aramman.md) — p630–p639।
+66. [अनुशय, ज्ञान और वितर्क](hindi/tika2-ap-pp/066-anusaya-nanaramman-vitakka.md) — p640–p649।
+67. [वितर्क-विस्फार, वाणी और समन्नागत](hindi/tika2-ap-pp/067-vitakka-vaca-samannagata.md) — p650–p659।
+68. [निरोध, पाँच विज्ञान और मार्ग-भावना](hindi/tika2-ap-pp/068-nirodha-panca-vijnana-magga.md) — p660–p669।
+69. [शील, समादान और अकुशलता](hindi/tika2-ap-pp/069-sila-samadana.md) — p670–p679।
+70. [अविज्ञप्ति-दुशीलता, ज्ञान और ऋद्धिबल](hindi/tika2-ap-pp/070-avinati-jnana-iddhibala.md) — p680–p689।
+71. [ऋद्धिबल, समाधि, धर्म-स्थिति और अनित्यता](hindi/tika2-ap-pp/071-iddhibala-samadhi-dhammaniyama.md) — p690–p699।
+72. [संवर-कर्म, कर्म और षडायतन](hindi/tika2-ap-pp/072-samvara-kamma-salayatana.md) — p700–p709।
+73. [सात-जन्म-सीमा और कल्प-स्थिति](hindi/tika2-ap-pp/073-sattakkhattu-kappa.md) — p710–p719।
+74. [नियत, नियाम, असात-राग और धम्मतृष्णा](hindi/tika2-ap-pp/074-niyata-niyama-asata-dhammatanha.md) — p720–p729।
+75. [प्रतिसन्धि, षडायतन और अनन्तर-प्रत्यय](hindi/tika2-ap-pp/075-patisandhi-salayatana-anantara.md) — p730–p739।
+76. [आर्यरूप, अन्यानुशय और पर्यापन्नता](hindi/tika2-ap-pp/076-ariyarupa-anyonusaya-pariyapanna.md) — p740–p749।
+77. [पर्यापन्न, अव्याकृत और अपर्यापन्न](hindi/tika2-ap-pp/077-pariyapanna-avyakrta-apariyapanna.md) — p750–p759।
+78. [प्रत्ययता, अन्योन्य-प्रत्यय और संज्ञा-वेदित](hindi/tika2-ap-pp/078-pratyayata-anyonyapratyaya-sanjnavedita.md) — p760–p769।
+79. [असंज्ञसत्त्व और कर्मोपचय](hindi/tika2-ap-pp/079-asanjnasattva-karmopacaya.md) — p770–p779।
+80. [सुख-प्रदान, मनसिकार और पुण्य-संचय](hindi/tika2-ap-pp/080-sukhanupadana-adhigahyamanasikara.md) — p780–p789।
+81. [अर्हत् का पुण्य, अकाल-मृत्यु और कर्मता](hindi/tika2-ap-pp/081-arhat-punya-akalamrtyu-karmata.md) — p790–p799।
+82. [इन्द्रियबद्ध और दक्षिणा-विशुद्धि](hindi/tika2-ap-pp/082-indriyabaddha-dakshina-visuddhi.md) — p800–p809।
+83. [मनुष्यलोक, धर्मदेशना और ध्यान](hindi/tika2-ap-pp/083-manushyalok-dharmadeshana-jhana.md) — p810–p819।
+84. [चक्षु से रूप-दर्शन और क्लेश-प्रहाण](hindi/tika2-ap-pp/084-chakshu-rupa-kilesa-prahan.md) — p820–p829।
+85. [शून्यता, सामञ्ञफल, तथता और कुशल](hindi/tika2-ap-pp/085-shunyata-samanyaphala-tathata-kushala.md) — p830–p839।
+86. [अत्यन्त-नियम और इन्द्रिय](hindi/tika2-ap-pp/086-accantaniyama-indriya.md) — p840–p849।
+87. [ज्ञान और नरकपाल](hindi/tika2-ap-pp/087-jnana-narakapal.md) — p850–p859।
+88. [नरकपाल, तिर्यक् और ज्ञान](hindi/tika2-ap-pp/088-narakapal-tiryak-jnana.md) — p860–p869।
+89. [शासन, ऋद्धि और धर्म](hindi/tika2-ap-pp/089-sasana-iddhi-dhamma.md) — p870–p879।
+90. [धर्म, कुशल-चित्त और आनेञ्जक](hindi/tika2-ap-pp/090-dhamma-kushalachitta-anenjaka.md) — p880–p889।
+91. [तीन कथाएँ, आसेवन-प्रत्यय और क्षणिकता](hindi/tika2-ap-pp/091-tisro-kathayen-asevana-kshanika.md) — p890–p899।
+92. [एक अभिप्राय, ऐश्वर्य और प्रतिरूप](hindi/tika2-ap-pp/092-ekadhyaya-ishvariya-patirupaka.md) — p900–p909।
+93. [अपरिनिष्पन्नता से यमक-ग्रन्थारम्भ तक](hindi/tika2-ap-pp/093-aparinispanna-yamaka-arambha.md) — p910–p919।
+94. [मूल-यमक और उद्देसवार](hindi/tika2-ap-pp/094-yamaka-mulayamaka-uddesa.md) — p920–p929।
+95. [निद्देसवार और मूल-सम्बन्ध का विश्लेषण](hindi/tika2-ap-pp/095-yamaka-niddesa-mula-vichar.md) — p930–p939।
+96. [मूल-यमक का समापन और स्कन्ध-यमक का आरम्भ](hindi/tika2-ap-pp/096-mulayamaka-khandhayamaka.md) — p940–p949।
+97. [स्कन्ध-यमक का पदशोधन और प्रज्ञप्ति-वार](hindi/tika2-ap-pp/097-khandha-padasodhana-pannatti.md) — p950–p959।
+98. [स्कन्ध-यमक का प्रवत्ति-वार](hindi/tika2-ap-pp/098-khandhayamaka-pavattivara.md) — p960–p969।
+99. [स्कन्ध-यमक का परिज्ञा-वार और आयतन-यमक](hindi/tika2-ap-pp/099-khandhayamaka-parinja-ayatana.md) — p970–p979।
+100. [आयतन-यमक उद्देस और प्रवत्ति-वार](hindi/tika2-ap-pp/100-ayatanayamaka-niddesa-pavatti.md) — p980–p989।
+101. [आयतन-यमक प्रवत्ति-वार का समापन](hindi/tika2-ap-pp/101-ayatanayamaka-pavatti-samasya.md) — p990–p999।
+102. [धातु-यमक और सत्य-यमक का आरम्भ](hindi/tika2-ap-pp/102-dhatu-sacca-yamaka-arambha.md) — p1000–p1009।
+103. [सत्य-यमक प्रवत्ति-वार और परिज्ञा-वार](hindi/tika2-ap-pp/103-sacca-yamaka-pavatti-parinna.md) — p1010–p1019।
+104. [सङ्खार-यमक प्रज्ञप्ति-वार](hindi/tika2-ap-pp/104-sankhara-yamaka-pannatti.md) — p1020–p1029।
+105. [सङ्खार-यमक प्रवत्ति-वार और अनुसय-यमक आरम्भ](hindi/tika2-ap-pp/105-sankhara-anusaya-yamaka.md) — p1030–p1039।
+106. [अनुसय-यमक उद्देसवार और उत्पत्ति-स्थान-वार](hindi/tika2-ap-pp/106-anusaya-yamaka-uddesa-utpatti.md) — p1040–p1049।
+107. [अनुसय-यमक वेदना और आलम्बन](hindi/tika2-ap-pp/107-anusaya-yamaka-vedana-adhikarana.md) — p1050–p1059।
+108. [अनुसय-यमक सानुसय-वार और प्रहाण-वार](hindi/tika2-ap-pp/108-anusaya-yamaka-sanusaya-pajahana.md) — p1060–p1069।
+109. [अनुसय-यमक प्रहाण, प्रहीण और धातु-वार](hindi/tika2-ap-pp/109-anusaya-yamaka-pahana-dhatu.md) — p1070–p1079।
+110. [चित्त-यमक उद्देसवार और निद्देसवार](hindi/tika2-ap-pp/110-citta-yamaka-uddesa-niddesa.md) — p1080–p1089।
+111. [चित्त-यमक समापन और धर्म-यमक आरम्भ](hindi/tika2-ap-pp/111-citta-dhamma-yamaka-arambha.md) — p1090–p1099।
+112. [धर्म-यमक समापन और इन्द्रिय-यमक आरम्भ](hindi/tika2-ap-pp/112-dhamma-indriya-yamaka-arambha.md) — p1100–p1109।
+113. [इन्द्रिय-यमक प्रज्ञप्ति और प्रवत्ति-वार](hindi/tika2-ap-pp/113-indriya-yamaka-pannatti-pavatti.md) — p1110–p1119।
+114. [इन्द्रिय-यमक प्रवत्ति-वार और काल-विभाग](hindi/tika2-ap-pp/114-indriya-yamaka-pavatti-kala.md) — p1120–p1129।
+115. [इन्द्रिय-यमक समापन और पट्ठान-अनुटीका आरम्भ](hindi/tika2-ap-pp/115-indriya-yamaka-parinna-patthana-arambha.md) — p1130–p1139।
+116. [पट्ठान-अनुटीका ग्रन्थारम्भ और पच्चय-उद्देस](hindi/tika2-ap-pp/116-patthana-gatharambha-paccaya-uddesa.md) — p1140–p1149।
+117. [पट्ठान-अनुटीका हेतु-पच्चय और अनन्तर-पच्चय](hindi/tika2-ap-pp/117-patthana-paccaya-hetu-arambha.md) — p1150–p1159।
+118. [पट्ठान-अनुटीका सहजात, निस्सय और आसेवन-पच्चय](hindi/tika2-ap-pp/118-patthana-paccaya-sahajata-upanissaya.md) — p1160–p1169।
+119. [पट्ठान-पच्चय: इन्द्रिय, झान, मग्ग और सम्बन्ध](hindi/tika2-ap-pp/119-patthana-paccaya-indriya-jhana-magguppada.md) — p1170–p1179।

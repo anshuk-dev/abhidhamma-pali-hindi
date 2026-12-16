@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>चित्त-यमक समापन और धर्म-यमक आरम्भ · चित्त-यमक समापन और धर्म-यमक आरम्भ</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">चित्त-यमक समापन और धर्म-यमक आरम्भ</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>चित्त-यमक समापन और धर्म-यमक आरम्भ</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-111-citta-dhamma-yamaka-arambha.html">संबंधित मूल पाली</a><a href="documents/111-citta-dhamma-yamaka-arambha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">व्यक्ति-भेद और चित्त-क्षण</a></li><li class="toc-h3"><a href="#section-3">सराग-चित्त का अन्तिम क्षण</a></li><li class="toc-h2"><a href="#section-4">9. धर्म-यमक</a></li><li class="toc-h3"><a href="#section-5">1. प्रज्ञप्ति-वार</a></li><li class="toc-h3"><a href="#section-6">उद्देसवार का वर्णन</a></li><li class="toc-h2"><a href="#section-7">2. प्रवत्ति-वार का वर्णन</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-10">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p1090"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p1090"></span>
+<strong>Tatthā</strong>ti tesu dvīsu puggalesu. <strong>Purimassā</strong>ti paṭhamaṃ vuttassa sanniṭṭhānapadasaṅgahitassa cittaṃ na bhaṅgakkhaṇaṃ vītikkantaṃ. ‘‘No ca bhaṅgakkhaṇaṃ vītikkanta’’nti hi vuttaṃ. Pacchimassa vītikkantaṃ cittaṃ bhaṅgakkhaṇanti sambandho. ‘‘Bhaṅgakkhaṇañca vītikkanta’’nti hi vuttaṃ. <strong>Evamādiko puggalavibhāgo</strong>ti dutiyapañhādīsu vuttaṃ sandhāyāha. <strong>Tassa cittassa taṃtaṃkhaṇavītikkamāvītikkamadassanavasenā</strong>ti  tassa tassa uppādakkhaṇassa bhaṅgakkhaṇassa ca yathārahaṃ vītikkamassa avītikkamassa ca dassanavasena dassito hoti puggalavibhāgoti yojanā. <strong>Idhā</strong>ti imasmiṃ atikkantakālavāre. <strong>Puggalavisiṭṭhaṃ cittaṃ pucchitaṃ</strong> ‘‘yassa cittaṃ tassa citta’’nti vuttattā. <strong>Yadipi puggalappadhānā pucchā</strong> puggalavārattā. <strong>Athāpi cittappadhānā</strong> puggalaṃ visesanabhāvena gahetvā cittassa visesitattā. <strong>Ubhayathāpi dutiyapucchāya ‘‘āmantā’’ti vattabbaṃ siyā</strong> anavasesapuggalavisayattā. Tathā pana avatvā ‘‘atītaṃ citta’’nti vuttaṃ, kasmā nirodhakkhaṇa…pe… dassanatthanti daṭṭhabbanti yojanā. <strong>Esa nayo ‘‘na nirujjhamāna’’nti etthāpī</strong>ti nirujjhamānaṃ khaṇaṃ nirodhakkhaṇaṃ khaṇaṃ vītikkantakālaṃ kiṃ tassa cittaṃ na hotīti attho.</p>
+<p><span class="unit-anchor" id="roman-p1091"></span>
+<strong>Sarāgapacchimacittassā</strong>ti sarāgacittesu pacchimassa cittassa, ekassa puggalassa rāgasampayuttacittesu yaṃ sabbapacchimaṃ cittaṃ, tassa. So pana puggalo anāgāmī veditabbo. <strong>Na nirujjhati</strong> nirodhāsamaṅgitāya. <strong>Nirujjhissati</strong> idāni nirodhaṃ pāpuṇissati. Appaṭisandhikattā pana tato aññaṃ <strong>nuppajjissati. Itaresa</strong>nti yathāvuttasarāgapacchimacittasamaṅgiṃ vītarāgacittasamaṅgiñca ṭhapetvā avasesānaṃ itarasekkhānañceva puthujjanānañca.</p>
+<p><span class="unit-anchor" id="roman-p1092"></span>
+Niddesavāravaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p1093"></span>
+Cittayamakavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p1094"></span></p>
+<h2 id="roman-section-1">9. Dhammayamakaṃ</h2>
+<p><span class="unit-anchor" id="roman-p1095"></span></p>
+<h2 id="roman-section-2">1. Paṇṇattivāro</h2>
+<p><span class="unit-anchor" id="roman-p1096"></span></p>
+<h2 id="roman-section-3">Uddesavāravaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1097"></span>
+<strong>Yathā</strong>  <strong>mūlayamake kusalādidhammā desitā</strong>ti kusalākusalābyākatā dhammā kusalakusalamūlādivibhāgato  mūlayamake yamakavasena yathā desitā. <strong>Aññathā</strong>ti kusalakusalamūlādivibhāgato aññathā, khandhādivasenāti attho.</p>
+<p><span class="unit-anchor" id="roman-p1098"></span>
+Uddesavāravaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p1099"></span></p>
+<h2 id="roman-section-4">2. Pavattivāravaṇṇanā</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p1090"></span>
+<strong>तत्था</strong>ति तेसु द्वीसु पुग्गलेसु. <strong>पुरिमस्सा</strong>ति पठमं वुत्तस्स सन्निट्ठानपदसङ्गहितस्स चित्तं न भङ्गक्खणं वीतिक्कन्तं. ‘‘नो च भङ्गक्खणं वीतिक्कन्त’’न्ति हि वुत्तं. पच्छिमस्स वीतिक्कन्तं चित्तं भङ्गक्खणन्ति सम्बन्धो. ‘‘भङ्गक्खणञ्च वीतिक्कन्त’’न्ति हि वुत्तं. <strong>एवमादिको पुग्गलविभागो</strong>ति दुतियपञ्हादीसु वुत्तं सन्धायाह. <strong>तस्स चित्तस्स तंतंखणवीतिक्कमावीतिक्कमदस्सनवसेना</strong>ति  तस्स तस्स उप्पादक्खणस्स भङ्गक्खणस्स च यथारहं वीतिक्कमस्स अवीतिक्कमस्स च दस्सनवसेन दस्सितो होति पुग्गलविभागोति योजना. <strong>इधा</strong>ति इमस्मिं अतिक्कन्तकालवारे. <strong>पुग्गलविसिट्ठं चित्तं पुच्छितं</strong> ‘‘यस्स चित्तं तस्स चित्त’’न्ति वुत्तत्ता. <strong>यदिपि पुग्गलप्पधाना पुच्छा</strong> पुग्गलवारत्ता. <strong>अथापि चित्तप्पधाना</strong> पुग्गलं विसेसनभावेन गहेत्वा चित्तस्स विसेसितत्ता. <strong>उभयथापि दुतियपुच्छाय ‘‘आमन्ता’’ति वत्तब्बं सिया</strong> अनवसेसपुग्गलविसयत्ता. तथा पन अवत्वा ‘‘अतीतं चित्त’’न्ति वुत्तं, कस्मा निरोधक्खण…पे… दस्सनत्थन्ति दट्ठब्बन्ति योजना. <strong>एस नयो ‘‘न निरुज्झमान’’न्ति एत्थापी</strong>ति निरुज्झमानं खणं निरोधक्खणं खणं वीतिक्कन्तकालं किं तस्स चित्तं न होतीति अत्थो.</p>
+<p><span class="unit-anchor" id="deva-p1091"></span>
+<strong>सरागपच्छिमचित्तस्सा</strong>ति सरागचित्तेसु पच्छिमस्स चित्तस्स, एकस्स पुग्गलस्स रागसम्पयुत्तचित्तेसु यं सब्बपच्छिमं चित्तं, तस्स. सो पन पुग्गलो अनागामी वेदितब्बो. <strong>न निरुज्झति</strong> निरोधासमङ्गिताय. <strong>निरुज्झिस्सति</strong> इदानि निरोधं पापुणिस्सति. अप्पटिसन्धिकत्ता पन ततो अञ्ञं <strong>नुप्पज्जिस्सति. इतरेस</strong>न्ति यथावुत्तसरागपच्छिमचित्तसमङ्गिं वीतरागचित्तसमङ्गिञ्च ठपेत्वा अवसेसानं इतरसेक्खानञ्चेव पुथुज्जनानञ्च.</p>
+<p><span class="unit-anchor" id="deva-p1092"></span>
+निद्देसवारवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1093"></span>
+चित्तयमकवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1094"></span></p>
+<h2 id="deva-section-1">9. धम्मयमकं</h2>
+<p><span class="unit-anchor" id="deva-p1095"></span></p>
+<h2 id="deva-section-2">1. पण्णत्तिवारो</h2>
+<p><span class="unit-anchor" id="deva-p1096"></span></p>
+<h2 id="deva-section-3">उद्देसवारवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1097"></span>
+<strong>यथा</strong>  <strong>मूलयमके कुसलादिधम्मा देसिता</strong>ति कुसलाकुसलाब्याकता धम्मा कुसलकुसलमूलादिविभागतो  मूलयमके यमकवसेन यथा देसिता. <strong>अञ्ञथा</strong>ति कुसलकुसलमूलादिविभागतो अञ्ञथा, खन्धादिवसेनाति अत्थो.</p>
+<p><span class="unit-anchor" id="deva-p1098"></span>
+उद्देसवारवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1099"></span></p>
+<h2 id="deva-section-4">2. पवत्तिवारवण्णना</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">व्यक्ति-भेद और चित्त-क्षण</h3>
+<p><strong>“वहाँ”</strong>—उन दो व्यक्तियों में। <strong>“पहले”</strong>—पहले कहे गए निश्चय-वाचक पद से ग्रहण किए गए व्यक्ति का चित्त भंग-क्षण को पार नहीं कर चुका है; क्योंकि कहा गया है—“भंग-क्षण को पार नहीं किया।” <strong>“बाद वाले”</strong> व्यक्ति के विषय में सम्बन्ध यह है कि उसका चित्त भंग-क्षण को पार कर चुका है; क्योंकि कहा गया है—“भंग-क्षण को भी पार कर चुका।”</p>
+<p><strong>“इसी प्रकार का व्यक्ति-विभाग”</strong>—दूसरे और आगे के प्रश्नों में जो विभाजन किया गया है, उसका संकेत है। प्रत्येक चित्त के उत्पत्ति-क्षण और भंग-क्षण को, प्रसंगानुसार, पार किया है या नहीं—इसका भेद दिखाकर व्यक्ति-विभाग समझाया गया है।</p>
+<p>यहाँ, अर्थात् अतिक्रान्त-काल-वार में, “जिसका चित्त, उसका चित्त” कहे जाने से व्यक्ति-विशिष्ट चित्त पूछा गया है। यद्यपि व्यक्ति-वार होने से प्रश्न का प्रधान विषय व्यक्ति है, फिर भी व्यक्ति को विशेषण बनाकर चित्त का विशेषण करने के कारण इसे चित्त-प्रधान भी माना जा सकता है। दोनों प्रकार से देखें तो दूसरे प्रश्न का उत्तर “हाँ” होना चाहिए था, क्योंकि वह सभी व्यक्तियों को समेटता है।</p>
+<p>फिर ऐसा न कहकर “अतीत चित्त” क्यों कहा?—इसे निरोध-क्षण को दिखाने के उद्देश्य से समझना चाहिए। “निरुद्ध होता हुआ नहीं” में भी यही नियम है: निरोध-क्षण और उस क्षण को पार कर चुके काल में, क्या वह चित्त उसका चित्त नहीं है?—यह प्रश्न उसी अर्थ में है।</p>
+<h3 id="section-3">सराग-चित्त का अन्तिम क्षण</h3>
+<p><strong>“सराग-चित्त का अन्तिम चित्त”</strong>—किसी एक व्यक्ति के राग-संयुक्त चित्तों में जो सबसे अन्तिम चित्त है। ऐसा व्यक्ति अनागामी समझना चाहिए। वह चित्त अभी निरुद्ध नहीं हुआ, क्योंकि व्यक्ति उस समय निरोध से संयुक्त नहीं; पर शीघ्र ही निरोध को प्राप्त होगा। पुनर्जन्म का कारण न होने के कारण उसके बाद कोई दूसरा चित्त उत्पन्न नहीं होगा।</p>
+<p><strong>“अन्य”</strong> से उस अन्तिम सराग-चित्त वाले और वीतराग-चित्त वाले व्यक्ति को छोड़कर शेष शिक्षार्थी—अर्थात् अन्य सेक्क और पृथग्जन—ग्रहण हैं।</p>
+<p>इस प्रकार निद्देसवार का वर्णन समाप्त हुआ।</p>
+<p>इस प्रकार चित्त-यमक का वर्णन समाप्त हुआ।</p>
+<h2 id="section-4">9. धर्म-यमक</h2>
+<h3 id="section-5">1. प्रज्ञप्ति-वार</h3>
+<h3 id="section-6">उद्देसवार का वर्णन</h3>
+<p>जिस प्रकार मूल-यमक में कुशल आदि धर्मों का देशन किया गया है, उसी प्रकार यहाँ भी कुशल, अकुशल और अव्याकृत धर्मों का यमक-रूप में वर्णन है। वहाँ उनका विभाजन कुशल-मूल, अकुशल-मूल आदि के आधार पर था; यहाँ वैसा नहीं, बल्कि स्कन्ध आदि के आधार पर है।</p>
+<p>इस प्रकार उद्देसवार का वर्णन समाप्त हुआ।</p>
+<h2 id="section-7">2. प्रवत्ति-वार का वर्णन</h2>
+<p>अब धर्म-यमक के प्रवत्ति-वार का विवेचन आरम्भ होता है।</p>
+<h2 id="section-8">संक्षिप्त भावार्थ</h2>
+<p>चित्त-यमक के अन्तिम भाग में यह स्पष्ट किया गया है कि व्यक्ति और उसके चित्त को उत्पत्ति तथा भंग-क्षण के अतिक्रमण के आधार पर कैसे विभाजित किया जाता है। सराग-चित्त का अन्तिम क्षण अनागामी व्यक्ति के सन्दर्भ में समझाया गया है। इसके बाद धर्म-यमक आरम्भ होता है, जहाँ मूल-यमक की तरह कुशल, अकुशल और अव्याकृत धर्मों का विवेचन है, पर विभाजन का आधार स्कन्ध आदि है।</p>
+<h2 id="section-9">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>अतिक्रान्त-काल-वार:</strong> चित्त के उत्पत्ति या भंग-क्षण को पार कर चुके होने का प्रश्न-क्रम।</li>
+<li><strong>सराग-चित्त:</strong> राग-संयुक्त चित्त।</li>
+<li><strong>वीतराग-चित्त:</strong> राग से मुक्त चित्त।</li>
+<li><strong>अव्याकृत:</strong> न कुशल, न अकुशल—फल या क्रियात्मक रूप से निर्धारित चित्त-धर्म।</li>
+<li><strong>मूल-यमक:</strong> कुशल-मूल आदि कारण-विभाग पर आधारित यमक।</li>
+</ul>
+<h2 id="section-10">दार्शनिक टिप्पणी</h2>
+<p>एक ही व्यक्ति को कभी व्यक्ति-प्रधान और कभी चित्त-प्रधान दृष्टि से पूछा जा सकता है। इसका अर्थ दो अलग आत्माएँ नहीं, बल्कि उसी चित्त-सन्तति को प्रश्न की दिशा के अनुसार देखने का भेद है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p1090">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p1090–p1099, अर्थात <code>[1090,1100)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="110-citta-yamaka-uddesa-niddesa.html"><small>← पिछला पाठ</small><span>चित्त-यमक उद्देसवार और निद्देसवार</span></a><a class="next" rel="next" href="112-dhamma-indriya-yamaka-arambha.html"><small>अगला पाठ →</small><span>धर्म-यमक समापन और इन्द्रिय-यमक आरम्भ</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
