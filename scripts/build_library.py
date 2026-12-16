@@ -85,6 +85,10 @@ def generate(out):
    static=source/'3-Abhidhammapiṭaka/07-Paṭṭhānapāḷi-Hindi-HTML' if slug=='07-patthana' else source/'dist'
    assert static.is_dir(),static
    shutil.copytree(static,target,dirs_exist_ok=True)
+  # Completed static readers still reference their book-local stylesheet;
+  # keep it in sync with the shared reader theme (including split panes).
+  if target.is_dir():
+   theme.install(target)
   hindi=source/'3-Abhidhammapiṭaka'/(stem+'-Hindi')
   done=len([p for p in hindi.glob('*.md') if p.name!='README.md'])
   entries.append({'slug':slug,'title':title,'description':desc,'progress':progress,'complete':ready,'hindi_files':done,'reader':f'books/{slug}/index.html' if ready or reader_units.get(slug) else None})
