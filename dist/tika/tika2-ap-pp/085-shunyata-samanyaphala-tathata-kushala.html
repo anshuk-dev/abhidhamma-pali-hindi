@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>शून्यता, सामञ्ञफल, तथता और कुशल · शून्यता, सामञ्ञफल, तथता और कुशल</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">शून्यता, सामञ्ञफल, तथता और कुशल</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>शून्यता, सामञ्ञफल, तथता और कुशल</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-085-shunyata-samanyaphala-tathata-kushala.html">संबंधित मूल पाली</a><a href="documents/085-shunyata-samanyaphala-tathata-kushala.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">2. शून्यता-कथा का वर्णन — समापन</a></li><li class="toc-h3"><a href="#section-3">3. सामञ्ञफल-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-4">5. तथता-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-5">6. कुशल-कथा का वर्णन</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-8">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p830"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p830"></span>
+Yena  avasavattanaṭṭhena paraparikappito natthi etesaṃ attano visayanti anattāti vuccanti sabhāvadhammā, svāyaṃ anattatāti āha <strong>‘‘avasavattanākāro anattatā’’</strong>ti. Sā panāyaṃ yasmā atthato asārakatāva hoti, tasmā tadekadesena taṃ dassetuṃ <strong>‘‘atthato jarāmaraṇamevā’’</strong>ti āha. Evaṃ sati lakkhaṇasaṅkaro siyā, tesaṃ panidaṃ adhippāyakittananti daṭṭhabbaṃ. Arūpadhammānaṃ avasavattanākāratāya eva hi anattalakkhaṇassa saṅkhārakkhandhapariyāpannatā.</p>
+<p><span class="unit-anchor" id="roman-p831"></span>
+Suññatakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p832"></span></p>
+<h2 id="roman-section-1">3. Sāmaññaphalakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p833"></span>
+<strong>Pattidhamma</strong>nti heṭṭhā vuttaṃ samannāgamamāha.</p>
+<p><span class="unit-anchor" id="roman-p834"></span>
+Sāmaññaphalakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p835"></span></p>
+<h2 id="roman-section-2">5. Tathatākathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p836"></span>
+<strong>Rūpādīnaṃ sabhāvatā</strong>ti etena rūpādayo eva sabhāvatāti imamatthaṃ paṭikkhipati. Yato taṃ paravādī rūpādīsu apariyāpannaṃ icchati. Tenāha <strong>‘‘bhāvaṃ hesa tathatāti vadati, na bhāvayoga’’</strong>nti. Tattha <strong>bhāva</strong>nti dhammamattaṃ, pakatīti attho ‘‘jātidhamma’’ntiādīsu viya. Rūpādīnañhi ruppanādipakati tathā asaṅkhatāti ca paravādino laddhi. Tena vuttaṃ <strong>‘‘na bhāvayoga’’</strong>nti. Yena hi bhāvo sabhāvadhammo yujjati, ekībhāvameva gacchati, taṃ ruppanādilakkhaṇaṃ bhāvayogo. Taṃ pana rūpādito anaññaṃ, tato eva saṅkhataṃ, aviparītaṭṭhena pana ‘‘tatha’’nti vuccati.</p>
+<p><span class="unit-anchor" id="roman-p837"></span>
+Tathatākathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p838"></span></p>
+<h2 id="roman-section-3">6. Kusalakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p839"></span>
+Anavajjabhāvamatteneva  kusalanti yojanā. <strong>Tasmā</strong>ti yasmā avajjarahitaṃ anavajjaṃ, anavajjabhāvamatteneva ca kusalaṃ, tasmā nibbānaṃ kusalanti.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p830"></span>
+येन  अवसवत्तनट्ठेन परपरिकप्पितो नत्थि एतेसं अत्तनो विसयन्ति अनत्ताति वुच्चन्ति सभावधम्मा, स्वायं अनत्तताति आह <strong>‘‘अवसवत्तनाकारो अनत्तता’’</strong>ति. सा पनायं यस्मा अत्थतो असारकताव होति, तस्मा तदेकदेसेन तं दस्सेतुं <strong>‘‘अत्थतो जरामरणमेवा’’</strong>ति आह. एवं सति लक्खणसङ्करो सिया, तेसं पनिदं अधिप्पायकित्तनन्ति दट्ठब्बं. अरूपधम्मानं अवसवत्तनाकारताय एव हि अनत्तलक्खणस्स सङ्खारक्खन्धपरियापन्नता.</p>
+<p><span class="unit-anchor" id="deva-p831"></span>
+सुञ्ञतकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p832"></span></p>
+<h2 id="deva-section-1">3. सामञ्ञफलकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p833"></span>
+<strong>पत्तिधम्म</strong>न्ति हेट्ठा वुत्तं समन्नागममाह.</p>
+<p><span class="unit-anchor" id="deva-p834"></span>
+सामञ्ञफलकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p835"></span></p>
+<h2 id="deva-section-2">5. तथताकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p836"></span>
+<strong>रूपादीनं सभावता</strong>ति एतेन रूपादयो एव सभावताति इममत्थं पटिक्खिपति. यतो तं परवादी रूपादीसु अपरियापन्नं इच्छति. तेनाह <strong>‘‘भावं हेस तथताति वदति, न भावयोग’’</strong>न्ति. तत्थ <strong>भाव</strong>न्ति धम्ममत्तं, पकतीति अत्थो ‘‘जातिधम्म’’न्तिआदीसु विय. रूपादीनञ्हि रुप्पनादिपकति तथा असङ्खताति च परवादिनो लद्धि. तेन वुत्तं <strong>‘‘न भावयोग’’</strong>न्ति. येन हि भावो सभावधम्मो युज्जति, एकीभावमेव गच्छति, तं रुप्पनादिलक्खणं भावयोगो. तं पन रूपादितो अनञ्ञं, ततो एव सङ्खतं, अविपरीतट्ठेन पन ‘‘तथ’’न्ति वुच्चति.</p>
+<p><span class="unit-anchor" id="deva-p837"></span>
+तथताकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p838"></span></p>
+<h2 id="deva-section-3">6. कुसलकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p839"></span>
+अनवज्जभावमत्तेनेव  कुसलन्ति योजना. <strong>तस्मा</strong>ति यस्मा अवज्जरहितं अनवज्जं, अनवज्जभावमत्तेनेव च कुसलं, तस्मा निब्बानं कुसलन्ति.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">2. शून्यता-कथा का वर्णन — समापन</h3>
+<p>जिन धर्मों को अपने विषय पर स्वयं का वश न होने के अर्थ में, दूसरों द्वारा कल्पित किसी स्वामी के अधीन न होने के कारण ‘अनात्म’ कहा जाता है, उसी अनात्मता का स्वरूप <strong>“वश में न रहने का ढंग”</strong> है। यह अनात्मता वस्तुतः सारहीनता ही है; इसलिए उसके एक अंश को दिखाते हुए कहा गया है—<strong>“वास्तव में यह केवल जरा-मरण ही है।”</strong></p>
+<p>यदि ऐसा कहा जाए, तो लक्षणों का परस्पर मिश्रण हो जाएगा। लेकिन यहाँ उन धर्मों के विषय में अभिप्रेत बात ही बताई जा रही है—इसे ऐसे समझना चाहिए। अरूप धर्मों में वश में न रहने का स्वरूप होने के कारण ही अनात्म-लक्षण को संस्कार-स्कन्ध में अन्तर्भूत कहा जाता है।</p>
+<p>इस प्रकार शून्यता-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-3">3. सामञ्ञफल-कथा का वर्णन</h3>
+<p><strong>“प्राप्त धर्म”</strong> से ऊपर पहले कही गई सम्पत्ति या उपलब्धि का अभिप्राय है।</p>
+<p>इस प्रकार सामञ्ञफल-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-4">5. तथता-कथा का वर्णन</h3>
+<p><strong>“रूप आदि का स्वभाव”</strong>—इस कथन से यह मत अस्वीकार किया जाता है कि केवल रूप आदि ही ‘स्वभाव’ हैं। क्योंकि परपक्षी चाहता है कि रूप आदि ‘पर्यापन्न’ न हों। इसलिए कहा गया है—<strong>“वह तथता को भाव कहता है, भाव से संयुक्तता नहीं।”</strong></p>
+<p>यहाँ <strong>“भाव”</strong> का अर्थ केवल धर्म-मात्र, अर्थात् प्रकृति है—जैसे ‘जाति-धर्म’ आदि प्रसंगों में होता है। परपक्षी का मत है कि रूप आदि का रुँधने आदि के रूप में जो स्वभाव है, वही तथता है और असंस्कृत है। इसलिए कहा गया है—<strong>“भाव से संयुक्तता नहीं।”</strong></p>
+<p>जिससे कोई भाव, स्वभाव-धर्म के रूप में किसी धर्म से जुड़कर उसके साथ एकरूप हो जाता है, वही रुँधने आदि के लक्षण वाली ‘भाव-सम्बन्धता’ है। वह रूप आदि से अलग नहीं है और इसी कारण संस्कृत है; लेकिन अविपरीत होने के अर्थ में उसे ‘तथ’ कहा जाता है।</p>
+<p>इस प्रकार तथता-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-5">6. कुशल-कथा का वर्णन</h3>
+<p>यह वाक्य इस प्रकार समझना चाहिए—<strong>केवल अनवद्य होने के कारण ही उसे कुशल कहा जाता है।</strong></p>
+<p><strong>“इसलिए”</strong>—क्योंकि जो दोष से रहित है वही अनवद्य है, और केवल अनवद्य-स्वभाव के कारण कुशल है; इसलिए निर्वाण को भी कुशल कहा जाता है।</p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>शून्यता-कथा में अनात्मता को किसी स्थायी स्वामी के अधीन न होने और सारहीन होने के रूप में समझाया गया है। तथता-कथा रूप आदि के स्वभाव और ‘तथ’ कहे जाने के बीच का भेद स्पष्ट करती है। कुशल-कथा में कुशलता का आधार अनवद्य होना बताया गया है, जिसके कारण निर्वाण को भी कुशल कहने की सम्भावना पर चर्चा होती है।</p>
+<h2 id="section-7">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>अनात्मता:</strong> किसी धर्म का अपने ऊपर स्वतन्त्र वश न होना।</li>
+<li><strong>शून्यता:</strong> स्थायी सार या आत्म-सत्ता का अभाव।</li>
+<li><strong>तथता:</strong> धर्मों का अविपरीत, जैसा है वैसा होने का पक्ष।</li>
+<li><strong>संस्कृत:</strong> कारण-प्रत्ययों से निर्मित।</li>
+<li><strong>अनवद्य:</strong> दोष या निन्दा से रहित।</li>
+<li><strong>कुशल:</strong> नैतिक और मानसिक रूप से प्रशस्त, कल्याणकारी धर्म।</li>
+</ul>
+<h2 id="section-8">दार्शनिक टिप्पणी</h2>
+<p>यहाँ ‘अनात्म’ का अर्थ केवल “कोई आत्मा नहीं” कहना नहीं है। टीका उसे नियंत्रण-अभाव और सारहीनता के विश्लेषण से जोड़ती है। इसी प्रकार ‘तथता’ को किसी अलग स्थायी पदार्थ की तरह नहीं, बल्कि धर्म के अविपरीत होने के अर्थ में समझना चाहिए।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p830">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p830–p839, अर्थात <code>[830,840)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="084-chakshu-rupa-kilesa-prahan.html"><small>← पिछला पाठ</small><span>चक्षु से रूप-दर्शन और क्लेश-प्रहाण</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
