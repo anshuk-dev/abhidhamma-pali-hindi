@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>कथावत्थु-अनुटीका — उपादान-पञ्ञत्ति और पुरुषकारानुयोग · कथावत्थु-अनुटीका — उपादान-पञ्ञत्ति और पुरुषकारानुयोग</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">कथावत्थु-अनुटीका — उपादान-पञ्ञत्ति और पुरुषकारानुयोग</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>कथावत्थु-अनुटीका — उपादान-पञ्ञत्ति और पुरुषकारानुयोग</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-032-kathavatthu-upadapannatta-purisakar-anuyoga.html">संबंधित मूल पाली</a><a href="documents/032-kathavatthu-upadapannatta-purisakar-anuyoga.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">11. गत्यानुयोग-वर्णन का समापन</a></li><li class="toc-h3"><a href="#section-3">12. उपादान-पञ्ञत्तानुयोग-वर्णन</a></li><li class="toc-h3"><a href="#section-4">13. पुरुषकारानुयोग-वर्णन</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-7">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p300"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p300"></span>
+<strong>Indhanupādāno aggi viya indhanena rūpādiupādāno puggalo rūpādinā vinā natthī</strong>ti ettha ayamadhippāyavibhāvanā – yathā na vinā indhanena aggi paññāpīyati, na ca taṃ aññaṃ indhanato sakkā paṭijānituṃ, nāpi anaññaṃ. Yadi hi aññaṃ siyā, na uṇhaṃ indhanaṃ  siyā, atha anaññaṃ, nidahitabbaṃyeva dāhakaṃ siyā, evaṃ na vinā rūpādīhi puggalo paññāpīyati, na ca tehi añño, nāpi anañño sassatucchedabhāvappasaṅgatoti paravādino adhippāyo. Tattha yadi aggindhanopamā lokavohārena vuttā, apaḷittaṃ kaṭṭhādiindhanaṃ nidahitabbañca, paḷittaṃ bhāsuruṇhaṃ aggidāhakañca, tañca ojaṭṭhamakarūpaṃ pabandhavasena pavattaṃ aniccaṃ saṅkhataṃ paṭiccasamuppannaṃ. Yadi evaṃ puggalo rūpādīhi añño anicco ca āpanno, atha paramatthato ca, tasmiṃyeva kaṭṭhādisaññite rūpasaṅkhātapaḷitte yaṃ usumaṃ so aggi taṃsahajātāni tīṇibhūtāni indhanaṃ. Evampi siddhaṃ lakkhaṇabhedato aggindhanānaṃ aññattanti aggi viya indhanato rūpādīhi añño puggalo anicco ca āpajjatīti.</p>
+<p><span class="unit-anchor" id="roman-p301"></span>
+Gatianuyogavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p302"></span></p>
+<h2 id="roman-section-1">12. Upādāpaññattānuyogavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p303"></span>
+Nīlaguṇayogato  nīlo, nīlo eva nīlako, tassa, ayaṃ panassa nīlapaññatti nīlarūpupādānāti āha <strong>‘‘nīlaṃ…pe… paññattī’’</strong>ti. Evaṃ pana pāṭhe ṭhite nīlaṃ upādāya nīloti kathamayaṃ paduddhāroti āha <strong>‘‘nīlaṃ rūpaṃ…pe… ettha yo puṭṭho nīlaṃ upādāya nīlo’’</strong>ti. <strong>Etthā</strong>ti etasmiṃ vacane. <strong>Tadādīsū</strong>ti ‘‘pītaṃ rūpaṃ upādāyā’’tiādikaṃ aṭṭhakathāyaṃ <strong>ādi</strong>-saddena gahitameva tadatthadassanavasena gaṇhāti.</p>
+<p><span class="unit-anchor" id="roman-p304"></span>
+<strong>Vutta</strong>nti ‘‘maggakusalo’’tiādīsu chekaṭṭhaṃ sandhāya vuttaṃ. <strong>Kusalapaññattiṃ</strong> kusalavohāraṃ.</p>
+<p><span class="unit-anchor" id="roman-p305"></span>
+<strong>Pubbapakkhaṃ dassetvā uttaramāhā</strong>ti paravādī pubbapakkhaṃ dassetvā sakavādissa uttaramāha.</p>
+<p><span class="unit-anchor" id="roman-p306"></span>
+‘‘Rūpaṃ rūpavā’’tiādinayappavattaṃ paravādivādaṃ bhindituṃ ‘‘yathā na nigaḷo negaḷiko’’tiādinā  sakavādivādo āraddhoti āha <strong>‘‘yassa rūpaṃ so rūpavāti uttarapakkhe vuttaṃ vacanaṃ uddharitvā’’</strong>ti.</p>
+<p><span class="unit-anchor" id="roman-p307"></span>
+<strong>Viññāṇanissayabhāvūpagamana</strong>nti cakkhuviññāṇassa nissayabhāvūpagamanaṃ. Tayidaṃ visesanaṃ <strong>cakkhussā</strong>ti imināva siddhanti na kataṃ daṭṭhabbaṃ.</p>
+<p><span class="unit-anchor" id="roman-p308"></span>
+Upādāpaññattānuyogavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p309"></span></p>
+<h2 id="roman-section-2">13. Purisakārānuyogavaṇṇanā</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p300"></span>
+<strong>इन्धनुपादानो अग्गि विय इन्धनेन रूपादिउपादानो पुग्गलो रूपादिना विना नत्थी</strong>ति एत्थ अयमधिप्पायविभावना – यथा न विना इन्धनेन अग्गि पञ्ञापीयति, न च तं अञ्ञं इन्धनतो सक्का पटिजानितुं, नापि अनञ्ञं. यदि हि अञ्ञं सिया, न उण्हं इन्धनं  सिया, अथ अनञ्ञं, निदहितब्बंयेव दाहकं सिया, एवं न विना रूपादीहि पुग्गलो पञ्ञापीयति, न च तेहि अञ्ञो, नापि अनञ्ञो सस्सतुच्छेदभावप्पसङ्गतोति परवादिनो अधिप्पायो. तत्थ यदि अग्गिन्धनोपमा लोकवोहारेन वुत्ता, अपळित्तं कट्ठादिइन्धनं निदहितब्बञ्च, पळित्तं भासुरुण्हं अग्गिदाहकञ्च, तञ्च ओजट्ठमकरूपं पबन्धवसेन पवत्तं अनिच्चं सङ्खतं पटिच्चसमुप्पन्नं. यदि एवं पुग्गलो रूपादीहि अञ्ञो अनिच्चो च आपन्नो, अथ परमत्थतो च, तस्मिंयेव कट्ठादिसञ्ञिते रूपसङ्खातपळित्ते यं उसुमं सो अग्गि तंसहजातानि तीणिभूतानि इन्धनं. एवम्पि सिद्धं लक्खणभेदतो अग्गिन्धनानं अञ्ञत्तन्ति अग्गि विय इन्धनतो रूपादीहि अञ्ञो पुग्गलो अनिच्चो च आपज्जतीति.</p>
+<p><span class="unit-anchor" id="deva-p301"></span>
+गतिअनुयोगवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p302"></span></p>
+<h2 id="deva-section-1">12. उपादापञ्ञत्तानुयोगवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p303"></span>
+नीलगुणयोगतो  नीलो, नीलो एव नीलको, तस्स, अयं पनस्स नीलपञ्ञत्ति नीलरूपुपादानाति आह <strong>‘‘नीलं…पे… पञ्ञत्ती’’</strong>ति. एवं पन पाठे ठिते नीलं उपादाय नीलोति कथमयं पदुद्धारोति आह <strong>‘‘नीलं रूपं…पे… एत्थ यो पुट्ठो नीलं उपादाय नीलो’’</strong>ति. <strong>एत्था</strong>ति एतस्मिं वचने. <strong>तदादीसू</strong>ति ‘‘पीतं रूपं उपादाया’’तिआदिकं अट्ठकथायं <strong>आदि</strong>-सद्देन गहितमेव तदत्थदस्सनवसेन गण्हाति.</p>
+<p><span class="unit-anchor" id="deva-p304"></span>
+<strong>वुत्त</strong>न्ति ‘‘मग्गकुसलो’’तिआदीसु छेकट्ठं सन्धाय वुत्तं. <strong>कुसलपञ्ञत्तिं</strong> कुसलवोहारं.</p>
+<p><span class="unit-anchor" id="deva-p305"></span>
+<strong>पुब्बपक्खं दस्सेत्वा उत्तरमाहा</strong>ति परवादी पुब्बपक्खं दस्सेत्वा सकवादिस्स उत्तरमाह.</p>
+<p><span class="unit-anchor" id="deva-p306"></span>
+‘‘रूपं रूपवा’’तिआदिनयप्पवत्तं परवादिवादं भिन्दितुं ‘‘यथा न निगळो नेगळिको’’तिआदिना  सकवादिवादो आरद्धोति आह <strong>‘‘यस्स रूपं सो रूपवाति उत्तरपक्खे वुत्तं वचनं उद्धरित्वा’’</strong>ति.</p>
+<p><span class="unit-anchor" id="deva-p307"></span>
+<strong>विञ्ञाणनिस्सयभावूपगमन</strong>न्ति चक्खुविञ्ञाणस्स निस्सयभावूपगमनं. तयिदं विसेसनं <strong>चक्खुस्सा</strong>ति इमिनाव सिद्धन्ति न कतं दट्ठब्बं.</p>
+<p><span class="unit-anchor" id="deva-p308"></span>
+उपादापञ्ञत्तानुयोगवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p309"></span></p>
+<h2 id="deva-section-2">13. पुरिसकारानुयोगवण्णना</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">11. गत्यानुयोग-वर्णन का समापन</h3>
+<p>“जैसे ईंधन पर निर्भर अग्नि ईंधन के बिना नहीं मानी जा सकती, उसी तरह रूप आदि उपादानों पर निर्भर व्यक्ति रूप आदि के बिना नहीं है”—इस कथन का आशय इस प्रकार समझना चाहिए। ईंधन के बिना अग्नि की कल्पना नहीं की जा सकती; फिर भी अग्नि को ईंधन से पूर्णतः अलग भी नहीं कहा जा सकता और पूर्णतः अभिन्न भी नहीं। यदि अग्नि ईंधन से अलग होती, तो ईंधन गरम न होता; और यदि दोनों अभिन्न होते, तो जलाने वाला ईंधन स्वयं अग्नि ही होता।</p>
+<p>इसी प्रकार व्यक्ति को रूप आदि के बिना नहीं माना जा सकता, पर वह उनसे न तो पूरी तरह अलग है, न पूरी तरह वही है। अन्यथा या तो शाश्वतवाद या उच्छेदवाद का प्रसंग आएगा—परवादी का आशय यही है।</p>
+<p>यदि अग्नि और ईंधन की उपमा केवल लोक-व्यवहार के आधार पर कही गई हो, तो भी इसमें जले बिना पड़ा लकड़ी आदि ईंधन और जलकर प्रकाशमान तथा गरम करने वाली अग्नि अलग-अलग समझी जाती है। दोनों ही अष्टक-रूपों के समूह की निरन्तरता के रूप में प्रवहमान, अनित्य, संस्कृत और प्रतीत्यसमुत्पन्न हैं। इस दृष्टि से व्यक्ति को रूप आदि से अलग और अनित्य मानना पड़ेगा।</p>
+<p>परमार्थ-दृष्टि से देखें तो उसी लकड़ी आदि रूप-समूह में जो उष्णता है, वही अग्नि है; उसके साथ सहजात तीन महाभूत ईंधन कहे जाते हैं। इस प्रकार भी अग्नि और ईंधन के लक्षण अलग सिद्ध होते हैं। इसलिए जैसे अग्नि ईंधन से भिन्न होकर भी उस पर निर्भर है, वैसे ही व्यक्ति रूप आदि से भिन्न और अनित्य सिद्ध होता है।</p>
+<p>इस प्रकार गत्यानुयोग-वर्णन समाप्त हुआ।</p>
+<h3 id="section-3">12. उपादान-पञ्ञत्तानुयोग-वर्णन</h3>
+<p>नीले गुण से सम्बद्ध होने के कारण “नीला” कहा जाता है; “नीला” ही “नीलक” है—उसकी यह नीली पञ्ञत्ति नीले रूप को आधार बनाकर है। इसी अर्थ में “नीला… आदि पञ्ञत्ति” कहा गया है।</p>
+<p>लेकिन यदि पाठ में ऐसा ही क्रम है, तो “रूप को आधार बनाकर नीला” इस पद का उद्धार कैसे किया जाए? इसका उत्तर है: “नीला रूप है… आदि—यहाँ जब पूछा जाता है कि रूप को आधार बनाकर नीला क्या है…”। यहाँ “इस कथन में” का अर्थ इसी वाक्य में है। “उस आदि आदि में” कहने से अट्ठकथा में आए “पीले रूप को आधार बनाकर…” आदि कथन भी, अर्थ स्पष्ट करने के लिए, “आदि” शब्द के अन्तर्गत ग्रहण किए जाते हैं।</p>
+<p>“कहा गया है”—यहाँ “मार्ग में कुशल” आदि प्रयोगों में “कुशल” के अर्थ में, अर्थात् निपुण या दक्ष होने के अर्थ में कहा गया है। “कुशल-पञ्ञत्ति” से कुशल सम्बन्धी लोक-व्यवहार अथवा नामकरण अभिप्रेत है।</p>
+<p>“पहला पक्ष दिखाकर उत्तर कहा”—इसका अर्थ है कि परवादी ने पहले अपना पक्ष प्रस्तुत किया और उसके बाद स्ववादी के उत्तर को सामने रखा।</p>
+<p>परवादी के “रूप ही रूपवान है” आदि तर्क को खण्डित करने के लिए स्ववादी ने “जैसे निगल निगलिक नहीं होता” आदि से अपना प्रतिवाद आरम्भ किया। इसलिए टीका कहती है कि उत्तर-पक्ष में आए “जिसका रूप है, वही रूपवान है” इस कथन को उद्धृत करके आगे की बात समझनी चाहिए।</p>
+<p>“विज्ञान का आश्रय बनने की अवस्था में पहुँचना”—इसका अर्थ है चक्षु-विज्ञान का आश्रय बनना। “चक्षु” शब्द से ही यह विशेषता सिद्ध हो जाती है; इसलिए इसे अलग से दोहराना आवश्यक नहीं समझना चाहिए।</p>
+<p>इस प्रकार उपादान-पञ्ञत्तानुयोग-वर्णन समाप्त हुआ।</p>
+<h3 id="section-4">13. पुरुषकारानुयोग-वर्णन</h3>
+<p>अब पुरुषकारानुयोग का विवेचन आरम्भ होता है।</p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>अंश का पहला भाग व्यक्ति और रूप आदि के सम्बन्ध को अग्नि-ईंधन की उपमा से समझाता है: व्यक्ति अपने आधारों से अलग कोई स्वतंत्र सत्ता नहीं, फिर भी उन्हें मात्र एक ही वस्तु मानना भी ठीक नहीं। इसके बाद नीला, पीला आदि नामों की पञ्ञत्ति और “रूपवान” जैसे व्यवहारिक प्रयोगों की भाषिक-सैद्धान्तिक समीक्षा की जाती है। अन्त में अगला विषय—पुरुषकारानुयोग—आरम्भ होता है।</p>
+<h2 id="section-6">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>उपादान-पञ्ञत्ति:</strong> किसी नाम या संज्ञा का अपने आधारभूत धर्म के सहारे निर्धारित होना।</li>
+<li><strong>पुरुषकार:</strong> किसी कर्म, साधना या परिणाम में प्रयत्न/कर्तृत्व का विचार।</li>
+<li><strong>अष्टक-रूप:</strong> रूप-धर्मों का वह समूह जिसमें चार महाभूत और उनसे सम्बद्ध उपादारूप सम्मिलित माने जाते हैं।</li>
+</ul>
+<h2 id="section-7">दार्शनिक टिप्पणी</h2>
+<p>अग्नि-ईंधन की उपमा व्यक्ति को रूपादि से नितान्त अलग आत्मा सिद्ध करने के लिए नहीं है। इसका प्रयोजन केवल इतना दिखाना है कि आश्रय और आश्रित को न पूर्णतः अभिन्न कहा जा सकता है, न पूर्णतः पृथक। इसी मध्य-सम्बन्ध को समझे बिना पञ्ञत्ति और परमार्थ-धर्म के बीच का भेद अस्पष्ट हो जाता है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p300">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p300–p309, अर्थात <code>[300,310)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="031-kathavatthu-pannattanuyoga-gatianuyoga.html"><small>← पिछला पाठ</small><span>कथावत्थु-अनुटीका — पञ्ञत्तानुयोग और गत्यानुयोग</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
