@@ -95,9 +95,6 @@
     else root.dataset[attribute] = select.value;
     save(key, select.value);
     syncAppearance();
-    save('abhidhamma-reader-width', parallel ? 'full' : 'small');
-    save('abhidhamma-custom-width', '90');
-    applyWidth(parallel ? 'full' : 'small');
   });
 
   // Reading size: shared across books, applied to the reading column only.
@@ -131,6 +128,9 @@
     size = null;
     setSize();
     syncAppearance();
+    save('abhidhamma-reader-width', parallel ? 'full' : 'small');
+    save('abhidhamma-custom-width', '90');
+    applyWidth(parallel ? 'full' : 'small');
   });
 
   // The preferences panel closes with Escape or a click elsewhere.
