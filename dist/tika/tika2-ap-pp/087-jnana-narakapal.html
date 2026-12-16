@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika2-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>ज्ञान और नरकपाल · ज्ञान और नरकपाल</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">ज्ञान और नरकपाल</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>ज्ञान और नरकपाल</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-087-jnana-narakapal.html">संबंधित मूल पाली</a><a href="documents/087-jnana-narakapal.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">बीसवाँ वर्ग</a></li><li class="toc-h3"><a href="#section-3">2. ज्ञान-कथा का वर्णन</a></li><li class="toc-h3"><a href="#section-4">3. नरकपाल-कथा का वर्णन</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-7">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika2-ap-pp#p850"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p850"></span></p>
+<h2 id="roman-section-1">20. Vīsatimavaggo</h2>
+<p><span class="unit-anchor" id="roman-p851"></span></p>
+<h2 id="roman-section-2">2. Ñāṇakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p852"></span>
+Kāmaṃ pubbabhāgepi attheva dukkhapariññā, atthasādhikā pana sā maggakkhaṇikā evāti ukkaṃsagataṃ dukkhapariññaṃ sandhāya avadhārento āha <strong>‘‘dukkhaṃ…pe… maggañāṇameva dīpetī’’</strong>ti. Taṃ pana avadhāraṇaṃ na ñāṇantaranivattanaṃ, atha kho ñāṇantarassa yathādhigatakiccanivattanaṃ daṭṭhabbaṃ. Tenāha <strong>‘‘na tasseva ñāṇabhāva’’</strong>ntiādi.</p>
+<p><span class="unit-anchor" id="roman-p853"></span>
+Ñāṇakathāvaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p854"></span></p>
+<h2 id="roman-section-3">3. Nirayapālakathāvaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p855"></span>
+Nerayike  niraye pālenti, tato niggantuṃ appadānavasena rakkhantīti <strong>nirayapālā</strong>. Nirayapālatāya vā nerayikānaṃ narakadukkhena pariyonaddhāya alaṃ samatthāti <strong>nirayapālā</strong>. Kiṃ panete nirayapālā nerayikā, udāhu anerayikāti. Kiñcettha – yadi tāva nerayikā, nirayasaṃvattaniyena kammena nibbattāti sayampi nirayadukkhaṃ paccanubhaveyyuṃ, tathā sati aññesaṃ nerayikānaṃ yātanāya asamatthā siyuṃ, ‘‘ime nerayikā, ime nirayapālā’’ti vavatthānañca na siyā. Ye ca ye yātenti, tehi samānarūpabalappamāṇehi itaresaṃ bhayasantāsā na  siyuṃ. Atha anerayikā, tesaṃ tattha kathaṃ sambhavoti? Vuccate – anerayikā nirayapālā anirayagatisaṃvattaniyakammanibbattā. Nirayūpapattisaṃvattaniyakammato hi aññeneva kammunā te nibbattanti rakkhasajātikattā. Tathā hi vadanti –</p>
+<p><span class="unit-anchor" id="roman-p856"></span></p>
+<blockquote>
+<p>‘‘Kodhanā kurūrakammantā, pāpābhirucino tathā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p857"></span></p>
+<blockquote>
+<p>Dukkhitesu ca nandanti, jāyanti yamarakkhasā’’ti.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p858"></span>
+Tattha yadeke vadanti ‘‘yātanādukkhassa appaṭisaṃvedanato, aññathā puna aññamaññaṃ yāteyyu’’nti ca evamādi, tayidaṃ ākāsaromaṭṭhanaṃ nirayapālānaṃ nerayikabhāvasseva abhāvato. Ye pana vadeyyuṃ – yadipi anerayikā nirayapālā, ayomayāya pana ādittāya sampajjalitāya sajotibhūtāya nirayabhūmiyā parivattamānā kathaṃ nāma dukkhaṃ nānubhavantīti? Kammānubhāvato. Yathā hi iddhimanto cetovasippattā mahāmoggallānādayo nerayike anukampantā iddhibalena nirayabhūmiṃ upagatā tattha dāhadukkhena na bādhīyanti, evaṃ sampadamidaṃ daṭṭhabbaṃ.</p>
+<p><span class="unit-anchor" id="roman-p859"></span>
+Taṃ iddhivisayassa acinteyyabhāvatoti ce? Idampi taṃsamānaṃ kammavipākassa acinteyyabhāvato. Tathārūpena hi kammunā te nibbattā yathā nirayadukkhena abādhitā eva hutvā nerayike yātenti, na cettakena bāhiravisayābhāvo vijjati iṭṭhāniṭṭhatāya paccekaṃ dvārapurisesu vibhattasabhāvattā. Tathā hi ekaccassa dvārassa purisassa iṭṭhaṃ  ekaccassa aniṭṭhaṃ, ekaccassa ca aniṭṭhaṃ ekaccassa iṭṭhaṃ hoti. Evañca katvā yadeke vadanti ‘‘natthi kammavasena tejasā parūpatāpana’’ntiādi, tadapāhataṃ hoti. Yaṃ pana vadanti ‘‘anerayikānaṃ tesaṃ kathaṃ tattha sambhavo’’ti nerayikānaṃ yātakabhāvato. Nerayikasattayātanāyoggañhi attabhāvaṃ nibbattentaṃ kammaṃ tādisanikantivināmitaṃ nirayaṭṭhāneyeva nibbatteti. Te ca nerayikehi adhikatarabalārohapariṇāhā ativiya bhayānakasantāsakurūratarapayogā ca honti. Eteneva tattha kākasunakhādīnampi nibbatti saṃvaṇṇitāti daṭṭhabbaṃ.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p850"></span></p>
+<h2 id="deva-section-1">20. वीसतिमवग्गो</h2>
+<p><span class="unit-anchor" id="deva-p851"></span></p>
+<h2 id="deva-section-2">2. ञाणकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p852"></span>
+कामं पुब्बभागेपि अत्थेव दुक्खपरिञ्ञा, अत्थसाधिका पन सा मग्गक्खणिका एवाति उक्कंसगतं दुक्खपरिञ्ञं सन्धाय अवधारेन्तो आह <strong>‘‘दुक्खं…पे… मग्गञाणमेव दीपेती’’</strong>ति. तं पन अवधारणं न ञाणन्तरनिवत्तनं, अथ खो ञाणन्तरस्स यथाधिगतकिच्चनिवत्तनं दट्ठब्बं. तेनाह <strong>‘‘न तस्सेव ञाणभाव’’</strong>न्तिआदि.</p>
+<p><span class="unit-anchor" id="deva-p853"></span>
+ञाणकथावण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p854"></span></p>
+<h2 id="deva-section-3">3. निरयपालकथावण्णना</h2>
+<p><span class="unit-anchor" id="deva-p855"></span>
+नेरयिके  निरये पालेन्ति, ततो निग्गन्तुं अप्पदानवसेन रक्खन्तीति <strong>निरयपाला</strong>. निरयपालताय वा नेरयिकानं नरकदुक्खेन परियोनद्धाय अलं समत्थाति <strong>निरयपाला</strong>. किं पनेते निरयपाला नेरयिका, उदाहु अनेरयिकाति. किञ्चेत्थ – यदि ताव नेरयिका, निरयसंवत्तनियेन कम्मेन निब्बत्ताति सयम्पि निरयदुक्खं पच्चनुभवेय्युं, तथा सति अञ्ञेसं नेरयिकानं यातनाय असमत्था सियुं, ‘‘इमे नेरयिका, इमे निरयपाला’’ति ववत्थानञ्च न सिया. ये च ये यातेन्ति, तेहि समानरूपबलप्पमाणेहि इतरेसं भयसन्तासा न  सियुं. अथ अनेरयिका, तेसं तत्थ कथं सम्भवोति? वुच्चते – अनेरयिका निरयपाला अनिरयगतिसंवत्तनियकम्मनिब्बत्ता. निरयूपपत्तिसंवत्तनियकम्मतो हि अञ्ञेनेव कम्मुना ते निब्बत्तन्ति रक्खसजातिकत्ता. तथा हि वदन्ति –</p>
+<p><span class="unit-anchor" id="deva-p856"></span></p>
+<blockquote>
+<p>‘‘कोधना कुरूरकम्मन्ता, पापाभिरुचिनो तथा;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p857"></span></p>
+<blockquote>
+<p>दुक्खितेसु च नन्दन्ति, जायन्ति यमरक्खसा’’ति.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p858"></span>
+तत्थ यदेके वदन्ति ‘‘यातनादुक्खस्स अप्पटिसंवेदनतो, अञ्ञथा पुन अञ्ञमञ्ञं यातेय्यु’’न्ति च एवमादि, तयिदं आकासरोमट्ठनं निरयपालानं नेरयिकभावस्सेव अभावतो. ये पन वदेय्युं – यदिपि अनेरयिका निरयपाला, अयोमयाय पन आदित्ताय सम्पज्जलिताय सजोतिभूताय निरयभूमिया परिवत्तमाना कथं नाम दुक्खं नानुभवन्तीति? कम्मानुभावतो. यथा हि इद्धिमन्तो चेतोवसिप्पत्ता महामोग्गल्लानादयो नेरयिके अनुकम्पन्ता इद्धिबलेन निरयभूमिं उपगता तत्थ दाहदुक्खेन न बाधीयन्ति, एवं सम्पदमिदं दट्ठब्बं.</p>
+<p><span class="unit-anchor" id="deva-p859"></span>
+तं इद्धिविसयस्स अचिन्तेय्यभावतोति चे? इदम्पि तंसमानं कम्मविपाकस्स अचिन्तेय्यभावतो. तथारूपेन हि कम्मुना ते निब्बत्ता यथा निरयदुक्खेन अबाधिता एव हुत्वा नेरयिके यातेन्ति, न चेत्तकेन बाहिरविसयाभावो विज्जति इट्ठानिट्ठताय पच्चेकं द्वारपुरिसेसु विभत्तसभावत्ता. तथा हि एकच्चस्स द्वारस्स पुरिसस्स इट्ठं  एकच्चस्स अनिट्ठं, एकच्चस्स च अनिट्ठं एकच्चस्स इट्ठं होति. एवञ्च कत्वा यदेके वदन्ति ‘‘नत्थि कम्मवसेन तेजसा परूपतापन’’न्तिआदि, तदपाहतं होति. यं पन वदन्ति ‘‘अनेरयिकानं तेसं कथं तत्थ सम्भवो’’ति नेरयिकानं यातकभावतो. नेरयिकसत्तयातनायोग्गञ्हि अत्तभावं निब्बत्तेन्तं कम्मं तादिसनिकन्तिविनामितं निरयट्ठानेयेव निब्बत्तेति. ते च नेरयिकेहि अधिकतरबलारोहपरिणाहा अतिविय भयानकसन्तासकुरूरतरपयोगा च होन्ति. एतेनेव तत्थ काकसुनखादीनम्पि निब्बत्ति संवण्णिताति दट्ठब्बं.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h2 id="section-2">बीसवाँ वर्ग</h2>
+<h3 id="section-3">2. ज्ञान-कथा का वर्णन</h3>
+<p>यद्यपि प्रारम्भिक चरण में भी दुःख की परिज्ञा होती है, फिर भी दुःख को वास्तव में निर्णायक रूप से समझने वाली परिज्ञा मार्ग-क्षण में ही होती है। इसी उत्कर्षपूर्ण दुःख-परिज्ञा को ध्यान में रखकर कहा गया है—<strong>“दुःख... केवल मार्ग-ज्ञान को ही प्रकाशित करता है।”</strong></p>
+<p>इस निषेध का अर्थ यह नहीं कि दूसरे ज्ञान को पूरी तरह निरस्त कर दिया जाए; बल्कि यह समझना चाहिए कि दूसरे ज्ञान का वही कार्य समाप्त होता है जो उसके अपने क्षेत्र में निर्धारित है। इसलिए कहा गया है—<strong>“वह केवल उसी का ज्ञान होना नहीं है।”</strong></p>
+<p>इस प्रकार ज्ञान-कथा का वर्णन समाप्त हुआ।</p>
+<h3 id="section-4">3. नरकपाल-कथा का वर्णन</h3>
+<p>जो नरक में जन्मे प्राणियों को वहाँ से निकलने का अवसर न देकर रोकते हैं, वे <strong>नरकपाल</strong> कहलाते हैं। अथवा नरक-दुःख से घिरे प्राणियों को रोकने में समर्थ होने के कारण भी उन्हें नरकपाल कहा जाता है।</p>
+<p>प्रश्न है—क्या ये नरकपाल स्वयं नरकवासी हैं, या नरकवासी नहीं हैं? यदि वे नरकवासी हों, तो नरक में जन्म कराने वाले कर्म से उत्पन्न होकर स्वयं भी नरक-दुःख भोगेंगे। तब वे दूसरे नरकवासियों को यातना देने में समर्थ नहीं होंगे, और यह भेद भी नहीं किया जा सकेगा कि “ये नरकवासी हैं और ये नरकपाल।” जो दूसरों को यातना देते हैं, वे उन्हीं के समान रूप, शक्ति और आकार वाले हों, तो दूसरों में भय और आतंक भी उत्पन्न नहीं होगा।</p>
+<p>यदि वे नरकवासी नहीं हैं, तो वहाँ उनका उत्पन्न होना कैसे सम्भव है? उत्तर है—नरकपाल नरकवासी नहीं होते; वे ऐसे कर्म से उत्पन्न होते हैं जो नरक-गति में जन्म कराने वाला नहीं है। नरक में जन्म कराने वाले कर्म से भिन्न कर्म के कारण वे राक्षस-योनि के प्राणी बनकर उत्पन्न होते हैं। इसी कारण कहा गया है—</p>
+<blockquote>
+<p>“क्रोधी, क्रूर कर्म करने वाले,
+पाप में रुचि रखने वाले;
+दुःखियों में भी आनन्द मानने वाले,
+यम-राक्षस के रूप में जन्म लेते हैं।”</p>
+</blockquote>
+<p>कुछ लोग कहते हैं कि यदि वे यातना के दुःख को अनुभव नहीं करते, तो वे फिर एक-दूसरे को ही यातना देने लगते—ऐसी बातें नरकपालों के नरकवासी होने के अभाव को नहीं समझने से उत्पन्न होती हैं।</p>
+<p>दूसरे पूछ सकते हैं—यदि नरकपाल नरकवासी नहीं हैं, तो लोहे से बनी, जलती हुई और अग्नि से प्रज्वलित नरक-भूमि में घूमते हुए उन्हें दुःख क्यों नहीं होता? इसका उत्तर है—कर्म के प्रभाव के कारण। जैसे ऋद्धि-सामर्थ्य और चित्त-वशिता प्राप्त महामोग्गल्लान आदि ऋद्धिमान नरकवासियों पर करुणा करके ऋद्धि से नरक-भूमि में जाते हैं, फिर भी वहाँ की जलन से पीड़ित नहीं होते, वैसे ही इस प्रसंग को समझना चाहिए।</p>
+<p>यदि कहा जाए कि यह तो ऋद्धि के विषय की अचिन्तनीयता के कारण है, तो उत्तर होगा कि यही बात कर्म-विपाक की अचिन्तनीयता के कारण यहाँ भी लागू होती है। वे ऐसे कर्म से उत्पन्न हुए हैं कि नरक-दुःख से अप्रभावित रहते हुए ही नरकवासियों को यातना दे सकें। इससे बाहरी विषय का अस्तित्व नष्ट नहीं होता, क्योंकि प्रत्येक द्वार और उसके रक्षक में इष्ट-अनिष्ट का अनुभव अलग-अलग स्वभाव से विभक्त है। एक व्यक्ति को किसी द्वार का विषय प्रिय लग सकता है, दूसरे को अप्रिय; और किसी दूसरे विषय के बारे में स्थिति उलटी हो सकती है।</p>
+<p>इसी आधार पर यह कहना भी निरस्त हो जाता है कि कर्म के कारण तेज द्वारा दूसरों को पीड़ा पहुँचाना सम्भव नहीं। प्रश्न कि “नरकवासी न होने पर भी वे वहाँ कैसे उत्पन्न होते हैं?” का उत्तर यह है कि नरकवासियों को यातना देने योग्य शरीर उत्पन्न करने वाला कर्म, ऐसी प्रबल आसक्ति से प्रेरित होकर, उन्हें नरक-स्थान में ही उत्पन्न करता है। वे नरकवासियों से अधिक बलवान, बड़े शरीर वाले और अत्यन्त भयावह, आतंककारी तथा क्रूर व्यवहार करने वाले होते हैं। इसी कारण वहाँ कौए, कुत्ते आदि के उत्पन्न होने की भी व्याख्या की गई है।</p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>ज्ञान-कथा में प्रारम्भिक और मार्ग-क्षण की दुःख-परिज्ञा का अन्तर बताया गया है। नरकपालों को नरकवासी न मानते हुए उन्हें राक्षस-योनि के कर्म से उत्पन्न बताया गया है। कर्म-विपाक की अचिन्तनीयता के कारण वे नरक-भूमि में रहकर भी उसके दुःख से अप्रभावित हो सकते हैं, जबकि नरकवासी उनके द्वारा दी गई यातना भोगते हैं।</p>
+<h2 id="section-6">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>परिज्ञा:</strong> किसी धर्म को उसके स्वरूप, कारण और परिणाम सहित पूर्णतः जानना।</li>
+<li><strong>मार्ग-क्षण:</strong> आर्य मार्ग के उदय का निर्णायक चित्त-क्षण।</li>
+<li><strong>नरकपाल:</strong> नरकवासियों को रोकने और यातना देने वाले राक्षस-प्राणी।</li>
+<li><strong>कर्म-विपाक:</strong> कर्म का परिपक्व होकर अनुभव-फल देना।</li>
+<li><strong>ऋद्धि:</strong> असाधारण मानसिक या आध्यात्मिक सामर्थ्य।</li>
+</ul>
+<h2 id="section-7">दार्शनिक टिप्पणी</h2>
+<p>नरकपालों की व्याख्या में टीका बाहरी नरक-भूमि और उसे अनुभव करने वाले प्राणियों के कर्म-विभेद को अलग रखती है। एक ही स्थान का होना सबके लिए एक जैसा सुख-दुःख अनुभव होना आवश्यक नहीं बनाता; अनुभव कर्म और इन्द्रिय-द्वारों के अनुसार विभक्त होता है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika2-ap-pp#p850">tipitaka.app — पञ्चप्रकरण-अनुटीका</a>। स्रोत-सीमा: p850–p859, अर्थात <code>[850,860)</code>। स्रोत SHA-256: <code>1144bcb2b8480040f3be4e28e258aaf74e8b1a2ecc4af2662f604bf592f507eb</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="086-accantaniyama-indriya.html"><small>← पिछला पाठ</small><span>अत्यन्त-नियम और इन्द्रिय</span></a><a class="up" href="index.html">पञ्चप्रकरण-अनुटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
