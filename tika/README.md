@@ -7,7 +7,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
 | 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
-| 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 46 |
+| 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 47 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
@@ -506,7 +506,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-anuṭīkā
 
-अगला स्रोत p450; शेष अनुवाद जारी।
+अगला स्रोत p460; शेष अनुवाद जारी।
 
 1. [20 गाथाओं की व्याख्या का आरम्भ](hindi/tika2-ap-dhs/001-visatigatha-vannana-arambha.md) — p0–p8।
 2. [करुणा, प्रज्ञा और बुद्ध-देशना की विशिष्टता](hindi/tika2-ap-dhs/002-visatigatha-vannana-karuna-panna.md) — p9–p15।
@@ -554,3 +554,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 44. [अकुशल धर्म और निद्देस-वारा](hindi/tika2-ap-dhs/044-akusala-dhamma-niddesa.md) — p420–p429।
 45. [अकुशल चित्त के 9वें से 12वें प्रकार](hindi/tika2-ap-dhs/045-akusala-citta-navama-dvadasha.md) — p430–p439।
 46. [अकुशल का समापन और अहेतुक-कुशल-विपाक](hindi/tika2-ap-dhs/046-akusala-abyakata-ahetuka.md) — p440–p449।
+47. [अहेतुक-विपाक और 8 महाविपाक चित्त](hindi/tika2-ap-dhs/047-ahetuka-mahavipaka-vipakoddhara.md) — p450–p459।
