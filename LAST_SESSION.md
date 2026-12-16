@@ -1,5 +1,5 @@
-# Current checkpoint — 17 December 2026 (Pañcapakaraṇa Anuṭīkā batch 119)
-- Latest batch `tika2-ap-pp [1370,1380)` is complete; next boundary is `[1380,1390)`. Coverage: 682 Hindi files / 6,532 source positions; 18,044 remain.
+# Current checkpoint — 17 December 2026 (Pañcapakaraṇa Anuṭīkā batch 120)
+- Latest batch `tika2-ap-pp [1380,1390)` is complete; next boundary is `[1390,1400)`. Coverage: 683 Hindi files / 6,542 source positions; 18,034 remain.
 - Full build और 9 Worker tests passed. GitHub content/build commit `01e1036f`; Cloudflare Worker version `219ba139-cb8f-402b-bd97-12ba91ef69b7` live.
 - Tika translation goal is ACTIVE. Continue from the next safe boundary; do not redo completed files. No new automation, repo or Site.
 - All 9 original Markdown collections remain saved and immutable: 24,576 source positions.
