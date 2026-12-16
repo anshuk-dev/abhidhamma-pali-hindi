@@ -6,7 +6,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | --- | --- | --- | --- | --- |
 | 1 | Dhammasaṅgaṇī-mūlaṭīkā | [सहेजा गया](pali/01-tika-ap-dhs.md) | 722 | 101 |
 | 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
-| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 122 |
+| 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 123 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 0 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
@@ -344,7 +344,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Pañcapakaraṇa-mūlaṭīkā
 
-अगला स्रोत p1195; शेष अनुवाद जारी।
+अगला स्रोत p1200; शेष अनुवाद जारी।
 
 1. [ग्रन्थारम्भ: मारों का भञ्जन और धातुकथा नाम का आशय](hindi/tika-ap-pp/001-dhatukatha-gantharambha.md) — p0–p7।
 2. [मातिका: वर्गीकरण के नय और उनके प्रवेश-द्वार](hindi/tika-ap-pp/002-dhatukatha-matika-nayamukha.md) — p8–p20।
@@ -449,22 +449,23 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 101. [अनुसय-यमक का महावार और सानुसय-वार](hindi/tika-ap-pp/101-anusaya-mahavara-sanusaya.md) — p980–p989।
 102. [सानुसय, प्रहाण और प्रहीण-वार](hindi/tika-ap-pp/102-anusaya-pajahana-pahina.md) — p990–p999।
 103. [धातु-वार का समापन और चित्त-यमक का आरम्भ](hindi/tika-ap-pp/103-dhatu-anusaya-citta-yamaka.md) — p1000–p1009।
-104. [Citta-yamaka-dhamma-yamaka-arambha](hindi/tika-ap-pp/104-citta-yamaka-dhamma-yamaka-arambha.md) — p1010–p1019।
-105. [Dhamma-yamaka-indriya-yamaka-arambha](hindi/tika-ap-pp/105-dhamma-yamaka-indriya-yamaka-arambha.md) — p1020–p1029।
-106. [Indriya-yamaka-uddesa-pavatti](hindi/tika-ap-pp/106-indriya-yamaka-uddesa-pavatti.md) — p1030–p1039।
-107. [Indriya-yamaka-atita-anagata](hindi/tika-ap-pp/107-indriya-yamaka-atita-anagata.md) — p1040–p1049।
-108. [Indriya-parinna-patthana-arambha](hindi/tika-ap-pp/108-indriya-parinna-patthana-arambha.md) — p1050–p1059।
-109. [Patthana-gatharambha-paccaya-nama](hindi/tika-ap-pp/109-patthana-gatharambha-paccaya-nama.md) — p1060–p1069।
-110. [Paccaya-vibhaga-anantara-sahajata](hindi/tika-ap-pp/110-paccaya-vibhaga-anantara-sahajata.md) — p1070–p1079।
-111. [Paccaya-upasevana-ahara-jhana](hindi/tika-ap-pp/111-paccaya-upasevana-ahara-jhana.md) — p1080–p1089।
-112. [Sampayutta-vippayutta-atthi-natthi](hindi/tika-ap-pp/112-sampayutta-vippayutta-atthi-natthi.md) — p1090–p1099।
-113. [Hetu-paccaya-niddesa-sukshma](hindi/tika-ap-pp/113-hetu-paccaya-niddesa-sukshma.md) — p1100–p1109।
-114. [Arammana-adhipati-paccaya](hindi/tika-ap-pp/114-arammana-adhipati-paccaya.md) — p1110–p1119।
-115. [Adhipati-anantara-sahajata](hindi/tika-ap-pp/115-adhipati-anantara-sahajata.md) — p1120–p1129।
-116. [Nissaya-upanissaya-paccaya](hindi/tika-ap-pp/116-nissaya-upanissaya-paccaya.md) — p1130–p1139।
-117. [Upanissaya-purejata](hindi/tika-ap-pp/117-upanissaya-purejata.md) — p1140–p1149।
-118. [Pacchajata-asevana-kamma](hindi/tika-ap-pp/118-pacchajata-asevana-kamma.md) — p1150–p1159।
-119. [Vipaka-ahara-indriya](hindi/tika-ap-pp/119-vipaka-ahara-indriya.md) — p1160–p1169।
-120. [Jhana-magga-vippayutta](hindi/tika-ap-pp/120-jhana-magga-vippayutta.md) — p1170–p1179।
-121. [Vippayutta-atthi-natthi-vigata](hindi/tika-ap-pp/121-vippayutta-atthi-natthi-vigata.md) — p1180–p1189।
+104. [चित्त-यमक का समापन और धम्म-यमक का आरम्भ](hindi/tika-ap-pp/104-citta-yamaka-dhamma-yamaka-arambha.md) — p1010–p1019।
+105. [धम्म-यमक का समापन और इन्द्रिय-यमक का आरम्भ](hindi/tika-ap-pp/105-dhamma-yamaka-indriya-yamaka-arambha.md) — p1020–p1029।
+106. [इन्द्रिय-यमक: उद्देस और प्रवृत्ति-वार](hindi/tika-ap-pp/106-indriya-yamaka-uddesa-pavatti.md) — p1030–p1039।
+107. [इन्द्रिय-यमक: अतीत और अनागत काल-विभाग](hindi/tika-ap-pp/107-indriya-yamaka-atita-anagata.md) — p1040–p1049।
+108. [इन्द्रिय-यमक का समापन और पट्ठान-मूलटीका का आरम्भ](hindi/tika-ap-pp/108-indriya-parinna-patthana-arambha.md) — p1050–p1059।
+109. [ग्रन्थारम्भ और प्रत्यय-नाम का अर्थ](hindi/tika-ap-pp/109-patthana-gatharambha-paccaya-nama.md) — p1060–p1069।
+110. [प्रत्ययों का विभाजन, अनन्तर और सहजात](hindi/tika-ap-pp/110-paccaya-vibhaga-anantara-sahajata.md) — p1070–p1079।
+111. [उपनिस्सय, आहार, इन्द्रिय और झान-प्रत्यय](hindi/tika-ap-pp/111-paccaya-upasevana-ahara-jhana.md) — p1080–p1089।
+112. [सम्पयुक्त, विप्पयुक्त, अत्थि और नत्थि-प्रत्यय](hindi/tika-ap-pp/112-sampayutta-vippayutta-atthi-natthi.md) — p1090–p1099।
+113. [हेतु-प्रत्यय-निद्देस की सूक्ष्म व्याख्या](hindi/tika-ap-pp/113-hetu-paccaya-niddesa-sukshma.md) — p1100–p1109।
+114. [आलम्बन-प्रत्यय और अधिपति-प्रत्यय](hindi/tika-ap-pp/114-arammana-adhipati-paccaya.md) — p1110–p1119।
+115. [अधिपति, अनन्तर और सहजात-प्रत्यय](hindi/tika-ap-pp/115-adhipati-anantara-sahajata.md) — p1120–p1129।
+116. [निस्सय और उपनिस्सय-प्रत्यय](hindi/tika-ap-pp/116-nissaya-upanissaya-paccaya.md) — p1130–p1139।
+117. [उपनिस्सय और पुरेजात-प्रत्यय](hindi/tika-ap-pp/117-upanissaya-purejata.md) — p1140–p1149।
+118. [पश्चाजात, आसेवन और कर्म-प्रत्यय](hindi/tika-ap-pp/118-pacchajata-asevana-kamma.md) — p1150–p1159।
+119. [विपाक, आहार और इन्द्रिय-प्रत्यय](hindi/tika-ap-pp/119-vipaka-ahara-indriya.md) — p1160–p1169।
+120. [झान, मग्ग और विप्पयुक्त-प्रत्यय](hindi/tika-ap-pp/120-jhana-magga-vippayutta.md) — p1170–p1179।
+121. [विप्पयुक्त, अत्थि, नत्थि और विगत-प्रत्यय](hindi/tika-ap-pp/121-vippayutta-atthi-natthi-vigata.md) — p1180–p1189।
 122. [प्रत्यय-निर्देश के विविध निर्णय](hindi/tika-ap-pp/122-paccayaniddesa-pakinnaka-vinicchaya.md) — p1190–p1194।
+123. [प्रत्ययों का मेल, भेद और उत्पादक कार्य](hindi/tika-ap-pp/123-paccaya-sabhagata-janaka.md) — p1195–p1199।

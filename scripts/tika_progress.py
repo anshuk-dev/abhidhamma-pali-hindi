@@ -20,6 +20,7 @@ def register(key, file, start, end, title, following):
     serial = src.stem.split('-', 1)[0]
     if serial.isdigit():
         title = re.sub(r'^\s*' + str(int(serial)) + r'\.\s+', '', title)
+    assert re.search(r'[\u0900-\u097F]', title), 'Reader title must be Hindi, not a Roman filename slug'
     assert start == book['translated_to'] < end <= book['source_total']
     text = src.read_text().translate(str.maketrans('०१२३४५६७८९', '0123456789'))
     src.write_text(text)
