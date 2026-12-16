@@ -453,7 +453,7 @@ main > .start-reading { margin: 0 0 2.5rem; }
   .parallel-pane { max-height: 80vh; max-height: 80dvh; overflow-y: auto; scrollbar-gutter: stable; }
   .parallel-pane-head { position: sticky; top: -2rem; z-index: 1; padding-block: .7rem; background: inherit; }
 }
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .parallel-reader { grid-template-columns: 1fr; }
   .parallel-pane { max-height: 65vh; max-height: 65dvh; overflow-y: auto; }
 }
