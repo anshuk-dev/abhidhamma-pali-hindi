@@ -506,7 +506,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Dhammasaṅgaṇī-anuṭīkā
 
-धम्मसंगणी-अनुटीका का अनुवाद जारी है; अभी p0–p119 तक `[0,120)` उपलब्ध है।
+धम्मसंगणी-अनुटीका का अनुवाद जारी है; अभी p0–p129 तक `[0,130)` उपलब्ध है।
 
 1. [20 गाथाओं की व्याख्या का आरम्भ](hindi/tika2-ap-dhs/001-visatigatha-vannana-arambha.md) — p0–p8।
 2. [करुणा, प्रज्ञा और बुद्ध-देशना की विशिष्टता](hindi/tika2-ap-dhs/002-visatigatha-vannana-karuna-panna.md) — p9–p15।
@@ -521,3 +521,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 11. [कुशल-तिक का क्रम और देशना-हार](hindi/tika2-ap-dhs/011-kusala-tika-kram-desanaharo.md) — p90–p99।
 12. [हार-पद्धति: पदट्ठान से शोधना तक](hindi/tika2-ap-dhs/012-hara-paddhati-padatthana-lakkhana.md) — p100–p109।
 13. [अधिट्ठान से शासन-प्रतिष्ठान तक](hindi/tika2-ap-dhs/013-aditthana-parikkhara-samaaropana.md) — p110–p119।
+14. [वेदना, विपाक, उपादान और ध्यान-भेद](hindi/tika2-ap-dhs/014-vedana-vipaka-upadana-jhana.md) — p120–p129।
