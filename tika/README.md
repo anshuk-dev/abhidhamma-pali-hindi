@@ -8,7 +8,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 2 | Vibhaṅga-mūlaṭīkā एवं Vibhaṅga-anuṭīkā | [सहेजा गया](pali/02-tika-ap-vbh.md) | 2219 | 211 |
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
-| 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 0 |
+| 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 1 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 0 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
@@ -582,3 +582,9 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 72. [अट्ठकथा-कण्ड — मार्ग-आलम्बन और चित्तपर्याय](hindi/tika2-ap-dhs/072-atthakatha-kanda-magga-arammana-cetopariya.md) — p700–p709।
 73. [अट्ठकथा-कण्ड — दुक-अर्थ और नीवरण-विनिश्चय](hindi/tika2-ap-dhs/073-atthakatha-kanda-duka-nivarana-vinicchaya.md) — p710–p719।
 74. [अट्ठकथा-कण्ड — क्लेश-सह-उत्पत्ति और समापन](hindi/tika2-ap-dhs/074-atthakatha-kanda-kilesa-sahuppada-samapti.md) — p720–p724।
+
+### Pañcapakaraṇa-anuṭīkā
+
+अगला स्रोत p10; शेष अनुवाद जारी।
+
+1. [धातुकथा-अनुटीका — ग्रन्थारम्भ](hindi/tika2-ap-pp/001-dhatukatha-gandharambha.md) — p0–p9।
