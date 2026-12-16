@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-ap-pp" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>अनुसय-यमक का महावार और सानुसय-वार · अनुसय-यमक का महावार और सानुसय-वार</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=16&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=4bbb13ee8fbb"><script src="reader.js?v=74ec34a4c118" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">अनुसय-यमक का महावार और सानुसय-वार</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>अनुसय-यमक का महावार और सानुसय-वार</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-101-anusaya-mahavara-sanusaya.html">संबंधित मूल पाली</a><a href="documents/101-anusaya-mahavara-sanusaya.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">महावार</a></li><li class="toc-h3"><a href="#section-3">1. अनुसय-वार की व्याख्या</a></li><li class="toc-h3"><a href="#section-4">2. सानुसय-वार की व्याख्या</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-7">दार्शनिक टिप्पणी</a></li></ol></details><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>इसी कारण कहा गया है—“जहाँ कामरागानुसय अनुसय करता है, वहाँ प्रतिघानुसय भी अनुसय करता है?”—“नहीं।” अट्ठकथा में दो वेदनाओं और प्रिय विषय में दौर्मनस्य की उत्पत्ति बताकर कहा गया है—“वह केवल दौर्मनस्य है, प्रतिघानुसय नहीं।” इसका अर्थ है कि वहाँ प्रतिघानुसय का अस्तित्व नहीं; यह आशंका नहीं कि दौर्मनस्य स्वयं प्रतिघानुसय है।</p>
+<p>इसी प्रकार दुःख आदि में उत्पन्न दृष्ट्यनुसय से सहजात लोभ को कामरागानुसय नहीं समझना चाहिए।</p>
+<p>“केवल दौर्मनस्य है, प्रतिघानुसय नहीं”—यहाँ “प्रतिघानुसय नहीं” का अर्थ है कि प्रतिघानुसय वहाँ मौजूद नहीं है। दौर्मनस्य को प्रतिघानुसय मानने की कोई आशंका ही नहीं।</p>
+<p>यदि कामराग और भवराग दोनों की उत्पत्ति कामधातु की उन्हीं दो वेदनाओं में कह दी जाए, तो देशना मिश्रित लगेगी। इसलिए सहजात वेदना में भेद न होने पर भी, आलम्बन-भेद के आधार पर भेद दिखाने के लिए देशना इस प्रकार की गई है।</p>
+<p>उत्पत्ति-स्थान-वार की व्याख्या समाप्त।</p>
+<h2 id="section-2">महावार</h2>
+<h3 id="section-3">1. अनुसय-वार की व्याख्या</h3>
+<p>“अनुसय करता है” और “उत्पन्न होता है”—इन दोनों को वर्तमान-व्यवहार के रूप में समझना चाहिए, अर्थात प्रवाह के बिना रुके चलने के अर्थ में। अनुसयों का वास्तविक विराम और विच्छेद केवल मार्ग से होता है; उससे पहले नहीं।</p>
+<p>“न तो एक ही स्थान में उत्पन्न होते हैं, न एक ही धर्म को आलम्बन बनाते हैं”—पहले वाक्य से एक ही चित्तोत्पाद में उत्पत्ति का निषेध है; दूसरे से एक ही आलम्बन में उत्पत्ति का निषेध। यही दोनों में भेद है।</p>
+<p>व्यक्ति-स्थान-वार के प्रतिलोम में किसी व्यक्ति के किसी विशेष अनुसय का अनुसय न करना दो कारणों से समझना चाहिए—स्वभावतः उस स्थान पर वह अनुसय नहीं होता, या मार्ग से उसका प्रहाण हो चुका है।</p>
+<p>स्वभाव के आधार पर कहा गया है: “तीन व्यक्तियों में दुःखवेदना के प्रसंग में कामरागानुसय अनुसय नहीं करता, पर प्रतिघानुसय अनुसय करता है; उन्हीं व्यक्तियों में रूपधातु और अरूपधातु, जो उस अनुसय के क्षेत्र में नहीं हैं, वहाँ कामरागानुसय भी नहीं करता और प्रतिघानुसय भी नहीं।”</p>
+<p>प्रहाण के आधार पर कहा गया है: “दो व्यक्तियों में सभी स्थानों पर कामरागानुसय और प्रतिघानुसय दोनों अनुसय नहीं करते।”</p>
+<p>पहले ढंग में स्थान को देखकर व्यक्ति में विद्यमान अनुसय का अनुसय न करना कहा गया है; दूसरे ढंग में व्यक्ति को देखकर कामधातु आदि स्थान को उस अनुसय का क्षेत्र न होना बताया गया है।</p>
+<p>अनुसय-वार की व्याख्या समाप्त।</p>
+<h3 id="section-4">2. सानुसय-वार की व्याख्या</h3>
+<p>सानुसय, प्रहाण और परिज्ञा-वारों में ‘सानुसय’, ‘प्रहाण करता है’ और ‘परिज्ञात करता है’—इन शब्दों से व्यक्ति कहा गया है। व्यक्ति के “इस भव में सानुसय” होने या “इस भव में कामरागानुसय से सानुसय और दूसरे भव में किसी अन्य अनुसय से”—ऐसा भव-विशेष के आधार पर कोई स्थायी सानुसयता या अनानुसयता नहीं होती।</p>
+<p>इसी प्रकार यह भी नहीं कि “दो वेदनाओं में कामरागानुसय से सानुसय और दुःखवेदना में अनानुसय।” व्यक्ति के लिए वेदना कोई स्थान नहीं; वह अनुसयों का स्थान है।</p>
+<p>उस-उस अनुसय का जो-जो अनुसय-स्थान है, वही उस व्यक्ति के उस अनुसय से सानुसय होने और उसके प्रहाण या परिज्ञा का निमित्त बनता है। जो स्थान उस अनुसय का नहीं है, वही अनानुसयता आदि का निमित्त है।</p>
+<p>इसलिए स्थान-वारों में अधिकरण-विभक्ति के बजाय ‘जहाँ से’ के अर्थ वाली अपादान-विभक्ति प्रयुक्त हुई है; या प्रहाण और परिज्ञा-वारों में इसका अर्थ सचमुच अपादान है। किसी स्थान से अलग होना, नष्ट करना और पूर्णतः जानना—ये ही यहाँ प्रहाण और परिज्ञा के अर्थ हैं।</p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>इस अंश में कामराग और प्रतिघानुसय के स्थानों को आलम्बन और वेदना के भेद से स्पष्ट किया गया है। महावार में अनुसय को वर्तमान प्रवाह की शक्ति माना गया है, जिसका वास्तविक विच्छेद केवल मार्ग से होता है। किसी व्यक्ति में अनुसय का अभाव या तो उस स्थान के स्वभाव से है या उसके प्रहाण से। सानुसय-वार में व्यक्ति को सीधे किसी भव या वेदना का ‘सानुसय’ नहीं कहा जाता; स्थान अनुसय की शक्ति, प्रहाण और परिज्ञा के निमित्त मात्र हैं।</p>
+<h2 id="section-6">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>महावार:</strong> अनुसय-यमक का विस्तृत मुख्य विभाग।</li>
+<li><strong>सानुसय:</strong> किसी व्यक्ति में कोई अनुसय अभी शक्ति सहित विद्यमान होना।</li>
+<li><strong>अनानुसय:</strong> उस स्थान के स्वभाव या प्रहाण के कारण अनुसय का न होना।</li>
+<li><strong>आलम्बन:</strong> वह विषय जिसे चित्त ग्रहण करता है।</li>
+<li><strong>अपादान-सम्बन्ध:</strong> किसी स्थान से अलग होने, प्रहाण या परिज्ञा का सम्बन्ध।</li>
+</ul>
+<h2 id="section-7">दार्शनिक टिप्पणी</h2>
+<p>सानुसयता व्यक्ति की स्थायी पहचान नहीं है। वह विशेष अनुसय और उसके उपयुक्त स्थान के सम्बन्ध पर निर्भर है; मार्ग-प्रहाण होने पर वही व्यक्ति उस अनुसय से अनानुसय हो सकता है।</p>
+</article><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/deva/tika-ap-pp">Tipitaka.app</a>। मूल: <a href="../originals/03-tika-ap-pp.md#p980">सहेजी गई पाली</a>। स्रोत-सीमा: p980–p989, अर्थात <code>[980,990)</code>।
+स्रोत SHA-256: <code>0a569a48341c394ea78333f952aa1242707065735fecad63ffa5a1edc013e205</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="100-anusaya-pariccheda-uppatti.html"><small>← पिछला पाठ</small><span>अनुसय-यमक का परिभाषित उद्देसवार और उत्पत्ति-स्थान</span></a><a class="up" href="index.html">पञ्चप्रकरण-मूलटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
