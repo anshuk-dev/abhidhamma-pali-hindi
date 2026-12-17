@@ -1,4 +1,5 @@
 # Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 510)
+- Larger continuous reading batch `[4020,4050)` is complete: 1097 Hindi files / 10724 source positions; 13852 remain. GitHub commit `0b639a889`; Cloudflare Worker version `86648206-3e14-4bc7-8999-0843ee21dac7` is live. Next boundary `[4050,4080)`.
 - Larger continuous reading batch `[3990,4020)` is complete: 1096 Hindi files / 10694 source positions; 13882 remain. The new file joins 30 source positions into one flowing section instead of a 10-position micro-subsection. GitHub commit `2c423020f`; Cloudflare Worker version `14702230-5938-4527-aa99-f036a0928456` is live. Next boundary `[4020,4050)`.
 - Batch 531 `[3970,3980)` is complete: 1094 Hindi files / 10654 source positions; 13932 remain. GitHub commit `92270acbc`; Cloudflare Worker version `882a2957-2795-4141-aca7-4dda27913a44` is live. Next boundary `[3980,3990)`.
 - Batch 530 `[3960,3970)` is complete: 1093 Hindi files / 10644 source positions; 13942 remain. GitHub commit `4cb41a42f`; Cloudflare Worker version `78661d5f-9a73-4df6-8ad2-0882281063a1` is live. Next boundary `[3970,3980)`.
