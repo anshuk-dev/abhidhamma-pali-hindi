@@ -17,6 +17,14 @@
   const customWidth = document.getElementById('custom-width');
   const widthButtons = [...document.querySelectorAll('[data-reader-width]')];
   const parallel = document.querySelector('.parallel-reader');
+  const independentScroll = document.getElementById('independent-pane-scroll');
+  const applyScrollMode = value => {
+    const enabled = value === 'independent';
+    root.dataset.paneScroll = enabled ? 'independent' : 'page';
+    if (independentScroll) independentScroll.checked = enabled;
+  };
+  applyScrollMode(read('abhidhamma-pane-scroll') || 'page');
+  independentScroll?.addEventListener('change', () => { const value = independentScroll.checked ? 'independent' : 'page'; save('abhidhamma-pane-scroll', value); applyScrollMode(value); });
   const applyWidth = value => {
     const width = ['small', 'medium', 'full', 'custom'].includes(value) ? value : (parallel ? 'full' : 'small');
     root.dataset.readerWidth = width;
@@ -145,6 +153,8 @@
     save('abhidhamma-accent', 'default');
     save('abhidhamma-source-pane-color', 'default');
     save('abhidhamma-translation-pane-color', 'default');
+    save('abhidhamma-pane-scroll', 'page');
+    applyScrollMode('page');
     applyPaneColor('source', 'default');
     applyPaneColor('translation', 'default');
     if (sourcePaneChoice) sourcePaneChoice.value = 'default';

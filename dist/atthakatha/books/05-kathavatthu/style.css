@@ -461,15 +461,19 @@ main > .start-reading { margin: 0 0 2.5rem; }
 .parallel-source .reading { font-size: var(--reading-size); line-height: 1.9; }
 .parallel-translation .reading { font-size: var(--reading-size); }
 .parallel-reader + .source-details { margin-inline: 0; }
+.reading-mode-toggle { display: flex; align-items: center; gap: .55rem; margin: .8rem 0; color: var(--ink); font-size: .92rem; }
+.reading-mode-toggle input { width: 1.1rem; height: 1.1rem; accent-color: var(--accent); }
 @media (min-width: 801px) {
   /* Long-form split reading: both panes belong to one continuous page.
      Keep the document scroll on the page, not in two small card-like wells. */
   .parallel-pane { max-height: none; overflow: visible; }
   .parallel-pane-head { position: sticky; top: 0; z-index: 1; padding-block: .7rem; background: inherit; }
+  html[data-pane-scroll="independent"] .parallel-pane { max-height: 72vh; overflow-y: auto; overscroll-behavior: contain; scrollbar-color: var(--control) transparent; }
 }
 @media (max-width: 700px) {
   .parallel-reader { grid-template-columns: 1fr; }
   .parallel-pane { max-height: none; overflow: visible; }
+  html[data-pane-scroll="independent"] .parallel-pane { max-height: 68vh; overflow-y: auto; }
 }
 .reading > :first-child { margin-top: 0; }
 .reading p { margin: 0 0 1.1em; }
