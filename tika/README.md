@@ -9,7 +9,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
-| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 535 |
+| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 536 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 16 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
@@ -743,7 +743,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāro-nāmarūpaparicchedo
 
-अगला स्रोत p8730; शेष अनुवाद जारी।
+अगला स्रोत p8760; शेष अनुवाद जारी।
 
 1. [अभिधम्मावतारो — ग्रन्थारम्भकथा](hindi/tika-abhidhammavataro-namarupaparicchedo/154-abhidhammavataro-arambha.md) — p0–p9।
 2. [अभिधम्मावतारो — चित्तनिद्देस का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/155-abhidhammavataro-citta-pariccheda.md) — p10–p19।
@@ -1280,6 +1280,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 533. [दृष्टिसंगहकथा — सत्रहवाँ परिच्छेद](hindi/tika-abhidhammavataro-namarupaparicchedo/724-ditthisangaha-katha-arambha.md) — p8640–p8669।
 534. [दृष्टिसंगहकथा — योग, संयोजन और निवरण](hindi/tika-abhidhammavataro-namarupaparicchedo/725-ditthisangaha-samyojana-nivarana.md) — p8670–p8699।
 535. [दृष्टिसंगहकथा — किलेस-विभाग और विपर्यास](hindi/tika-abhidhammavataro-namarupaparicchedo/726-ditthisangaha-kilesa-vipallasa.md) — p8700–p8729।
+536. [दृष्टिसंगहकथा — बोधिपक्षीय धर्म: सतिपट्ठान से मार्ग तक](hindi/tika-abhidhammavataro-namarupaparicchedo/727-bodhipakkhiya-satipatthana-magga.md) — p8730–p8759।
 
 ### Abhidhammatthasaṅgaho
 
