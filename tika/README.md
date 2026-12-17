@@ -9,7 +9,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
-| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 360 |
+| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 361 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
@@ -743,7 +743,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāro-nāmarūpaparicchedo
 
-अगला स्रोत p3600; शेष अनुवाद जारी।
+अगला स्रोत p3610; शेष अनुवाद जारी।
 
 1. [अभिधम्मावतारो — ग्रन्थारम्भकथा](hindi/tika-abhidhammavataro-namarupaparicchedo/154-abhidhammavataro-arambha.md) — p0–p9।
 2. [अभिधम्मावतारो — चित्तनिद्देस का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/155-abhidhammavataro-citta-pariccheda.md) — p10–p19।
@@ -1105,3 +1105,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 358. [नामरूपपरिच्छेद — अधिमोक्ष, वीर्य, छन्द, पीति और श्रद्धा](hindi/tika-abhidhammavataro-namarupaparicchedo/511-namarupa-adhimokkha-virya-chanda-piti-saddha.md) — p3570–p3579।
 359. [नामरूपपरिच्छेद — स्मृति, हिरि, ओत्तप्प, अलोभ और अद्वेष](hindi/tika-abhidhammavataro-namarupaparicchedo/512-namarupa-sati-hiri-alobha-adosa.md) — p3580–p3589।
 360. [नामरूपपरिच्छेद — अमोह, उपेक्षा, प्रश्रब्धि, लघुता और मृदुता](hindi/tika-abhidhammavataro-namarupaparicchedo/513-namarupa-amoha-upekkha-passaddhi-lahuta.md) — p3590–p3599।
+361. [नामरूपपरिच्छेद — कर्मण्यता, प्रागल्भ्य, ऋजुता और विरतियाँ](hindi/tika-abhidhammavataro-namarupaparicchedo/514-namarupa-kammannata-pagunnata-virati.md) — p3600–p3609।
