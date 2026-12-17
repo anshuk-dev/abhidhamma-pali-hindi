@@ -9,7 +9,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
-| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 431 |
+| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 432 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
@@ -743,7 +743,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāro-nāmarūpaparicchedo
 
-अगला स्रोत p5610; शेष अनुवाद जारी।
+अगला स्रोत p5640; शेष अनुवाद जारी।
 
 1. [अभिधम्मावतारो — ग्रन्थारम्भकथा](hindi/tika-abhidhammavataro-namarupaparicchedo/154-abhidhammavataro-arambha.md) — p0–p9।
 2. [अभिधम्मावतारो — चित्तनिद्देस का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/155-abhidhammavataro-citta-pariccheda.md) — p10–p19।
@@ -1176,3 +1176,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 429. [पापकर्म का निरोध और नेक्कम्म का अभ्यास](hindi/tika-abhidhammavataro-namarupaparicchedo/604-abhidhammavataro-papa-nivarana-nekkhamma.md) — p5520–p5549।
 430. [आदर्श साधक के गुण और शुद्ध आचरण](hindi/tika-abhidhammavataro-namarupaparicchedo/605-abhidhammavataro-sadhaka-guna-sampatti.md) — p5550–p5579।
 431. [कसिण-भावना का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/606-abhidhammavataro-kasina-bhavana-arambha.md) — p5580–p5609।
+432. [कसिण से अप्पना और अशुभ-भावना की ओर](hindi/tika-abhidhammavataro-namarupaparicchedo/607-abhidhammavataro-kasina-appana-asubha.md) — p5610–p5639।
