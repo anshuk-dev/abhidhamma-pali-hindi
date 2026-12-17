@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammatthasangaho" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>जवन-नियम, पुद्गल-भेद और भूमि-विभाग की भूमिका · जवन-नियम, पुद्गल-भेद और भूमि-विभाग की भूमिका</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=767ade3ffc8b" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">जवन-नियम, पुद्गल-भेद और भूमि-विभाग की भूमिका</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> दोनों panes को अलग-अलग scroll करें</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>जवन-नियम, पुद्गल-भेद और भूमि-विभाग की भूमिका</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-707-javana-puggala-bhumi.html">संबंधित मूल पाली</a><a href="documents/707-javana-puggala-bhumi.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">जवन-नियम</a></li><li class="toc-h3"><a href="#section-3">पुद्गल-भेद</a></li><li class="toc-h3"><a href="#section-4">भूमि-विभाग</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-7">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammatthasangaho#p1260"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p1260"></span></p>
+<blockquote>
+<p>Na tu aññaṃ tadālambaṃ, bāladārakalīlayā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1261"></span></p>
+<blockquote>
+<p>‘‘Bījassābhāvato natthi, brahmānampi imassa hi;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1262"></span></p>
+<blockquote>
+<p>Paṭisandhimano bījaṃ, kāmāvacarasaññitaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1263"></span></p>
+<blockquote>
+<p>‘‘Ṭhāne pariciteyeva, taṃ idaṃ bālako viya;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1264"></span></p>
+<blockquote>
+<p>Anuyātīti nāññattha, hoti taṇhāvasena vā’’ti.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1265"></span>
+Nanu ca ‘‘kāmāvacarapaṭisandhibījābhāvato’’ti vuttaṃ, tathā ca cakkhuviññāṇādīnampi abhāvo āpajjatīti? Nāpajjati indriyappavattiānubhāvato, dvāravīthibhede cittaniyamato ca.</p>
+<p><span class="unit-anchor" id="roman-p1266"></span>
+Tadārammaṇaniyamavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p1267"></span></p>
+<h2 id="roman-section-1">Javananiyamavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1268"></span>
+<strong>Mandappavattiya</strong>nti  maraṇāsannakāle vatthudubbalatāya mandībhūtavegattā mandaṃ hutvā pavattiyaṃ. <strong>Maraṇakālādīsū</strong>ti <strong>ādi</strong>-saddena mucchākālaṃ saṅgaṇhāti.</p>
+<p><span class="unit-anchor" id="roman-p1269"></span>
+<strong>Bhagavato…pe… vadantī</strong>ti bhagavato yamakapāṭihāriyakālādīsu udakakkhandhaaggikkhandhappavattanādiatthaṃ visuṃ visuṃ pādakajjhānaṃ samāpajjitvā tato vuṭṭhāya jhānadhamme visuṃ visuṃ āvajjentassa āvajjanavasitāya matthakappattiyā āvajjanatapparova cittābhinīhāro hotīti yathāvajjitajhānaṅgārammaṇāni cattāri, pañcavā paccavekkhaṇajavanacittāni pavattantīti vadanti (visuddhi. 1.78) <strong>aṭṭhakathācariyā</strong>. ‘‘Bhagavato’’ti ca idaṃ nidassanamattaṃ aññesampi dhammasenāpatiādīnaṃ evarūpe accāyikakāle aparipuṇṇajavanānaṃ pavattanato. Tathā ca vuttaṃ <strong>aṭṭhakathāyaṃ</strong> ‘‘ayañca matthakappattā vasitā bhagavato yamakapāṭihāriyakāle  aññesaṃ vā evarūpe kāle’’ti (visuddhi. 1.78). <strong>‘‘Cattāri pañca vā’’</strong>ti ca panetaṃ tikkhindriyamudindriyavasena gahetabbanti <strong>ācariyadhammapālattherena</strong> (visuddhi. mahā. 1.78) vuttaṃ, tasmā bhagavato cattāri, aññesaṃ pañcapīti yuttaṃ viya dissati.</p>
+<p><span class="unit-anchor" id="roman-p1270"></span>
+<strong>Ādikammikassā</strong>ti ādito katayogakammassa. Paṭhamaṃ nibbattā appanā <strong>paṭhamakappanā</strong>. Abhiññājavanānampi ‘‘paṭhamakappanāyā’’ti adhikāro siyāti āha <strong>‘‘sabbadāpī’’</strong>ti, paṭhamuppattikāle, ciṇṇavasīkāle ca pañcābhiññājavanāni ekavārameva javantītyattho.</p>
+<p><span class="unit-anchor" id="roman-p1271"></span>
+Maggāyeva uppajjanato <strong>magguppādā. Yathāraha</strong>nti pañcamaṃ vā catutthaṃ vā uppannamaggānurūpaṃ. Sattajavanaparamattā hi ekāvajjanavīthiyā  catutthaṃ uppannamaggato paraṃ tīti phalacittāni, pañcamaṃ uppannamaggato paraṃ dve vā honti.</p>
+<p><span class="unit-anchor" id="roman-p1272"></span>
+<strong>Nirodhasamāpattikāle</strong>ti nirodhassa pubbabhāge. <strong>Catutthāruppajavana</strong>nti kusalakiriyānaṃ aññataraṃ nevasaññānāsaññāyatanajavanaṃ. Anāgāmikhīṇāsavāyeva nirodhasamāpattiṃ samāpajjanti, na sotāpannasakadāminoti vuttaṃ <strong>‘‘anāgāmiphalaṃ vā arahattaphalaṃ vā’’</strong>ti. Vibhattivipallāso cettha daṭṭhabbo ‘‘anāgāmiphale vā arahattaphale vā’’ti. Tenāha <strong>‘‘niruddhe’’</strong>ti. <strong>Yathāraha</strong>nti taṃtaṃpuggalānurūpaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1273"></span>
+<strong>Sabbatthāpi samāpattivīthiya</strong>nti sakalāyapi jhānasamāpattivīthiyaṃ, phalasamāpattivīthiyañca.</p>
+<p><span class="unit-anchor" id="roman-p1274"></span>
+<strong>Parittāni</strong> javanāni sattakkhattuṃ matāni ukkaṃsakoṭiyā. Maggābhiññā pana <strong>sakiṃ</strong> ekavārameva matā. <strong>Avasesāni</strong> abhiññāmaggavajjitāni mahaggatalokuttarajavanāni bahūnipi labbhanti samāpattivīthiyaṃ ahorattampi pavattanato. <strong>Api</strong>-saddena lokiyajjhānāni paṭhamakappanāyaṃ, antimaphaladvayañca nirodhānantaraṃ ekavāraṃ, phalacittāni maggānantaraṃ dvattikkhattumpīti sampiṇḍeti.</p>
+<p><span class="unit-anchor" id="roman-p1275"></span>
+Javananiyamavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p1276"></span></p>
+<h2 id="roman-section-2">Puggalabhedavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1277"></span>
+Idāni  duhetukāhetukāpāyikāhetukatihetukavasena catubbidhānaṃ puthujjanānaṃ, maggaṭṭhaphalaṭṭhavasena aṭṭhavidhānaṃ ariyānanti dvādasannaṃ puggalānaṃ uppajjanakavīthicittaparicchedadassanatthaṃ paṭhamaṃ tāva tesaṃ vajjitabbacittāni dassetumāha <strong>‘‘duhetukānamahetukānañcā’’</strong>tyādi. Paṭisandhiviññāṇasahagatālobhādosavasena dve hetū  imesanti <strong>dvihetukā</strong>. Tādisānaṃ hetūnaṃ abhāvato <strong>ahetukā</strong>. Ma-kāro padasandhikaro. <strong>Appanājavanāni na labbhanti</strong> vipākāvaraṇasabbhāvato. Dvihetukāhetukapaṭisandhi hi ‘‘vipākāvaraṇa’’nti vuccati. Appanājavanābhāvatoyeva arahattaṃ natthīti <strong>kiriyajavanāni na labbhanti</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1278"></span>
+‘‘Sahetukaṃ (paṭṭhā. 3.1.102) bhavaṅgaṃ ahetukassa bhavaṅgassa anantarapaccayena paccayo’’ti pāṭhato ahetukānampi nānākammena dvihetukatadārammaṇaṃ sambhavati, dvihetukānaṃ vattabbameva natthi. Mūlasandhiyā pana jaḷabhāvato ubhinnampi natthi tihetukatadārammaṇanti āha <strong>‘‘tathā ñāṇasampayuttavipākāni cā’’</strong>ti. Ācariya<strong>jotipālattherena</strong> pana ‘‘sahetukaṃ bhavaṅga’’nti avisesena vuttattā ahetukānampi tihetukatadārammaṇaṃ vatvā idha ñāṇasampayuttavipākābhāvavacanassa parihāsavasena ‘‘so eva pucchitabbo, yo tassa kattā’’ti vuttaṃ, taṃ pana parihāsavasena vuttampi ācariyaṃ pucchitvāva vijānanatthaṃ vuttavacanaṃ viya ṭhitaṃ. Tathā hi ācariyenevettha kāraṇaṃ <strong>paramatthavinicchaye</strong> vuttaṃ –</p>
+<p><span class="unit-anchor" id="roman-p1279"></span></p>
+<blockquote>
+<p>‘‘Ñāṇapākā na vattanti, jaḷattā mūlasandhiyā’’ti; (Parama. vi. 271);</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1280"></span>
+Apare pana ‘‘yathā ahetukānaṃ sahetukatadārammaṇaṃ hoti, evaṃ dvihetukānaṃ tihetukatadārammaṇampī’’ti vaṇṇenti, tesaṃ matānurodhena ca idhāpi ñāṇasampayuttavipākapaṭikkhepo ahetukeyeva sandhāyāti vadanti. Tattha pana pamāṇapāṭhābhāvato ācariyena ubhinnampi sādhāraṇavasena ñāṇasampayuttavipākābhāve kāraṇaṃ vatvā samakameva cittaparicchedassa dassitattā tesaṃ vacanaṃ vīmaṃsitvā sampaṭicchitabbaṃ. Ahetukāpekkhāya cettha  ‘‘sugatiya’’nti vacanaṃ, taṃ pana atthato anuññātadvihetukavipākānaṃ tattheva sambhavadassanaparaṃ. Tenāha <strong>‘‘duggatiyaṃ panā’’</strong>tyādi.</p>
+<p><span class="unit-anchor" id="roman-p1281"></span>
+<strong>Tihetukesū</strong>ti  paṭisandhiviññāṇasahagatālobhādosāmohavasena tihetukesu puthujjādīsū navavidhapuggalesu.</p>
+<p><span class="unit-anchor" id="roman-p1282"></span>
+<strong>Diṭṭhī…pe… sekkhāna</strong>nti sikkhāya aparipūrakāritāya sikkhanasīlatāya ‘‘sekkhā’’ti laddhanāmānaṃ sotāpannasakadāgāmīnaṃ puggalānaṃ paṭhamamaggeneva sakkāyadiṭṭhivicikicchānaṃ pahīnattā taṃsahagatajavanāni ceva <strong>ca</strong>-saddena ākaḍḍhitāni khīṇāsavāveṇikāni kiriyajavanāni ca na labbhanti.</p>
+<p><span class="unit-anchor" id="roman-p1283"></span>
+<strong>Paṭighajavanāni cā</strong>ti domanassajavanāni ceva diṭṭhisampayuttavicikicchāsahagatakiriyajavanāni ca.</p>
+<p><span class="unit-anchor" id="roman-p1284"></span>
+<strong>Lokuttara…pe… samuppajjantī</strong>ti catunnaṃ maggānaṃ ekacittakkhaṇikabhāvena puggalantaresu asambhavato, heṭṭhimaheṭṭhimānañca uparūparisamāpattiyā anadhigatattā, uparūparipuggalānañca asamugghāṭitakammakilesanirodhena puthujjanehi viya sotāpannānaṃ sotāpannādīhi puggalantarabhāvūpagamanena paṭippassaddhattā ca aṭṭhapi lokuttarajavanāni yathāsakaṃ maggaphalaṭṭhānaṃ ariyānameva samuppajjanti.</p>
+<p><span class="unit-anchor" id="roman-p1285"></span>
+Idāni tesaṃ tesaṃ puggalānaṃ yathāpaṭikkhittajavanāni vajjetvā pārisesato labbhamānajavanāni sampiṇḍetvā dassetuṃ <strong>‘‘asekkhāna’’</strong>ntyādi vuttaṃ. Tividhasikkhāya paripūrakāribhāvato <strong>asekkhānaṃ</strong> khīṇāsavānaṃ tettiṃsavidhakusalākusalassa, heṭṭhimaphalattayassa, vīthimuttānañca navamahaggatavipākānaṃ vasena pañcacattālīsavajjitāni sesāni  tevīsatikaāmāvacaravipākavīsatikiriyaarahattaphalavasena <strong>catucattālīsa</strong> vīthicittāni <strong>sambhavā</strong> yathālābhaṃ kāmabhave ṭhitānaṃ vasena uddise.</p>
+<p><span class="unit-anchor" id="roman-p1286"></span>
+<strong>Sekkhānaṃ</strong> aṭṭhārasakiriyajavanadiṭṭhivicikicchāsahagatapañcakaaggaphalamahaggatavipākavasena tettiṃsa vajjetvā tevīsatikāmāvacaravipākaāvajjanadvayaekavīsatikusalasattākusalaheṭṭhimaphalattayavasena <strong>chappaññāsa</strong> vīthicittāni yathāsambhavaṃ uddise avisesato. Visesato pana sotāpannasakadāgāmīnaṃ ekapaññāsa, anāgāmīnaṃ ekūnapaññāsa, avasesānaṃ catunnaṃ puthujjanānaṃ  aṭṭhārasakiriyajavanasabbalokuttaramahaggatavipākavasena pañcatiṃsa vajjetvā avasesāni kāmāvacaravipākaāvajjanadvayalokiyakusalākusalavasena <strong>catupaññāsa</strong> vīthicittāni yathāsambhavato uddise avisesato. Visesato pana tihetukānaṃ catupaññāseva labbhanti, dvihetukāhetukānaṃ ñāṇasampayuttavipākaappanājavanavajjitāni ekacattālīsa, āpāyikānaṃ tāneva dvihetukavipākavajjitāni sattatiṃsa vīthicittānīti daṭṭhabbaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1287"></span>
+Puggalānaṃ vasena cittappavattibhedo <strong>puggalabhedo</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1288"></span>
+Puggalabhedavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p1289"></span></p>
+<h2 id="roman-section-3">Bhūmivibhāgavaṇṇanā</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p1260"></span></p>
+<blockquote>
+<p>न तु अञ्ञं तदालम्बं, बालदारकलीलया.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1261"></span></p>
+<blockquote>
+<p>‘‘बीजस्साभावतो नत्थि, ब्रह्मानम्पि इमस्स हि;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1262"></span></p>
+<blockquote>
+<p>पटिसन्धिमनो बीजं, कामावचरसञ्ञितं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1263"></span></p>
+<blockquote>
+<p>‘‘ठाने परिचितेयेव, तं इदं बालको विय;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1264"></span></p>
+<blockquote>
+<p>अनुयातीति नाञ्ञत्थ, होति तण्हावसेन वा’’ति.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1265"></span>
+ननु च ‘‘कामावचरपटिसन्धिबीजाभावतो’’ति वुत्तं, तथा च चक्खुविञ्ञाणादीनम्पि अभावो आपज्जतीति? नापज्जति इन्द्रियप्पवत्तिआनुभावतो, द्वारवीथिभेदे चित्तनियमतो च.</p>
+<p><span class="unit-anchor" id="deva-p1266"></span>
+तदारम्मणनियमवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1267"></span></p>
+<h2 id="deva-section-1">जवननियमवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1268"></span>
+<strong>मन्दप्पवत्तिय</strong>न्ति  मरणासन्नकाले वत्थुदुब्बलताय मन्दीभूतवेगत्ता मन्दं हुत्वा पवत्तियं. <strong>मरणकालादीसू</strong>ति <strong>आदि</strong>-सद्देन मुच्छाकालं सङ्गण्हाति.</p>
+<p><span class="unit-anchor" id="deva-p1269"></span>
+<strong>भगवतो…पे… वदन्ती</strong>ति भगवतो यमकपाटिहारियकालादीसु उदकक्खन्धअग्गिक्खन्धप्पवत्तनादिअत्थं विसुं विसुं पादकज्झानं समापज्जित्वा ततो वुट्ठाय झानधम्मे विसुं विसुं आवज्जेन्तस्स आवज्जनवसिताय मत्थकप्पत्तिया आवज्जनतप्परोव चित्ताभिनीहारो होतीति यथावज्जितझानङ्गारम्मणानि चत्तारि, पञ्चवा पच्चवेक्खणजवनचित्तानि पवत्तन्तीति वदन्ति (विसुद्धि. 1.78) <strong>अट्ठकथाचरिया</strong>. ‘‘भगवतो’’ति च इदं निदस्सनमत्तं अञ्ञेसम्पि धम्मसेनापतिआदीनं एवरूपे अच्चायिककाले अपरिपुण्णजवनानं पवत्तनतो. तथा च वुत्तं <strong>अट्ठकथायं</strong> ‘‘अयञ्च मत्थकप्पत्ता वसिता भगवतो यमकपाटिहारियकाले  अञ्ञेसं वा एवरूपे काले’’ति (विसुद्धि. 1.78). <strong>‘‘चत्तारि पञ्च वा’’</strong>ति च पनेतं तिक्खिन्द्रियमुदिन्द्रियवसेन गहेतब्बन्ति <strong>आचरियधम्मपालत्थेरेन</strong> (विसुद्धि. महा. 1.78) वुत्तं, तस्मा भगवतो चत्तारि, अञ्ञेसं पञ्चपीति युत्तं विय दिस्सति.</p>
+<p><span class="unit-anchor" id="deva-p1270"></span>
+<strong>आदिकम्मिकस्सा</strong>ति आदितो कतयोगकम्मस्स. पठमं निब्बत्ता अप्पना <strong>पठमकप्पना</strong>. अभिञ्ञाजवनानम्पि ‘‘पठमकप्पनाया’’ति अधिकारो सियाति आह <strong>‘‘सब्बदापी’’</strong>ति, पठमुप्पत्तिकाले, चिण्णवसीकाले च पञ्चाभिञ्ञाजवनानि एकवारमेव जवन्तीत्यत्थो.</p>
+<p><span class="unit-anchor" id="deva-p1271"></span>
+मग्गायेव उप्पज्जनतो <strong>मग्गुप्पादा. यथारह</strong>न्ति पञ्चमं वा चतुत्थं वा उप्पन्नमग्गानुरूपं. सत्तजवनपरमत्ता हि एकावज्जनवीथिया  चतुत्थं उप्पन्नमग्गतो परं तीति फलचित्तानि, पञ्चमं उप्पन्नमग्गतो परं द्वे वा होन्ति.</p>
+<p><span class="unit-anchor" id="deva-p1272"></span>
+<strong>निरोधसमापत्तिकाले</strong>ति निरोधस्स पुब्बभागे. <strong>चतुत्थारुप्पजवन</strong>न्ति कुसलकिरियानं अञ्ञतरं नेवसञ्ञानासञ्ञायतनजवनं. अनागामिखीणासवायेव निरोधसमापत्तिं समापज्जन्ति, न सोतापन्नसकदामिनोति वुत्तं <strong>‘‘अनागामिफलं वा अरहत्तफलं वा’’</strong>ति. विभत्तिविपल्लासो चेत्थ दट्ठब्बो ‘‘अनागामिफले वा अरहत्तफले वा’’ति. तेनाह <strong>‘‘निरुद्धे’’</strong>ति. <strong>यथारह</strong>न्ति तंतंपुग्गलानुरूपं.</p>
+<p><span class="unit-anchor" id="deva-p1273"></span>
+<strong>सब्बत्थापि समापत्तिवीथिय</strong>न्ति सकलायपि झानसमापत्तिवीथियं, फलसमापत्तिवीथियञ्च.</p>
+<p><span class="unit-anchor" id="deva-p1274"></span>
+<strong>परित्तानि</strong> जवनानि सत्तक्खत्तुं मतानि उक्कंसकोटिया. मग्गाभिञ्ञा पन <strong>सकिं</strong> एकवारमेव मता. <strong>अवसेसानि</strong> अभिञ्ञामग्गवज्जितानि महग्गतलोकुत्तरजवनानि बहूनिपि लब्भन्ति समापत्तिवीथियं अहोरत्तम्पि पवत्तनतो. <strong>अपि</strong>-सद्देन लोकियज्झानानि पठमकप्पनायं, अन्तिमफलद्वयञ्च निरोधानन्तरं एकवारं, फलचित्तानि मग्गानन्तरं द्वत्तिक्खत्तुम्पीति सम्पिण्डेति.</p>
+<p><span class="unit-anchor" id="deva-p1275"></span>
+जवननियमवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1276"></span></p>
+<h2 id="deva-section-2">पुग्गलभेदवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1277"></span>
+इदानि  दुहेतुकाहेतुकापायिकाहेतुकतिहेतुकवसेन चतुब्बिधानं पुथुज्जनानं, मग्गट्ठफलट्ठवसेन अट्ठविधानं अरियानन्ति द्वादसन्नं पुग्गलानं उप्पज्जनकवीथिचित्तपरिच्छेददस्सनत्थं पठमं ताव तेसं वज्जितब्बचित्तानि दस्सेतुमाह <strong>‘‘दुहेतुकानमहेतुकानञ्चा’’</strong>त्यादि. पटिसन्धिविञ्ञाणसहगतालोभादोसवसेन द्वे हेतू  इमेसन्ति <strong>द्विहेतुका</strong>. तादिसानं हेतूनं अभावतो <strong>अहेतुका</strong>. म-कारो पदसन्धिकरो. <strong>अप्पनाजवनानि न लब्भन्ति</strong> विपाकावरणसब्भावतो. द्विहेतुकाहेतुकपटिसन्धि हि ‘‘विपाकावरण’’न्ति वुच्चति. अप्पनाजवनाभावतोयेव अरहत्तं नत्थीति <strong>किरियजवनानि न लब्भन्ति</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1278"></span>
+‘‘सहेतुकं (पट्ठा. 3.1.102) भवङ्गं अहेतुकस्स भवङ्गस्स अनन्तरपच्चयेन पच्चयो’’ति पाठतो अहेतुकानम्पि नानाकम्मेन द्विहेतुकतदारम्मणं सम्भवति, द्विहेतुकानं वत्तब्बमेव नत्थि. मूलसन्धिया पन जळभावतो उभिन्नम्पि नत्थि तिहेतुकतदारम्मणन्ति आह <strong>‘‘तथा ञाणसम्पयुत्तविपाकानि चा’’</strong>ति. आचरिय<strong>जोतिपालत्थेरेन</strong> पन ‘‘सहेतुकं भवङ्ग’’न्ति अविसेसेन वुत्तत्ता अहेतुकानम्पि तिहेतुकतदारम्मणं वत्वा इध ञाणसम्पयुत्तविपाकाभाववचनस्स परिहासवसेन ‘‘सो एव पुच्छितब्बो, यो तस्स कत्ता’’ति वुत्तं, तं पन परिहासवसेन वुत्तम्पि आचरियं पुच्छित्वाव विजाननत्थं वुत्तवचनं विय ठितं. तथा हि आचरियेनेवेत्थ कारणं <strong>परमत्थविनिच्छये</strong> वुत्तं –</p>
+<p><span class="unit-anchor" id="deva-p1279"></span></p>
+<blockquote>
+<p>‘‘ञाणपाका न वत्तन्ति, जळत्ता मूलसन्धिया’’ति; (परम. वि. 271);</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1280"></span>
+अपरे पन ‘‘यथा अहेतुकानं सहेतुकतदारम्मणं होति, एवं द्विहेतुकानं तिहेतुकतदारम्मणम्पी’’ति वण्णेन्ति, तेसं मतानुरोधेन च इधापि ञाणसम्पयुत्तविपाकपटिक्खेपो अहेतुकेयेव सन्धायाति वदन्ति. तत्थ पन पमाणपाठाभावतो आचरियेन उभिन्नम्पि साधारणवसेन ञाणसम्पयुत्तविपाकाभावे कारणं वत्वा समकमेव चित्तपरिच्छेदस्स दस्सितत्ता तेसं वचनं वीमंसित्वा सम्पटिच्छितब्बं. अहेतुकापेक्खाय चेत्थ  ‘‘सुगतिय’’न्ति वचनं, तं पन अत्थतो अनुञ्ञातद्विहेतुकविपाकानं तत्थेव सम्भवदस्सनपरं. तेनाह <strong>‘‘दुग्गतियं पना’’</strong>त्यादि.</p>
+<p><span class="unit-anchor" id="deva-p1281"></span>
+<strong>तिहेतुकेसू</strong>ति  पटिसन्धिविञ्ञाणसहगतालोभादोसामोहवसेन तिहेतुकेसु पुथुज्जादीसू नवविधपुग्गलेसु.</p>
+<p><span class="unit-anchor" id="deva-p1282"></span>
+<strong>दिट्ठी…पे… सेक्खान</strong>न्ति सिक्खाय अपरिपूरकारिताय सिक्खनसीलताय ‘‘सेक्खा’’ति लद्धनामानं सोतापन्नसकदागामीनं पुग्गलानं पठममग्गेनेव सक्कायदिट्ठिविचिकिच्छानं पहीनत्ता तंसहगतजवनानि चेव <strong>च</strong>-सद्देन आकड्ढितानि खीणासवावेणिकानि किरियजवनानि च न लब्भन्ति.</p>
+<p><span class="unit-anchor" id="deva-p1283"></span>
+<strong>पटिघजवनानि चा</strong>ति दोमनस्सजवनानि चेव दिट्ठिसम्पयुत्तविचिकिच्छासहगतकिरियजवनानि च.</p>
+<p><span class="unit-anchor" id="deva-p1284"></span>
+<strong>लोकुत्तर…पे… समुप्पज्जन्ती</strong>ति चतुन्नं मग्गानं एकचित्तक्खणिकभावेन पुग्गलन्तरेसु असम्भवतो, हेट्ठिमहेट्ठिमानञ्च उपरूपरिसमापत्तिया अनधिगतत्ता, उपरूपरिपुग्गलानञ्च असमुग्घाटितकम्मकिलेसनिरोधेन पुथुज्जनेहि विय सोतापन्नानं सोतापन्नादीहि पुग्गलन्तरभावूपगमनेन पटिप्पस्सद्धत्ता च अट्ठपि लोकुत्तरजवनानि यथासकं मग्गफलट्ठानं अरियानमेव समुप्पज्जन्ति.</p>
+<p><span class="unit-anchor" id="deva-p1285"></span>
+इदानि तेसं तेसं पुग्गलानं यथापटिक्खित्तजवनानि वज्जेत्वा पारिसेसतो लब्भमानजवनानि सम्पिण्डेत्वा दस्सेतुं <strong>‘‘असेक्खान’’</strong>न्त्यादि वुत्तं. तिविधसिक्खाय परिपूरकारिभावतो <strong>असेक्खानं</strong> खीणासवानं तेत्तिंसविधकुसलाकुसलस्स, हेट्ठिमफलत्तयस्स, वीथिमुत्तानञ्च नवमहग्गतविपाकानं वसेन पञ्चचत्तालीसवज्जितानि सेसानि  तेवीसतिकआमावचरविपाकवीसतिकिरियअरहत्तफलवसेन <strong>चतुचत्तालीस</strong> वीथिचित्तानि <strong>सम्भवा</strong> यथालाभं कामभवे ठितानं वसेन उद्दिसे.</p>
+<p><span class="unit-anchor" id="deva-p1286"></span>
+<strong>सेक्खानं</strong> अट्ठारसकिरियजवनदिट्ठिविचिकिच्छासहगतपञ्चकअग्गफलमहग्गतविपाकवसेन तेत्तिंस वज्जेत्वा तेवीसतिकामावचरविपाकआवज्जनद्वयएकवीसतिकुसलसत्ताकुसलहेट्ठिमफलत्तयवसेन <strong>छप्पञ्ञास</strong> वीथिचित्तानि यथासम्भवं उद्दिसे अविसेसतो. विसेसतो पन सोतापन्नसकदागामीनं एकपञ्ञास, अनागामीनं एकूनपञ्ञास, अवसेसानं चतुन्नं पुथुज्जनानं  अट्ठारसकिरियजवनसब्बलोकुत्तरमहग्गतविपाकवसेन पञ्चतिंस वज्जेत्वा अवसेसानि कामावचरविपाकआवज्जनद्वयलोकियकुसलाकुसलवसेन <strong>चतुपञ्ञास</strong> वीथिचित्तानि यथासम्भवतो उद्दिसे अविसेसतो. विसेसतो पन तिहेतुकानं चतुपञ्ञासेव लब्भन्ति, द्विहेतुकाहेतुकानं ञाणसम्पयुत्तविपाकअप्पनाजवनवज्जितानि एकचत्तालीस, आपायिकानं तानेव द्विहेतुकविपाकवज्जितानि सत्ततिंस वीथिचित्तानीति दट्ठब्बं.</p>
+<p><span class="unit-anchor" id="deva-p1287"></span>
+पुग्गलानं वसेन चित्तप्पवत्तिभेदो <strong>पुग्गलभेदो</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1288"></span>
+पुग्गलभेदवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1289"></span></p>
+<h2 id="deva-section-3">भूमिविभागवण्णना</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>तदारम्मण बालक के खेल की तरह अपने जनक या उसके समान जवन का ही अनुसरण करता है, किसी दूसरे का नहीं। ब्रह्माओं में भी इसका बीज नहीं है, क्योंकि कामावचर कहलाने वाली प्रतिसन्धि-मन की बीज-स्थिति वहाँ नहीं होती। वह केवल परिचित स्थान पर ही, बालक की तरह, अपने कारण का अनुसरण करता है; अन्यत्र नहीं। यह या तो काम-तृष्णा के कारण है।</p>
+<p>आपत्ति हो सकती है कि कामावचर प्रतिसन्धि-बीज के अभाव से तदारम्मण नहीं मानने पर चक्षुविज्ञान आदि का भी अभाव मानना पड़ेगा। ऐसा नहीं है। इन्द्रियों की अपनी प्रवृत्ति के प्रभाव और द्वार-वीथि के चित्त-नियम के कारण चक्षुविज्ञान आदि सम्भव रहते हैं। तदारम्मण-नियम समाप्त होता है।</p>
+<h3 id="section-2">जवन-नियम</h3>
+<p>“मन्द प्रवृत्ति” से मृत्यु-समीप की वह अवस्था अभिप्रेत है जिसमें वस्तु और आश्रय के दुर्बल होने से चित्त-प्रवाह का वेग धीमा हो जाता है। “मरणकाल आदि” में आदि शब्द मूर्छा-काल को भी ग्रहण करता है।</p>
+<p>भगवान के यमक-पाटिहार्य आदि अवसरों का उदाहरण दिया जाता है। आचार्य कहते हैं कि भगवान अलग-अलग आधारभूत ध्यान में प्रवेश करके उससे निकलते, फिर ध्यान-धर्मों को अलग-अलग आवर्जित करते थे। उनकी आवर्जन-वशिता चरम पर थी, इसलिए जिस ध्यान-अङ्ग और विषय का उन्होंने आवर्जन किया, उसके अनुसार चार या पाँच प्रत्यवेक्षण-जवन प्रवृत्त होते थे। “भगवान” केवल उदाहरण है; सेनापति आदि अन्य महापुरुषों के अत्यावश्यक अवसरों में भी अपूर्ण जवन प्रवृत्त हो सकते हैं। धम्मपालाचार्य के अनुसार “चार या पाँच” तीक्ष्णेन्द्रिय और मृद्वेन्द्रिय के भेद से समझना चाहिए—भगवान के चार और अन्य के पाँच।</p>
+<p><strong>आदिकर्मिक</strong> वह है जिसने योगाभ्यास अभी प्रारम्भ किया है। पहली बार उत्पन्न होने वाली अप्पना <strong>प्रथम-कप्पना</strong> है। यह नियम अभिज्ञा-जवनों पर भी लागू हो सकता है; इसलिए “सदा भी” कहा गया है—पहली उत्पत्ति के समय और अभ्यास से वशिता प्राप्त हो जाने पर भी पाँच अभिज्ञा-जवन केवल एक बार चलते हैं।</p>
+<p>मार्ग केवल एक क्षण में उत्पन्न होता है, इसलिए “मार्गोत्पाद” कहा गया है। जहाँ जैसा उचित हो, उसके बाद चौथा या पाँचवाँ फल-चित्त आता है। एक आवर्जन-वीथि में अधिकतम सात जवन हो सकते हैं; इसलिए चौथे मार्ग के बाद तीन फल और पाँचवें मार्ग के बाद दो फल सम्भव होते हैं।</p>
+<p><strong>निरोध-समापत्ति के समय</strong> से उसके पूर्वभाग का अर्थ है। चौथा अरूप-जवन नेवसञ्ञानासञ्ञायतन का कुशल या क्रिया-जवन है। केवल अनागामी और अर्हत् निरोध-समापत्ति में प्रवेश करते हैं, सोतापन्न और सकदागामी नहीं। यहाँ विभक्ति का उलटा प्रयोग समझना चाहिए—“अनागामी-फल या अर्हत्-फल में”; इसी कारण “उनके निरुद्ध होने पर” कहा गया है। “जहाँ जैसा उपयुक्त हो” सम्बन्धित पुद्गल के अनुसार है।</p>
+<p>समस्त ध्यान-समापत्ति और फल-समापत्ति की वीथि में यही नियम लागू होता है। परित्त जवन अधिकतम सात बार माने जाते हैं। मार्ग और अभिज्ञा केवल एक बार उत्पन्न होते हैं। इनके अतिरिक्त, अभिज्ञा और मार्ग को छोड़कर महाग्गत तथा लोकुत्तर जवन समापत्ति-वीथि में अनेक बार हो सकते हैं, यहाँ तक कि दिन-रात भी चलते रहें। “भी” शब्द यह जोड़ता है कि लोकिक ध्यान प्रथम अभ्यास में एक बार और अन्तिम दो फल निरोध के बाद एक बार, तथा फल-चित्त मार्ग के बाद दो या तीन बार भी प्रवृत्त हो सकते हैं। जवन-नियम समाप्त होता है।</p>
+<h3 id="section-3">पुद्गल-भेद</h3>
+<p>अब बारह पुद्गलों के उत्पन्न होने वाले वीथि-चित्तों की सीमा बताई जाती है—चार प्रकार के पृथग्जन: द्विहेतुक, अहेतुक, अपायिक-अहेतुक और त्रिहेतुक; तथा आठ आर्य: मार्गस्थ और फलस्थ। पहले यह बताया जाता है कि किन चित्तों को छोड़ना है।</p>
+<p>प्रतिसन्धि-विज्ञान के साथ अलोभ और अद्वेष—दो हेतु—जिनके हैं, वे <strong>द्विहेतुक</strong> हैं। जिनमें ऐसे हेतु भी नहीं, वे <strong>अहेतुक</strong> हैं। यहाँ “न” शब्द सन्धि के कारण जुड़ा है। उनमें अप्पना-जवन नहीं मिलते, क्योंकि विपाकावरण उपस्थित है। द्विहेतुक या अहेतुक प्रतिसन्धि को विपाकावरण कहा जाता है। अप्पना-जवन न होने के कारण क्रिया-जवन भी नहीं मिलते और इसलिए अर्हत्-पद प्राप्त नहीं होता।</p>
+<p>पट्ठान के “सहेतुक भवंग अहेतुक भवंग का अनन्तर-पच्चय है” वचन से अहेतुकों में भी किसी दूसरे कर्म से द्विहेतुक तदारम्मण सम्भव हो सकता है; द्विहेतुकों के लिए तो यह कहना ही नहीं पड़ता। पर मूल प्रतिसन्धि की जड़ता के कारण दोनों में त्रिहेतुक तदारम्मण नहीं होता। ज्योतिपालाचार्य ने “सहेतुक भवंग” को सामान्य रूप से लेकर अहेतुकों में भी त्रिहेतुक तदारम्मण मानने का मत रखा, पर उस मत पर कारण पूछने के लिए ही व्यंग्यपूर्वक कहा गया है—“जिसने यह किया है, उसी से पूछो।” परमार्थविनिश्चय में स्पष्ट कहा गया: “मूल प्रतिसन्धि की जड़ता के कारण ज्ञान-सहित विपाक नहीं चलते।”</p>
+<p>कुछ आचार्य कहते हैं कि जैसे अहेतुकों को सहेतुक तदारम्मण हो सकता है, वैसे द्विहेतुकों को त्रिहेतुक तदारम्मण भी हो सकता है; उनके मत के अनुसार यहाँ ज्ञान-सहित विपाक का निषेध केवल अहेतुकों पर लागू है। पर प्रमाण-पाठ स्पष्ट न होने पर आचार्य ने दोनों के लिए एक ही कारण देकर ज्ञान-सहित विपाक का अभाव और समान चित्त-सीमा दिखाई है; इसलिए उनके मत को जाँचकर ही स्वीकार करना चाहिए। “सुगति में” शब्द अहेतुकों के प्रसंग में है और वहाँ द्विहेतुक विपाक की सम्भावना बताता है। दुर्गति में उसकी सीमा अलग होगी।</p>
+<p><strong>त्रिहेतुक</strong> से वे नौ पुद्गल अभिप्रेत हैं जिनकी प्रतिसन्धि में अलोभ, अद्वेष और अमोह—तीन हेतु—सहवर्ती होते हैं।</p>
+<p>“दिट्ठि आदि से रहित शैक्ष” का अर्थ सोतापन्न और सकदागामी है। इन्हें शैक्ष इसलिए कहा जाता है कि तीनों शिक्षाएँ अभी पूर्ण नहीं हुईं और वे अभी अभ्यास करते हैं। प्रथम मार्ग से सक्काय-दिट्ठि और विचिकित्सा नष्ट हो चुकी हैं; इसलिए उनसे युक्त जवन नहीं मिलते। “च” शब्द अर्हतों के विशेष क्रिया-जवनों को भी साथ ग्रहण करता है।</p>
+<p>“प्रतिघ-जवन भी” में दौर्मनस्य-जवन और दिट्ठि-सम्पयुक्त या विचिकित्सा-सहित क्रिया-जवन अभिप्रेत हैं।</p>
+<p>आठों लोकुत्तर जवन केवल सम्बन्धित आर्यों में ही उत्पन्न होते हैं। चार मार्ग एक-क्षणिक होने से अन्य पुद्गलों में नहीं मिलते। नीचे के आर्यों ने ऊपर की समापत्ति प्राप्त नहीं की, और ऊपर के पुद्गलों में कर्म-क्लेश का उच्छेद हो जाने से वे नीचे वालों की तरह दूसरे पुद्गल नहीं बनते। इसीलिए सोतापन्न आदि अपने-अपने मार्ग-फल और ऊपर की उपलब्धि के अनुसार अलग पुद्गल बनते हैं; आठों लोकुत्तर जवन अपने-अपने मार्गस्थ और फलस्थ आर्यों में ही उत्पन्न होते हैं।</p>
+<p>अब जिन जवनों का निषेध किया गया, उन्हें हटाकर शेष उपलब्ध जवनों को संक्षेप में बताया जाता है। तीनों शिक्षाओं को पूरा कर चुके <strong>अशैक्ष</strong>, अर्थात् अर्हतों में, तैंतीस प्रकार के कुशल-अकुशल, नीचे के तीन फल और वीथि-विमुक्त नौ महाग्गत विपाक को छोड़कर, तेईस कामावचर विपाक, बीस क्रिया और अर्हत्-फल—कुल चवालीस वीथि-चित्त सम्भव हैं। ये कामभव में स्थित अर्हतों के अनुसार गिने जाते हैं।</p>
+<p><strong>शैक्षों</strong> में अठारह क्रिया-जवन, दिट्ठि-विचिकित्सा-सहित पाँच, अर्हत्-फल और महाग्गत विपाक—कुल तैंतीस हटाकर, तेईस कामावचर विपाक, दो आवर्जन, इक्कीस कुशल, सात अकुशल और नीचे के तीन फल—कुल छप्पन वीथि-चित्त सम्भव हैं। विशेष भेद में सोतापन्न और सकदागामी के लिए इक्यावन, अनागामी के लिए उनचास और शेष चार आर्यों के लिए चौवन होते हैं।</p>
+<p>चार पृथग्जनों के लिए अठारह क्रिया-जवन, सभी लोकुत्तर, महाग्गत विपाक—कुल पैंतीस—हटाने पर कामावचर विपाक, दो आवर्जन और लोकिक कुशल-अकुशल शेष रहते हैं; इसलिए चौवन वीथि-चित्त हैं। त्रिहेतुक पृथग्जन को पूरे चौवन मिलते हैं। द्विहेतुक और अहेतुक को ज्ञान-सहित विपाक और अप्पना-जवन नहीं मिलते, इसलिए इकतालीस। अपायिकों में उन्हीं में से द्विहेतुक विपाक भी हटाने पर सैंतीस वीथि-चित्त मिलते हैं। पुद्गलों के अनुसार चित्त-प्रवृत्ति का भेद <strong>पुद्गल-भेद</strong> है।</p>
+<h3 id="section-4">भूमि-विभाग</h3>
+<p>अब भूमि-विभाग का विवेचन आरम्भ होगा।</p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>इस अंश में जवन की अधिकतम संख्या, मार्ग-फल और समापत्ति में जवन का क्रम, तथा अलग-अलग पुद्गलों में उपलब्ध और निषिद्ध चित्तों की गणना दी गई है। प्रतिसन्धि में उपस्थित हेतु यह निर्धारित करते हैं कि किसी व्यक्ति को अप्पना, ज्ञान-सहित विपाक, क्रिया-जवन या लोकुत्तर चित्त मिल सकते हैं या नहीं। अर्हत्, शैक्ष और पृथग्जन की चित्त-सीमाएँ इसी आधार पर अलग होती हैं।</p>
+<h2 id="section-6">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>जवन-नियम:</strong> जवन-चित्तों की संख्या, क्रम और अवसर का नियम।</li>
+<li><strong>विपाकावरण:</strong> ऐसी प्रतिसन्धि-विपाक अवस्था जिसमें उच्चतर अप्पना आदि चित्त उपलब्ध नहीं होते।</li>
+<li><strong>द्विहेतुक/त्रिहेतुक:</strong> दो या तीन मूल-हेतुओं वाली प्रतिसन्धि।</li>
+<li><strong>शैक्ष/अशैक्ष:</strong> अभी साधना में लगे आर्य और शिक्षा पूर्ण कर चुके अर्हत्।</li>
+</ul>
+<h2 id="section-7">दार्शनिक टिप्पणी</h2>
+<p>यहाँ “पुद्गल” किसी स्थायी आत्मा का दावा नहीं, बल्कि चित्त-सन्तति की विशेष अवस्था के लिए प्रयुक्त वर्गीकरण है। किसी व्यक्ति की वीथि-सीमा उसकी प्रतिसन्धि, प्राप्त मार्ग-फल और नष्ट किए गए क्लेशों से तय होती है; इससे स्थायी व्यक्तित्व-सत्ता सिद्ध नहीं होती।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammatthasangaho</code>, <code>[1260,1290)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammatthasangaho#p1260<br />
+स्रोत-पैकेट SHA-256: <code>596d724d820541ce84bfaf272af3e3930aef44cf21211af2aa3d626ca8f586ba</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="706-manodvara-appana-tadarammananiya.html"><small>← पिछला पाठ</small><span>मनोद्वार-वीथि, अप्पना और तदारम्मण-नियम</span></a><a class="up" href="index.html">अभिधम्मत्थसंगहो की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
