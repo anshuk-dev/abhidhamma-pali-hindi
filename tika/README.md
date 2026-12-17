@@ -9,7 +9,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
-| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 480 |
+| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 481 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
@@ -743,7 +743,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāro-nāmarūpaparicchedo
 
-अगला स्रोत p7080; शेष अनुवाद जारी।
+अगला स्रोत p7110; शेष अनुवाद जारी।
 
 1. [अभिधम्मावतारो — ग्रन्थारम्भकथा](hindi/tika-abhidhammavataro-namarupaparicchedo/154-abhidhammavataro-arambha.md) — p0–p9।
 2. [अभिधम्मावतारो — चित्तनिद्देस का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/155-abhidhammavataro-citta-pariccheda.md) — p10–p19।
@@ -1225,3 +1225,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 478. [भंग-ज्ञान और संस्कारों का भयस्वरूप](hindi/tika-abhidhammavataro-namarupaparicchedo/653-abhidhammavataro-bhanga-jnana.md) — p6990–p7019।
 479. [भय-ज्ञान और आदीनव-अनुपश्यना](hindi/tika-abhidhammavataro-namarupaparicchedo/654-abhidhammavataro-bhaya-adinava.md) — p7020–p7049।
 480. [आदीनव-ज्ञान और निर्वेद-ज्ञान](hindi/tika-abhidhammavataro-namarupaparicchedo/655-abhidhammavataro-adinava-nibbida.md) — p7050–p7079।
+481. [मुक्ति की इच्छा का ज्ञान](hindi/tika-abhidhammavataro-namarupaparicchedo/656-abhidhammavataro-muccitukamyata.md) — p7080–p7109।
