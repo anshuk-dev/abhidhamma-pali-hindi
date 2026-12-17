@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammavataro-namarupaparicchedo" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>क्षमा और सहनशीलता के गुण · क्षमा और सहनशीलता के गुण</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=2946a66a616c"><script src="reader.js?v=40f9f9f4568e" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">क्षमा और सहनशीलता के गुण</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>क्षमा और सहनशीलता के गुण</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-626-abhidhammavataro-khanti-guna.html">संबंधित मूल पाली</a><a href="documents/626-abhidhammavataro-khanti-guna.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-3">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-4">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammavataro-namarupaparicchedo#p6180"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p6180"></span></p>
+<blockquote>
+<p>Pāvakaṃva  paribyuḷhaṃ, bhāyamānassa yogino;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6181"></span></p>
+<blockquote>
+<p>Sotthibhāvāya khemanta-mupaññattaṃ mahesinā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6182"></span></p>
+<blockquote>
+<p>Mātā kalyāṇadhammānaṃ, khamā nāma mahiddhikā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6183"></span></p>
+<blockquote>
+<p>Samappavatti sattesu, sabbasampattisādhikā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6184"></span></p>
+<blockquote>
+<p>Kodhānalajalāseko,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6185"></span></p>
+<blockquote>
+<p>Sokopāyāsanāsanaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6186"></span></p>
+<blockquote>
+<p>Āghātasallaniddhārī,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6187"></span></p>
+<blockquote>
+<p>Upanāhavimocanaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6188"></span></p>
+<blockquote>
+<p>Vaṇṇakittisamuṭṭhānaṃ, guṇamūlābhisevanaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6189"></span></p>
+<blockquote>
+<p>Apārutamukhaṃveta-matthadvayasamiddhiyā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6190"></span></p>
+<blockquote>
+<p>Vighātapariyādāna-māsavānamasesato;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6191"></span></p>
+<blockquote>
+<p>Paṭipassambhanaṃ ceto-pītikaraṇacandanaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6192"></span></p>
+<blockquote>
+<p>Sabbadukkhasamugghāti, sukhupaṭṭhānamuttamaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6193"></span></p>
+<blockquote>
+<p>Byasanodayavicchedo, bhayabheravaniggamo.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6194"></span></p>
+<blockquote>
+<p>Cetopasādasandhāno, pāsādikaphalāvaho;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6195"></span></p>
+<blockquote>
+<p>Pavaro bodhisambhāro, narānaranisevito.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6196"></span></p>
+<blockquote>
+<p>Pāpakantāranitthāro, caturāpāyarodhako;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6197"></span></p>
+<blockquote>
+<p>Dvārāvāpuraṇañcetaṃ, devalokūpapattiyā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6198"></span></p>
+<blockquote>
+<p>Paññāsīlasamādhānaṃ, paṭipattivisodhano;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6199"></span></p>
+<blockquote>
+<p>Piyaṅkaro sommabhāvo, dullabho bahupatthito.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6200"></span></p>
+<blockquote>
+<p>Klesasaṅkhobhavikkhepa-vipphandapaṭibandhanaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6201"></span></p>
+<blockquote>
+<p>Titikkhāguṇamakkhāta-mārakkhavidhimattano.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6202"></span></p>
+<blockquote>
+<p>Vihiṃsāratisārambha-paṭirodhavimocanaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6203"></span></p>
+<blockquote>
+<p>Verikibbisaviddhaṃsī, lokānuggahakāraṇaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6204"></span></p>
+<blockquote>
+<p>Dhammapajjotakaraṇaṃ, saṃyogamalasodhanaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6205"></span></p>
+<blockquote>
+<p>Sammohatimiruddhāri, sampattipaṭipādanaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6206"></span></p>
+<blockquote>
+<p>Iccattatthaṃ paratthañca, sampādetvā khamāparo;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6207"></span></p>
+<blockquote>
+<p>Sādheti sabbasampatti-midha ceva parattha ca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6208"></span></p>
+<blockquote>
+<p>Titikkhāguṇasampanno, pāṇabhūtānukampako;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p6209"></span></p>
+<blockquote>
+<p>Anākulitakammanto, sorato sakhilo suci.</p>
+</blockquote>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p6180"></span></p>
+<blockquote>
+<p>पावकंव  परिब्युळ्हं, भायमानस्स योगिनो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6181"></span></p>
+<blockquote>
+<p>सोत्थिभावाय खेमन्त-मुपञ्ञत्तं महेसिना.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6182"></span></p>
+<blockquote>
+<p>माता कल्याणधम्मानं, खमा नाम महिद्धिका;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6183"></span></p>
+<blockquote>
+<p>समप्पवत्ति सत्तेसु, सब्बसम्पत्तिसाधिका.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6184"></span></p>
+<blockquote>
+<p>कोधानलजलासेको,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6185"></span></p>
+<blockquote>
+<p>सोकोपायासनासनं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6186"></span></p>
+<blockquote>
+<p>आघातसल्लनिद्धारी,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6187"></span></p>
+<blockquote>
+<p>उपनाहविमोचनं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6188"></span></p>
+<blockquote>
+<p>वण्णकित्तिसमुट्ठानं, गुणमूलाभिसेवनं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6189"></span></p>
+<blockquote>
+<p>अपारुतमुखंवेत-मत्थद्वयसमिद्धिया.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6190"></span></p>
+<blockquote>
+<p>विघातपरियादान-मासवानमसेसतो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6191"></span></p>
+<blockquote>
+<p>पटिपस्सम्भनं चेतो-पीतिकरणचन्दनं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6192"></span></p>
+<blockquote>
+<p>सब्बदुक्खसमुग्घाति, सुखुपट्ठानमुत्तमं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6193"></span></p>
+<blockquote>
+<p>ब्यसनोदयविच्छेदो, भयभेरवनिग्गमो.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6194"></span></p>
+<blockquote>
+<p>चेतोपसादसन्धानो, पासादिकफलावहो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6195"></span></p>
+<blockquote>
+<p>पवरो बोधिसम्भारो, नरानरनिसेवितो.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6196"></span></p>
+<blockquote>
+<p>पापकन्तारनित्थारो, चतुरापायरोधको;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6197"></span></p>
+<blockquote>
+<p>द्वारावापुरणञ्चेतं, देवलोकूपपत्तिया.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6198"></span></p>
+<blockquote>
+<p>पञ्ञासीलसमाधानं, पटिपत्तिविसोधनो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6199"></span></p>
+<blockquote>
+<p>पियङ्करो सोम्मभावो, दुल्लभो बहुपत्थितो.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6200"></span></p>
+<blockquote>
+<p>क्लेससङ्खोभविक्खेप-विप्फन्दपटिबन्धनं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6201"></span></p>
+<blockquote>
+<p>तितिक्खागुणमक्खात-मारक्खविधिमत्तनो.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6202"></span></p>
+<blockquote>
+<p>विहिंसारतिसारम्भ-पटिरोधविमोचनं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6203"></span></p>
+<blockquote>
+<p>वेरिकिब्बिसविद्धंसी, लोकानुग्गहकारणं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6204"></span></p>
+<blockquote>
+<p>धम्मपज्जोतकरणं, संयोगमलसोधनं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6205"></span></p>
+<blockquote>
+<p>सम्मोहतिमिरुद्धारि, सम्पत्तिपटिपादनं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6206"></span></p>
+<blockquote>
+<p>इच्चत्तत्थं परत्थञ्च, सम्पादेत्वा खमापरो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6207"></span></p>
+<blockquote>
+<p>साधेति सब्बसम्पत्ति-मिध चेव परत्थ च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6208"></span></p>
+<blockquote>
+<p>तितिक्खागुणसम्पन्नो, पाणभूतानुकम्पको;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p6209"></span></p>
+<blockquote>
+<p>अनाकुलितकम्मन्तो, सोरतो सखिलो सुचि.</p>
+</blockquote>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>भयभीत साधक को चारों ओर से घेर लेने वाली अग्नि के समान द्वेष से बचाने के लिए महर्षि ने क्षमा को कल्याण और सुरक्षा का उपाय बताया है। <strong>क्षमा</strong> कल्याणकारी धम्मों की माता है, महान् शक्ति से सम्पन्न है और सभी प्राणियों के प्रति समान रूप से प्रवृत्त होकर हर प्रकार की सम्पत्ति की सिद्धि कराती है।</p>
+<p>क्षमा क्रोध की अग्नि पर जल का छिड़काव है; शोक और संताप का नाश करती है; वैर की शल्य को निकालती और पुरानी शत्रुता से मुक्त करती है। इससे वर्ण और कीर्ति उत्पन्न होते हैं, गुणों की जड़ सींची जाती है और व्यक्ति का मुख दोनों प्रकार के हित—इस लोक और परलोक—की सिद्धि के लिए खुला रहता है।</p>
+<p>क्षमा सभी विघ्नों को समाप्त कर आसवों को शान्त करती है और चित्त को चन्दन की तरह शीतल तथा प्रसन्न बनाती है। वह सभी दुःखों को उखाड़ देती, श्रेष्ठ सुख को सामने लाती, विपत्ति के उदय को रोकती और भय तथा भयानक संकटों को दूर करती है। चित्त में प्रसन्नता को जोड़कर वह सुन्दर फल देती है और मनुष्यों तथा देवताओं द्वारा सेवित श्रेष्ठ बोधि-सम्भार बनती है।</p>
+<p>क्षमा पापों के वन से पार ले जाती, चारों अपायों को रोकती और देव-लोक में जन्म का द्वार खोलती है। वह प्रज्ञा, शील और समाधि को स्थिर करती, आचरण को शुद्ध करती और प्रिय, सौम्य स्वभाव उत्पन्न करती है—ऐसा गुण दुर्लभ है और बहुत लोग इसकी कामना करते हैं।</p>
+<p>क्षमा क्लेशों की उथल-पुथल, चित्त के विक्षेप और चंचलता को रोकती है; यह आत्म-संरक्षण की विधि कही गई है। हिंसा, अप्रसन्नता और उतावलेपन को रोककर बन्धन से मुक्त करती है; शत्रुओं के पापकर्म को नष्ट करती और लोक के हित का कारण बनती है।</p>
+<p>यह धम्म का प्रकाश प्रकट करती, सम्बन्धों की मलिनता को धोती, मोह के अन्धकार को दूर करती और सम्पत्ति का मार्ग दिखाती है। इस प्रकार क्षमा अपने और दूसरों—दोनों के हित को पूरा करके इस लोक तथा परलोक में सभी प्रकार की सम्पत्ति सिद्ध करती है। क्षमा के गुणों से सम्पन्न व्यक्ति प्राणियों के प्रति करुणामय, अपने कार्यों में अव्यवस्थित न होने वाला, शान्त, मधुरभाषी और शुद्ध होता है।</p>
+<h2 id="section-2">संक्षिप्त भावार्थ</h2>
+<p>क्षमा केवल अपमान सह लेना नहीं, बल्कि क्रोध, वैर, हिंसा और मानसिक विक्षेप को रोकने वाली सक्रिय साधना है। इससे चित्त शीतल होता, शील और समाधि सुरक्षित रहते, लोक-हित बढ़ता और साधक इस जीवन तथा आगे—दोनों में कल्याण प्राप्त करता है।</p>
+<h2 id="section-3">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>क्षमा / खन्ति</strong> — प्रतिकूलता और अपमान के सामने द्वेष न उठने देना।</li>
+<li><strong>आसव</strong> — चित्त को संसार में बहाने वाले गहरे मानसिक प्रवाह।</li>
+<li><strong>बोधि-सम्भार</strong> — जागरण की प्राप्ति के लिए संचित साधन और पुण्य।</li>
+<li><strong>चार अपाय</strong> — नरक, तिर्यक्, प्रेत और असुर गतियाँ।</li>
+</ul>
+<h2 id="section-4">दार्शनिक टिप्पणी</h2>
+<p>पाठ क्षमा को निष्क्रिय सहनशीलता नहीं मानता। वह क्रोध की ऊर्जा को रोककर शील, समाधि, प्रज्ञा और करुणा को सुरक्षित रखने वाली ऐसी शक्ति है जो साधक के अपने हित और दूसरों के हित—दोनों को एक साथ साधती है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammavataro-namarupaparicchedo</code> p6180–p6209 — SHA-256 <code>cea0823c6ec88155aaa89e07f8032d1182b17755809bb7e0f33e06b7cd541ac1</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="625-abhidhammavataro-byapada-dosa.html"><small>← पिछला पाठ</small><span>क्रोध और द्वेष के दोष</span></a><a class="up" href="index.html">अभिधम्मावतारो–नामरूपपरिच्छेदो की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
