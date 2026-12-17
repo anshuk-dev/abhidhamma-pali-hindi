@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammavataro-namarupaparicchedo" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>रूपविभाग — उत्पत्ति, दृश्यता और ग्रहण के भेद · रूपविभाग — उत्पत्ति, दृश्यता और ग्रहण के भेद</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=2946a66a616c"><script src="reader.js?v=40f9f9f4568e" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">रूपविभाग — उत्पत्ति, दृश्यता और ग्रहण के भेद</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>रूपविभाग — उत्पत्ति, दृश्यता और ग्रहण के भेद</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-733-rupavibhaga-uppatti-dassana.html">संबंधित मूल पाली</a><a href="documents/733-rupavibhaga-uppatti-dassana.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-3">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-4">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammavataro-namarupaparicchedo#p8910"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p8910"></span></p>
+<blockquote>
+<p>Avinibbhogarūpāni, saddavatthindriyāni ca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8911"></span></p>
+<blockquote>
+<p>Nipphannaṃ aṭṭhārasadhā, rūparūpanti veditaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8912"></span></p>
+<blockquote>
+<p>Paricchedo panākāso, viññattilahutādayo;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8913"></span></p>
+<blockquote>
+<p>Vikārā lakkhaṇā ceva, rūpassupacayādayo.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8914"></span></p>
+<blockquote>
+<p>Dasadhāpi anipphannaṃ, natthetaṃ paramatthato;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8915"></span></p>
+<blockquote>
+<p>Rūpassetanti katvāna, rūpamicceva vuccati.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8916"></span></p>
+<blockquote>
+<p>Rūpāyatanamevekaṃ, sanidassanamīritaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8917"></span></p>
+<blockquote>
+<p>Anidassanamaññaṃ tu, sattavīsatividhampi ca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8918"></span></p>
+<blockquote>
+<p>Kammajaṃ  panupādinnaṃ, anupādinnakāparaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8919"></span></p>
+<blockquote>
+<p>Tividhaṃ cittajañceva, utujāhārajanti ca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8920"></span></p>
+<blockquote>
+<p>Cakkhusamphassavatthūti, cakkhudhātu pakittitā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8921"></span></p>
+<blockquote>
+<p>Na vatthu tassa sesaṃ tu, sattavīsatividhaṃ bhave.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8922"></span></p>
+<blockquote>
+<p>Sotasamphassavatthādi-vasā ca duvidhā tathā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8923"></span></p>
+<blockquote>
+<p>Tividhā ca vibhāveyya, yathāsambhavato kathaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8924"></span></p>
+<blockquote>
+<p>Sanidassanarūpañca, vaṇṇo sappaṭighampi ca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8925"></span></p>
+<blockquote>
+<p>Anidassanamaññaṃ tu, thūlaṃ sappaṭighaṃ bhave.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8926"></span></p>
+<blockquote>
+<p>Anidassanarūpañca, sesamappaṭighampi ca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8927"></span></p>
+<blockquote>
+<p>Soḷasāti ca sabbampi, rūpaṃ tividhamuddise.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8928"></span></p>
+<blockquote>
+<p>Apattagāhakaṃ nāma, cakkhusotadvayaṃ pana;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8929"></span></p>
+<blockquote>
+<p>Sampattagāhakaṃ nāma, ghānādittayamīritaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8930"></span></p>
+<blockquote>
+<p>Agāhakamato  sesaṃ, tevīsatividhaṃ bhave;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8931"></span></p>
+<blockquote>
+<p>Kiñci sārammaṇaṃ nāma, na gayhatīti sabbathā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8932"></span></p>
+<blockquote>
+<p>Upādā ajjhattikaṃ rūpaṃ, upādā bāhiraṃ tathā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8933"></span></p>
+<blockquote>
+<p>Nopādā bāhirañceti, evampi tividhaṃ bhave.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8934"></span></p>
+<blockquote>
+<p>Ajjhattikamupādinnaṃ, bāhirañca tathāparaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8935"></span></p>
+<blockquote>
+<p>Anupādinnakañceti, evamādivasāpi ca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8936"></span></p>
+<blockquote>
+<p>Diṭṭhaṃ rūpaṃ sutaṃ saddo, gandhādi tividhaṃ mutaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8937"></span></p>
+<blockquote>
+<p>Viññātamaññaviññeyyaṃ, manasāti catubbidhaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8938"></span></p>
+<blockquote>
+<p>Rūparūpaṃ paricchedo, vikāro lakkhaṇaṃ kamā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8939"></span></p>
+<blockquote>
+<p>Aṭṭhārasekakaṃ pañca, catukkanti ca taṃ tathā.</p>
+</blockquote>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p8910"></span></p>
+<blockquote>
+<p>अविनिब्भोगरूपानि, सद्दवत्थिन्द्रियानि च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8911"></span></p>
+<blockquote>
+<p>निप्फन्नं अट्ठारसधा, रूपरूपन्ति वेदितं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8912"></span></p>
+<blockquote>
+<p>परिच्छेदो पनाकासो, विञ्ञत्तिलहुतादयो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8913"></span></p>
+<blockquote>
+<p>विकारा लक्खणा चेव, रूपस्सुपचयादयो.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8914"></span></p>
+<blockquote>
+<p>दसधापि अनिप्फन्नं, नत्थेतं परमत्थतो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8915"></span></p>
+<blockquote>
+<p>रूपस्सेतन्ति कत्वान, रूपमिच्चेव वुच्चति.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8916"></span></p>
+<blockquote>
+<p>रूपायतनमेवेकं, सनिदस्सनमीरितं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8917"></span></p>
+<blockquote>
+<p>अनिदस्सनमञ्ञं तु, सत्तवीसतिविधम्पि च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8918"></span></p>
+<blockquote>
+<p>कम्मजं  पनुपादिन्नं, अनुपादिन्नकापरं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8919"></span></p>
+<blockquote>
+<p>तिविधं चित्तजञ्चेव, उतुजाहारजन्ति च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8920"></span></p>
+<blockquote>
+<p>चक्खुसम्फस्सवत्थूति, चक्खुधातु पकित्तिता;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8921"></span></p>
+<blockquote>
+<p>न वत्थु तस्स सेसं तु, सत्तवीसतिविधं भवे.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8922"></span></p>
+<blockquote>
+<p>सोतसम्फस्सवत्थादि-वसा च दुविधा तथा;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8923"></span></p>
+<blockquote>
+<p>तिविधा च विभावेय्य, यथासम्भवतो कथं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8924"></span></p>
+<blockquote>
+<p>सनिदस्सनरूपञ्च, वण्णो सप्पटिघम्पि च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8925"></span></p>
+<blockquote>
+<p>अनिदस्सनमञ्ञं तु, थूलं सप्पटिघं भवे.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8926"></span></p>
+<blockquote>
+<p>अनिदस्सनरूपञ्च, सेसमप्पटिघम्पि च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8927"></span></p>
+<blockquote>
+<p>सोळसाति च सब्बम्पि, रूपं तिविधमुद्दिसे.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8928"></span></p>
+<blockquote>
+<p>अपत्तगाहकं नाम, चक्खुसोतद्वयं पन;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8929"></span></p>
+<blockquote>
+<p>सम्पत्तगाहकं नाम, घानादित्तयमीरितं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8930"></span></p>
+<blockquote>
+<p>अगाहकमतो  सेसं, तेवीसतिविधं भवे;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8931"></span></p>
+<blockquote>
+<p>किञ्चि सारम्मणं नाम, न गय्हतीति सब्बथा.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8932"></span></p>
+<blockquote>
+<p>उपादा अज्झत्तिकं रूपं, उपादा बाहिरं तथा;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8933"></span></p>
+<blockquote>
+<p>नोपादा बाहिरञ्चेति, एवम्पि तिविधं भवे.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8934"></span></p>
+<blockquote>
+<p>अज्झत्तिकमुपादिन्नं, बाहिरञ्च तथापरं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8935"></span></p>
+<blockquote>
+<p>अनुपादिन्नकञ्चेति, एवमादिवसापि च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8936"></span></p>
+<blockquote>
+<p>दिट्ठं रूपं सुतं सद्दो, गन्धादि तिविधं मुतं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8937"></span></p>
+<blockquote>
+<p>विञ्ञातमञ्ञविञ्ञेय्यं, मनसाति चतुब्बिधं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8938"></span></p>
+<blockquote>
+<p>रूपरूपं परिच्छेदो, विकारो लक्खणं कमा;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8939"></span></p>
+<blockquote>
+<p>अट्ठारसेककं पञ्च, चतुक्कन्ति च तं तथा.</p>
+</blockquote>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>अविनिभाज्य रूप, शब्द, वस्तुरूप और इन्द्रियरूप—इन अठारह को निष्पन्न या वास्तविक रूप समझना चाहिए। आकाशधातु, विज्ञप्ति, लघुता आदि विकार, लक्षण और उपचय आदि रूप के दस अनिष्पन्न भेद हैं। परमार्थतः ये अलग रूप नहीं हैं; फिर भी रूप के साथ सम्बद्ध होने के कारण इन्हें रूप कहा जाता है।</p>
+<p>केवल रूपायतन सनीदर्शन रूप कहलाता है। शेष सत्ताईस प्रकार अनिदर्शन रूप हैं।</p>
+<p>कर्मज रूप उपादिन्न कहलाता है; इसके अतिरिक्त चित्तज, ऋतुज और आहारज रूप भी होते हैं। इस प्रकार रूप की उत्पत्ति के तीन भेद समझे जाते हैं।</p>
+<p>चक्षु-सम्पर्क का आधार होने के कारण चक्षुधातु कहलाता है; चक्षु को छोड़कर शेष सत्ताईस रूप वस्तु नहीं हैं। श्रोत्र-सम्पर्क के आधार आदि के अनुसार भी रूप को दो या तीन प्रकार से, जहाँ जैसा सम्भव हो, विभाजित करना चाहिए।</p>
+<p>सनीदर्शन रूप, वर्ण और प्रतिघात-योग्य स्थूल रूप—ये एक वर्ग हैं। शेष अनिदर्शन और अप्रतिघात रूप हैं; इस प्रकार सम्पूर्ण रूप को सोलह प्रकार से भी गिना जाता है।</p>
+<p>चक्षु और श्रोत्र अप्राप्तग्राहक हैं—वे अपने विषय तक पहुँचे बिना ग्रहण करते हैं। घ्राण, जिह्वा और काय प्राप्तग्राहक हैं—वे विषय के सम्पर्क में आने पर ग्रहण करते हैं। शेष तेईस रूप अग्राहक हैं; वे किसी विषय को ग्रहण नहीं करते।</p>
+<p>उपादारूपों में आभ्यन्तर, उपादिन्न बाह्य और अनुपादिन्न बाह्य—इस प्रकार भी रूप के तीन वर्ग होते हैं। आभ्यन्तर उपादिन्न, बाह्य उपादिन्न और अनुपादिन्न—इन क्रमों से भी रूप का विभाजन समझाया जाता है।</p>
+<p>जो चक्षु से देखा गया वह रूप है; जो कान से सुना गया वह शब्द है; गन्ध आदि तीन विषय ‘मत’ या अनुभव किए गए हैं। मन से जाना गया और अन्य प्रकार से जानने योग्य विषय—इस तरह ग्रहण के चार भेद होते हैं।</p>
+<p>रूपरूप, परिछेद, विकार और लक्षण—इन क्रमों से रूप के भेद बताए जाते हैं। इनके अनुसार क्रमशः अठारह, एक, पाँच और चार प्रकार की गणना की जाती है।</p>
+<h2 id="section-2">संक्षिप्त भावार्थ</h2>
+<p>यह अंश रूपों की उत्पत्ति (कर्मज, चित्तज, ऋतुज, आहारज), दृश्य-अदृश्यता, प्रतिघात, इन्द्रिय-ग्रहण और आभ्यन्तर-बाह्य भेद स्पष्ट करता है। एक ही रूप को अलग विश्लेषणों में अलग संख्या से गिना जा सकता है।</p>
+<h2 id="section-3">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>निष्पन्न रूप:</strong> वास्तविक रूप-धर्म, जो रूप-समूह में कार्य करता है।</li>
+<li><strong>अनिष्पन्न रूप:</strong> रूप से सम्बद्ध परिवर्तन या लक्षण, जो स्वतंत्र भौतिक धर्म नहीं।</li>
+<li><strong>सनीदर्शन:</strong> दृश्य रूप, जो चक्षु-विषय बनता है।</li>
+<li><strong>प्राप्तग्राहक / अप्राप्तग्राहक:</strong> विषय के सम्पर्क में आकर या बिना सम्पर्क के ग्रहण करने वाली इन्द्रिय।</li>
+</ul>
+<h2 id="section-4">दार्शनिक टिप्पणी</h2>
+<p>‘अनिष्पन्न’ को ‘असत्’ न समझें। इसका आशय इतना है कि वह निष्पन्न रूपों की तरह स्वतंत्र भौतिक घटक नहीं, बल्कि रूप-प्रवाह का विकार, सीमा या लक्षण है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammavataro-namarupaparicchedo</code>, <code>[8910,8940)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammavataro-namarupaparicchedo#p8910<br />
+स्रोत-पैकेट SHA-256: <code>cea0823c6ec88155aaa89e07f8032d1182b17755809bb7e0f33e06b7cd541ac1</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="732-rupavibhaga-pabheda.html"><small>← पिछला पाठ</small><span>रूपविभाग — प्रभेदकथा का आरम्भ</span></a><a class="up" href="index.html">अभिधम्मावतारो–नामरूपपरिच्छेदो की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
