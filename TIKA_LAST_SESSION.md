@@ -1,5 +1,5 @@
-# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 175)
-- Latest batch `tika-abhidhammavataro-namarupaparicchedo [410,420)` is complete; next boundary is `[420,430)`. Coverage: 738 Hindi files / 7,083 source positions; 17,493 remain.
+# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 176)
+- Latest batch `tika-abhidhammavataro-namarupaparicchedo [420,430)` is complete; next boundary is `[430,440)`. Coverage: 739 Hindi files / 7,093 source positions; 17,483 remain.
 - Full build और 9 Worker tests passed. Cloudflare Worker version `17167a17-82af-4c8e-a0cc-0edda244fdd4` is live; GitHub checkpoint follows.
 - Tika translation goal is ACTIVE. Continue from the next safe boundary; do not redo completed files. No new automation, repo or Site.
 - All 9 original Markdown collections remain saved and immutable: 24,576 source positions.
