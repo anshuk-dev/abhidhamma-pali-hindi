@@ -1,11 +1,8 @@
-# Current session — 17 December 2026: website organization
-- Translation goal paused by user. This website task does not resume translation.
-- Shared collapsible sections implemented on 17 long indexes / 188 groups, max 25 texts each. Tika follows source chapters; all original chapter links and order preserved. Search opens matching sections and restores earlier state on clearing; open-all/close-all controls added.
-- Build/check, JS syntax and all 9 Worker authentication tests passed. Published GitHub commit 2cafe9b5c; Worker 253cb5d0-2113-4953-8e29-2a35e665ec97. All 17 live organized indexes and shared JS/CSS match local build exactly; anonymous access stays locked. Browser interaction preview unavailable in this chat. See WEBSITE_LAST_SESSION.md.
-- Authoritative publication catalog: 1061 Hindi files / 10314 covered source positions of 24576; current collection tika-abhidhammavataro-namarupaparicchedo next boundary 3650. Translation commit 3fed20cf. Counts below are historical and superseded.
-- Local preview server stopped. No new repo/site/automation. Website task complete; translation stays paused.
+# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 499)
+- Latest batch `tika-abhidhammavataro-namarupaparicchedo [3650,3660)` is complete; next boundary `[3660,3670)`. Catalog: 1062 Hindi files / 10324 source positions; 14252 remain. Translation goal ACTIVE.
+- Build/check and 9 Worker tests passed. This batch is awaiting GitHub and same-Worker publication.
 
-## Historical translation notes (superseded)
+## Historical checkpoint notes
 - Latest batch `tika-abhidhammavataro-namarupaparicchedo [3340,3350)` is complete; next boundary is `[3350,3360)`. Coverage: 1031 Hindi files / 10,013 source positions; 14,563 remain.
 - Full build/check and 9 Worker tests passed. GitHub commit `3468b6ea`; Cloudflare Worker version `24615cab-ddef-4e78-9ea0-ab3559ab5668` is live.
 - Tika translation goal is ACTIVE. Continue from the next safe boundary; do not redo completed files. No new automation, repo or Site.
