@@ -13,10 +13,70 @@
   const smooth = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
   const page = location.pathname.split('/').pop();
 
+  const widthChoice = document.getElementById('width-choice');
+  const customWidth = document.getElementById('custom-width');
+  const widthButtons = [...document.querySelectorAll('[data-reader-width]')];
+  const parallel = document.querySelector('.parallel-reader');
+  const applyWidth = value => {
+    const width = ['small', 'medium', 'full', 'custom'].includes(value) ? value : (parallel ? 'full' : 'small');
+    root.dataset.readerWidth = width;
+    if (widthChoice) widthChoice.value = width;
+    const custom = Math.min(100, Math.max(50, Number(read('abhidhamma-custom-width')) || 90));
+    root.style.setProperty('--custom-reader-width', custom + 'vw');
+    if (customWidth) customWidth.value = custom;
+    const output = document.getElementById('width-value');
+    if (output) output.textContent = custom + '%';
+    const field = document.getElementById('custom-width-field');
+    if (field) field.hidden = width !== 'custom';
+    widthButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.readerWidth === width)));
+  };
+  applyWidth(read('abhidhamma-reader-width'));
+  widthChoice?.addEventListener('change', () => { save('abhidhamma-reader-width', widthChoice.value); applyWidth(widthChoice.value); });
+  widthButtons.forEach(button => button.addEventListener('click', () => { save('abhidhamma-reader-width', button.dataset.readerWidth); applyWidth(button.dataset.readerWidth); }));
+  customWidth?.addEventListener('input', () => { save('abhidhamma-custom-width', customWidth.value); applyWidth('custom'); });
+  const fullscreen = document.getElementById('reader-fullscreen');
+  if (fullscreen) {
+    fullscreen.hidden = !document.fullscreenEnabled;
+    fullscreen.addEventListener('click', async () => {
+      try { await (document.fullscreenElement ? document.exitFullscreen() : document.getElementById('main').requestFullscreen()); }
+      catch { fullscreen.textContent = 'ब्राउज़र में पूर्ण स्क्रीन उपलब्ध नहीं'; }
+    });
+    document.addEventListener('fullscreenchange', () => { fullscreen.textContent = document.fullscreenElement ? 'पूर्ण स्क्रीन बंद करें' : 'पूर्ण स्क्रीन'; });
+  }
+
+  // Both source scripts are rendered locally from the same archived paragraphs.
+  document.querySelectorAll('.pali-switch').forEach(switcher => {
+    const buttons = [...switcher.querySelectorAll('[data-pali-view]')];
+    const pane = switcher.closest('.parallel-source');
+    const roman = pane?.querySelector('.pali-roman');
+    const devanagari = pane?.querySelector('.pali-devanagari');
+    const activate = button => {
+      const selected = button.dataset.paliView === 'devanagari';
+      buttons.forEach(item => { item.setAttribute('aria-selected', String(item === button)); item.tabIndex = item === button ? 0 : -1; item.classList.toggle('is-selected', item === button); });
+      if (roman) roman.hidden = selected;
+      if (devanagari) devanagari.hidden = !selected;
+      save('abhidhamma-pali-script', button.dataset.paliView);
+    };
+    const saved = read('abhidhamma-pali-script') || 'devanagari';
+    activate(buttons.find(button => button.dataset.paliView === saved) || buttons[1]);
+    buttons.forEach((button, index) => {
+      button.addEventListener('click', () => activate(button));
+      button.addEventListener('keydown', event => {
+        let next;
+        if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') next = buttons[(index + 1) % buttons.length];
+        if (event.key === 'Home') next = buttons[0];
+        if (event.key === 'End') next = buttons[buttons.length - 1];
+        if (next) { event.preventDefault(); activate(next); next.focus(); }
+      });
+    });
+  });
+
   // Appearance preferences are shared by the library, Mūla and commentary readers.
   const themeChoice = document.getElementById('theme-choice');
   const fontChoice = document.getElementById('font-choice');
   const accentChoice = document.getElementById('accent-choice');
+  const sourcePaneChoice = document.getElementById('source-pane-color');
+  const translationPaneChoice = document.getElementById('translation-pane-color');
   const systemDark = matchMedia('(prefers-color-scheme: dark)');
   const darkThemes = new Set([...themeChoice?.options || []].filter(option => option.dataset.mode === 'dark').map(option => option.value));
   const syncAppearance = () => {
@@ -38,6 +98,21 @@
     save(key, select.value);
     syncAppearance();
   });
+  const paneColors = {
+    source: { default: '', slate: '#eef3f6', sand: '#f5efe2', sage: '#edf4ef', lavender: '#f1eff8' },
+    translation: { default: '', cream: '#fbf5e8', blue: '#eef5fa', peach: '#fbf0eb', mint: '#edf7f2' },
+  };
+  const applyPaneColor = (which, value) => {
+    const varName = which === 'source' ? '--source-surface' : '--translation-surface';
+    root.style.setProperty(varName, paneColors[which][value] || '');
+    save(`abhidhamma-${which}-pane-color`, value);
+  };
+  for (const [select, which] of [[sourcePaneChoice, 'source'], [translationPaneChoice, 'translation']]) {
+    const value = read(`abhidhamma-${which}-pane-color`) || 'default';
+    if (select) select.value = value;
+    applyPaneColor(which, value);
+    select?.addEventListener('change', () => applyPaneColor(which, select.value));
+  }
 
   // Reading size: shared across books, applied to the reading column only.
   // Without a saved size the stylesheet decides (smaller on phones).
@@ -49,10 +124,12 @@
   const current = () => size ?? ((reading.length ? parseFloat(getComputedStyle(reading[0]).fontSize) : parseFloat(getComputedStyle(root).getPropertyValue('--reading-size'))) || 20);
   const setSize = () => {
     if (size !== null) {
-      size = Math.max(16, Math.min(30, Math.round(size)));
+      // Mobile readers may need a compact 12px setting; keep the lower bound
+      // readable while allowing the user's explicit choice to persist.
+      size = Math.max(12, Math.min(30, Math.round(size)));
       root.style.setProperty('--reading-size', size + 'px');
     } else root.style.removeProperty('--reading-size');
-    if (dec) dec.disabled = current() <= 16;
+    if (dec) dec.disabled = current() <= 12;
     if (inc) inc.disabled = current() >= 30;
     const output = document.getElementById('font-size');
     if (output) output.textContent = devanagari(Math.round(current())) + ' px';
@@ -66,10 +143,19 @@
     save('abhidhamma-theme', 'system');
     save('abhidhamma-font', 'serif');
     save('abhidhamma-accent', 'default');
+    save('abhidhamma-source-pane-color', 'default');
+    save('abhidhamma-translation-pane-color', 'default');
+    applyPaneColor('source', 'default');
+    applyPaneColor('translation', 'default');
+    if (sourcePaneChoice) sourcePaneChoice.value = 'default';
+    if (translationPaneChoice) translationPaneChoice.value = 'default';
     save('abhidhamma-font-size', '0');
     size = null;
     setSize();
     syncAppearance();
+    save('abhidhamma-reader-width', parallel ? 'full' : 'small');
+    save('abhidhamma-custom-width', '90');
+    applyWidth(parallel ? 'full' : 'small');
   });
 
   // The preferences panel closes with Escape or a click elsewhere.
@@ -101,10 +187,26 @@
   const normalize = value => digits(value.normalize('NFD').replace(/[\u0300-\u036f]/g, '')).toLocaleLowerCase();
   const initialCount = count?.textContent || '';
   const arabic = /[0-9]/.test(initialCount) && !/[०-९]/.test(initialCount);
+  const catalogGroups = [...document.querySelectorAll('.catalog-group')];
+  let openBeforeSearch = null;
+  document.querySelectorAll('[data-catalog-action]').forEach(button => {
+    button.addEventListener('click', () => {
+      button.closest('.catalog-organized').querySelectorAll('.catalog-group').forEach(group => {
+        group.open = button.dataset.catalogAction === 'open';
+      });
+    });
+  });
   search?.addEventListener('input', () => {
     const query = normalize(search.value.trim());
+    if (query && !openBeforeSearch) openBeforeSearch = catalogGroups.map(group => group.open);
     let visible = 0;
-    rows.forEach(row => { row.hidden = !normalize(row.textContent).includes(query); if (!row.hidden) visible++; });
+    rows.forEach(row => { row.hidden = !normalize(row.textContent + ' ' + (row.dataset.section || '')).includes(query); if (!row.hidden) visible++; });
+    catalogGroups.forEach((group, index) => {
+      const matches = [...group.querySelectorAll('.chapter-row')].some(row => !row.hidden);
+      group.hidden = !!query && !matches;
+      group.open = query ? matches : (openBeforeSearch?.[index] ?? group.open);
+    });
+    if (!query) openBeforeSearch = null;
     if (count) count.textContent = query ? `${arabic ? visible : devanagari(visible)} ${count.dataset.noun || 'पाठ'} मिले` : initialCount;
     const empty = document.getElementById('search-empty');
     if (empty) empty.hidden = visible !== 0;
