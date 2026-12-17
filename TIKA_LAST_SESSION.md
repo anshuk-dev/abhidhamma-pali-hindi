@@ -1,4 +1,5 @@
-# Current checkpoint — 18 December 2026 (Abhammatthasaṅgaho batch 673; local-only)
+# Current checkpoint — 18 December 2026 (Abhammatthasaṅgaho batch 674; local-only)
+- Local batch `[270,300)` for `tika-abhidhammatthasangaho` is complete in `674-abhidhammatthasangaho-alambana-vatthu-vithi.md`. Catalog: 1195 Hindi files / 14354 source positions; next `[300,330)`. Library build passed. GitHub/Worker publication remains deferred until network returns.
 - Local batch `[240,270)` for `tika-abhidhammatthasangaho` is complete in `673-abhidhammatthasangaho-dvara-alambana.md`. Catalog: 1194 Hindi files / 14324 source positions; next `[270,300)`. Library build passed. GitHub/Worker publication remains deferred until network returns.
 - Local batch `[210,240)` for `tika-abhidhammatthasangaho` is complete in `672-abhidhammatthasangaho-hetu-kicca-dvara.md`. Catalog: 1193 Hindi files / 14294 source positions; next `[240,270)`. Library build passed. GitHub/Worker publication remains deferred until network returns.
 - Local batch `[180,210)` for `tika-abhidhammatthasangaho` is complete in `671-abhidhammatthasangaho-pakinna-pariccheda-aarambha.md`. Catalog: 1192 Hindi files / 14264 source positions; next `[210,240)`. Library build passed. GitHub/Worker publication remains deferred until network returns.
