@@ -9,7 +9,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
-| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 443 |
+| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 422 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
@@ -743,7 +743,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāro-nāmarūpaparicchedo
 
-अगला स्रोत p5310; शेष अनुवाद जारी।
+अगला स्रोत p5340; शेष अनुवाद जारी।
 
 1. [अभिधम्मावतारो — ग्रन्थारम्भकथा](hindi/tika-abhidhammavataro-namarupaparicchedo/154-abhidhammavataro-arambha.md) — p0–p9।
 2. [अभिधम्मावतारो — चित्तनिद्देस का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/155-abhidhammavataro-citta-pariccheda.md) — p10–p19।
@@ -1110,81 +1110,60 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 363. [नामरूपपरिच्छेद — मोह, अहिरिक, अनोत्तप्प और दृष्टि](hindi/tika-abhidhammavataro-namarupaparicchedo/516-namarupa-moha-ahirika-anottappa-ditthi.md) — p3620–p3629।
 364. [नामरूपपरिच्छेद — मान, ईर्ष्या, मात्सर्य, स्त्यान और मिद्ध](hindi/tika-abhidhammavataro-namarupaparicchedo/517-namarupa-mana-issa-macchera-thina-middha.md) — p3630–p3639।
 365. [नामरूपपरिच्छेद — औद्धत्य, कौकृत्य और विचिकित्सा](hindi/tika-abhidhammavataro-namarupaparicchedo/518-namarupa-uddhacca-kukkucca-vicikiccha.md) — p3640–p3649।
-366. [नामरूपपरिच्छेद — लक्षण-विभाग का समापन और भेदसंग्रह-विभाग का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/519-namarupa-lakkhana-samapti-bhedasangaha-arambha.md) — p3650–p3659।
-367. [नामरूपपरिच्छेद — भेदसंग्रह, परामर्श और आसव](hindi/tika-abhidhammavataro-namarupaparicchedo/520-namarupa-bhedasangaha-paramasa-asava.md) — p3660–p3669।
-368. [नामरूपपरिच्छेद — ओघ, योग, उपादान और कायग्रन्थ](hindi/tika-abhidhammavataro-namarupaparicchedo/521-namarupa-ogha-yoga-upadana-kayagantha.md) — p3670–p3679।
-369. [नामरूपपरिच्छेद — उपादान के भेद, नीवरण और अनुसय](hindi/tika-abhidhammavataro-namarupaparicchedo/522-namarupa-nivarana-anusaya.md) — p3680–p3689।
-370. [नामरूपपरिच्छेद — संयोजन और क्लेश](hindi/tika-abhidhammavataro-namarupaparicchedo/523-namarupa-samyojana-kilesa.md) — p3690–p3699।
-371. [नामरूपपरिच्छेद — अकुशल धम्मों का संग्रह](hindi/tika-abhidhammavataro-namarupaparicchedo/524-namarupa-papaka-dhamma-sangaha.md) — p3700–p3709।
-372. [नामरूपपरिच्छेद — संग्रह का संक्षेप और मिश्र धम्म](hindi/tika-abhidhammavataro-namarupaparicchedo/525-namarupa-sankhepa-missaka-kusala.md) — p3710–p3719।
-373. [नामरूपपरिच्छेद — हेतु, झानधम्म और मग्गाङ्ग](hindi/tika-abhidhammavataro-namarupaparicchedo/526-namarupa-hetu-jhana-magganga.md) — p3720–p3729।
-374. [नामरूपपरिच्छेद — आहार और इन्द्रिय](hindi/tika-abhidhammavataro-namarupaparicchedo/527-namarupa-ahara-indriya.md) — p3730–p3739।
-375. [नामरूपपरिच्छेद — इन्द्रिय-विभाग और बलधम्म](hindi/tika-abhidhammavataro-namarupaparicchedo/528-namarupa-indriya-bala.md) — p3740–p3749।
-376. [नामरूपपरिच्छेद — अधिपति और मिश्र संग्रह](hindi/tika-abhidhammavataro-namarupaparicchedo/529-namarupa-adhipati-missaka-sangaha.md) — p3750–p3759।
-377. [नामरूपपरिच्छेद — चित्तोत्पादों का भेद](hindi/tika-abhidhammavataro-namarupaparicchedo/530-namarupa-cittuppada-bheda.md) — p3760–p3769।
-378. [झान और मार्गाङ्ग के अनुसार चित्त-विभाग](hindi/tika-abhidhammavataro-namarupaparicchedo/531-abhidhammavataro-jhana-magganga-citta-vibhaga.md) — p3770–p3779।
-379. [आहार, इन्द्रिय और बल के अनुसार चित्त-विभाग](hindi/tika-abhidhammavataro-namarupaparicchedo/532-abhidhammavataro-ahara-indriya-bala-vibhaga.md) — p3780–p3789।
-380. [बल, अधिपति और इन्द्रिय का चित्त-विभाग](hindi/tika-abhidhammavataro-namarupaparicchedo/533-abhidhammavataro-bala-adhipati-indriya.md) — p3790–p3799।
-381. [वेदना और मिश्र-वर्गों के अनुसार चित्त-विभाग](hindi/tika-abhidhammavataro-namarupaparicchedo/534-abhidhammavataro-vedana-citta-missaka.md) — p3800–p3809।
-382. [सतिपट्ठान, सम्मप्पधान और इद्धिपाद](hindi/tika-abhidhammavataro-namarupaparicchedo/535-abhidhammavataro-satipatthana-sammappadhana-iddhipada.md) — p3810–p3819।
-383. [इन्द्रिय, बल, बोज्झङ्ग और मार्गाङ्ग का संग्रह](hindi/tika-abhidhammavataro-namarupaparicchedo/536-abhidhammavataro-indriya-bala-bojjhanga-magga.md) — p3820–p3829।
-384. [बोधिपक्षीय धम्मों का संक्षिप्त संग्रह](hindi/tika-abhidhammavataro-namarupaparicchedo/537-abhidhammavataro-bodhipakkhiya-sankhepa.md) — p3830–p3839।
-385. [भेदसंगहविभाग का उपसंहार और पकीण्णकविभाग का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/538-abhidhammavataro-bhedasangaha-upasamhara-pakinnaka.md) — p3840–p3849।
-386. [पकीण्णकविभाग — चित्त के कार्य और प्रक्रिया](hindi/tika-abhidhammavataro-namarupaparicchedo/539-abhidhammavataro-pakinnaka-kicca-citta.md) — p3850–p3859।
-387. [पकीण्णकविभाग — कार्य-भेद से चित्तों का निर्धारण](hindi/tika-abhidhammavataro-namarupaparicchedo/540-abhidhammavataro-kicca-bheda-citta.md) — p3860–p3869।
-388. [पकीण्णकविभाग — द्वार और वीथि-चित्त](hindi/tika-abhidhammavataro-namarupaparicchedo/541-abhidhammavataro-dvara-vithi-bheda.md) — p3870–p3879।
-389. [पकीण्णकविभाग — मनोद्वार-वीथि और चित्तक्षण](hindi/tika-abhidhammavataro-namarupaparicchedo/542-abhidhammavataro-manodvara-vithi-kala.md) — p3880–p3889।
-390. [पकीण्णकविभाग — जवन, तदालम्बन और द्वार-भेद](hindi/tika-abhidhammavataro-namarupaparicchedo/543-abhidhammavataro-javana-tadalambana-dvara.md) — p3890–p3899।
-391. [पकीण्णकविभाग — द्वार और आलम्बन-भेद](hindi/tika-abhidhammavataro-namarupaparicchedo/544-abhidhammavataro-gocara-bheda.md) — p3900–p3909।
-392. [पकीण्णकविभाग — कर्म, गति और आलम्बन](hindi/tika-abhidhammavataro-namarupaparicchedo/545-abhidhammavataro-kamma-gati-alambana.md) — p3910–p3919।
-393. [पकीण्णकविभाग — वस्तु और धातु-भेद](hindi/tika-abhidhammavataro-namarupaparicchedo/546-abhidhammavataro-vatthu-dhatu-bheda.md) — p3920–p3929।
-394. [पकीण्णकविभाग — वस्तु और भूमि के अनुसार प्रतिसन्धि](hindi/tika-abhidhammavataro-namarupaparicchedo/547-abhidhammavataro-vatthu-bhumi-patisandhi.md) — p3930–p3939।
-395. [पकीण्णकविभाग — कामदेव और ब्रह्मलोक की प्रतिसन्धि](hindi/tika-abhidhammavataro-namarupaparicchedo/548-abhidhammavataro-kamadeva-brahma-patisandhi.md) — p3940–p3949।
-396. [पकीण्णकविभाग — शुद्धावास और अरूप-भूमि](hindi/tika-abhidhammavataro-namarupaparicchedo/549-abhidhammavataro-suddhavasa-arupa-bhumi.md) — p3950–p3959।
-397. [पकीण्णकविभाग — भूमि के अनुसार चित्त-नियम](hindi/tika-abhidhammavataro-namarupaparicchedo/550-abhidhammavataro-bhumi-citta-niyama.md) — p3960–p3969।
-398. [पकीण्णकविभाग — लोकुत्तर चित्त और भूमि-गणना](hindi/tika-abhidhammavataro-namarupaparicchedo/551-abhidhammavataro-lokuttara-bhumi-ganana.md) — p3970–p3979।
-399. [पकीण्णकविभाग — व्यक्ति के अनुसार चित्त-विभाग](hindi/tika-abhidhammavataro-namarupaparicchedo/552-abhidhammavataro-puggala-citta-vibhaga.md) — p3980–p3989।
-400. [पकीण्णकविभाग — च्युति, प्रतिसन्धि, वीथि और अप्पना का क्रम](hindi/tika-abhidhammavataro-namarupaparicchedo/553-abhidhammavataro-cutisandhi-vithi-appana.md) — p3990–p4019।
-401. [पकीण्णकविभाग — निरोध, अनन्तर-क्रम और चित्त-संग्रह](hindi/tika-abhidhammavataro-namarupaparicchedo/554-abhidhammavataro-nirodha-anantara-citta-sangaha.md) — p4020–p4049।
-402. [पकीण्णकविभाग — पूर्वसंग्रह, स्थान-भेद और रूपोत्पत्ति](hindi/tika-abhidhammavataro-namarupaparicchedo/555-abhidhammavataro-pubba-sangaha-thana-bheda.md) — p4050–p4079।
-403. [पकीण्णकविभाग का उपसंहार और कर्मविभाग का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/556-abhidhammavataro-pakinnaka-upasamhara-kamma-arambha.md) — p4080–p4109।
-404. [कर्म के चार विभाग और उसके कार्य](hindi/tika-abhidhammavataro-namarupaparicchedo/557-abhidhammavataro-kamma-catukka-pakava-kicca.md) — p4110–p4139।
-405. [कर्म के फल-क्रम, काल, भूमि और द्वार](hindi/tika-abhidhammavataro-namarupaparicchedo/558-abhidhammavataro-kamma-paka-kala-bhumi-dvara.md) — p4140–p4169।
-406. [कर्मपथ, अकुशल कर्म और पुण्यकर्म](hindi/tika-abhidhammavataro-namarupaparicchedo/559-abhidhammavataro-kammapatha-punnakamma.md) — p4170–p4199।
-407. [पुण्यकर्म, कामावचर और रूपावचर कर्म](hindi/tika-abhidhammavataro-namarupaparicchedo/560-abhidhammavataro-punnakamma-kamavacara-rupavacara.md) — p4200–p4229।
-408. [ध्यान-विषय, भावना और निमित्त](hindi/tika-abhidhammavataro-namarupaparicchedo/561-abhidhammavataro-kammatthana-bhavana-nimitta.md) — p4230–p4259।
-409. [उपचर, अप्पना और झान के भेद](hindi/tika-abhidhammavataro-namarupaparicchedo/562-abhidhammavataro-upacara-appana-jhana-bheda.md) — p4260–p4289।
-410. [विशुद्धियों का क्रम और लोकुत्तर कर्म](hindi/tika-abhidhammavataro-namarupaparicchedo/563-abhidhammavataro-visuddhi-lokuttara-kamma-bhava.md) — p4290–p4319।
-411. [योनि, गति, विज्ञान-स्थिति और सत्त्वावास](hindi/tika-abhidhammavataro-namarupaparicchedo/564-abhidhammavataro-yoni-gati-vinnana-sattavasa.md) — p4320–p4349।
-412. [पुनर्जन्म, कर्म और विपाक का क्रम](hindi/tika-abhidhammavataro-namarupaparicchedo/565-abhidhammavataro-patisandhi-kamma-vipaka.md) — p4350–p4379।
-413. [महग्गत और लोकुत्तर कर्म का फल तथा कर्मविभाग का उपसंहार](hindi/tika-abhidhammavataro-namarupaparicchedo/566-abhidhammavataro-mahaggata-lokuttara-kamma-upasamhara.md) — p4380–p4409।
-414. [रूपविभाग का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/567-abhidhammavataro-rupavibhaga-arambha.md) — p4410–p4439।
-415. [रूप के भेद, लक्षण और महाभूत](hindi/tika-abhidhammavataro-namarupaparicchedo/568-abhidhammavataro-rupa-lakkhana-mahabhuta-pasada.md) — p4440–p4469।
-416. [पसाद, विषय, भाव और जीवन-इन्द्रिय](hindi/tika-abhidhammavataro-namarupaparicchedo/569-abhidhammavataro-pasada-gocara-bhava-jivitindriya.md) — p4470–p4499।
-417. [जीवन-इन्द्रिय, हृदय-वस्तु, आहार और विज्ञप्ति](hindi/tika-abhidhammavataro-namarupaparicchedo/570-abhidhammavataro-jivitindriya-vatthu-ahara-akasa-vinnatti.md) — p4500–p4529।
-418. [कायविज्ञप्ति, रूप-विकार और रूप-सन्तति](hindi/tika-abhidhammavataro-namarupaparicchedo/571-abhidhammavataro-kayavinnatti-rupa-vikara-lahuta-santati.md) — p4530–p4559।
-419. [जाति, जरा, अनिच्चता और रूप के वर्ग](hindi/tika-abhidhammavataro-namarupaparicchedo/572-abhidhammavataro-jati-jara-aniccata-rupa-bheda.md) — p4560–p4589।
-420. [रूप के सूक्ष्म भेद और उत्पत्ति के आधार](hindi/tika-abhidhammavataro-namarupaparicchedo/573-abhidhammavataro-rupa-gross-subtle-samutthana-kammaja.md) — p4590–p4619।
-421. [रूप की उत्पत्ति और रूप-कलाप](hindi/tika-abhidhammavataro-namarupaparicchedo/574-abhidhammavataro-rupa-samutthana-kalapa.md) — p4620–p4649।
-422. [चित्तज, ऋतुज और आहारज कलाप](hindi/tika-abhidhammavataro-namarupaparicchedo/575-abhidhammavataro-cittaja-utuja-aharaja-kalapa.md) — p4650–p4679।
-423. [रूपविभाग का उपसंहार और सर्वसंग्रहविभाग का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/576-abhidhammavataro-rupavibhaga-upasamhara-sabbasangaha-arambha.md) — p4680–p4709।
-424. [सर्वसंग्रह: निब्बान, संस्कार और धम्मों के द्विक-त्रिक](hindi/tika-abhidhammavataro-namarupaparicchedo/577-abhidhammavataro-sabbasangaha-nibbana-dhamma-dvayatrika.md) — p4710–p4739।
-425. [अव्याकृत, लोकिय-लोकुत्तर और खन्धविभाग](hindi/tika-abhidhammavataro-namarupaparicchedo/578-abhidhammavataro-abyakata-lokiya-lokuttara-khandha.md) — p4740–p4769।
-426. [संस्कार, विज्ञान, पाँच खन्ध और आयतन](hindi/tika-abhidhammavataro-namarupaparicchedo/579-abhidhammavataro-sankhara-vinnana-pancakkhandha-ayatana.md) — p4770–p4799।
-427. [आयतन, धातु, सत्य और उपमाओं का संग्रह](hindi/tika-abhidhammavataro-namarupaparicchedo/580-abhidhammavataro-ayatana-dhatu-sacca-upama.md) — p4800–p4829।
-428. [आर्यसत्यों का अर्थ और चार-चार उपमाएँ](hindi/tika-abhidhammavataro-namarupaparicchedo/581-abhidhammavataro-sacca-upama-catubbidha.md) — p4830–p4859।
-429. [दुःखसत्य और तृष्णा-समुदय](hindi/tika-abhidhammavataro-namarupaparicchedo/582-abhidhammavataro-dukkha-sacca-tanha-samudaya.md) — p4860–p4889।
-430. [दुःखसमुदय, निरोध, मार्ग और प्रतीत्यसमुत्पाद](hindi/tika-abhidhammavataro-namarupaparicchedo/583-abhidhammavataro-nirodha-magga-paticcasamuppada.md) — p4890–p4919।
-431. [इदप्पच्चयता, काल-त्रय और प्रतीत्यसमुत्पाद के अंग](hindi/tika-abhidhammavataro-namarupaparicchedo/584-abhidhammavataro-idappaccayata-addha-tiyaddha.md) — p4920–p4949।
-432. [प्रतीत्यसमुत्पाद के बारह अंग, संधियाँ और तीन वट्ट](hindi/tika-abhidhammavataro-namarupaparicchedo/585-abhidhammavataro-paticcasamuppada-dvadasanga-tivatta.md) — p4950–p4979।
-433. [प्रतीत्यसमुत्पाद की द्विमूलता और चार गम्भीरताएँ](hindi/tika-abhidhammavataro-namarupaparicchedo/586-abhidhammavataro-paticcasamuppada-dvimuma-catugambhira.md) — p4980–p5009।
-434. [प्रतीत्यसमुत्पाद में उपादान, स्पर्श और अविद्या](hindi/tika-abhidhammavataro-namarupaparicchedo/587-abhidhammavataro-paticcasamuppada-vattha-vipassana.md) — p5010–p5039।
-435. [विपश्यना से विवट्ट और प्रत्ययविभाग का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/588-abhidhammavataro-vipassana-vivatta-paccaya-arambha.md) — p5040–p5069।
-436. [चौबीस प्रत्ययों में अनन्तर आदि](hindi/tika-abhidhammavataro-namarupaparicchedo/589-abhidhammavataro-paccaya-anantara-sevana.md) — p5070–p5099।
-437. [मार्ग, कर्म और उपनिस्सय प्रत्यय](hindi/tika-abhidhammavataro-namarupaparicchedo/590-abhidhammavataro-magga-kamma-purejatu-upanissaya.md) — p5100–p5129।
-438. [अधिपति, सहजात, निस्सय, आहार और इन्द्रिय प्रत्यय](hindi/tika-abhidhammavataro-namarupaparicchedo/591-abhidhammavataro-adhipati-sahajata-nissaya-indriya.md) — p5130–p5159।
-439. [अत्थि, अविगत और प्रज्ञप्ति](hindi/tika-abhidhammavataro-namarupaparicchedo/592-abhidhammavataro-atthi-avigata-pannatti.md) — p5160–p5189।
-440. [प्रज्ञप्ति, नाम और व्यवहार](hindi/tika-abhidhammavataro-namarupaparicchedo/593-abhidhammavataro-pannatti-nama-vohara.md) — p5190–p5219।
-441. [प्रज्ञप्ति का उपसंहार और कसिण-अशुभविभाग का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/594-abhidhammavataro-pannatti-upasamhara-kasinabhava-arambha.md) — p5220–p5249।
-442. [शील और धुतंग: भावना की पूर्वभूमि](hindi/tika-abhidhammavataro-namarupaparicchedo/595-abhidhammavataro-sila-dhutanga-bhavana-purvanga.md) — p5250–p5279।
-443. [कर्मस्थान और आचार्य-चयन](hindi/tika-abhidhammavataro-namarupaparicchedo/596-abhidhammavataro-kammatthana-acariya-cariya.md) — p5280–p5309।
+366. [नामरूपपरिच्छेद — सतत भेदसंग्रह और चित्त-रूपविभाग (3650–3679)](hindi/tika-abhidhammavataro-namarupaparicchedo/519-abhidhammavataro-namarupa-satat-vibhaga-3650-3679.md) — p3650–p3679।
+367. [नामरूपपरिच्छेद — सतत भेदसंग्रह और चित्त-रूपविभाग (3680–3709)](hindi/tika-abhidhammavataro-namarupaparicchedo/522-abhidhammavataro-namarupa-satat-vibhaga-3680-3709.md) — p3680–p3709।
+368. [नामरूपपरिच्छेद — सतत भेदसंग्रह और चित्त-रूपविभाग (3710–3739)](hindi/tika-abhidhammavataro-namarupaparicchedo/525-abhidhammavataro-namarupa-satat-vibhaga-3710-3739.md) — p3710–p3739।
+369. [नामरूपपरिच्छेद — सतत भेदसंग्रह और चित्त-रूपविभाग (3740–3769)](hindi/tika-abhidhammavataro-namarupaparicchedo/528-abhidhammavataro-namarupa-satat-vibhaga-3740-3769.md) — p3740–p3769।
+370. [नामरूपपरिच्छेद — सतत भेदसंग्रह और चित्त-रूपविभाग (3770–3799)](hindi/tika-abhidhammavataro-namarupaparicchedo/531-abhidhammavataro-namarupa-satat-vibhaga-3770-3799.md) — p3770–p3799।
+371. [नामरूपपरिच्छेद — सतत भेदसंग्रह और चित्त-रूपविभाग (3800–3829)](hindi/tika-abhidhammavataro-namarupaparicchedo/534-abhidhammavataro-namarupa-satat-vibhaga-3800-3829.md) — p3800–p3829।
+372. [नामरूपपरिच्छेद — सतत भेदसंग्रह और चित्त-रूपविभाग (3830–3859)](hindi/tika-abhidhammavataro-namarupaparicchedo/537-abhidhammavataro-namarupa-satat-vibhaga-3830-3859.md) — p3830–p3859।
+373. [नामरूपपरिच्छेद — सतत भेदसंग्रह और चित्त-रूपविभाग (3860–3889)](hindi/tika-abhidhammavataro-namarupaparicchedo/540-abhidhammavataro-namarupa-satat-vibhaga-3860-3889.md) — p3860–p3889।
+374. [नामरूपपरिच्छेद — सतत भेदसंग्रह और चित्त-रूपविभाग (3890–3919)](hindi/tika-abhidhammavataro-namarupaparicchedo/543-abhidhammavataro-namarupa-satat-vibhaga-3890-3919.md) — p3890–p3919।
+375. [नामरूपपरिच्छेद — सतत भेदसंग्रह और चित्त-रूपविभाग (3920–3949)](hindi/tika-abhidhammavataro-namarupaparicchedo/546-abhidhammavataro-namarupa-satat-vibhaga-3920-3949.md) — p3920–p3949।
+376. [नामरूपपरिच्छेद — सतत भेदसंग्रह और चित्त-रूपविभाग (3950–3979)](hindi/tika-abhidhammavataro-namarupaparicchedo/549-abhidhammavataro-namarupa-satat-vibhaga-3950-3979.md) — p3950–p3979।
+377. [नामरूपपरिच्छेद — सतत भेदसंग्रह और चित्त-रूपविभाग (3980–3989)](hindi/tika-abhidhammavataro-namarupaparicchedo/552-abhidhammavataro-namarupa-satat-vibhaga-3980-3989.md) — p3980–p3989।
+378. [पकीण्णकविभाग — च्युति, प्रतिसन्धि, वीथि और अप्पना का क्रम](hindi/tika-abhidhammavataro-namarupaparicchedo/553-abhidhammavataro-cutisandhi-vithi-appana.md) — p3990–p4019।
+379. [पकीण्णकविभाग — निरोध, अनन्तर-क्रम और चित्त-संग्रह](hindi/tika-abhidhammavataro-namarupaparicchedo/554-abhidhammavataro-nirodha-anantara-citta-sangaha.md) — p4020–p4049।
+380. [पकीण्णकविभाग — पूर्वसंग्रह, स्थान-भेद और रूपोत्पत्ति](hindi/tika-abhidhammavataro-namarupaparicchedo/555-abhidhammavataro-pubba-sangaha-thana-bheda.md) — p4050–p4079।
+381. [पकीण्णकविभाग का उपसंहार और कर्मविभाग का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/556-abhidhammavataro-pakinnaka-upasamhara-kamma-arambha.md) — p4080–p4109।
+382. [कर्म के चार विभाग और उसके कार्य](hindi/tika-abhidhammavataro-namarupaparicchedo/557-abhidhammavataro-kamma-catukka-pakava-kicca.md) — p4110–p4139।
+383. [कर्म के फल-क्रम, काल, भूमि और द्वार](hindi/tika-abhidhammavataro-namarupaparicchedo/558-abhidhammavataro-kamma-paka-kala-bhumi-dvara.md) — p4140–p4169।
+384. [कर्मपथ, अकुशल कर्म और पुण्यकर्म](hindi/tika-abhidhammavataro-namarupaparicchedo/559-abhidhammavataro-kammapatha-punnakamma.md) — p4170–p4199।
+385. [पुण्यकर्म, कामावचर और रूपावचर कर्म](hindi/tika-abhidhammavataro-namarupaparicchedo/560-abhidhammavataro-punnakamma-kamavacara-rupavacara.md) — p4200–p4229।
+386. [ध्यान-विषय, भावना और निमित्त](hindi/tika-abhidhammavataro-namarupaparicchedo/561-abhidhammavataro-kammatthana-bhavana-nimitta.md) — p4230–p4259।
+387. [उपचर, अप्पना और झान के भेद](hindi/tika-abhidhammavataro-namarupaparicchedo/562-abhidhammavataro-upacara-appana-jhana-bheda.md) — p4260–p4289।
+388. [विशुद्धियों का क्रम और लोकुत्तर कर्म](hindi/tika-abhidhammavataro-namarupaparicchedo/563-abhidhammavataro-visuddhi-lokuttara-kamma-bhava.md) — p4290–p4319।
+389. [योनि, गति, विज्ञान-स्थिति और सत्त्वावास](hindi/tika-abhidhammavataro-namarupaparicchedo/564-abhidhammavataro-yoni-gati-vinnana-sattavasa.md) — p4320–p4349।
+390. [पुनर्जन्म, कर्म और विपाक का क्रम](hindi/tika-abhidhammavataro-namarupaparicchedo/565-abhidhammavataro-patisandhi-kamma-vipaka.md) — p4350–p4379।
+391. [महग्गत और लोकुत्तर कर्म का फल तथा कर्मविभाग का उपसंहार](hindi/tika-abhidhammavataro-namarupaparicchedo/566-abhidhammavataro-mahaggata-lokuttara-kamma-upasamhara.md) — p4380–p4409।
+392. [रूपविभाग का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/567-abhidhammavataro-rupavibhaga-arambha.md) — p4410–p4439।
+393. [रूप के भेद, लक्षण और महाभूत](hindi/tika-abhidhammavataro-namarupaparicchedo/568-abhidhammavataro-rupa-lakkhana-mahabhuta-pasada.md) — p4440–p4469।
+394. [पसाद, विषय, भाव और जीवन-इन्द्रिय](hindi/tika-abhidhammavataro-namarupaparicchedo/569-abhidhammavataro-pasada-gocara-bhava-jivitindriya.md) — p4470–p4499।
+395. [जीवन-इन्द्रिय, हृदय-वस्तु, आहार और विज्ञप्ति](hindi/tika-abhidhammavataro-namarupaparicchedo/570-abhidhammavataro-jivitindriya-vatthu-ahara-akasa-vinnatti.md) — p4500–p4529।
+396. [कायविज्ञप्ति, रूप-विकार और रूप-सन्तति](hindi/tika-abhidhammavataro-namarupaparicchedo/571-abhidhammavataro-kayavinnatti-rupa-vikara-lahuta-santati.md) — p4530–p4559।
+397. [जाति, जरा, अनिच्चता और रूप के वर्ग](hindi/tika-abhidhammavataro-namarupaparicchedo/572-abhidhammavataro-jati-jara-aniccata-rupa-bheda.md) — p4560–p4589।
+398. [रूप के सूक्ष्म भेद और उत्पत्ति के आधार](hindi/tika-abhidhammavataro-namarupaparicchedo/573-abhidhammavataro-rupa-gross-subtle-samutthana-kammaja.md) — p4590–p4619।
+399. [रूप की उत्पत्ति और रूप-कलाप](hindi/tika-abhidhammavataro-namarupaparicchedo/574-abhidhammavataro-rupa-samutthana-kalapa.md) — p4620–p4649।
+400. [चित्तज, ऋतुज और आहारज कलाप](hindi/tika-abhidhammavataro-namarupaparicchedo/575-abhidhammavataro-cittaja-utuja-aharaja-kalapa.md) — p4650–p4679।
+401. [रूपविभाग का उपसंहार और सर्वसंग्रहविभाग का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/576-abhidhammavataro-rupavibhaga-upasamhara-sabbasangaha-arambha.md) — p4680–p4709।
+402. [सर्वसंग्रह: निब्बान, संस्कार और धम्मों के द्विक-त्रिक](hindi/tika-abhidhammavataro-namarupaparicchedo/577-abhidhammavataro-sabbasangaha-nibbana-dhamma-dvayatrika.md) — p4710–p4739।
+403. [अव्याकृत, लोकिय-लोकुत्तर और खन्धविभाग](hindi/tika-abhidhammavataro-namarupaparicchedo/578-abhidhammavataro-abyakata-lokiya-lokuttara-khandha.md) — p4740–p4769।
+404. [संस्कार, विज्ञान, पाँच खन्ध और आयतन](hindi/tika-abhidhammavataro-namarupaparicchedo/579-abhidhammavataro-sankhara-vinnana-pancakkhandha-ayatana.md) — p4770–p4799।
+405. [आयतन, धातु, सत्य और उपमाओं का संग्रह](hindi/tika-abhidhammavataro-namarupaparicchedo/580-abhidhammavataro-ayatana-dhatu-sacca-upama.md) — p4800–p4829।
+406. [आर्यसत्यों का अर्थ और चार-चार उपमाएँ](hindi/tika-abhidhammavataro-namarupaparicchedo/581-abhidhammavataro-sacca-upama-catubbidha.md) — p4830–p4859।
+407. [दुःखसत्य और तृष्णा-समुदय](hindi/tika-abhidhammavataro-namarupaparicchedo/582-abhidhammavataro-dukkha-sacca-tanha-samudaya.md) — p4860–p4889।
+408. [दुःखसमुदय, निरोध, मार्ग और प्रतीत्यसमुत्पाद](hindi/tika-abhidhammavataro-namarupaparicchedo/583-abhidhammavataro-nirodha-magga-paticcasamuppada.md) — p4890–p4919।
+409. [इदप्पच्चयता, काल-त्रय और प्रतीत्यसमुत्पाद के अंग](hindi/tika-abhidhammavataro-namarupaparicchedo/584-abhidhammavataro-idappaccayata-addha-tiyaddha.md) — p4920–p4949।
+410. [प्रतीत्यसमुत्पाद के बारह अंग, संधियाँ और तीन वट्ट](hindi/tika-abhidhammavataro-namarupaparicchedo/585-abhidhammavataro-paticcasamuppada-dvadasanga-tivatta.md) — p4950–p4979।
+411. [प्रतीत्यसमुत्पाद की द्विमूलता और चार गम्भीरताएँ](hindi/tika-abhidhammavataro-namarupaparicchedo/586-abhidhammavataro-paticcasamuppada-dvimuma-catugambhira.md) — p4980–p5009।
+412. [प्रतीत्यसमुत्पाद में उपादान, स्पर्श और अविद्या](hindi/tika-abhidhammavataro-namarupaparicchedo/587-abhidhammavataro-paticcasamuppada-vattha-vipassana.md) — p5010–p5039।
+413. [विपश्यना से विवट्ट और प्रत्ययविभाग का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/588-abhidhammavataro-vipassana-vivatta-paccaya-arambha.md) — p5040–p5069।
+414. [चौबीस प्रत्ययों में अनन्तर आदि](hindi/tika-abhidhammavataro-namarupaparicchedo/589-abhidhammavataro-paccaya-anantara-sevana.md) — p5070–p5099।
+415. [मार्ग, कर्म और उपनिस्सय प्रत्यय](hindi/tika-abhidhammavataro-namarupaparicchedo/590-abhidhammavataro-magga-kamma-purejatu-upanissaya.md) — p5100–p5129।
+416. [अधिपति, सहजात, निस्सय, आहार और इन्द्रिय प्रत्यय](hindi/tika-abhidhammavataro-namarupaparicchedo/591-abhidhammavataro-adhipati-sahajata-nissaya-indriya.md) — p5130–p5159।
+417. [अत्थि, अविगत और प्रज्ञप्ति](hindi/tika-abhidhammavataro-namarupaparicchedo/592-abhidhammavataro-atthi-avigata-pannatti.md) — p5160–p5189।
+418. [प्रज्ञप्ति, नाम और व्यवहार](hindi/tika-abhidhammavataro-namarupaparicchedo/593-abhidhammavataro-pannatti-nama-vohara.md) — p5190–p5219।
+419. [प्रज्ञप्ति का उपसंहार और कसिण-अशुभविभाग का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/594-abhidhammavataro-pannatti-upasamhara-kasinabhava-arambha.md) — p5220–p5249।
+420. [शील और धुतंग: भावना की पूर्वभूमि](hindi/tika-abhidhammavataro-namarupaparicchedo/595-abhidhammavataro-sila-dhutanga-bhavana-purvanga.md) — p5250–p5279।
+421. [कर्मस्थान और आचार्य-चयन](hindi/tika-abhidhammavataro-namarupaparicchedo/596-abhidhammavataro-kammatthana-acariya-cariya.md) — p5280–p5309।
+422. [उपयुक्त निवास और काम-भोगों के दोष](hindi/tika-abhidhammavataro-namarupaparicchedo/597-abhidhammavataro-senasana-kama-adinava.md) — p5310–p5339।
