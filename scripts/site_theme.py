@@ -11,6 +11,7 @@ from pathlib import Path
 import hashlib
 import html
 import json
+import re
 import shutil
 
 REPO = Path(__file__).resolve().parents[1]
@@ -133,6 +134,39 @@ def row(href, number, title, meta='', end='', description=''):
     small = f'<small>{meta}</small>' if meta else ''
     inner = f'<span class="chapter-number">{number}</span><span class="chapter-text"><strong>{title}</strong>{about}{small}</span>{end}'
     return f'<li class="chapter-row"><a href="{href}">{inner}</a></li>' if href else f'<li class="chapter-row"><div class="row">{inner}</div></li>'
+
+
+def organize_catalogs(content):
+    """Keep long indexes compact, with native disclosures and unchanged links."""
+    def organize(match):
+        rows = re.findall(r'<li class="chapter-row"[^>]*>.*?</li>', match[2], re.S)
+        if len(rows) <= 24:
+            return match[0]
+        groups = []
+        for row_html in rows:
+            section = re.search(r'data-section="([^"]*)"', row_html)
+            label = html.unescape(section[1]) if section else ''
+            if not groups or groups[-1][0] != label or len(groups[-1][1]) >= 25:
+                groups.append((label, []))
+            groups[-1][1].append(row_html)
+        blocks, offset = [], 0
+        for index, (label, items) in enumerate(groups, 1):
+            first = re.search(r'<strong>(.*?)</strong>', items[0], re.S)
+            last = re.search(r'<strong>(.*?)</strong>', items[-1], re.S)
+            text = lambda m: html.unescape(re.sub('<[^>]+>', '', m[1])) if m else ''
+            heading = label or text(first)
+            span = f'पाठ {offset + 1}–{offset + len(items)}'
+            preview = text(first) + (' … ' + text(last) if len(items) > 1 else '')
+            blocks.append('<details class="catalog-group">'
+                          f'<summary><strong>{html.escape(heading)}</strong><span>{span}</span></summary>'
+                          f'<p class="catalog-preview">{html.escape(preview)}</p>'
+                          f'<ol class="chapter-list" start="{offset + 1}">{"".join(items)}</ol></details>')
+            offset += len(items)
+        return ('<div class="catalog-organized"><p class="help">खंड खोलकर पाठ चुनें, या ऊपर खोजें।</p>'
+                '<div class="catalog-tools"><button type="button" data-catalog-action="open">सभी खंड खोलें</button>'
+                '<button type="button" data-catalog-action="close">सभी खंड समेटें</button></div>'
+                + ''.join(blocks) + '</div>')
+    return re.sub(r'<ol class="(chapter-list[^"]*)">(.*?)</ol>', organize, content, flags=re.S)
 
 
 def badge(state, label):

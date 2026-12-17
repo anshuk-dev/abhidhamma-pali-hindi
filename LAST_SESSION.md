@@ -1,4 +1,11 @@
-# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 468)
+# Current session — 17 December 2026: website organization
+- Translation goal paused by user. This website task does not resume translation.
+- Shared collapsible sections implemented on 17 long indexes / 188 groups, max 25 texts each. Tika follows source chapters; all original chapter links and order preserved. Search opens matching sections and restores earlier state on clearing; open-all/close-all controls added.
+- Build, JS syntax and all 9 Worker authentication tests passed. Deterministic build check session 15452 pending collection, then GitHub push and same-Worker deployment. Browser preview unavailable in this chat. See WEBSITE_LAST_SESSION.md.
+- Authoritative publication catalog: 1061 Hindi files / 10314 covered source positions of 24576; current collection tika-abhidhammavataro-namarupaparicchedo next boundary 3650. Translation commit 3fed20cf. Counts below are historical and superseded.
+- Local preview server session 51223 on port 8765 may still be running; stop after checks. No new repo/site/automation.
+
+## Historical translation notes (superseded)
 - Latest batch `tika-abhidhammavataro-namarupaparicchedo [3340,3350)` is complete; next boundary is `[3350,3360)`. Coverage: 1031 Hindi files / 10,013 source positions; 14,563 remain.
 - Full build/check and 9 Worker tests passed. GitHub commit `3468b6ea`; Cloudflare Worker version `24615cab-ddef-4e78-9ea0-ab3559ab5668` is live.
 - Tika translation goal is ACTIVE. Continue from the next safe boundary; do not redo completed files. No new automation, repo or Site.

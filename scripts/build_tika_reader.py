@@ -134,7 +134,14 @@ def build_tika(out):
                          f'<a href="https://tipitaka.app/deva/{key}#p{start}">Tipitaka.app पर स्रोत</a></nav>')
             pali_body += '<article class="reading pali">' + render(source_markup(re.sub(r'^# [^\n]+\n', '', original_part, count=1)))[0] + '</article>'
             (folder / pali_page).write_text(shell(out, folder, key, 'मूल पाली — ' + ch['title'], pali_body, 'pali'))
-            rows.append(theme.row(page, theme.devanagari(index + 1), html.escape(ch['title'])))
+            # A batch can cross a chapter boundary; group it by its starting
+            # source chapter while retaining its full original coverage.
+            section = next((p['t'] for p in reversed(source['paras'][:start + 1])
+                            if p['r'] in ('chapter', 'book')), title)
+            section = devanagari(re.sub(r'\|[^|]+\|', '', section))
+            row = theme.row(page, theme.devanagari(index + 1), html.escape(ch['title']))
+            rows.append(row.replace('<li class="chapter-row"',
+                                   '<li class="chapter-row" data-section="' + html.escape(section, quote=True) + '"', 1))
             chapters.append({**ch, 'reader': page, 'pali_reader': pali_page})
         assert cursor == b['translated_to']
         complete = cursor == b['source_total']

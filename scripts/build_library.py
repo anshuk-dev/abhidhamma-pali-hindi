@@ -151,7 +151,7 @@ def generate(out):
  # All static href/src paths, including Pali and MD downloads, must resolve.
  for page in out.rglob('*.html'):
   content=page.read_text()
-  normalized=visible_numbers(content)
+  normalized=visible_numbers(theme.organize_catalogs(content))
   if content!=normalized:page.write_text(normalized)
  for metadata in out.rglob('*.json'):
   content=metadata.read_text()

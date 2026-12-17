@@ -370,6 +370,14 @@ main > .start-reading { margin: 0 0 2.5rem; }
 #search-empty { margin: 1.5rem 0; color: var(--muted); }
 .chapter-list { margin: .75rem 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
 .chapter-row { border-bottom: 1px solid var(--line); }
+.catalog-tools { display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0 1.25rem; }
+.catalog-group { border-bottom: 1px solid var(--line); }
+.catalog-group > summary { display: list-item; cursor: pointer; padding: 1rem .5rem; min-height: 44px; }
+.catalog-group > summary strong { margin-inline-end: 1rem; }
+.catalog-group > summary span { display: inline-block; color: var(--muted); font-size: .85em; }
+.catalog-group[open] > summary { background: var(--sunken); }
+.catalog-group .chapter-list { margin: 0 0 1rem; }
+.catalog-preview { margin: .75rem .5rem; color: var(--muted); font-size: .85em; }
 .chapter-row > a, .chapter-row > .row {
   display: grid;
   grid-template-columns: 2.75rem minmax(0, 1fr) auto;

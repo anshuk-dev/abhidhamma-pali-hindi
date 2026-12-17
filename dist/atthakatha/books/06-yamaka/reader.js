@@ -187,10 +187,26 @@
   const normalize = value => digits(value.normalize('NFD').replace(/[\u0300-\u036f]/g, '')).toLocaleLowerCase();
   const initialCount = count?.textContent || '';
   const arabic = /[0-9]/.test(initialCount) && !/[०-९]/.test(initialCount);
+  const catalogGroups = [...document.querySelectorAll('.catalog-group')];
+  let openBeforeSearch = null;
+  document.querySelectorAll('[data-catalog-action]').forEach(button => {
+    button.addEventListener('click', () => {
+      button.closest('.catalog-organized').querySelectorAll('.catalog-group').forEach(group => {
+        group.open = button.dataset.catalogAction === 'open';
+      });
+    });
+  });
   search?.addEventListener('input', () => {
     const query = normalize(search.value.trim());
+    if (query && !openBeforeSearch) openBeforeSearch = catalogGroups.map(group => group.open);
     let visible = 0;
-    rows.forEach(row => { row.hidden = !normalize(row.textContent).includes(query); if (!row.hidden) visible++; });
+    rows.forEach(row => { row.hidden = !normalize(row.textContent + ' ' + (row.dataset.section || '')).includes(query); if (!row.hidden) visible++; });
+    catalogGroups.forEach((group, index) => {
+      const matches = [...group.querySelectorAll('.chapter-row')].some(row => !row.hidden);
+      group.hidden = !!query && !matches;
+      group.open = query ? matches : (openBeforeSearch?.[index] ?? group.open);
+    });
+    if (!query) openBeforeSearch = null;
     if (count) count.textContent = query ? `${arabic ? visible : devanagari(visible)} ${count.dataset.noun || 'पाठ'} मिले` : initialCount;
     const empty = document.getElementById('search-empty');
     if (empty) empty.hidden = visible !== 0;
