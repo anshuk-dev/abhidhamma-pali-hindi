@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammatthasangaho" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>द्वार और आलम्बन-संग्रह · द्वार और आलम्बन-संग्रह</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=767ade3ffc8b" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">द्वार और आलम्बन-संग्रह</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> दोनों panes को अलग-अलग scroll करें</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>द्वार और आलम्बन-संग्रह</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-703-dvara-alambana-sangaha.html">संबंधित मूल पाली</a><a href="documents/703-dvara-alambana-sangaha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">द्वार-संग्रह</a></li><li class="toc-h3"><a href="#section-3">आलम्बन-संग्रह</a></li><li class="toc-h2"><a href="#section-4">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-5">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-6">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammatthasangaho#p1140"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p1140"></span>
+Paṭisandhādayo cittuppādā <strong>nāmakiccabhedena</strong> paṭisandhādīnaṃ nāmānaṃ, kiccānañca bhedena, atha vā <strong>paṭisandhādayo nāma</strong> tannāmakā cittuppādā paṭisandhādīnaṃ kiccānaṃ bhedena cuddasa, ṭhānabhedena paṭisandhādīnaṃyeva ṭhānānaṃ bhedena dasadhā pakāsitāti yojanā. Ekakiccaṭhānadvikiccaṭhānatikiccaṭhānacatukiccaṭhānapañcakiccaṭhānāni cittāni yathākkamaṃ aṭṭhasaṭṭhi, tathā dve ca nava ca aṭṭha ca dve cāti niddiseti sambandho.</p>
+<p><span class="unit-anchor" id="roman-p1141"></span>
+Kiccasaṅgahavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p1142"></span></p>
+<h2 id="roman-section-1">Dvārasaṅgahavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1143"></span>
+Dvārānaṃ, dvārappavattacittānañca paricchedavasena saṅgaho <strong>dvārasaṅgaho</strong>. Āvajjanādīnaṃ arūpadhammānaṃ pavattimukhabhāvato dvārāni viyāti <strong>dvārāni</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1144"></span>
+<strong>Cakkhumevā</strong>ti pasādacakkhumeva.</p>
+<p><span class="unit-anchor" id="roman-p1145"></span>
+Āvajjanādīnaṃ manānaṃ, manoyeva vā dvāranti <strong>manodvāraṃ. Bhavaṅga</strong>nti āvajjanānantaraṃ bhavaṅgaṃ. Tenāhu porāṇā –</p>
+<p><span class="unit-anchor" id="roman-p1146"></span></p>
+<blockquote>
+<p>‘‘Sāvajjanaṃ bhavaṅgantu, manodvāranti vuccatī’’ti;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1147"></span>
+<strong>Tatthā</strong>ti tesu cakkhādidvāresu cakkhudvāre chacattālīsa cittāni yathārahamuppajjantīti sambandho. Pañcadvārāvajjanamekaṃ, cakkhuviññāṇādīni ubhayavipākavasena satta, voṭṭhabbanamekaṃ, kāmāvacarajavanāni ca kusalākusalanirāvajjanakiriyavasena ekūnatiṃsa, tadārammaṇāni ca aggahitaggahaṇena aṭṭhevāti <strong>chacattālīsa. Yathāraha</strong>nti iṭṭhādiārammaṇe yonisoayonisomanasikāraniranusayasantānādīnaṃ anurūpavasena. <strong>Sabbathāpī</strong>ti āvajjanāditadārammaṇapariyosānena sabbenapi pakārena kāmāvacarānevāti yojanā. Sabbathāpi catupaññāsa cittānīti vā sambandho. Sabbathāpi taṃtaṃdvārikavasena ṭhitāni aggahitaggahaṇena cakkhudvārikesu chacattālīsacittesu sotaviññāṇādīnaṃ catunnaṃ yugaḷānaṃ pakkhepena catupaññāsapītyattho.</p>
+<p><span class="unit-anchor" id="roman-p1148"></span>
+Cakkhādidvāresu appavattanato, manodvārasaṅkhātabhavaṅgato ārammaṇantaraggahaṇavasena appavattito ca paṭisandhādivasena pavattāni <strong>ekūnavīsati dvāravimuttāni</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1149"></span>
+Dvipañcaviññāṇāni  sakasakadvāre, chabbīsati mahaggatalokuttarajavanāni manodvāreyeva uppajjanato chattiṃsa cittāni yathārahaṃ sakasakadvārānurūpaṃ <strong>ekadvārikacittāni</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1150"></span>
+Pañcadvāresu  santīraṇatadārammaṇavasena, manodvāre ca tadārammaṇavasena pavattanato <strong>chadvārikāni ceva</strong> paṭisandhādivasappavattiyā <strong>dvāravimuttāni ca</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1151"></span>
+Pañcadvārikāni ca chadvārikāni ca <strong>pañcachadvārikāni</strong>. Chadvārikāni ca tāni kadāci dvāravimuttāni cāti <strong>chadvārikavimuttāni</strong>. Atha vā chadvārikāni ca chadvārikavimuttāni cāti <strong>chadvārikavimuttānī</strong>ti ekadesasarūpekaseso daṭṭhabbo.</p>
+<p><span class="unit-anchor" id="roman-p1152"></span>
+Dvārasaṅgahavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p1153"></span></p>
+<h2 id="roman-section-2">Ālambaṇasaṅgahavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1154"></span>
+Ārammaṇānaṃ sarūpato, vibhāgato, taṃvisayacittato ca saṅgaho <strong>ālambaṇasaṅgaho</strong>. Vaṇṇavikāraṃ āpajjamānaṃ rūpayati hadayaṅgatabhāvaṃ pakāsetīti rūpaṃ, tadeva dubbalapurisena daṇḍādi viya cittacetasikehi ālambīyati, tāni vā āgantvā ettha ramantīti ārammaṇanti <strong>rūpārammaṇaṃ</strong>. Saddīyatīti saddo, soyeva ārammaṇanti <strong>saddārammaṇaṃ</strong>. Gandhayati attano vatthuṃ sūceti ‘‘idamettha atthī’’ti pesuññaṃ karontaṃ viya hotīti gandho, soyeva ārammaṇaṃ <strong>gandhārammaṇaṃ</strong>. Rasanti taṃ sattā assādentīti raso, soyeva ārammaṇaṃ <strong>rasārammaṇaṃ</strong>. Phusīyatīti phoṭṭhabbaṃ, tadeva ārammaṇaṃ <strong>phoṭṭhabbārammaṇaṃ</strong>. Dhammoyeva ārammaṇaṃ <strong>dhammārammaṇaṃ</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1155"></span>
+<strong>Tatthā</strong>ti  tesu rūpādiārammaṇesu, <strong>rūpamevā</strong>ti vaṇṇāyatanasaṅkhātaṃ rūpameva. <strong>Saddādayo</strong>ti saddāyatanādisaṅkhātā saddādayo, āpodhātuvajjitabhūtattayasaṅkhātaṃ phoṭṭhabbāyatanañca.</p>
+<p><span class="unit-anchor" id="roman-p1156"></span>
+Pañcārammaṇapasādāni ṭhapetvā sesāni soḷasa <strong>sukhumarūpāni</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1157"></span>
+<strong>Paccuppanna</strong>nti vattamānaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1158"></span>
+<strong>Chabbidhampī</strong>ti  rūpādivasena chabbidhampi. Vināsābhāvato atītādikālavasena navattabbattā nibbānaṃ, paññatti ca <strong>kālavimuttaṃ</strong> nāma. <strong>Yathāraha</strong>nti kāmāvacarajavanaabhiññāsesamahaggatādijavanānaṃ anurūpato. Kāmāvacarajavanānañhi hasituppādavajjānaṃ chabbidhampi tikālikaṃ, kālavimuttañca ārammaṇaṃ hoti. Hasituppādassa tikālikameva. Tathā hissa ekantaparittārammaṇataṃ vakkhati. Dibbacakkhādivasappavattassa pana abhiññājavanassa yathārahaṃ chabbidhampi tikālikaṃ, kālavimuttañca ārammaṇaṃ hoti. Vibhāgo panettha navamaparicchede āvi bhavissati. Sesānaṃ pana kālavimuttaṃ, atītañca yathārahamārammaṇaṃ hoti.</p>
+<p><span class="unit-anchor" id="roman-p1159"></span>
+Dvāra…pe… saṅkhātānaṃ chabbidhampi ārammaṇaṃ hotīti sambandho, taṃ pana nesaṃ ārammaṇaṃ na āvajjanassa viya kenaci aggahitameva gocarabhāvaṃ gacchati, na ca pañcadvārikajavanānaṃ viya ekantapaccuppannaṃ, nāpi manodvārikajavanānaṃ viya tikālikameva, avisesena kālavimuttaṃ vā, nāpi maraṇāsannato purimabhāgajavanānaṃ viya kammakammanimittādivasena āgamasiddhivohāravinimuttanti āha <strong>‘‘yathāsambhavaṃ…pe… sammata’’</strong>nti. Tattha <strong>yathāsambhava</strong>nti taṃtaṃbhūmikapaṭisandhibhavaṅgacutīnaṃ taṃtaṃdvāraggahitādivasena sambhavānurūpato. Kāmāvacarānañhi  paṭisandhibhavaṅgānaṃ tāva rūpādipañcārammaṇaṃ chadvāraggahitaṃ yathārahaṃ paccuppannamatītañca kammanimittasammatamārammaṇaṃ hoti, tathā cuticittassa atītameva. Dhammārammaṇaṃ pana tesaṃ tiṇṇannampi manodvāraggahitameva atītaṃ kammakammanimittasammataṃ, tathā rūpārammaṇaṃ ekameva manodvāraggahitaṃ ekantapaccuppannaṃ gatinimittasammatanti evaṃ kāmāvacarapaṭisandhādīnaṃ yathāsambhavaṃ chadvāraggahitaṃ paccuppannamatītañca kammakammanimittagatinimittasammatamārammaṇaṃ hoti.</p>
+<p><span class="unit-anchor" id="roman-p1160"></span>
+Mahaggatapaṭisandhādīsu pana rūpāvacarānaṃ, paṭhamatatiyāruppānañca dhammārammaṇameva manodvāraggahitaṃ paññattibhūtaṃ kammanimittasammataṃ, tathā dutiyacatutthāruppānaṃ atītamevāti evaṃ mahaggatapaṭisandhibhavaṅgacutīnaṃ manodvāraggahitaṃ paññattibhūtaṃ, atītaṃ vā kammanimittasammatameva ārammaṇaṃ hoti.</p>
+<p><span class="unit-anchor" id="roman-p1161"></span>
+<strong>Yebhuyyena bhavantare chadvāraggahita</strong>nti bāhullena atītānantarabhave maraṇāsannappavattachadvārikajavanehi gahitaṃ. Asaññībhavato cutānañhi paṭisandhivisayassa anantarātītabhave  na kenaci dvārena gahaṇaṃ atthīti tadevettha yebhuyyaggahaṇena byabhicāritaṃ. Kevalañhi kammabaleneva tesaṃ paṭisandhiyā kammanimittādikamārammaṇaṃ upaṭṭhāti. Tathā hi <strong>saccasaṅkhepe</strong> asaññībhavato cutassa paṭisandhinimittaṃ pucchitvā –</p>
+<p><span class="unit-anchor" id="roman-p1162"></span></p>
+<blockquote>
+<p>‘‘Bhavantarakataṃ kammaṃ, yamokāsaṃ labhe tato;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1163"></span></p>
+<blockquote>
+<p>Hoti sā sandhi teneva, upaṭṭhāpitagocare’’ti. (sa. sa. 171) –</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1164"></span>
+Kevalaṃ kammabaleneva paṭisandhigocarassa upaṭṭhānaṃ vuttaṃ. Itarathā hi javanaggahitassapi ārammaṇassa kammabaleneva upaṭṭhāpiyamānattā <strong>‘‘tenevā’’</strong>ti sāvadhāraṇavacanassa adhippāyasuññatā  āpajjeyyāti. Nanu ca tesampi paṭisandhigocaro kammabhave kenaci dvārena javanaggahito sambhavatīti? Saccaṃ sambhavati kammakammanimittasammato, gatinimittasammato pana sabbesampi maraṇakāleyeva upaṭṭhātīti kuto tassa kammabhave gahaṇasambhavo. Apicettha maraṇāsannapavattajavanehi gahitameva sandhāya ‘‘chadvāraggahita’’nti vuttaṃ, evañca katvā ācariyena imasmiṃyeva adhikāre <strong>paramatthavinicchaye</strong> vuttaṃ –</p>
+<p><span class="unit-anchor" id="roman-p1165"></span></p>
+<blockquote>
+<p>‘‘Maraṇāsannasattassa, yathopaṭṭhitagocaraṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1166"></span></p>
+<blockquote>
+<p>Chadvāresu tamārabbha, paṭisandhi bhavantare’’ti. (parama. vi. 89);</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1167"></span>
+<strong>‘‘Paccuppanna’’</strong>ntyādinā anāgatassa paṭisandhigocarabhāvaṃ nivāreti. Na hi taṃ atītakammakammanimittāni viya anubhūtaṃ, nāpi paccuppannakammanimittagatinimittāni viya āpāthagatañca hotīti, kammakammanimittādīnañca sarūpaṃ sayameva vakkhati.</p>
+<p><span class="unit-anchor" id="roman-p1168"></span>
+<strong>Tesū</strong>ti rūpādipaccuppannādikammādiārammaṇesu viññāṇesu. Rūpādīsu ekekaṃ ārammaṇaṃ etesanti <strong>rūpādiekekārammaṇāni</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1169"></span>
+Rūpādikaṃ pañcavidhampi ārammaṇametassāti <strong>rūpādipañcārammaṇaṃ</strong>.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p1140"></span>
+पटिसन्धादयो चित्तुप्पादा <strong>नामकिच्चभेदेन</strong> पटिसन्धादीनं नामानं, किच्चानञ्च भेदेन, अथ वा <strong>पटिसन्धादयो नाम</strong> तन्नामका चित्तुप्पादा पटिसन्धादीनं किच्चानं भेदेन चुद्दस, ठानभेदेन पटिसन्धादीनंयेव ठानानं भेदेन दसधा पकासिताति योजना. एककिच्चठानद्विकिच्चठानतिकिच्चठानचतुकिच्चठानपञ्चकिच्चठानानि चित्तानि यथाक्कमं अट्ठसट्ठि, तथा द्वे च नव च अट्ठ च द्वे चाति निद्दिसेति सम्बन्धो.</p>
+<p><span class="unit-anchor" id="deva-p1141"></span>
+किच्चसङ्गहवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1142"></span></p>
+<h2 id="deva-section-1">द्वारसङ्गहवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1143"></span>
+द्वारानं, द्वारप्पवत्तचित्तानञ्च परिच्छेदवसेन सङ्गहो <strong>द्वारसङ्गहो</strong>. आवज्जनादीनं अरूपधम्मानं पवत्तिमुखभावतो द्वारानि वियाति <strong>द्वारानि</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1144"></span>
+<strong>चक्खुमेवा</strong>ति पसादचक्खुमेव.</p>
+<p><span class="unit-anchor" id="deva-p1145"></span>
+आवज्जनादीनं मनानं, मनोयेव वा द्वारन्ति <strong>मनोद्वारं. भवङ्ग</strong>न्ति आवज्जनानन्तरं भवङ्गं. तेनाहु पोराणा –</p>
+<p><span class="unit-anchor" id="deva-p1146"></span></p>
+<blockquote>
+<p>‘‘सावज्जनं भवङ्गन्तु, मनोद्वारन्ति वुच्चती’’ति;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1147"></span>
+<strong>तत्था</strong>ति तेसु चक्खादिद्वारेसु चक्खुद्वारे छचत्तालीस चित्तानि यथारहमुप्पज्जन्तीति सम्बन्धो. पञ्चद्वारावज्जनमेकं, चक्खुविञ्ञाणादीनि उभयविपाकवसेन सत्त, वोट्ठब्बनमेकं, कामावचरजवनानि च कुसलाकुसलनिरावज्जनकिरियवसेन एकूनतिंस, तदारम्मणानि च अग्गहितग्गहणेन अट्ठेवाति <strong>छचत्तालीस. यथारह</strong>न्ति इट्ठादिआरम्मणे योनिसोअयोनिसोमनसिकारनिरनुसयसन्तानादीनं अनुरूपवसेन. <strong>सब्बथापी</strong>ति आवज्जनादितदारम्मणपरियोसानेन सब्बेनपि पकारेन कामावचरानेवाति योजना. सब्बथापि चतुपञ्ञास चित्तानीति वा सम्बन्धो. सब्बथापि तंतंद्वारिकवसेन ठितानि अग्गहितग्गहणेन चक्खुद्वारिकेसु छचत्तालीसचित्तेसु सोतविञ्ञाणादीनं चतुन्नं युगळानं पक्खेपेन चतुपञ्ञासपीत्यत्थो.</p>
+<p><span class="unit-anchor" id="deva-p1148"></span>
+चक्खादिद्वारेसु अप्पवत्तनतो, मनोद्वारसङ्खातभवङ्गतो आरम्मणन्तरग्गहणवसेन अप्पवत्तितो च पटिसन्धादिवसेन पवत्तानि <strong>एकूनवीसति द्वारविमुत्तानि</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1149"></span>
+द्विपञ्चविञ्ञाणानि  सकसकद्वारे, छब्बीसति महग्गतलोकुत्तरजवनानि मनोद्वारेयेव उप्पज्जनतो छत्तिंस चित्तानि यथारहं सकसकद्वारानुरूपं <strong>एकद्वारिकचित्तानि</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1150"></span>
+पञ्चद्वारेसु  सन्तीरणतदारम्मणवसेन, मनोद्वारे च तदारम्मणवसेन पवत्तनतो <strong>छद्वारिकानि चेव</strong> पटिसन्धादिवसप्पवत्तिया <strong>द्वारविमुत्तानि च</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1151"></span>
+पञ्चद्वारिकानि च छद्वारिकानि च <strong>पञ्चछद्वारिकानि</strong>. छद्वारिकानि च तानि कदाचि द्वारविमुत्तानि चाति <strong>छद्वारिकविमुत्तानि</strong>. अथ वा छद्वारिकानि च छद्वारिकविमुत्तानि चाति <strong>छद्वारिकविमुत्तानी</strong>ति एकदेससरूपेकसेसो दट्ठब्बो.</p>
+<p><span class="unit-anchor" id="deva-p1152"></span>
+द्वारसङ्गहवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1153"></span></p>
+<h2 id="deva-section-2">आलम्बणसङ्गहवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1154"></span>
+आरम्मणानं सरूपतो, विभागतो, तंविसयचित्ततो च सङ्गहो <strong>आलम्बणसङ्गहो</strong>. वण्णविकारं आपज्जमानं रूपयति हदयङ्गतभावं पकासेतीति रूपं, तदेव दुब्बलपुरिसेन दण्डादि विय चित्तचेतसिकेहि आलम्बीयति, तानि वा आगन्त्वा एत्थ रमन्तीति आरम्मणन्ति <strong>रूपारम्मणं</strong>. सद्दीयतीति सद्दो, सोयेव आरम्मणन्ति <strong>सद्दारम्मणं</strong>. गन्धयति अत्तनो वत्थुं सूचेति ‘‘इदमेत्थ अत्थी’’ति पेसुञ्ञं करोन्तं विय होतीति गन्धो, सोयेव आरम्मणं <strong>गन्धारम्मणं</strong>. रसन्ति तं सत्ता अस्सादेन्तीति रसो, सोयेव आरम्मणं <strong>रसारम्मणं</strong>. फुसीयतीति फोट्ठब्बं, तदेव आरम्मणं <strong>फोट्ठब्बारम्मणं</strong>. धम्मोयेव आरम्मणं <strong>धम्मारम्मणं</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1155"></span>
+<strong>तत्था</strong>ति  तेसु रूपादिआरम्मणेसु, <strong>रूपमेवा</strong>ति वण्णायतनसङ्खातं रूपमेव. <strong>सद्दादयो</strong>ति सद्दायतनादिसङ्खाता सद्दादयो, आपोधातुवज्जितभूतत्तयसङ्खातं फोट्ठब्बायतनञ्च.</p>
+<p><span class="unit-anchor" id="deva-p1156"></span>
+पञ्चारम्मणपसादानि ठपेत्वा सेसानि सोळस <strong>सुखुमरूपानि</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1157"></span>
+<strong>पच्चुप्पन्न</strong>न्ति वत्तमानं.</p>
+<p><span class="unit-anchor" id="deva-p1158"></span>
+<strong>छब्बिधम्पी</strong>ति  रूपादिवसेन छब्बिधम्पि. विनासाभावतो अतीतादिकालवसेन नवत्तब्बत्ता निब्बानं, पञ्ञत्ति च <strong>कालविमुत्तं</strong> नाम. <strong>यथारह</strong>न्ति कामावचरजवनअभिञ्ञासेसमहग्गतादिजवनानं अनुरूपतो. कामावचरजवनानञ्हि हसितुप्पादवज्जानं छब्बिधम्पि तिकालिकं, कालविमुत्तञ्च आरम्मणं होति. हसितुप्पादस्स तिकालिकमेव. तथा हिस्स एकन्तपरित्तारम्मणतं वक्खति. दिब्बचक्खादिवसप्पवत्तस्स पन अभिञ्ञाजवनस्स यथारहं छब्बिधम्पि तिकालिकं, कालविमुत्तञ्च आरम्मणं होति. विभागो पनेत्थ नवमपरिच्छेदे आवि भविस्सति. सेसानं पन कालविमुत्तं, अतीतञ्च यथारहमारम्मणं होति.</p>
+<p><span class="unit-anchor" id="deva-p1159"></span>
+द्वार…पे… सङ्खातानं छब्बिधम्पि आरम्मणं होतीति सम्बन्धो, तं पन नेसं आरम्मणं न आवज्जनस्स विय केनचि अग्गहितमेव गोचरभावं गच्छति, न च पञ्चद्वारिकजवनानं विय एकन्तपच्चुप्पन्नं, नापि मनोद्वारिकजवनानं विय तिकालिकमेव, अविसेसेन कालविमुत्तं वा, नापि मरणासन्नतो पुरिमभागजवनानं विय कम्मकम्मनिमित्तादिवसेन आगमसिद्धिवोहारविनिमुत्तन्ति आह <strong>‘‘यथासम्भवं…पे… सम्मत’’</strong>न्ति. तत्थ <strong>यथासम्भव</strong>न्ति तंतंभूमिकपटिसन्धिभवङ्गचुतीनं तंतंद्वारग्गहितादिवसेन सम्भवानुरूपतो. कामावचरानञ्हि  पटिसन्धिभवङ्गानं ताव रूपादिपञ्चारम्मणं छद्वारग्गहितं यथारहं पच्चुप्पन्नमतीतञ्च कम्मनिमित्तसम्मतमारम्मणं होति, तथा चुतिचित्तस्स अतीतमेव. धम्मारम्मणं पन तेसं तिण्णन्नम्पि मनोद्वारग्गहितमेव अतीतं कम्मकम्मनिमित्तसम्मतं, तथा रूपारम्मणं एकमेव मनोद्वारग्गहितं एकन्तपच्चुप्पन्नं गतिनिमित्तसम्मतन्ति एवं कामावचरपटिसन्धादीनं यथासम्भवं छद्वारग्गहितं पच्चुप्पन्नमतीतञ्च कम्मकम्मनिमित्तगतिनिमित्तसम्मतमारम्मणं होति.</p>
+<p><span class="unit-anchor" id="deva-p1160"></span>
+महग्गतपटिसन्धादीसु पन रूपावचरानं, पठमततियारुप्पानञ्च धम्मारम्मणमेव मनोद्वारग्गहितं पञ्ञत्तिभूतं कम्मनिमित्तसम्मतं, तथा दुतियचतुत्थारुप्पानं अतीतमेवाति एवं महग्गतपटिसन्धिभवङ्गचुतीनं मनोद्वारग्गहितं पञ्ञत्तिभूतं, अतीतं वा कम्मनिमित्तसम्मतमेव आरम्मणं होति.</p>
+<p><span class="unit-anchor" id="deva-p1161"></span>
+<strong>येभुय्येन भवन्तरे छद्वारग्गहित</strong>न्ति बाहुल्लेन अतीतानन्तरभवे मरणासन्नप्पवत्तछद्वारिकजवनेहि गहितं. असञ्ञीभवतो चुतानञ्हि पटिसन्धिविसयस्स अनन्तरातीतभवे  न केनचि द्वारेन गहणं अत्थीति तदेवेत्थ येभुय्यग्गहणेन ब्यभिचारितं. केवलञ्हि कम्मबलेनेव तेसं पटिसन्धिया कम्मनिमित्तादिकमारम्मणं उपट्ठाति. तथा हि <strong>सच्चसङ्खेपे</strong> असञ्ञीभवतो चुतस्स पटिसन्धिनिमित्तं पुच्छित्वा –</p>
+<p><span class="unit-anchor" id="deva-p1162"></span></p>
+<blockquote>
+<p>‘‘भवन्तरकतं कम्मं, यमोकासं लभे ततो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1163"></span></p>
+<blockquote>
+<p>होति सा सन्धि तेनेव, उपट्ठापितगोचरे’’ति. (स. स. 171) –</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1164"></span>
+केवलं कम्मबलेनेव पटिसन्धिगोचरस्स उपट्ठानं वुत्तं. इतरथा हि जवनग्गहितस्सपि आरम्मणस्स कम्मबलेनेव उपट्ठापियमानत्ता <strong>‘‘तेनेवा’’</strong>ति सावधारणवचनस्स अधिप्पायसुञ्ञता  आपज्जेय्याति. ननु च तेसम्पि पटिसन्धिगोचरो कम्मभवे केनचि द्वारेन जवनग्गहितो सम्भवतीति? सच्चं सम्भवति कम्मकम्मनिमित्तसम्मतो, गतिनिमित्तसम्मतो पन सब्बेसम्पि मरणकालेयेव उपट्ठातीति कुतो तस्स कम्मभवे गहणसम्भवो. अपिचेत्थ मरणासन्नपवत्तजवनेहि गहितमेव सन्धाय ‘‘छद्वारग्गहित’’न्ति वुत्तं, एवञ्च कत्वा आचरियेन इमस्मिंयेव अधिकारे <strong>परमत्थविनिच्छये</strong> वुत्तं –</p>
+<p><span class="unit-anchor" id="deva-p1165"></span></p>
+<blockquote>
+<p>‘‘मरणासन्नसत्तस्स, यथोपट्ठितगोचरं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1166"></span></p>
+<blockquote>
+<p>छद्वारेसु तमारब्भ, पटिसन्धि भवन्तरे’’ति. (परम. वि. 89);</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1167"></span>
+<strong>‘‘पच्चुप्पन्न’’</strong>न्त्यादिना अनागतस्स पटिसन्धिगोचरभावं निवारेति. न हि तं अतीतकम्मकम्मनिमित्तानि विय अनुभूतं, नापि पच्चुप्पन्नकम्मनिमित्तगतिनिमित्तानि विय आपाथगतञ्च होतीति, कम्मकम्मनिमित्तादीनञ्च सरूपं सयमेव वक्खति.</p>
+<p><span class="unit-anchor" id="deva-p1168"></span>
+<strong>तेसू</strong>ति रूपादिपच्चुप्पन्नादिकम्मादिआरम्मणेसु विञ्ञाणेसु. रूपादीसु एकेकं आरम्मणं एतेसन्ति <strong>रूपादिएकेकारम्मणानि</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1169"></span>
+रूपादिकं पञ्चविधम्पि आरम्मणमेतस्साति <strong>रूपादिपञ्चारम्मणं</strong>.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>प्रतिसन्धि आदि चित्तोत्पादों को उनके नाम और कार्य के भेद से चौदह प्रकार कहा गया है। और उन्हीं प्रतिसन्धि आदि कार्यों के स्थानों के भेद से उनका दस प्रकार का विभाजन बताया गया है। एक कार्य वाले, दो कार्य वाले, तीन कार्य वाले, चार कार्य वाले और पाँच कार्य वाले चित्त क्रमशः अड़सठ, दो, नौ, आठ और दो हैं।</p>
+<p>किच्च-संग्रह का वर्णन यहाँ समाप्त होता है।</p>
+<h3 id="section-2">द्वार-संग्रह</h3>
+<p>द्वारों और उन द्वारों से प्रवृत्त होने वाले चित्तों की सीमा के आधार पर जो संग्रह होता है, वह <strong>द्वार-संग्रह</strong> है। आवर्जन आदि अरूप धर्मों की प्रवृत्ति का मार्ग होने के कारण इन्हें “द्वार” कहा जाता है।</p>
+<p>“चक्षु ही” का अर्थ यहाँ केवल प्रसाद-चक्षु है। आवर्जन आदि मनों का, अथवा स्वयं मन का, द्वार <strong>मनोद्वार</strong> है। यहाँ “भवंग” से आवर्जन के ठीक बाद आने वाला भवंग अभिप्रेत है। प्राचीन आचार्यों ने कहा है: “आवर्जन-सहित भवंग को मनोद्वार कहा जाता है।”</p>
+<p>इन चक्षु आदि द्वारों में जहाँ जैसा उपयुक्त हो, वहाँ चक्षुद्वार में छियालीस चित्त उत्पन्न होते हैं। उनका हिसाब यह है: एक पञ्चद्वारावर्जन, चक्षुविज्ञान आदि के सुख-दुःख-विपाक सहित सात, एक वोṭ्ठब्बन, आवर्जन-रहित कामावचर कुशल-अकुशल और क्रिया जवन के उनतीस, और पहले से ग्रहण किए विषय को फिर ग्रहण न करने वाले आठ तदारम्मण—कुल छियालीस। “जहाँ जैसा उपयुक्त हो” का अर्थ है—इष्ट आदि विषय, योनिसो या अयोनिसो मनसिकार और अननुशय-सन्तति आदि के अनुकूल। “सभी प्रकार से” का अर्थ है आवर्जन से तदारम्मण तक पूरी प्रक्रिया में ये कामावचर चित्त ही होते हैं। इसीलिए इसे सभी प्रकार से चौवन चित्त भी कहा जा सकता है: प्रत्येक द्वार की अपनी प्रवृत्ति के अनुसार चक्षुद्वार के छियालीस में श्रोत्र, घ्राण, जिह्वा और काय-विज्ञान के चार युगलों को जोड़ने पर चौवन होते हैं।</p>
+<p>चक्षु आदि पाँच द्वारों में प्रवृत्त न होने और मनोद्वार कहे जाने वाले भवंग से किसी दूसरे विषय को ग्रहण करने के रूप में भी प्रवृत्त न होने वाले, प्रतिसन्धि आदि रूप में चलने वाले चित्त <strong>उन्नीस द्वार-विमुक्त चित्त</strong> हैं।</p>
+<p>द्वि-पञ्चविज्ञान अपने-अपने द्वार में ही उत्पन्न होते हैं। छब्बीस महाग्गत और लोकुत्तर जवन केवल मनोद्वार में उत्पन्न होते हैं। इसलिए कुल छत्तीस चित्त, जहाँ जैसा उचित हो, केवल एक-एक द्वार से सम्बद्ध होते हैं; इन्हें <strong>एक-द्वारिक चित्त</strong> कहते हैं।</p>
+<p>सन्तीरण और तदारम्मण के रूप में पाँच द्वारों में, और तदारम्मण के रूप में मनोद्वार में चलने वाले चित्त <strong>छः-द्वारिक</strong> भी हैं और प्रतिसन्धि आदि के रूप में <strong>द्वार-विमुक्त</strong> भी। पाँच-द्वारिक और छः-द्वारिक—दोनों मिलकर <strong>पञ्च-छः-द्वारिक</strong> कहलाते हैं। छः-द्वारिक चित्त कभी-कभी द्वार-विमुक्त भी होते हैं, इसलिए उन्हें <strong>छः-द्वारिक-विमुक्त</strong> कहा जाता है। या “छः-द्वारिक” और “छः-द्वारिक-विमुक्त”—इन दोनों में एक का रूप लेकर दूसरे को भी ग्रहण किया गया है। द्वार-संग्रह समाप्त होता है।</p>
+<h3 id="section-3">आलम्बन-संग्रह</h3>
+<p>आलम्बनों के अपने स्वरूप, उनके भेद और उन्हें विषय बनाने वाले चित्तों के आधार पर जो संग्रह होता है, वह <strong>आलम्बन-संग्रह</strong> है।</p>
+<p>रंग-रूप में परिवर्तन ग्रहण करके जो हृदयगत स्थिति को प्रकट करता है, वह <strong>रूप</strong> है। जैसे निर्बल व्यक्ति लाठी पर टिकता है, वैसे ही चित्त और चैतसिक उस रूप को आलम्बन बनाते हैं; अथवा वे उसमें आकर रमते हैं, इसलिए वह उनका <strong>रूप-आलम्बन</strong> है। जिससे ध्वनि निकलती है, वह <strong>शब्द</strong>, और वही विषय बनने पर शब्द-आलम्बन है। जो अपने आधार का संकेत देता है—मानो कहता हो “यहाँ यह वस्तु है”—वह <strong>गन्ध</strong> है; वही गन्ध-आलम्बन है। जिसे प्राणी चखते और आस्वादित करते हैं, वह <strong>रस</strong> है; वही रस-आलम्बन है। जिसे स्पर्श किया जाता है, वह <strong>स्पर्शनीय</strong> है; वही स्पर्शनीय-आलम्बन है। धर्म ही विषय बने तो <strong>धर्म-आलम्बन</strong> कहलाता है।</p>
+<p>इन रूप आदि आलम्बनों में “रूप ही” से वर्णायतन के रूप में ग्रहण किया गया रूप अभिप्रेत है। “शब्द आदि” से शब्दायतन आदि के रूप में कहे गए शब्द आदि और आपो-धातु को छोड़कर शेष तीन महाभूतों से बना स्पर्शायतन अभिप्रेत है। पाँच प्रसाद-रूपों को छोड़कर बाकी सोलह <strong>सूक्ष्म रूप</strong> हैं। “वर्तमान” का अर्थ है—जो अभी विद्यमान है।</p>
+<p>रूप आदि छह प्रकार के आलम्बन हैं। निर्वाण और प्रज्ञप्ति को नष्ट होने के अभाव के कारण अतीत आदि काल से नहीं बाँधा जा सकता; इसलिए वे <strong>काल-विमुक्त</strong> कहलाते हैं। “जहाँ जैसा उचित हो” का अर्थ कामावचर जवन, अभिज्ञा और अन्य महाग्गत जवनों के अनुसार है।</p>
+<p>हसितोत्पाद को छोड़कर कामावचर जवनों का विषय सभी छह प्रकार का—तीनों कालों में रहने वाला और काल-विमुक्त—हो सकता है; हसितोत्पाद का विषय केवल त्रिकालिक होता है। अभिज्ञा-जवन, जैसे दिव्यचक्षु से प्रवृत्त चित्त, जहाँ जैसा योग्य हो, छहों प्रकार के त्रिकालिक और काल-विमुक्त विषय ले सकता है। इनका विस्तृत विभाजन नवम परिच्छेद में आएगा। शेष जवनों का विषय काल-विमुक्त या, जहाँ उपयुक्त हो, अतीत होता है।</p>
+<p>छः द्वारों से सम्बन्धित इन चित्तों का विषय भी छह प्रकार का हो सकता है। पर वह विषय आवर्जन के विषय की तरह ऐसा नहीं कि पहले किसी ने ग्रहण ही न किया हो; न पञ्चद्वारिक जवनों की तरह अनिवार्य रूप से वर्तमान; न मनोद्वारिक जवनों की तरह केवल त्रिकालिक; न बिना भेद के केवल काल-विमुक्त; और न मृत्यु के निकट के पहले जवनों की तरह कर्म, कर्मनिमित्त आदि के रूप में परम्परा से सिद्ध व्यवहार से बाहर। इसलिए कहा गया है कि ये विषय “जहाँ जैसा सम्भव हो, उसी के अनुसार” माने जाते हैं।</p>
+<p>कामावचर प्रतिसन्धि, भवंग और चुति के लिए रूप आदि पाँच आलम्बन छः द्वारों से ग्रहण किए हुए, जहाँ जैसा उचित हो वर्तमान या अतीत, और कर्म, कर्मनिमित्त या गतिनिमित्त माने जाने वाले हो सकते हैं। धर्म-आलम्बन इन तीनों के लिए मनोद्वार से ग्रहण किया हुआ ही होता है, अतीत और कर्म या कर्मनिमित्त माना जाता है। रूप-आलम्बन का एक रूप मनोद्वार से ग्रहण किया हुआ, अनिवार्य रूप से वर्तमान और गतिनिमित्त माना जाता है। इस प्रकार कामावचर प्रतिसन्धि आदि के लिए छः द्वारों से ग्रहण किए हुए वर्तमान-अतीत तथा कर्म, कर्मनिमित्त और गतिनिमित्त माने गए आलम्बन सम्भव हैं।</p>
+<p>महाग्गत प्रतिसन्धि, भवंग और चुति में रूपावचर तथा प्रथम और तृतीय अरूप चित्तों का आलम्बन केवल मनोद्वार से ग्रहण की हुई प्रज्ञप्ति होती है और कर्मनिमित्त मानी जाती है। द्वितीय और चतुर्थ अरूप चित्तों में वह केवल अतीत होती है। इस प्रकार महाग्गत प्रतिसन्धि, भवंग और चुति का आलम्बन मनोद्वार से ग्रहण की हुई प्रज्ञप्ति, अथवा अतीत कर्मनिमित्त ही होता है।</p>
+<p>“अधिकांशतः दूसरे भव में छः द्वारों से ग्रहण किया हुआ” का अर्थ है—पिछले भव के मृत्यु-समीप प्रवर्तित छः-द्वारिक जवनों द्वारा ग्रहण किया हुआ। असंज्ञी भव से च्युत होने वाले प्राणियों की प्रतिसन्धि का विषय पिछले अतीत भव में किसी द्वार से ग्रहण किया हुआ नहीं होता। इसलिए यहाँ “अधिकांशतः” शब्द अपवाद को छोड़ता है। उनके लिए कर्मनिमित्त आदि विषय केवल कर्म-बल से उपस्थित होते हैं। सत्यसंग्रह में असंज्ञी भव से च्युत प्राणी की प्रतिसन्धि के निमित्त के विषय में कहा गया है: “दूसरे भव में किया गया कर्म जहाँ अवसर पाता है, उसी के द्वारा उस उपस्थित विषय में प्रतिसन्धि होती है।” यहाँ केवल कर्म-बल से प्रतिसन्धि-विषय के उपस्थित होने की बात कही गई है।</p>
+<p>यदि यह न माना जाए, तो जवन द्वारा ग्रहण किए हुए विषय के लिए भी कर्म-बल से ही उपस्थित होने पर “उसी के द्वारा” जैसी सीमा-वाचक अभिव्यक्ति निरर्थक हो जाएगी। कोई पूछ सकता है कि असंज्ञी प्राणियों का प्रतिसन्धि-विषय कर्म-भव में किसी द्वार से जवन द्वारा ग्रहण किया हुआ हो सकता है? कर्म या कर्मनिमित्त के रूप में यह सम्भव है; पर गतिनिमित्त केवल मृत्यु के समय उपस्थित होता है, इसलिए कर्म-भव में उसके ग्रहण की सम्भावना नहीं। यहाँ “छः द्वारों से ग्रहण किया हुआ” विशेषतः मृत्यु-समीप प्रवर्तित जवनों द्वारा ग्रहण किए विषय के लिए कहा गया है। इसी प्रसंग में आचार्य ने कहा है: “मरणासन्न प्राणी के सामने जिस विषय का जैसा प्राकट्य हुआ है, उसे छः द्वारों में ग्रहण करके अगले भव में प्रतिसन्धि होती है।”</p>
+<p>“वर्तमान” आदि शब्द यह निषेध करते हैं कि अनागत विषय प्रतिसन्धि का आलम्बन हो। वह अतीत कर्म या कर्मनिमित्त की तरह अनुभव किया हुआ नहीं, और वर्तमान कर्मनिमित्त या गतिनिमित्त की तरह सामने आया हुआ भी नहीं होता। कर्म, कर्मनिमित्त आदि का स्वरूप आगे स्वयं बताया जाएगा।</p>
+<p>इन रूप आदि वर्तमान, अतीत, कर्म आदि आलम्बनों वाले चित्तों में, जिनका एक-एक आलम्बन रूप आदि है, वे <strong>रूपादि-एक-एक-आलम्बन</strong> कहलाते हैं। जिसका आलम्बन रूप आदि पाँचों में से कोई भी हो, वह <strong>रूपादि-पञ्च-आलम्बन</strong> है।</p>
+<h2 id="section-4">संक्षिप्त भावार्थ</h2>
+<p>यह अंश चित्त की प्रवृत्ति के दो मानचित्र देता है। द्वार-संग्रह बताता है कि कौन-सा चित्त चक्षु, श्रोत्र आदि किस द्वार से चलता है और कौन-से चित्त द्वार-विमुक्त हैं। आलम्बन-संग्रह बताता है कि रूप, शब्द, गन्ध, रस, स्पर्श और धर्म में से कौन-सा विषय किस प्रकार के चित्त ग्रहण करते हैं। विशेष ध्यान इस बात पर है कि प्रतिसन्धि, भवंग और चुति के विषय कर्म, कर्मनिमित्त, गतिनिमित्त तथा काल-भेद के अनुसार कैसे निर्धारित होते हैं।</p>
+<h2 id="section-5">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>द्वार:</strong> जिस माध्यम से अरूप चित्त-वृत्ति किसी विषय की ओर प्रवृत्त होती है।</li>
+<li><strong>द्वार-विमुक्त:</strong> प्रतिसन्धि, भवंग और चुति जैसे चित्त, जो पाँच इन्द्रिय-द्वारों से सीधे नहीं चलते।</li>
+<li><strong>आलम्बन:</strong> चित्त और चैतसिकों का विषय।</li>
+<li><strong>कर्मनिमित्त:</strong> कर्म से सम्बन्धित वह चिन्ह या विषय जो प्रतिसन्धि आदि में उपस्थित होता है।</li>
+<li><strong>गतिनिमित्त:</strong> अगले गमन या भव का संकेत देने वाला विषय।</li>
+</ul>
+<h2 id="section-6">दार्शनिक टिप्पणी</h2>
+<p>“काल-विमुक्त” का अर्थ काल से परे कोई भौतिक वस्तु नहीं, बल्कि ऐसा विषय है जिसे अतीत, वर्तमान या अनागत के क्रम में नहीं रखा जा सकता—विशेषतः निर्वाण और प्रज्ञप्ति। इसी तरह द्वारों की गणना स्थूल इन्द्रियों की संख्या मात्र नहीं है; मनोद्वार और भवंग-प्रवाह को भी विषय-ग्रहण की विशिष्ट कार्य-व्यवस्था के रूप में गिना जाता है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammatthasangaho</code>, <code>[1140,1170)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammatthasangaho#p1140<br />
+स्रोत-पैकेट SHA-256: <code>596d724d820541ce84bfaf272af3e3930aef44cf21211af2aa3d626ca8f586ba</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="702-pakinnaka-sangaha-kicca.html"><small>← पिछला पाठ</small><span>प्रकीर्णक-संग्रह, वेदना, हेतु और चित्त-कर्म</span></a><a class="up" href="index.html">अभिधम्मत्थसंगहो की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
