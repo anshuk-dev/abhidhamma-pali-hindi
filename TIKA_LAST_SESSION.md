@@ -1,4 +1,6 @@
-# Current checkpoint — 18 December 2026 (Abhidhammatthasaṅgaho batch 695; global split-reader modes)
+# Current checkpoint — 18 December 2026 (Abhidhammatthasaṅgaho batch 696; global split-reader modes)
+- Local batch `[976,1036)` is complete in `696-arupavacara-lokuttara-cetasika-akusala.md`; this collection now covers `[0,1036)` with 32 Hindi files. Overall catalog: 1329 files / 18433 source positions. Build passed. Next `[1036,1096)`.
+- GitHub commit `c061b1ca2` pushed. Cloudflare Worker version `e20e25ff-fdf2-489c-ab5d-95519caa4242` published.
 - Local batch `[930,976)` is complete in `695-akusala-ahetuka-sobhana-rupavacara.md`; this collection now covers `[0,976)` with 31 Hindi files. Overall catalog: 1328 files / 18373 source positions. Build passed. Next `[976,1036)`.
 - GitHub commit `943f7e714` pushed. Cloudflare Worker version `2bca2095-3061-4f74-9af8-6bb83c5b0230` published.
 - Local batch `[870,930)` is complete in `694-gantharambha-paramatthadhamma-cittabheda.md`; this collection now covers `[0,930)` with 30 Hindi files. Overall catalog: 1327 files / 18327 source positions. Build passed. Next `[930,960)`. The default remains continuous page scrolling; the global रूप-रंग panel now also offers “दोनों panes को अलग-अलग scroll करें” with per-pane scroll wells.
