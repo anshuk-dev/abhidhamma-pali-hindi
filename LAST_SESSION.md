@@ -1,7 +1,9 @@
 # Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 510)
 - Website catalog organization updated and published: each source chapter/परिच्छेद is now a flat titled section with numbered texts directly below it; nested disclosure panels and artificial subgroups removed. Build/check and 9 Worker authentication tests passed. GitHub commit `b6da64205`; live Worker deployed and anonymous access correctly returns 401.
-- Latest batch `tika-abhidhammavataro-namarupaparicchedo [3760,3770)` is complete; next boundary `[3770,3780)`. Catalog: 1073 Hindi files / 10444 source positions; 14132 remain. Translation goal ACTIVE.
-- Build/check and 9 Worker tests passed. GitHub commit `53805d235` and Cloudflare Worker version `442abee8-823f-4266-9e77-35e9b178a0e2` are live; anonymous and signed routes verified. Next boundary `[3770,3780)`.
+- Latest batch `tika-abhidhammavataro-namarupaparicchedo [3760,3770)` is complete; next boundary `[3770,3780)`. Coverage: 1073 Hindi files / 10444 source positions; 14132 remain out of 24576.
+- Batch 510 applies the mixed collection to citta-upāda classification, including ahetuka, dvihetuka, tihetuka and jhāna groupings. Hindi translation, separate भावार्थ, required terminology and one source meaning check are saved. Independent expert review is not claimed.
+- Build/check and all 9 Worker authentication tests passed. GitHub commit `53805d235` and Cloudflare Worker version `442abee8-823f-4266-9e77-35e9b178a0e2` are live. Anonymous 401, signed batch page 200, and catalog coverage `translated_to=3770` verified.
+- Tika translation goal is ACTIVE. Continue from the next safe boundary; no new automation, repo or Site.
 
 ## Historical checkpoint notes
 - Latest batch `tika-abhidhammavataro-namarupaparicchedo [3750,3760)` is complete; next boundary `[3760,3770)`. Coverage: 1072 Hindi files / 10434 source positions; 14142 remain out of 24576.
