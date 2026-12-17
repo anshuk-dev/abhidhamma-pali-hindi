@@ -9,7 +9,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
-| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 434 |
+| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 435 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
@@ -743,7 +743,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāro-nāmarūpaparicchedo
 
-अगला स्रोत p5040; शेष अनुवाद जारी।
+अगला स्रोत p5070; शेष अनुवाद जारी।
 
 1. [अभिधम्मावतारो — ग्रन्थारम्भकथा](hindi/tika-abhidhammavataro-namarupaparicchedo/154-abhidhammavataro-arambha.md) — p0–p9।
 2. [अभिधम्मावतारो — चित्तनिद्देस का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/155-abhidhammavataro-citta-pariccheda.md) — p10–p19।
@@ -1179,3 +1179,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 432. [प्रतीत्यसमुत्पाद के बारह अंग, संधियाँ और तीन वट्ट](hindi/tika-abhidhammavataro-namarupaparicchedo/585-abhidhammavataro-paticcasamuppada-dvadasanga-tivatta.md) — p4950–p4979।
 433. [प्रतीत्यसमुत्पाद की द्विमूलता और चार गम्भीरताएँ](hindi/tika-abhidhammavataro-namarupaparicchedo/586-abhidhammavataro-paticcasamuppada-dvimuma-catugambhira.md) — p4980–p5009।
 434. [प्रतीत्यसमुत्पाद में उपादान, स्पर्श और अविद्या](hindi/tika-abhidhammavataro-namarupaparicchedo/587-abhidhammavataro-paticcasamuppada-vattha-vipassana.md) — p5010–p5039।
+435. [विपश्यना से विवट्ट और प्रत्ययविभाग का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/588-abhidhammavataro-vipassana-vivatta-paccaya-arambha.md) — p5040–p5069।
