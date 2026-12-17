@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammatthasangaho" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>आयु-भूमि, प्रतिसन्धि और कर्म-चतुष्क · आयु-भूमि, प्रतिसन्धि और कर्म-चतुष्क</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=767ade3ffc8b" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">आयु-भूमि, प्रतिसन्धि और कर्म-चतुष्क</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> दोनों panes को अलग-अलग scroll करें</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>आयु-भूमि, प्रतिसन्धि और कर्म-चतुष्क</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-709-ayubhumi-kamma-catuska.html">संबंधित मूल पाली</a><a href="documents/709-ayubhumi-kamma-catuska.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">कर्म-चतुष्क</a></li><li class="toc-h2"><a href="#section-3">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-4">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-5">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammatthasangaho#p1320"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p1320"></span>
+<strong>Tesū</strong>ti yathāvuttapaṭisandhiyuttesu puggalesu, apāyādīsu vā. <strong>Āyuppamāṇagaṇanāya niyamo natthi</strong> kesañci cirāyukattā, kesañci ciratarāyukattā ca. Tathācāhu –</p>
+<p><span class="unit-anchor" id="roman-p1321"></span></p>
+<blockquote>
+<p>‘‘Āpāyikamanussāyu-</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1322"></span></p>
+<blockquote>
+<p>Paricchedo na vijjati;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1323"></span></p>
+<blockquote>
+<p>Tathā hi kālo mandhātā,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1324"></span></p>
+<blockquote>
+<p>Yakkhā keci cirāyuno’’ti. –</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1325"></span>
+Apāyesu  hi kammameva pamāṇaṃ, tattha nibbattānaṃ yāva kammaṃ nakhīyati. Tāva cavanābhāvato, tathā bhummadevānaṃ. Tesupi hi nibbattā keci sattāhādikālaṃ tiṭṭhanti, keci kappamattampi, tathā manussānampi kadāci tesampi asaṅkhyeyyāyukattā kadāci dasavassāyukattā. ‘‘Yo ciraṃ jīvati, so vassasataṃ jīvati, appaṃ vā bhiyyo (dī. ni. 2.7; saṃ. ni. 1.145; a. ni. 7.74), dutiyaṃ vassasataṃ na pāpuṇātī’’ti idaṃ pana ajjatanakālike sandhāya vuttaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1326"></span>
+<strong>Dibbāni pañcavassasatānī</strong>ti manussānaṃ paññāsa vassāni ekadinaṃ, tadanurūpato māsasaṃvacchare  paricchinditvā dibbappamāṇāni pañcavassasatāni āyuppamāṇaṃ hoti. Vuttampi cetaṃ –</p>
+<p><span class="unit-anchor" id="roman-p1327"></span></p>
+<blockquote>
+<p>‘‘Yāni paññāsa vassāni, manussānaṃ dino tahiṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1328"></span></p>
+<blockquote>
+<p>Tiṃsarattidivo māso, māsā dvādasa saṃvaccharaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1329"></span></p>
+<blockquote>
+<p>Tena saṃvaccharenāyu, dibbaṃ pañcasataṃ mata’’nti.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1330"></span>
+<strong>Manussagaṇanāyā</strong>ti manussānaṃ saṃvaccharagaṇanāya. <strong>Tato catugguṇa</strong>nti cātumahārājikānaṃ paññāsamānussakavassaparimitaṃ divasaṃ, dibbāni ca pañcavassasatāni diguṇaṃ katvā dibbavassasahassāni tāvatiṃsānaṃ sambhavatīti evaṃ divasasaṃvaccharadiguṇavasena catugguṇaṃ, taṃ pana dibbagaṇanāya vassasahassaṃ, manussagaṇanāya saṭṭhivassasatasahassādhikatikoṭippamāṇaṃ hoti. <strong>Tato catugguṇaṃ yāmāna</strong>nti tāvatiṃsānamāyuppamāṇato vuttanayena catugguṇaṃ, dibbagaṇanāya dvisahassaṃ, manussagaṇanāya cattālīsavassasatasahassādhikā cuddasa vassakoṭiyo honti. <strong>Tato catugguṇaṃ tusitāna</strong>nti dibbāni cattāri vassasahassāni, manussagaṇanāya saṭṭhivassasatasahassādhikā sattapaññāsa  vassakoṭiyo. <strong>Tato catugguṇaṃ nimmānaratīna</strong>nti dibbāni aṭṭhavassasahassāni, manussagaṇanāya dve vassakoṭisatāni cattālīsavassasatasahassādhikā tiṃsa vassakoṭiyo ca. <strong>Tato catugguṇaṃ paranimmitavasavattīna</strong>nti dibbāni soḷasa vassasahassāni.</p>
+<p><span class="unit-anchor" id="roman-p1331"></span>
+Manussagaṇanaṃ pana sayameva dassento āha <strong>‘‘navasatañcā’’</strong>tyādi. Vassānaṃ sambandhi navasataṃ ekavīsa koṭiyo, tathā saṭṭhi ca vassasatasahassāni vasavattīsu āyuppamāṇanti sambandho.</p>
+<p><span class="unit-anchor" id="roman-p1332"></span>
+<strong>Dutiyajjhānabhūmiya</strong>nti catukkanayavasena vuttaṃ. Tato paraṃ pavattiyaṃ, cavanakāle ca tathārūpameva bhavaṅgacutivasena pavattitvā nirujjhatīti yojanā.</p>
+<p><span class="unit-anchor" id="roman-p1333"></span>
+<strong>Tesū</strong>ti tāhi gahitapaṭisandhikesu brahmesu. <strong>Kappassā</strong>ti asaṅkhyeyyakappassa. Na hi brahmapārisajjādīnaṃ tiṇṇaṃ mahākappavasena āyuparicchedo sambhavati ekakappepi tesaṃ avināsābhāvena  paripuṇṇakappe asambhavato. Tathā hesa (visuddhi. 2.409) loko sattavāresu agginā vinassati, aṭṭhame vāre udakena, puna sattavāresu agginā, aṭṭhame vāre udakenāti evaṃ aṭṭhasu aṭṭhakesu paripuṇṇesu pacchime vāre vātena vinassati. Tattha paṭhamajjhānatalaṃ upādāya agginā, dutiyatatiyajjhānatalaṃ upādāya udakena, catutthajjhānatalaṃ upādāya vātena vinassati. Vuttampi cetaṃ –</p>
+<p><span class="unit-anchor" id="roman-p1334"></span></p>
+<blockquote>
+<p>‘‘Satta sattagginā vārā, aṭṭhame aṭṭhame dakā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1335"></span></p>
+<blockquote>
+<p>Catusaṭṭhi yadā puṇṇā, eko vāyuvaro siyā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1336"></span></p>
+<blockquote>
+<p>‘‘Agginābhassarā  heṭṭhā, āpena subhakiṇhato;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1337"></span></p>
+<blockquote>
+<p>Vehapphalato vātena, evaṃ loko vinassatī’’ti. –</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1338"></span>
+Tasmā tiṇṇampi paṭhamajjhānatalānaṃ ekakappepi avināsābhāvato sakalakappe tesaṃ sambhavo natthīti asaṅkhyeyyakappavasena tesaṃ āyuparicchedo daṭṭhabbo. Dutiyajjhānāditalato paṭṭhāya pana paripuṇṇassa mahākappassa vasena, na asaṅkhyeyyakappavasena. <strong>Asaṅkhyeyyakappo</strong>ti ca yojanāyāmavitthārato setasāsaparāsito vassasatavassasataccayena ekekabījassa haraṇena sāsaparāsino parikkhayepi akkhayasabhāvassa mahākappassa catutthabhāgo. So pana sattharogadubbhikkhānaṃ aññatarasaṃvaṭṭena bahūsu vināsamupagatesu avasiṭṭhasattasantānappavattakusalakammānubhāvena dasavassato paṭṭhāya anukkamena asaṅkhyeyyāyukappamāṇesu sattesu puna asaddhammasamādānavasena kamena parihāyitvā dasavassāyukesu jātesu rogādīnaṃ aññatarasaṃvaṭṭena sattānaṃ vināsappattiyāva ‘‘ayameko antarakappo’’ti evaṃ paricchinnassa antarakappassa vasena catusaṭṭhiantarakappappamāṇo hoti, ‘‘vīsatiantarakappappamāṇo’’ti ca vadanti.</p>
+<p><span class="unit-anchor" id="roman-p1339"></span>
+Ākāsānañcāyatanaṃ upagacchantīti <strong>ākāsānañcāyatanūpagā</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1340"></span>
+<strong>Ekamevā</strong>ti bhūmito, jātito, sampayuttadhammato, saṅkhārato ca samānameva. <strong>Ekajātiya</strong>nti ekasmiṃ bhave.</p>
+<p><span class="unit-anchor" id="roman-p1341"></span>
+Paṭisandhicatukkavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p1342"></span></p>
+<h2 id="roman-section-1">Kammacatukkavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1343"></span>
+Idāni  kammacatukkaṃ catūhākārehi dassetuṃ <strong>‘‘janaka’’</strong>ntyādi āraddhaṃ, janayatīti <strong>janakaṃ</strong>. Upatthambhetīti <strong>upatthambhakaṃ</strong>. Upagantvā pīḷetīti <strong>upapīḷakaṃ</strong>. Upagantvā ghātetīti <strong>upaghātakaṃ</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1344"></span>
+Tattha paṭisandhipavattīsu vipākakaṭattārūpānaṃ nibbattakā kusalākusalacetanā <strong>janakaṃ</strong> nāma. Sayaṃ vipākaṃ nibbattetuṃ asakkontampi kammantarassa cirataravipākanibbattane paccayabhūtaṃ, vipākasseva vā sukhadukkhabhūtassa vicchedapaccayānuppattiyā, upabrūhanapaccayuppattiyā ca janakasāmatthiyānurūpaṃ ciratarappavattipaccayabhūtaṃ kusalākusalakammaṃ <strong>upatthambhakaṃ</strong> nāma. Kammantarajanitavipākassa byādhidhātusamatādinimittavibādhanena ciratarappavattivinibandhakaṃ yaṃ kiñci kammaṃ <strong>upapīḷakaṃ</strong> nāma. Dubbalassa pana kammassa janakasāmatthiyaṃ upahacca vicchedakapaccayuppādanena tassa vipākaṃ paṭibāhitvā sayaṃ vipākanibbattakakammaṃ <strong>upaghātakaṃ</strong> nāma.</p>
+<p><span class="unit-anchor" id="roman-p1345"></span>
+Janakopaghātakānañhi ayaṃ viseso – janakaṃ kammantarassa vipākaṃ anupacchinditvāva vipākaṃ janeti, upaghātakaṃ upacchedanapubbakanti idaṃ tāva aṭṭhakathāsu (visuddhi. 2.687; a. ni. aṭṭha. 2.3.34) sanniṭṭhānaṃ. Apare pana ācariyā ‘‘upapīḷakakammaṃ bahvābādhatādipaccayopasaṃhārena kammantarassa vipākaṃ antarantarā vibādhati. Upaghātakaṃ pana taṃ sabbaso upacchinditvā aññassa okāsaṃ deti, na pana sayaṃ vipākanibbattakaṃ. Evañhi janakato imassa viseso supākaṭo’’ti vadanti. <strong>Kiccavasenā</strong>ti jananaupatthambhanaupapīḷanaupacchedanakiccavasena.</p>
+<p><span class="unit-anchor" id="roman-p1346"></span>
+<strong>Garuka</strong>nti mahāsāvajjaṃ, mahānubhāvañca aññena kammena paṭibāhituṃ asakkuṇeyyakammaṃ. <strong>Āsanna</strong>nti maraṇakāle anussaritaṃ, tadā katañca. <strong>Āciṇṇa</strong>nti abhiṇhaso kataṃ, ekavāraṃ katvāpi vā abhiṇhaso samāsevitaṃ. <strong>Kaṭattākamma</strong>nti garukādibhāvaṃ asampattaṃ katamattatoyeva kammanti vattabbakammaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1347"></span>
+Tattha kusalaṃ vā hotu akusalaṃ vā, garukāgarukesu yaṃ garukaṃ akusalapakkhe mātughātakādikammaṃ, kusalapakkhe mahaggatakammaṃ vā, tadeva paṭhamaṃ vipaccati satipi āsannādikamme parittaṃ udakaṃ ottharitvā gacchanto mahogho viya. Tathā hi taṃ ‘‘garuka’’nti vuccati. Tasmiṃ asati dūrāsannesu yaṃ āsannaṃ maraṇakāle anussaritaṃ, tadeva paṭhamaṃ vipaccati, āsannakāle kate vattabbameva natthi. Tasmimpi asati āciṇṇānāciṇṇesu ca yaṃ āciṇṇaṃ susīlyaṃ vā, dussīlyaṃ vā, tadeva paṭhamaṃ vipaccati. Kaṭattākammaṃ pana laddhāsevanaṃ purimānaṃ abhāvena paṭisandhiṃ ākaḍḍhatīti garukaṃ sabbapaṭhamaṃ vipaccati. Garuke asati āsannaṃ, tasmimpi asati āciṇṇaṃ, tasmimpi asati kaṭattākammaṃ. Tenāha <strong>‘‘pākadānapariyāyenā’’</strong>ti, vipākadānānukkamenātyattho. <strong>Abhidhammāvatārā</strong>dīsu pana āsannato āciṇṇaṃ paṭhamaṃ vipaccantaṃ katvā vuttaṃ. Yathā pana gogaṇaparipuṇṇassa vajassa dvāre vivaṭe aparabhāge dammagavabalavagavesu santesupi yo vajadvārassa āsanno hoti, antamaso dubbalajaraggavopi, soyeva paṭhamataraṃ nikkhamati, evaṃ garukato aññesu kusalākusalesu santesupi maraṇakālassa āsannattā āsannameva paṭhamaṃ vipākaṃ detīti idha taṃ paṭhamaṃ vuttaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1348"></span>
+Diṭṭhadhammo paccakkhabhūto paccuppanno attabhāvo, tattha veditabbaṃ vipākānubhavanavasenāti <strong>diṭṭhadhammavedanīyaṃ</strong>. Diṭṭhadhammato anantaraṃ upapajjitvā veditabbaṃ <strong>upapajjavedanīyaṃ</strong>. Apare apare diṭṭhadhammato aññasmiṃ yattha katthaci attabhāve veditabbaṃ kammaṃ <strong>aparāpariyavedanīyaṃ</strong>. Ahosi eva kammaṃ, na tassa vipāko ahosi, atthi, bhavissati cāti evaṃ vattabbakammaṃ <strong>ahosikammaṃ</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1349"></span>
+Tattha paṭipakkhehi anabhibhūtatāya, paccayavisesena paṭiladdhavisesatāya ca balavabhāvappattā tādisassa pubbābhisaṅkhārassa vasena sātisayā hutvā tasmiṃyeva attabhāve phaladāyinī paṭhamajavanacetanā <strong>diṭṭhadhammavedanīyaṃ</strong> nāma. Sā hi vuttappakārena balavajanasantāne guṇavisesayuttesu upakārānupakāravasappavattiyā, āsevanālābhena appavipākatāya ca itaradvayaṃ viya pavattasantānuparamāpekkhaṃ, okāsalābhāpekkhañca kammaṃ na hotīti idheva pupphamattaṃ viya pavattivipākamattaṃ ahetukaphalaṃ deti. Atthasādhikā pana sattamajavanacetanā sanniṭṭhāpakacetanābhūtā vuttanayena paṭiladdhavisesā anantarattabhāve vipākadāyinī <strong>upapajjavedanīyaṃ</strong> nāma. Sā ca paṭisandhiṃ datvāva pavattivipākaṃ deti. Paṭisandhiyā  pana adinnāya pavattivipākaṃ detīti natthi. Cuti anantarañhi upapajjavedanīyassa okāso. Paṭisandhiyā pana dinnāya jātisatepi pavattivipākaṃ detīti ācariyā. Yathāvuttakaāraṇavirahato diṭṭhadhammavedanīyādibhāvaṃ asampattā ādipariyosānacetanānaṃ majjhe pavattā pañca cetanā vipākadānasabhāvassa anupacchinnattā yadā kadāci okāsalābhe sati paṭisandhipavattīsu vipākaṃ abhinipphādentī <strong>aparāpariyavedaniyaṃ</strong> nāma. Sakasakakālātītaṃ pana purimakammadvayaṃ, tatiyampi ca saṃsārappavattiyā vocchinnāya <strong>ahosikammaṃ</strong> nāma.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p1320"></span>
+<strong>तेसू</strong>ति यथावुत्तपटिसन्धियुत्तेसु पुग्गलेसु, अपायादीसु वा. <strong>आयुप्पमाणगणनाय नियमो नत्थि</strong> केसञ्चि चिरायुकत्ता, केसञ्चि चिरतरायुकत्ता च. तथाचाहु –</p>
+<p><span class="unit-anchor" id="deva-p1321"></span></p>
+<blockquote>
+<p>‘‘आपायिकमनुस्सायु-</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1322"></span></p>
+<blockquote>
+<p>परिच्छेदो न विज्जति;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1323"></span></p>
+<blockquote>
+<p>तथा हि कालो मन्धाता,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1324"></span></p>
+<blockquote>
+<p>यक्खा केचि चिरायुनो’’ति. –</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1325"></span>
+अपायेसु  हि कम्ममेव पमाणं, तत्थ निब्बत्तानं याव कम्मं नखीयति. ताव चवनाभावतो, तथा भुम्मदेवानं. तेसुपि हि निब्बत्ता केचि सत्ताहादिकालं तिट्ठन्ति, केचि कप्पमत्तम्पि, तथा मनुस्सानम्पि कदाचि तेसम्पि असङ्ख्येय्यायुकत्ता कदाचि दसवस्सायुकत्ता. ‘‘यो चिरं जीवति, सो वस्ससतं जीवति, अप्पं वा भिय्यो (दी. नि. 2.7; सं. नि. 1.145; अ. नि. 7.74), दुतियं वस्ससतं न पापुणाती’’ति इदं पन अज्जतनकालिके सन्धाय वुत्तं.</p>
+<p><span class="unit-anchor" id="deva-p1326"></span>
+<strong>दिब्बानि पञ्चवस्ससतानी</strong>ति मनुस्सानं पञ्ञास वस्सानि एकदिनं, तदनुरूपतो माससंवच्छरे  परिच्छिन्दित्वा दिब्बप्पमाणानि पञ्चवस्ससतानि आयुप्पमाणं होति. वुत्तम्पि चेतं –</p>
+<p><span class="unit-anchor" id="deva-p1327"></span></p>
+<blockquote>
+<p>‘‘यानि पञ्ञास वस्सानि, मनुस्सानं दिनो तहिं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1328"></span></p>
+<blockquote>
+<p>तिंसरत्तिदिवो मासो, मासा द्वादस संवच्छरं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1329"></span></p>
+<blockquote>
+<p>तेन संवच्छरेनायु, दिब्बं पञ्चसतं मत’’न्ति.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1330"></span>
+<strong>मनुस्सगणनाया</strong>ति मनुस्सानं संवच्छरगणनाय. <strong>ततो चतुग्गुण</strong>न्ति चातुमहाराजिकानं पञ्ञासमानुस्सकवस्सपरिमितं दिवसं, दिब्बानि च पञ्चवस्ससतानि दिगुणं कत्वा दिब्बवस्ससहस्सानि तावतिंसानं सम्भवतीति एवं दिवससंवच्छरदिगुणवसेन चतुग्गुणं, तं पन दिब्बगणनाय वस्ससहस्सं, मनुस्सगणनाय सट्ठिवस्ससतसहस्साधिकतिकोटिप्पमाणं होति. <strong>ततो चतुग्गुणं यामान</strong>न्ति तावतिंसानमायुप्पमाणतो वुत्तनयेन चतुग्गुणं, दिब्बगणनाय द्विसहस्सं, मनुस्सगणनाय चत्तालीसवस्ससतसहस्साधिका चुद्दस वस्सकोटियो होन्ति. <strong>ततो चतुग्गुणं तुसितान</strong>न्ति दिब्बानि चत्तारि वस्ससहस्सानि, मनुस्सगणनाय सट्ठिवस्ससतसहस्साधिका सत्तपञ्ञास  वस्सकोटियो. <strong>ततो चतुग्गुणं निम्मानरतीन</strong>न्ति दिब्बानि अट्ठवस्ससहस्सानि, मनुस्सगणनाय द्वे वस्सकोटिसतानि चत्तालीसवस्ससतसहस्साधिका तिंस वस्सकोटियो च. <strong>ततो चतुग्गुणं परनिम्मितवसवत्तीन</strong>न्ति दिब्बानि सोळस वस्ससहस्सानि.</p>
+<p><span class="unit-anchor" id="deva-p1331"></span>
+मनुस्सगणनं पन सयमेव दस्सेन्तो आह <strong>‘‘नवसतञ्चा’’</strong>त्यादि. वस्सानं सम्बन्धि नवसतं एकवीस कोटियो, तथा सट्ठि च वस्ससतसहस्सानि वसवत्तीसु आयुप्पमाणन्ति सम्बन्धो.</p>
+<p><span class="unit-anchor" id="deva-p1332"></span>
+<strong>दुतियज्झानभूमिय</strong>न्ति चतुक्कनयवसेन वुत्तं. ततो परं पवत्तियं, चवनकाले च तथारूपमेव भवङ्गचुतिवसेन पवत्तित्वा निरुज्झतीति योजना.</p>
+<p><span class="unit-anchor" id="deva-p1333"></span>
+<strong>तेसू</strong>ति ताहि गहितपटिसन्धिकेसु ब्रह्मेसु. <strong>कप्पस्सा</strong>ति असङ्ख्येय्यकप्पस्स. न हि ब्रह्मपारिसज्जादीनं तिण्णं महाकप्पवसेन आयुपरिच्छेदो सम्भवति एककप्पेपि तेसं अविनासाभावेन  परिपुण्णकप्पे असम्भवतो. तथा हेस (विसुद्धि. 2.409) लोको सत्तवारेसु अग्गिना विनस्सति, अट्ठमे वारे उदकेन, पुन सत्तवारेसु अग्गिना, अट्ठमे वारे उदकेनाति एवं अट्ठसु अट्ठकेसु परिपुण्णेसु पच्छिमे वारे वातेन विनस्सति. तत्थ पठमज्झानतलं उपादाय अग्गिना, दुतियततियज्झानतलं उपादाय उदकेन, चतुत्थज्झानतलं उपादाय वातेन विनस्सति. वुत्तम्पि चेतं –</p>
+<p><span class="unit-anchor" id="deva-p1334"></span></p>
+<blockquote>
+<p>‘‘सत्त सत्तग्गिना वारा, अट्ठमे अट्ठमे दका;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1335"></span></p>
+<blockquote>
+<p>चतुसट्ठि यदा पुण्णा, एको वायुवरो सिया.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1336"></span></p>
+<blockquote>
+<p>‘‘अग्गिनाभस्सरा  हेट्ठा, आपेन सुभकिण्हतो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1337"></span></p>
+<blockquote>
+<p>वेहप्फलतो वातेन, एवं लोको विनस्सती’’ति. –</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1338"></span>
+तस्मा तिण्णम्पि पठमज्झानतलानं एककप्पेपि अविनासाभावतो सकलकप्पे तेसं सम्भवो नत्थीति असङ्ख्येय्यकप्पवसेन तेसं आयुपरिच्छेदो दट्ठब्बो. दुतियज्झानादितलतो पट्ठाय पन परिपुण्णस्स महाकप्पस्स वसेन, न असङ्ख्येय्यकप्पवसेन. <strong>असङ्ख्येय्यकप्पो</strong>ति च योजनायामवित्थारतो सेतसासपरासितो वस्ससतवस्ससतच्चयेन एकेकबीजस्स हरणेन सासपरासिनो परिक्खयेपि अक्खयसभावस्स महाकप्पस्स चतुत्थभागो. सो पन सत्थरोगदुब्भिक्खानं अञ्ञतरसंवट्टेन बहूसु विनासमुपगतेसु अवसिट्ठसत्तसन्तानप्पवत्तकुसलकम्मानुभावेन दसवस्सतो पट्ठाय अनुक्कमेन असङ्ख्येय्यायुकप्पमाणेसु सत्तेसु पुन असद्धम्मसमादानवसेन कमेन परिहायित्वा दसवस्सायुकेसु जातेसु रोगादीनं अञ्ञतरसंवट्टेन सत्तानं विनासप्पत्तियाव ‘‘अयमेको अन्तरकप्पो’’ति एवं परिच्छिन्नस्स अन्तरकप्पस्स वसेन चतुसट्ठिअन्तरकप्पप्पमाणो होति, ‘‘वीसतिअन्तरकप्पप्पमाणो’’ति च वदन्ति.</p>
+<p><span class="unit-anchor" id="deva-p1339"></span>
+आकासानञ्चायतनं उपगच्छन्तीति <strong>आकासानञ्चायतनूपगा</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1340"></span>
+<strong>एकमेवा</strong>ति भूमितो, जातितो, सम्पयुत्तधम्मतो, सङ्खारतो च समानमेव. <strong>एकजातिय</strong>न्ति एकस्मिं भवे.</p>
+<p><span class="unit-anchor" id="deva-p1341"></span>
+पटिसन्धिचतुक्कवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1342"></span></p>
+<h2 id="deva-section-1">कम्मचतुक्कवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1343"></span>
+इदानि  कम्मचतुक्कं चतूहाकारेहि दस्सेतुं <strong>‘‘जनक’’</strong>न्त्यादि आरद्धं, जनयतीति <strong>जनकं</strong>. उपत्थम्भेतीति <strong>उपत्थम्भकं</strong>. उपगन्त्वा पीळेतीति <strong>उपपीळकं</strong>. उपगन्त्वा घातेतीति <strong>उपघातकं</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1344"></span>
+तत्थ पटिसन्धिपवत्तीसु विपाककटत्तारूपानं निब्बत्तका कुसलाकुसलचेतना <strong>जनकं</strong> नाम. सयं विपाकं निब्बत्तेतुं असक्कोन्तम्पि कम्मन्तरस्स चिरतरविपाकनिब्बत्तने पच्चयभूतं, विपाकस्सेव वा सुखदुक्खभूतस्स विच्छेदपच्चयानुप्पत्तिया, उपब्रूहनपच्चयुप्पत्तिया च जनकसामत्थियानुरूपं चिरतरप्पवत्तिपच्चयभूतं कुसलाकुसलकम्मं <strong>उपत्थम्भकं</strong> नाम. कम्मन्तरजनितविपाकस्स ब्याधिधातुसमतादिनिमित्तविबाधनेन चिरतरप्पवत्तिविनिबन्धकं यं किञ्चि कम्मं <strong>उपपीळकं</strong> नाम. दुब्बलस्स पन कम्मस्स जनकसामत्थियं उपहच्च विच्छेदकपच्चयुप्पादनेन तस्स विपाकं पटिबाहित्वा सयं विपाकनिब्बत्तककम्मं <strong>उपघातकं</strong> नाम.</p>
+<p><span class="unit-anchor" id="deva-p1345"></span>
+जनकोपघातकानञ्हि अयं विसेसो – जनकं कम्मन्तरस्स विपाकं अनुपच्छिन्दित्वाव विपाकं जनेति, उपघातकं उपच्छेदनपुब्बकन्ति इदं ताव अट्ठकथासु (विसुद्धि. 2.687; अ. नि. अट्ठ. 2.3.34) सन्निट्ठानं. अपरे पन आचरिया ‘‘उपपीळककम्मं बह्वाबाधतादिपच्चयोपसंहारेन कम्मन्तरस्स विपाकं अन्तरन्तरा विबाधति. उपघातकं पन तं सब्बसो उपच्छिन्दित्वा अञ्ञस्स ओकासं देति, न पन सयं विपाकनिब्बत्तकं. एवञ्हि जनकतो इमस्स विसेसो सुपाकटो’’ति वदन्ति. <strong>किच्चवसेना</strong>ति जननउपत्थम्भनउपपीळनउपच्छेदनकिच्चवसेन.</p>
+<p><span class="unit-anchor" id="deva-p1346"></span>
+<strong>गरुक</strong>न्ति महासावज्जं, महानुभावञ्च अञ्ञेन कम्मेन पटिबाहितुं असक्कुणेय्यकम्मं. <strong>आसन्न</strong>न्ति मरणकाले अनुस्सरितं, तदा कतञ्च. <strong>आचिण्ण</strong>न्ति अभिण्हसो कतं, एकवारं कत्वापि वा अभिण्हसो समासेवितं. <strong>कटत्ताकम्म</strong>न्ति गरुकादिभावं असम्पत्तं कतमत्ततोयेव कम्मन्ति वत्तब्बकम्मं.</p>
+<p><span class="unit-anchor" id="deva-p1347"></span>
+तत्थ कुसलं वा होतु अकुसलं वा, गरुकागरुकेसु यं गरुकं अकुसलपक्खे मातुघातकादिकम्मं, कुसलपक्खे महग्गतकम्मं वा, तदेव पठमं विपच्चति सतिपि आसन्नादिकम्मे परित्तं उदकं ओत्थरित्वा गच्छन्तो महोघो विय. तथा हि तं ‘‘गरुक’’न्ति वुच्चति. तस्मिं असति दूरासन्नेसु यं आसन्नं मरणकाले अनुस्सरितं, तदेव पठमं विपच्चति, आसन्नकाले कते वत्तब्बमेव नत्थि. तस्मिम्पि असति आचिण्णानाचिण्णेसु च यं आचिण्णं सुसील्यं वा, दुस्सील्यं वा, तदेव पठमं विपच्चति. कटत्ताकम्मं पन लद्धासेवनं पुरिमानं अभावेन पटिसन्धिं आकड्ढतीति गरुकं सब्बपठमं विपच्चति. गरुके असति आसन्नं, तस्मिम्पि असति आचिण्णं, तस्मिम्पि असति कटत्ताकम्मं. तेनाह <strong>‘‘पाकदानपरियायेना’’</strong>ति, विपाकदानानुक्कमेनात्यत्थो. <strong>अभिधम्मावतारा</strong>दीसु पन आसन्नतो आचिण्णं पठमं विपच्चन्तं कत्वा वुत्तं. यथा पन गोगणपरिपुण्णस्स वजस्स द्वारे विवटे अपरभागे दम्मगवबलवगवेसु सन्तेसुपि यो वजद्वारस्स आसन्नो होति, अन्तमसो दुब्बलजरग्गवोपि, सोयेव पठमतरं निक्खमति, एवं गरुकतो अञ्ञेसु कुसलाकुसलेसु सन्तेसुपि मरणकालस्स आसन्नत्ता आसन्नमेव पठमं विपाकं देतीति इध तं पठमं वुत्तं.</p>
+<p><span class="unit-anchor" id="deva-p1348"></span>
+दिट्ठधम्मो पच्चक्खभूतो पच्चुप्पन्नो अत्तभावो, तत्थ वेदितब्बं विपाकानुभवनवसेनाति <strong>दिट्ठधम्मवेदनीयं</strong>. दिट्ठधम्मतो अनन्तरं उपपज्जित्वा वेदितब्बं <strong>उपपज्जवेदनीयं</strong>. अपरे अपरे दिट्ठधम्मतो अञ्ञस्मिं यत्थ कत्थचि अत्तभावे वेदितब्बं कम्मं <strong>अपरापरियवेदनीयं</strong>. अहोसि एव कम्मं, न तस्स विपाको अहोसि, अत्थि, भविस्सति चाति एवं वत्तब्बकम्मं <strong>अहोसिकम्मं</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1349"></span>
+तत्थ पटिपक्खेहि अनभिभूतताय, पच्चयविसेसेन पटिलद्धविसेसताय च बलवभावप्पत्ता तादिसस्स पुब्बाभिसङ्खारस्स वसेन सातिसया हुत्वा तस्मिंयेव अत्तभावे फलदायिनी पठमजवनचेतना <strong>दिट्ठधम्मवेदनीयं</strong> नाम. सा हि वुत्तप्पकारेन बलवजनसन्ताने गुणविसेसयुत्तेसु उपकारानुपकारवसप्पवत्तिया, आसेवनालाभेन अप्पविपाकताय च इतरद्वयं विय पवत्तसन्तानुपरमापेक्खं, ओकासलाभापेक्खञ्च कम्मं न होतीति इधेव पुप्फमत्तं विय पवत्तिविपाकमत्तं अहेतुकफलं देति. अत्थसाधिका पन सत्तमजवनचेतना सन्निट्ठापकचेतनाभूता वुत्तनयेन पटिलद्धविसेसा अनन्तरत्तभावे विपाकदायिनी <strong>उपपज्जवेदनीयं</strong> नाम. सा च पटिसन्धिं दत्वाव पवत्तिविपाकं देति. पटिसन्धिया  पन अदिन्नाय पवत्तिविपाकं देतीति नत्थि. चुति अनन्तरञ्हि उपपज्जवेदनीयस्स ओकासो. पटिसन्धिया पन दिन्नाय जातिसतेपि पवत्तिविपाकं देतीति आचरिया. यथावुत्तकआरणविरहतो दिट्ठधम्मवेदनीयादिभावं असम्पत्ता आदिपरियोसानचेतनानं मज्झे पवत्ता पञ्च चेतना विपाकदानसभावस्स अनुपच्छिन्नत्ता यदा कदाचि ओकासलाभे सति पटिसन्धिपवत्तीसु विपाकं अभिनिप्फादेन्ती <strong>अपरापरियवेदनियं</strong> नाम. सकसककालातीतं पन पुरिमकम्मद्वयं, ततियम्पि च संसारप्पवत्तिया वोच्छिन्नाय <strong>अहोसिकम्मं</strong> नाम.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>ऊपर बताए गए प्रतिसन्धि वाले पुद्गलों और अपाय आदि भूमियों में आयु की गणना सबके लिए एक जैसी निश्चित नहीं है। कुछ बहुत दीर्घायु होते हैं और कुछ उससे भी अधिक। आचार्यों ने कहा है: “अपायिकों और मनुष्यों की आयु की कोई एक सीमा नहीं; मन्धाता जैसे मनुष्य और कुछ यक्ष बहुत दीर्घायु हुए हैं।”</p>
+<p>अपायों में कर्म ही आयु का माप है; जब तक वह कर्म क्षीण नहीं होता, तब तक वहाँ जन्मे प्राणी नहीं मरते। भूमिदेवों के विषय में भी यही है। उनमें कोई सात दिन आदि तक रहते हैं और कोई एक कल्प तक। मनुष्यों में भी कभी आयु असंख्येय वर्ष कही जाती है और कभी दस वर्ष। “जो दीर्घजीवी है वह सौ वर्ष या कुछ अधिक जीता है, दूसरे सौ वर्ष तक नहीं पहुँचता”—यह वचन वर्तमान युग के मनुष्यों को ध्यान में रखकर कहा गया है।</p>
+<p>देवों की आयु मनुष्य-वर्षों से इस प्रकार गिनी जाती है: चातुर्महाराजिक देवों का एक दिन मनुष्यों के पचास वर्ष के बराबर है; तीस रात-दिन का महीना और बारह महीनों का वर्ष मानकर उनकी आयु पाँच सौ दिव्य-वर्ष होती है। प्राचीन पद्य में यही गणना दी गई है।</p>
+<p>तावतिंस देवों की आयु चातुर्महाराजिकों से चार गुनी है—दिव्य गणना से एक हजार वर्ष और मनुष्य-गणना से साठ लाख से अधिक वर्ष। याम देवों की आयु उससे चार गुनी—दो हजार दिव्य वर्ष और मनुष्य-गणना से चौदह करोड़ चालीस लाख से अधिक वर्ष—है। तुषितों की चार हजार दिव्य वर्ष, अर्थात् मनुष्य-गणना से सत्तावन करोड़ से अधिक वर्ष। निर्माणरति की आठ हजार दिव्य वर्ष, अर्थात् दो सौ करोड़ चालीस लाख से अधिक मनुष्य-वर्ष। परनिर्मितवशवर्ती की सोलह हजार दिव्य वर्ष आयु होती है। मनुष्य-गणना से यह इक्कीस करोड़ वर्ष और साठ हजार वर्ष से अधिक के रूप में बताई जाती है।</p>
+<p>वसवर्ती देवों के मनुष्य-वर्षों में आयु की गणना नौ सौ इक्कीस करोड़ और साठ लाख वर्ष से अधिक है।</p>
+<p>द्वितीय-ध्यान-भूमि की आयु चार-भूमि पद्धति के अनुसार कही गई है। उसके बाद प्रवृत्ति में और चुति के समय भी उसी प्रकार का भवंग-चिति-प्रवाह चलता और समाप्त होता है।</p>
+<p>उन ब्रह्माओं की आयु, जिन्होंने ये प्रतिसन्धियाँ ग्रहण की हैं, कल्पों के अनुसार मानी जाती है। ब्रह्मपारिषद् आदि तीनों की आयु तीन महाकल्पों से नहीं नापी जा सकती, क्योंकि एक कल्प के भीतर भी उनका विनाश कभी नहीं होता और इसलिए पूर्ण महाकल्प में उनका जन्म सम्भव नहीं। लोक सात बार अग्नि से नष्ट होता है, आठवीं बार जल से; फिर सात बार अग्नि और आठवीं बार जल से—ऐसे आठ-आठ चक्र पूरे होने पर अन्तिम बार वायु से विनष्ट होता है। प्रथम-ध्यान का तल अग्नि से, द्वितीय और तृतीय-ध्यान के तल जल से, और चतुर्थ-ध्यान का तल वायु से विनष्ट होता है। प्राचीन पद्य में कहा है: “सात-सात बार अग्नि, हर आठवीं बार जल; चौंसठ चक्र पूरे होने पर एक बार प्रबल वायु।”</p>
+<p>इसलिए प्रथम-ध्यान के तीनों तलों का एक ही कल्प में विनाश सम्भव होने से उनकी आयु पूरे कल्प की नहीं, असंख्येय कल्पों के अनुसार समझनी चाहिए। द्वितीय-ध्यान आदि के तल पूर्ण महाकल्प की आयु से माने जाते हैं, असंख्येय कल्प से नहीं। <strong>असंख्येय कल्प</strong> उस महाकल्प का चौथा भाग है जिसमें एक योजन लम्बे-चौड़े पात्र में भरे सरसों के दानों को सौ-सौ वर्ष बाद एक-एक निकालते रहने पर भी दाने समाप्त हो जाएँ, पर महाकल्प का स्वरूप समाप्त न हो।</p>
+<p>अन्तरकल्प में जब रोग, शस्त्र या दुर्भिक्ष में बहुत से प्राणी नष्ट होते हैं, तब शेष सन्तति के कुशल कर्म के प्रभाव से आयु दस वर्ष से क्रमशः बढ़ती हुई असंख्येय आयु तक पहुँचती है। फिर अधर्म ग्रहण करने से क्रमशः घटकर दस वर्ष हो जाती है। रोग आदि के किसी एक विनाश से प्राणी नष्ट होते हैं; यही एक अन्तरकल्प है। ऐसे चौंसठ अन्तरकल्प एक महाकल्प माने जाते हैं। कुछ आचार्य बीस अन्तरकल्प का मत भी कहते हैं।</p>
+<p>जो आकाशानञ्चायतन में जाते हैं, वे <strong>आकाशानञ्चायतन-उपग</strong> हैं। ऊपर कही ब्रह्म-भूमि, जाति, सहवर्ती धर्म और संस्कार के आधार पर जो एकरूपता है, उसे “एक ही” कहा गया है; “एकजाति” का अर्थ एक ही भव में होना है। प्रतिसन्धि-चतुष्क का वर्णन समाप्त होता है।</p>
+<h3 id="section-2">कर्म-चतुष्क</h3>
+<p>अब कर्म-चतुष्क को चार प्रकार से दिखाने के लिए “जनक” आदि आरम्भ किए जाते हैं। जो उत्पन्न करता है वह <strong>जनक-कर्म</strong> है। जो सहारा देता है वह <strong>उपस्तम्भक-कर्म</strong> है। जो पास आकर पीड़ा पहुँचाता है वह <strong>उपपीड़क-कर्म</strong> है। जो पास आकर नष्ट कर देता है वह <strong>उपघातक-कर्म</strong> है।</p>
+<p>प्रतिसन्धि और प्रवृत्ति में विपाक तथा कटत्तारूपों को उत्पन्न करने वाली कुशल या अकुशल चेतना <strong>जनक-कर्म</strong> है। जो कर्म स्वयं नया विपाक उत्पन्न करने में समर्थ न हो, पर दूसरे कर्म के विपाक को अधिक समय तक चलने का कारण बने, या सुख-दुःखरूप विपाक के विच्छेदक प्रत्ययों को रोककर और उसे बढ़ाने वाले प्रत्यय उत्पन्न करके उसके दीर्घ प्रवाह का कारण बने, वह <strong>उपस्तम्भक-कर्म</strong> है। दूसरे कर्म से उत्पन्न विपाक को रोग, धातु-विषमता आदि कारणों से बाधित कर उसका दीर्घ प्रवाह रोकने वाला कोई भी कर्म <strong>उपपीड़क-कर्म</strong> है। दुर्बल कर्म की जनक-शक्ति को नष्ट करके विच्छेदक प्रत्यय उत्पन्न करना और उसके विपाक को रोककर स्वयं विपाक उत्पन्न करने वाला कर्म <strong>उपघातक-कर्म</strong> है।</p>
+<p>जनक और उपघातक में यह अन्तर है: जनक कर्म दूसरे कर्म के विपाक को काटे बिना अपना विपाक उत्पन्न करता है; उपघातक पहले उसे काटता है और फिर अपना फल देता है—अट्ठकथाओं का यह निष्कर्ष है। कुछ आचार्य कहते हैं कि उपपीड़क अनेक रोग आदि कारण लाकर दूसरे कर्म के विपाक को बीच-बीच में बाधित करता है, जबकि उपघातक उसे पूर्णतः काटकर दूसरे कर्म को अवसर देता है; वह स्वयं फल देने वाला कर्म आवश्यक नहीं। इस मत में दोनों का अन्तर अधिक स्पष्ट दिखता है। “कार्य के अनुसार” का अर्थ उत्पन्न करना, सहारा देना, पीड़ा पहुँचाना और काट देना है।</p>
+<p><strong>गरुक-कर्म</strong> अत्यन्त दोषयुक्त या अत्यन्त प्रभावशाली कर्म है, जिसे दूसरा कर्म रोक नहीं सकता। <strong>आसन्न-कर्म</strong> वह है जिसका मृत्यु-समय स्मरण हुआ हो या जो उसी समय किया गया हो। <strong>आचिण्ण-कर्म</strong> बार-बार किया गया, या एक बार करके भी बार-बार सेवन और अभ्यास किया गया कर्म है। <strong>कटत्ताकर्म</strong> वह है जो गरुक आदि की शक्ति को न प्राप्त कर केवल कर दिए जाने के कारण कर्म कहलाता है।</p>
+<p>कुशल हो या अकुशल, गरुक और अगुरुक में जो गरुक है वही पहले फल देता है। अकुशल में मातृहत्या आदि और कुशल में महाग्गत कर्म इसका उदाहरण हैं। यह फलित होने में ऐसा है जैसे थोड़े पानी को बहाकर महाप्रवाह आगे निकल जाए। यदि गरुक न हो और दूर तथा निकट कर्मों में कोई मृत्यु-समय स्मरण किया गया हो, तो वही पहले फल देता है। मृत्यु-समय किया गया कर्म तो इसी कारण आसन्न है। यदि वह भी न हो, तो किए गए और न किए गए कर्मों में जो बार-बार अभ्यास किया गया—अच्छा आचरण हो या दुराचार—वही पहले फल देता है। कटत्ताकर्म, जब पहले तीन उपलब्ध न हों, अभ्यास प्राप्त होने पर प्रतिसन्धि को खींच लाता है। अतः विपाक देने का क्रम गरुक, फिर आसन्न, फिर आचिण्ण और अन्त में कटत्ताकर्म है।</p>
+<p>कुछ ग्रन्थों में आसन्न से पहले आचिण्ण को विपाक देने वाला कहा गया है। इसे समझाने के लिए गोशाला का उदाहरण लें: द्वार खुलने पर बहुत-सी गायें भीतर हों, फिर भी द्वार के सबसे निकट—चाहे वह दुर्बल बूढ़ी गाय ही हो—पहले बाहर निकलेगी। उसी प्रकार अनेक कुशल-अकुशल कर्मों में जो मृत्यु-समय के निकट है, वह निकटता के कारण पहले फल देता है।</p>
+<p>जिस वर्तमान शरीर में कर्म का फल प्रत्यक्ष अनुभव करना है, वह <strong>दिट्ठधम्मवेदनीय</strong> है। वर्तमान के तुरन्त बाद आने वाले शरीर में फल देने वाला <strong>उपपज्जवेदनीय</strong> है। वर्तमान के बाद किसी भी आगे के शरीर में फल देने वाला <strong>अपरापरियवेदनीय</strong> है। जो कर्म केवल “था”, “है” या “होगा”—अर्थात् जिसका फल देने का अवसर समाप्त हो गया—वह <strong>अहोसिकर्म</strong> है।</p>
+<p>दिट्ठधम्मवेदनीय प्रथम-जवन-चेतना है। विरोधी कारणों से अभिभूत न होने और विशेष प्रत्यय से बल प्राप्त करने पर वह उसी जीवन में फल देती है। वह प्रवाह को आगे चलाने वाला कर्म नहीं, क्योंकि उसे आसेवन-पच्चय नहीं मिलता; इसलिए जैसे फूल खिलकर उसी समय झड़ जाए, वैसे केवल प्रवृत्ति-विपाक का छोटा, अहेतुक फल देती है। सातवीं जवन-चेतना, जो कार्य को निश्चित करती है और विशेष शक्ति प्राप्त करती है, अगले जीवन में फल देने वाली <strong>उपपज्जवेदनीय</strong> है। वह प्रतिसन्धि देने के बाद प्रवृत्ति-विपाक भी देती है; प्रतिसन्धि दिए बिना उसका प्रवृत्ति-विपाक नहीं होता। प्रतिसन्धि दे दी जाए तो वह सौ जन्मों में भी प्रवृत्ति-विपाक दे सकती है—ऐसा आचार्यों का मत है।</p>
+<p>प्रथम और अन्तिम जवनों के बीच की पाँच चेतनाएँ, जिनमें ऊपर बताए गए विशेष कारण नहीं हैं, फल देने की शक्ति से रहित नहीं हुई हैं। अवसर मिलने पर वे प्रतिसन्धि और प्रवृत्ति में विपाक उत्पन्न करती हैं; इसलिए <strong>अपरापरियवेदनीय</strong> कहलाती हैं। जब अपना-अपना समय बीत जाए और संसार-प्रवाह ही टूट जाए, तो पहले के दोनों कर्म और तीसरा भी <strong>अहोसिकर्म</strong> कहलाता है।</p>
+<h2 id="section-3">संक्षिप्त भावार्थ</h2>
+<p>इस अंश में आयु की निश्चित और अनिश्चित सीमाएँ, देवों और ब्रह्माओं की आयु-गणना, कल्प और अन्तरकल्प का सम्बन्ध, तथा कर्म के चार कार्य बताए गए हैं। जनक-कर्म फल उत्पन्न करता है; उपस्तम्भक उसे सहारा देता है; उपपीड़क बाधित करता है; उपघातक दूसरे कर्म का फल काटकर अपना फल देता है। फल देने के काल के अनुसार कर्म दिट्ठधम्मवेदनीय, उपपज्जवेदनीय, अपरापरियवेदनीय और अहोसिकर्म कहलाते हैं।</p>
+<h2 id="section-4">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>जनक-कर्म:</strong> प्रतिसन्धि और प्रवृत्ति-विपाक को उत्पन्न करने वाला कर्म।</li>
+<li><strong>उपस्तम्भक:</strong> दूसरे कर्म के फल को टिकाने और बढ़ाने वाला सहायक कर्म।</li>
+<li><strong>उपपीड़क:</strong> दूसरे कर्म के फल को बाधित या कमजोर करने वाला कर्म।</li>
+<li><strong>उपघातक:</strong> दूसरे कर्म के फल को काटकर अपना फल उत्पन्न करने वाला कर्म।</li>
+<li><strong>अहोसिकर्म:</strong> जिसका फल देने का अवसर समाप्त हो चुका है।</li>
+</ul>
+<h2 id="section-5">दार्शनिक टिप्पणी</h2>
+<p>कर्म-चतुष्क में “कर्म” केवल नैतिक लेबल नहीं, बल्कि विपाक-सन्तति पर अलग-अलग कार्य करने वाली चेतना है। किसी एक कर्म का वर्गीकरण उसके नैतिक प्रकार से नहीं, बल्कि वह प्रतिसन्धि और प्रवृत्ति में कैसे प्रभाव डालता है और किस समय फल देता है—इन दोनों आधारों से किया जाता है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammatthasangaho</code>, <code>[1320,1350)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammatthasangaho#p1320<br />
+स्रोत-पैकेट SHA-256: <code>596d724d820541ce84bfaf272af3e3930aef44cf21211af2aa3d626ca8f586ba</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="708-bhumi-pratisandhi.html"><small>← पिछला पाठ</small><span>भूमि-विभाग और प्रतिसन्धि-चतुष्क</span></a><a class="up" href="index.html">अभिधम्मत्थसंगहो की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
