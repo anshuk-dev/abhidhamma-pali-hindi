@@ -1,6 +1,6 @@
 # Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 503)
 - Latest batch `tika-abhidhammavataro-namarupaparicchedo [3690,3700)` is complete; next boundary `[3700,3710)`. Catalog: 1066 Hindi files / 10364 source positions; 14212 remain. Translation goal ACTIVE.
-- Build/check and 9 Worker tests passed. This batch is awaiting GitHub and same-Worker publication.
+- Build/check and 9 Worker tests passed. GitHub commit `b011afbf7` and Cloudflare Worker version `c5ba8e09-934f-44e9-9119-3bcf816f442f` are live; anonymous and signed routes verified. Next boundary `[3700,3710)`.
 
 ## Historical checkpoint notes
 - Latest batch `tika-abhidhammavataro-namarupaparicchedo [3680,3690)` is complete; next boundary `[3690,3700)`. Coverage: 1065 Hindi files / 10354 source positions; 14222 remain out of 24576.
