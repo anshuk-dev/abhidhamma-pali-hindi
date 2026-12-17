@@ -9,7 +9,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
-| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 593 |
+| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 594 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 16 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
@@ -743,7 +743,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāro-nāmarūpaparicchedo
 
-अगला स्रोत p10470; शेष अनुवाद जारी।
+अगला स्रोत p10500; शेष अनुवाद जारी।
 
 1. [अभिधम्मावतारो — ग्रन्थारम्भकथा](hindi/tika-abhidhammavataro-namarupaparicchedo/154-abhidhammavataro-arambha.md) — p0–p9।
 2. [अभिधम्मावतारो — चित्तनिद्देस का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/155-abhidhammavataro-citta-pariccheda.md) — p10–p19।
@@ -1338,6 +1338,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 591. [विज्ञान-खन्ध — भूमियों के अनुसार चित्त-विभाग](hindi/tika-abhidhammavataro-namarupaparicchedo/782-vinnana-bhumi-vibhaga.md) — p10380–p10409।
 592. [विज्ञान-खन्ध — इन्द्रिय, बल और झानाङ्ग](hindi/tika-abhidhammavataro-namarupaparicchedo/783-vinnana-indriya-bala-jhana.md) — p10410–p10439।
 593. [विज्ञान-खन्ध — चित्त में चेतसिकों की संख्या और झानाङ्ग-विभाग](hindi/tika-abhidhammavataro-namarupaparicchedo/784-citta-cetasika-sankhya-vibhaga.md) — p10440–p10469।
+594. [विज्ञान-खन्ध — चेतसिक, वेदना और इन्द्रिय-विभाग](hindi/tika-abhidhammavataro-namarupaparicchedo/785-cetasika-vedana-indriya-vibhaga.md) — p10470–p10499।
 
 ### Abhidhammatthasaṅgaho
 
