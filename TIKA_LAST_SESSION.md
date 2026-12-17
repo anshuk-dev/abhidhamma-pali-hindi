@@ -1,4 +1,10 @@
-# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 505)
+# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 506)
+- Latest batch `tika-abhidhammavataro-namarupaparicchedo [3720,3730)` is complete; next boundary `[3730,3740)`. Coverage: 1069 Hindi files / 10404 source positions; 14172 remain out of 24576.
+- Batch 506 covers हेतु, झानधम्म and मग्गाङ्ग in Bhedasaṅgahavibhāga. Hindi translation, separate भावार्थ, required terminology and one source meaning check are saved. Independent expert review is not claimed.
+- Build/check and all 9 Worker authentication tests passed. GitHub publication and Cloudflare deployment for this batch are pending in the current turn.
+- Tika translation goal is ACTIVE. Continue from the next safe boundary; no new automation, repo or Site.
+
+## Historical checkpoint notes
 - Latest batch `tika-abhidhammavataro-namarupaparicchedo [3710,3720)` is complete; next boundary `[3720,3730)`. Coverage: 1068 Hindi files / 10384 source positions; 14192 remain out of 24576.
 - Batch 505 covers the 14/57 collection summary and the beginning of mixed dhammas in Bhedasaṅgahavibhāga. Hindi translation, separate भावार्थ, required terminology and one source meaning check are saved. Independent expert review is not claimed.
 - Website catalog organization updated: first level is source chapter/परिच्छेद, with numbered texts directly inside it; no artificial 25-item subgroups. Build/check and all 9 Worker authentication tests passed. GitHub commit `305ca4d8e` and Cloudflare Worker version `1ee6f669-cbda-4305-a0a6-8dbd3a59323f` are live. Anonymous 401, signed batch page 200, chapter grouping and catalog coverage `translated_to=3720` verified.
