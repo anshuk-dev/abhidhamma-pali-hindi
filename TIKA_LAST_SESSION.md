@@ -1,7 +1,7 @@
 # Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 500)
 - Latest batch `tika-abhidhammavataro-namarupaparicchedo [3660,3670)` is complete; next boundary `[3670,3680)`. Coverage: 1063 Hindi files / 10334 source positions; 14242 remain out of 24576.
 - Batch 500 covers the opening definitions of parāmāsa and āsava in Bhedasaṅgahavibhāga. Hindi translation, separate भावार्थ, required terminology and one source meaning check are saved. Independent expert review is not claimed.
-- Build/check and all 9 Worker authentication tests passed. GitHub publication and Cloudflare deployment for this batch are pending in the current turn.
+- Build/check and all 9 Worker authentication tests passed. GitHub commit `87d36adf5` and Cloudflare Worker version `f0c66f2b-95ad-4f05-88b9-acfba7dbd421` are live. Anonymous 401, signed batch page 200, and catalog coverage `translated_to=3670` verified.
 - Tika translation goal is ACTIVE. Continue from the next safe boundary; no new automation, repo or Site.
 
 ## Historical checkpoint notes
