@@ -1,6 +1,6 @@
 # Current checkpoint — 18 December 2026 (Abhidhammatthasaṅgaho batch 688)
 - `tika-abhidhammavataro-namarupaparicchedo` remains complete: 601 Hindi files covering `[0,10693)`. Local batch `[690,720)` for `tika-abhidhammatthasangaho` is complete in `688-paticcasamuppada-patthana.md`; this collection now covers `[0,720)` with 24 Hindi files. Overall catalog: 1321 files / 18117 source positions. Build passed. Next `[720,750)`.
-- Cloudflare version `104c03f3-26f7-4309-a252-17c5ac7572d7` now contains this batch; live DNS verification is unavailable from this environment.
+- Cloudflare version `e7cd2025-7bb0-4668-8e2b-1ca1627419b5` now contains this batch; live DNS verification is unavailable from this environment.
 - Local batch `[330,360)` for `tika-abhidhammatthasangaho` is complete in `676-abhidhammatthasangaho-tadaramman-javana-puggala.md`. Catalog: 1197 Hindi files / 14414 source positions; next `[360,390)`. Library build passed. GitHub/Worker publication remains deferred until network returns.
 - Local batch `[300,330)` for `tika-abhidhammatthasangaho` is complete in `675-abhidhammatthasangaho-vithi-chakka.md`. Catalog: 1196 Hindi files / 14384 source positions; next `[330,360)`. Library build passed. GitHub/Worker publication remains deferred until network returns.
 - Local batch `[270,300)` for `tika-abhidhammatthasangaho` is complete in `674-abhidhammatthasangaho-alambana-vatthu-vithi.md`. Catalog: 1195 Hindi files / 14354 source positions; next `[300,330)`. Library build passed. GitHub/Worker publication remains deferred until network returns.
