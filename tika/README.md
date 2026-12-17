@@ -10,7 +10,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
-| 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 34 |
+| 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 35 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
 
@@ -1349,7 +1349,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammatthasaṅgaho
 
-अगला स्रोत p1020; शेष अनुवाद जारी।
+अगला स्रोत p1050; शेष अनुवाद जारी।
 
 1. [अभिधम्मत्थसंगहो — चित्तपरिच्छेद का आरम्भ](hindi/tika-abhidhammatthasangaho/665-abhidhammatthasangaho-cittaparicchedo-aarambha.md) — p0–p29।
 2. [अभिधम्मत्थसंगहो — चित्तपरिच्छेद का विस्तार](hindi/tika-abhidhammatthasangaho/666-abhidhammatthasangaho-cittaparicchedo-vistara.md) — p30–p59।
@@ -1385,3 +1385,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 32. [अहेतुक, शोभन और कामावचर कुशल चित्त](hindi/tika-abhidhammatthasangaho/696-ahetuka-sobhana-kamavacara.md) — p930–p959।
 33. [कामावचर, रूपावचर और अरूपावचर चित्त](hindi/tika-abhidhammatthasangaho/697-kamavacara-rupavacara-arupavacara.md) — p960–p989।
 34. [लोकोत्तर चित्त, विस्तृत गणना और चेतसिक-संयोग](hindi/tika-abhidhammatthasangaho/698-lokuttara-citta-cetasika-lakshana.md) — p990–p1019।
+35. [चेतसिक-संयोग, अञ्ञसमान और अकुशल चेतसिक](hindi/tika-abhidhammatthasangaho/699-cetasika-sampayoga-anya-samana-akusala.md) — p1020–p1049।
