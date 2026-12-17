@@ -9,7 +9,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
-| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 528 |
+| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 529 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 16 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
@@ -743,7 +743,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāro-nāmarūpaparicchedo
 
-अगला स्रोत p8520; शेष अनुवाद जारी।
+अगला स्रोत p8550; शेष अनुवाद जारी।
 
 1. [अभिधम्मावतारो — ग्रन्थारम्भकथा](hindi/tika-abhidhammavataro-namarupaparicchedo/154-abhidhammavataro-arambha.md) — p0–p9।
 2. [अभिधम्मावतारो — चित्तनिद्देस का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/155-abhidhammavataro-citta-pariccheda.md) — p10–p19।
@@ -1273,6 +1273,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 526. [परमत्त्थविनिच्छय — राशि-संभवकथा का समापन](hindi/tika-abhidhammavataro-namarupaparicchedo/717-paramatthavinicchaya-rasi-sambhava-samapti.md) — p8430–p8459।
 527. [परमत्त्थविनिच्छय — राशि-संग्रहकथा का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/718-paramatthavinicchaya-rasi-sangaha.md) — p8460–p8489।
 528. [परमत्त्थविनिच्छय — राशि-संग्रह का समापन और चित्तोत्पादकथा का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/719-paramatthavinicchaya-rasi-sangaha-samapti.md) — p8490–p8519।
+529. [परमत्त्थविनिच्छय — चित्तोत्पादकथा: वेदना और आहार](hindi/tika-abhidhammavataro-namarupaparicchedo/720-paramatthavinicchaya-cittuppada-vedana-ahara.md) — p8520–p8549।
 
 ### Abhidhammatthasaṅgaho
 
