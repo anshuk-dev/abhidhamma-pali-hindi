@@ -1,7 +1,7 @@
 # Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 504)
 - Latest batch `tika-abhidhammavataro-namarupaparicchedo [3700,3710)` is complete; next boundary `[3710,3720)`. Coverage: 1067 Hindi files / 10374 source positions; 14202 remain out of 24576.
 - Batch 504 completes the tenfold grouping of akusala dhammas in Bhedasaṅgahavibhāga. Hindi translation, separate भावार्थ, required terminology and one source meaning check are saved. Independent expert review is not claimed.
-- Build/check and all 9 Worker authentication tests passed. GitHub publication and Cloudflare deployment for this batch are pending in the current turn.
+- Build/check and all 9 Worker authentication tests passed. GitHub commit `6426fc9ee` and Cloudflare Worker version `c4a4c62e-f18d-4062-90e0-ffd9dcb2ebdf` are live. Anonymous 401, signed batch page 200, and catalog coverage `translated_to=3710` verified.
 - Tika translation goal is ACTIVE. Continue from the next safe boundary; no new automation, repo or Site.
 
 ## Historical checkpoint notes
