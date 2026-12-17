@@ -9,7 +9,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
-| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 424 |
+| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 425 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
@@ -743,7 +743,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāro-nāmarūpaparicchedo
 
-अगला स्रोत p4740; शेष अनुवाद जारी।
+अगला स्रोत p4770; शेष अनुवाद जारी।
 
 1. [अभिधम्मावतारो — ग्रन्थारम्भकथा](hindi/tika-abhidhammavataro-namarupaparicchedo/154-abhidhammavataro-arambha.md) — p0–p9।
 2. [अभिधम्मावतारो — चित्तनिद्देस का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/155-abhidhammavataro-citta-pariccheda.md) — p10–p19।
@@ -1169,3 +1169,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 422. [चित्तज, ऋतुज और आहारज कलाप](hindi/tika-abhidhammavataro-namarupaparicchedo/575-abhidhammavataro-cittaja-utuja-aharaja-kalapa.md) — p4650–p4679।
 423. [रूपविभाग का उपसंहार और सर्वसंग्रहविभाग का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/576-abhidhammavataro-rupavibhaga-upasamhara-sabbasangaha-arambha.md) — p4680–p4709।
 424. [सर्वसंग्रह: निब्बान, संस्कार और धम्मों के द्विक-त्रिक](hindi/tika-abhidhammavataro-namarupaparicchedo/577-abhidhammavataro-sabbasangaha-nibbana-dhamma-dvayatrika.md) — p4710–p4739।
+425. [अव्याकृत, लोकिय-लोकुत्तर और खन्धविभाग](hindi/tika-abhidhammavataro-namarupaparicchedo/578-abhidhammavataro-abyakata-lokiya-lokuttara-khandha.md) — p4740–p4769।
