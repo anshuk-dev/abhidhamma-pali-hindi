@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammavataro-namarupaparicchedo" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>परमत्त्थविनिच्छय — सावद्य चित्तों का संग्रह · परमत्त्थविनिच्छय — सावद्य चित्तों का संग्रह</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=2946a66a616c"><script src="reader.js?v=40f9f9f4568e" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">परमत्त्थविनिच्छय — सावद्य चित्तों का संग्रह</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>परमत्त्थविनिच्छय — सावद्य चित्तों का संग्रह</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-705-paramatthavinicchaya-savajja-sangaha.html">संबंधित मूल पाली</a><a href="documents/705-paramatthavinicchaya-savajja-sangaha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-3">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-4">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammavataro-namarupaparicchedo#p8070"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p8070"></span></p>
+<blockquote>
+<p>Paṭighe ca vinā pītiṃ, asaṅkhāre tatheva te;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8071"></span></p>
+<blockquote>
+<p>Labbhanti dosakukkucca-macchariyāhi vīsati.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8072"></span></p>
+<blockquote>
+<p>Asaṅkhāresu vuttā ca, sasaṅkhāresu pañcadhā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8073"></span></p>
+<blockquote>
+<p>Thinamiddhenekavīsa, vīsa dvevīsatikkamā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8074"></span></p>
+<blockquote>
+<p>Chandaṃ  pītiñca uddhacce, hitvā pañcadaseva te;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8075"></span></p>
+<blockquote>
+<p>Hitvā vimokkhaṃ kaṅkhañca, gahetvā kaṅkhite tathā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8076"></span></p>
+<blockquote>
+<p>Sattavīsatidhammānaṃ, iti dvādasa saṅgahā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8077"></span></p>
+<blockquote>
+<p>Dvādasāpuññacittesu, viññātabbā vibhāvinā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8078"></span></p>
+<blockquote>
+<p>Hitvā chāniyate dhamme, gahetvā ca yathārahaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8079"></span></p>
+<blockquote>
+<p>Catuttiṃsāpi viññeyyā, saṅgahā tattha viññunā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8080"></span></p>
+<blockquote>
+<p>Dvādasākusalesveva, ñatvā saṅgahamuttaraṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8081"></span></p>
+<blockquote>
+<p>Ñeyyāhetukacittesu, saṅgahaṃ kamato kathaṃ?</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8082"></span></p>
+<blockquote>
+<p>Satta sādhāraṇā chandavajjitā ca pakiṇṇakā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8083"></span></p>
+<blockquote>
+<p>Hasituppādacittamhi, dvādaseva pakāsitā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8084"></span></p>
+<blockquote>
+<p>Voṭṭhabbe ca vinā pītiṃ, vīriyaṃ sukhatīraṇe;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8085"></span></p>
+<blockquote>
+<p>Ekādasa yathāvuttā, dhammā dvīsupi desitā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8086"></span></p>
+<blockquote>
+<p>Manodhātuttike ceva, upekkhātīraṇadvaye;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8087"></span></p>
+<blockquote>
+<p>Dasa honti yathāvuttā, hitvā vīriyapītiyo.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8088"></span></p>
+<blockquote>
+<p>Satta sādhāraṇā eva, pañcaviññāṇasambhavā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8089"></span></p>
+<blockquote>
+<p>Iccāhetukacittesu, pañcadhā saṅgaho ṭhito.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8090"></span></p>
+<blockquote>
+<p>Iti cetasike dhamme, cittesu gaṇite puna;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8091"></span></p>
+<blockquote>
+<p>Cittena saha saṅgayha, gaṇeyyāpi ca paṇḍito.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8092"></span></p>
+<blockquote>
+<p>Aṭṭhatiṃsāti  ye vuttā, cittena saha te puna;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8093"></span></p>
+<blockquote>
+<p>Ekūnacattālīseti, sabbatthekādhikaṃ naye.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8094"></span></p>
+<blockquote>
+<p>Bāvīsevaṃ dasa dve ca, pañca ceti yathārahaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8095"></span></p>
+<blockquote>
+<p>Saṅgahā sampayuttānaṃ, tālīsekūnakā kathā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8096"></span></p>
+<blockquote>
+<p>Vitakko ca vicāro ca, pīti paññā tathā pana;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8097"></span></p>
+<blockquote>
+<p>Appamaññā viratīti, nava dhammā yathārahaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8098"></span></p>
+<blockquote>
+<p>Gahetabbāpanetabbā, bhavanti anavajjake;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p8099"></span></p>
+<blockquote>
+<p>Parivatteti sabbattha, vedanā tu yathārahaṃ.</p>
+</blockquote>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p8070"></span></p>
+<blockquote>
+<p>पटिघे च विना पीतिं, असङ्खारे तथेव ते;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8071"></span></p>
+<blockquote>
+<p>लब्भन्ति दोसकुक्कुच्च-मच्छरियाहि वीसति.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8072"></span></p>
+<blockquote>
+<p>असङ्खारेसु वुत्ता च, ससङ्खारेसु पञ्चधा;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8073"></span></p>
+<blockquote>
+<p>थिनमिद्धेनेकवीस, वीस द्वेवीसतिक्कमा.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8074"></span></p>
+<blockquote>
+<p>छन्दं  पीतिञ्च उद्धच्चे, हित्वा पञ्चदसेव ते;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8075"></span></p>
+<blockquote>
+<p>हित्वा विमोक्खं कङ्खञ्च, गहेत्वा कङ्खिते तथा.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8076"></span></p>
+<blockquote>
+<p>सत्तवीसतिधम्मानं, इति द्वादस सङ्गहा;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8077"></span></p>
+<blockquote>
+<p>द्वादसापुञ्ञचित्तेसु, विञ्ञातब्बा विभाविना.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8078"></span></p>
+<blockquote>
+<p>हित्वा छानियते धम्मे, गहेत्वा च यथारहं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8079"></span></p>
+<blockquote>
+<p>चतुत्तिंसापि विञ्ञेय्या, सङ्गहा तत्थ विञ्ञुना.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8080"></span></p>
+<blockquote>
+<p>द्वादसाकुसलेस्वेव, ञत्वा सङ्गहमुत्तरं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8081"></span></p>
+<blockquote>
+<p>ञेय्याहेतुकचित्तेसु, सङ्गहं कमतो कथं?</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8082"></span></p>
+<blockquote>
+<p>सत्त साधारणा छन्दवज्जिता च पकिण्णका;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8083"></span></p>
+<blockquote>
+<p>हसितुप्पादचित्तम्हि, द्वादसेव पकासिता.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8084"></span></p>
+<blockquote>
+<p>वोट्ठब्बे च विना पीतिं, वीरियं सुखतीरणे;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8085"></span></p>
+<blockquote>
+<p>एकादस यथावुत्ता, धम्मा द्वीसुपि देसिता.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8086"></span></p>
+<blockquote>
+<p>मनोधातुत्तिके चेव, उपेक्खातीरणद्वये;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8087"></span></p>
+<blockquote>
+<p>दस होन्ति यथावुत्ता, हित्वा वीरियपीतियो.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8088"></span></p>
+<blockquote>
+<p>सत्त साधारणा एव, पञ्चविञ्ञाणसम्भवा;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8089"></span></p>
+<blockquote>
+<p>इच्चाहेतुकचित्तेसु, पञ्चधा सङ्गहो ठितो.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8090"></span></p>
+<blockquote>
+<p>इति चेतसिके धम्मे, चित्तेसु गणिते पुन;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8091"></span></p>
+<blockquote>
+<p>चित्तेन सह सङ्गय्ह, गणेय्यापि च पण्डितो.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8092"></span></p>
+<blockquote>
+<p>अट्ठतिंसाति  ये वुत्ता, चित्तेन सह ते पुन;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8093"></span></p>
+<blockquote>
+<p>एकूनचत्तालीसेति, सब्बत्थेकाधिकं नये.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8094"></span></p>
+<blockquote>
+<p>बावीसेवं दस द्वे च, पञ्च चेति यथारहं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8095"></span></p>
+<blockquote>
+<p>सङ्गहा सम्पयुत्तानं, तालीसेकूनका कथा.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8096"></span></p>
+<blockquote>
+<p>वितक्को च विचारो च, पीति पञ्ञा तथा पन;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8097"></span></p>
+<blockquote>
+<p>अप्पमञ्ञा विरतीति, नव धम्मा यथारहं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8098"></span></p>
+<blockquote>
+<p>गहेतब्बापनेतब्बा, भवन्ति अनवज्जके;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p8099"></span></p>
+<blockquote>
+<p>परिवत्तेति सब्बत्थ, वेदना तु यथारहं.</p>
+</blockquote>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>प्रतिघ-सहित चित्तों में प्रीति नहीं होती। असंखारिक चित्तों में भी यही स्थिति है। दोष, कुक्कुच्च और मात्सर्य के साथ बीस चैतसिक उपलब्ध होते हैं। संखारिक चित्तों में थीन-मिद्ध के अनुसार पाँच भेद हैं—इक्कीस, बीस, बाईस आदि।</p>
+<p>छन्द, प्रीति और उद्धच्च को हटाने पर पन्द्रह चैतसिक रह जाते हैं। विमोक्ष और कंक्खा को हटाकर, संशय-सहित चित्त में कंक्खा को यथायोग्य जोड़ा जाता है। इस प्रकार बारह अकुशल चित्तों में सत्ताईस धर्मों के बारह प्रकार के संग्रह समझने चाहिए।</p>
+<p>छह धर्मों को हटाकर और प्रसंगानुसार अन्य धर्मों को जोड़कर सावद्य चित्तों में चौंतीस प्रकार के संग्रह भी समझे जाते हैं। अब बारह अकुशल चित्तों का संग्रह निश्चित करने के बाद अहेतुक चित्तों का क्रमशः संग्रह समझना चाहिए।</p>
+<p>हासितुप्पादक चित्त में सात सर्वचित्त-साधारण और छन्द को छोड़कर पकीर्णक—कुल बारह चैतसिक होते हैं। वोṭ्ठब्बन में प्रीति के बिना और सुख-सहित संतīरण में वीर्य के बिना, पहले बताए गए ग्यारह-ग्यारह धर्म होते हैं।</p>
+<p>मनोधातु-त्रय और दो उपेक्षा-सहित संतīरण में वीर्य और प्रीति दोनों को छोड़कर दस चैतसिक होते हैं। पाँच इन्द्रिय-विज्ञानों में सात सर्वचित्त-साधारण ही होते हैं। इस प्रकार अहेतुक चित्तों में पाँच प्रकार का संग्रह माना जाता है।</p>
+<p>जब चैतसिकों की संख्या चित्त के साथ मिलाकर गिनी जाए, तब बुद्धिमान व्यक्ति उसे भी जोड़े। पहले अड़तीस बताए गए थे; चित्त को साथ लेकर कुल उनतालीस, अर्थात् सभी मामलों में एक अधिक, होते हैं।</p>
+<p>संपयुत्त चैतसिकों के संग्रह क्रमशः बाईस, दस, दो और पाँच प्रकार के हैं; इनकी चर्चा कुल तैंतालीस से एक कम, अर्थात् बयालीस रूपों में की गई है। वितर्क, विचार, प्रीति, प्रज्ञा, अप्पमाण और विरति—ये नौ धर्म निर्दोष चित्तों में प्रसंगानुसार जोड़े या हटाए जाते हैं। वेदना भी प्रत्येक प्रसंग के अनुसार बदलती रहती है।</p>
+<h2 id="section-2">संक्षिप्त भावार्थ</h2>
+<p>यह अंश अकुशल और अहेतुक चित्तों के साथ जुड़ने वाले चैतसिकों की संख्याएँ देता है। चित्त को साथ गिनने पर कुल संख्या एक बढ़ती है। कुछ चैतसिक—विशेषतः वितर्क, प्रीति, प्रज्ञा, अप्पमाण, विरति और वेदना—प्रसंग के अनुसार जोड़े या हटाए जाते हैं।</p>
+<h2 id="section-3">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>हासितुप्पादक:</strong> अरहन्त के हास्य को उत्पन्न करने वाला विशेष क्रियात्मक चित्त।</li>
+<li><strong>अहेतुक चित्त:</strong> मूल-हेतुओं से रहित चित्त।</li>
+<li><strong>संपयुत्त:</strong> एक ही क्षण में साथ उत्पन्न और परस्पर संबद्ध।</li>
+</ul>
+<h2 id="section-4">दार्शनिक टिप्पणी</h2>
+<p>गणना में “एक अधिक” इसलिए आता है कि चित्त स्वयं चैतसिक नहीं है, फिर भी संयुक्त मानसिक अवस्था की पूर्ण संख्या बताने के लिए उसे साथ रखा जाता है। इससे चित्त और चैतसिक का पारिभाषिक भेद समाप्त नहीं होता।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammavataro-namarupaparicchedo</code>, <code>[8070,8100)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammavataro-namarupaparicchedo#p8070<br />
+स्रोत-पैकेट SHA-256: <code>cea0823c6ec88155aaa89e07f8032d1182b17755809bb7e0f33e06b7cd541ac1</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="704-paramatthavinicchaya-cetasika-sangaha.html"><small>← पिछला पाठ</small><span>परमत्त्थविनिच्छय — चैतसिक-संग्रह की विस्तृत गणना</span></a><a class="up" href="index.html">अभिधम्मावतारो–नामरूपपरिच्छेदो की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
