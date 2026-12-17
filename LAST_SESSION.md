@@ -1,6 +1,6 @@
 # Current checkpoint — 18 December 2026 (Abhidhammāvatāro batch 784)
 - Local batch `[10440,10470)` is complete in `784-citta-cetasika-sankhya-vibhaga.md`. Catalog: 1305 files / 17654 source positions; collection covers `[0,10470)` of 10693 with 223 remaining. Build passed. Next `[10470,10500)`.
-- Cloudflare version `8f4d60ad-83fc-455e-b50f-1265604fd7f0` remains the latest successful publish; live DNS verification is unavailable from this environment.
+- Cloudflare version `0ab6cb1d-d182-4255-89c8-6cbc0d92a213` now contains this batch; live DNS verification is unavailable from this environment.
 - Local batch `[330,360)` for `tika-abhidhammatthasangaho` is complete in `676-abhidhammatthasangaho-tadaramman-javana-puggala.md`. Catalog: 1197 Hindi files / 14414 source positions; next `[360,390)`. Library build passed. GitHub/Worker publication remains deferred until network returns.
 - Local batch `[300,330)` for `tika-abhidhammatthasangaho` is complete in `675-abhidhammatthasangaho-vithi-chakka.md`. Catalog: 1196 Hindi files / 14384 source positions; next `[330,360)`. Library build passed. GitHub/Worker publication remains deferred until network returns.
 - Local batch `[270,300)` for `tika-abhidhammatthasangaho` is complete in `674-abhidhammatthasangaho-alambana-vatthu-vithi.md`. Catalog: 1195 Hindi files / 14354 source positions; next `[300,330)`. Library build passed. GitHub/Worker publication remains deferred until network returns.
