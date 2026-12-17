@@ -1,6 +1,6 @@
-# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 359)
-- Latest batch `tika-abhidhammavataro-namarupaparicchedo [2250,2260)` is complete; next boundary is `[2260,2270)`. Coverage: 922 Hindi files / 8,923 source positions; 15,653 remain.
-- Full build/check and 9 Worker tests passed. Cloudflare Worker version `6005d345-a221-4dc3-b269-49ab07f7250f` is live; GitHub publication follows.
+# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 360)
+- Latest batch `tika-abhidhammavataro-namarupaparicchedo [2260,2270)` is complete; next boundary is `[2270,2280)`. Coverage: 923 Hindi files / 8,933 source positions; 15,643 remain.
+- Full build/check and 9 Worker tests passed. Cloudflare Worker version `269716ae-3b7b-4f1e-8c34-6dd9c11b6fe8` is live; GitHub publication follows.
 - Tika translation goal is ACTIVE. Continue from the next safe boundary; do not redo completed files. No new automation, repo or Site.
 - All 9 original Markdown collections remain saved and immutable: 24,576 source positions.
 - Hindi currently covers 556 files and 5,282 source positions: Dhammasaṅgaṇī-mūlaṭīkā 101/722, Vibhaṅga combined 211/2,219, Pañcapakaraṇa-mūlaṭīkā 157/1,487, Dhammasaṅgaṇī-anuṭīkā 74/725, and Pañcapakaraṇa-anuṭīkā 13/1,511 with coverage `[0,129)`; Dhātukathā portion `[0,99)` complete.
