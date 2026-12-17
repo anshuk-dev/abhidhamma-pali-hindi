@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammavataro-namarupaparicchedo" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>चित्तों का संक्षिप्त समाहार · चित्तों का संक्षिप्त समाहार</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">चित्तों का संक्षिप्त समाहार</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>चित्तों का संक्षिप्त समाहार</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-226-abhidhammavataro-citta-samgraha.html">संबंधित मूल पाली</a><a href="documents/226-abhidhammavataro-citta-samgraha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-3">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-4">अनुवाद-संबंधी अनिश्चितता</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammavataro-namarupaparicchedo#p720"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p720"></span></p>
+<blockquote>
+<p>Cattāri diṭṭhiyuttāni, vicikicchāyutampi ca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p721"></span></p>
+<blockquote>
+<p>Maggaṭṭhānaṃ catunnampi, maggacittaṃ sakaṃ sakaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p722"></span></p>
+<blockquote>
+<p>Ekameva bhave tesaṃ, iti vatvā vibhāvaye.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p723"></span></p>
+<blockquote>
+<p>Mayā bhavesu cittānaṃ, puggalānaṃ vasena ca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p724"></span></p>
+<blockquote>
+<p>Bhikkhūnaṃ pāṭavatthāya, cittuppatti pakāsitā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p725"></span></p>
+<blockquote>
+<p>Evaṃ sabbamidaṃ cittaṃ, bhūmipuggalabhedato;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p726"></span></p>
+<blockquote>
+<p>Bahudhāpi ca hotīti, viññātabbaṃ vibhāvinā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p727"></span></p>
+<blockquote>
+<p>Sakkā  vuttānusārena, bhedo ñātuṃ vibhāvinā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p728"></span></p>
+<blockquote>
+<p>Ganthavitthārabhītena, saṃkhittaṃ panidaṃ mayā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p729"></span></p>
+<blockquote>
+<p>Pubbāparaṃ viloketvā, cintetvā ca punappunaṃ;</p>
+</blockquote>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p720"></span></p>
+<blockquote>
+<p>चत्तारि दिट्ठियुत्तानि, विचिकिच्छायुतम्पि च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p721"></span></p>
+<blockquote>
+<p>मग्गट्ठानं चतुन्नम्पि, मग्गचित्तं सकं सकं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p722"></span></p>
+<blockquote>
+<p>एकमेव भवे तेसं, इति वत्वा विभावये.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p723"></span></p>
+<blockquote>
+<p>मया भवेसु चित्तानं, पुग्गलानं वसेन च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p724"></span></p>
+<blockquote>
+<p>भिक्खूनं पाटवत्थाय, चित्तुप्पत्ति पकासिता.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p725"></span></p>
+<blockquote>
+<p>एवं सब्बमिदं चित्तं, भूमिपुग्गलभेदतो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p726"></span></p>
+<blockquote>
+<p>बहुधापि च होतीति, विञ्ञातब्बं विभाविना.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p727"></span></p>
+<blockquote>
+<p>सक्का  वुत्तानुसारेन, भेदो ञातुं विभाविना;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p728"></span></p>
+<blockquote>
+<p>गन्थवित्थारभीतेन, संखित्तं पनिदं मया.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p729"></span></p>
+<blockquote>
+<p>पुब्बापरं विलोकेत्वा, चिन्तेत्वा च पुनप्पुनं;</p>
+</blockquote>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>चार दृष्टि-संयुक्त चित्त और एक विचिकित्सा-संयुक्त चित्त भी [इस गणना में] आते हैं।</p>
+<p>चारों मार्ग-स्थित आर्य व्यक्तियों में प्रत्येक का अपना-अपना एक मार्ग-चित्त होता है; इसलिए उनके लिए मार्ग-चित्त कुल चार ही माने जाते हैं।</p>
+<p>मैंने लोकों और व्यक्तियों के भेद के अनुसार चित्तों की उत्पत्ति इसीलिए स्पष्ट की है कि भिक्षुओं को इस विषय में प्रवीणता प्राप्त हो।</p>
+<p>विवेकी साधक को समझना चाहिए कि भूमि और व्यक्ति के भेद से यही समस्त चित्त अनेक प्रकार के हो जाते हैं।</p>
+<p>जो व्यक्ति विवेकपूर्वक अध्ययन करे, वह ऊपर बताए गए नियमों के अनुसार इन भेदों को स्वयं भी जान सकता है। ग्रन्थ को अनावश्यक रूप से विस्तृत करने की आशंका के कारण मैंने यहाँ विषय को संक्षेप में रखा है।</p>
+<p>पूर्वापर प्रसंग को देखकर और बार-बार विचार करके [इसका शेष अर्थ] समझना चाहिए।</p>
+<h2 id="section-2">संक्षिप्त भावार्थ</h2>
+<p>यह अंश चित्त-गणना के इस खण्ड का समापन करता है। यहाँ कुछ विशेष अकुशल चित्त, चार मार्ग-चित्त और भूमि तथा व्यक्ति के आधार पर चित्तों की विविधता का सार दिया गया है। लेखक का उद्देश्य पूर्ण विस्तार से हर सूची दोहराना नहीं, बल्कि भिक्षुओं को ऐसा ढाँचा देना है जिससे वे पूर्ववर्ती नियमों को लागू करके शेष भेद स्वयं समझ सकें। अंतिम पंक्ति अगले अंश में जारी रहने वाले विवेचन की ओर संकेत करती है।</p>
+<h2 id="section-3">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>दृष्टि-संयुक्त:</strong> मिथ्या-दृष्टि से जुड़ा चित्त।</li>
+<li><strong>विचिकित्सा-संयुक्त:</strong> संशय या आध्यात्मिक दुविधा से जुड़ा चित्त।</li>
+<li><strong>मार्ग-स्थित:</strong> किसी एक लोकोत्तर मार्ग में स्थित आर्य व्यक्ति।</li>
+<li><strong>भूमि:</strong> चित्त के उत्पन्न होने का लोक-स्तर या क्षेत्र।</li>
+</ul>
+<h2 id="section-4">अनुवाद-संबंधी अनिश्चितता</h2>
+<p>अंतिम गाथा का वाक्य अगले स्रोत-स्थान में पूरा होता है; इसलिए कोष्ठक में दिया गया “शेष अर्थ” केवल पाठ की सीमा स्पष्ट करता है, कोई अतिरिक्त कथन नहीं।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika-abhidhammavataro-namarupaparicchedo#p720">tipitaka.app — अभिधम्मावतारो–नामरूपपरिच्छेदो</a>। स्रोत-सीमा: p720–p729, अर्थात <code>[720,730)</code>। स्रोत SHA-256: <code>cea0823c6ec88155aaa89e07f8032d1182b17755809bb7e0f33e06b7cd541ac1</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="225-abhidhammavataro-santirana-kusala.html"><small>← पिछला पाठ</small><span>सन्तीरण, कुशल और द्वेष-सहगत चित्त</span></a><a class="next" rel="next" href="227-abhidhammavataro-bhumi-puggala-samapti.html"><small>अगला पाठ →</small><span>भूमि और व्यक्ति के अनुसार चित्तोत्पत्ति का समापन</span></a><a class="up" href="index.html">अभिधम्मावतारो–नामरूपपरिच्छेदो की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
