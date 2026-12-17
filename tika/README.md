@@ -9,7 +9,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
-| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 508 |
+| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 509 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 16 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
@@ -743,7 +743,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāro-nāmarūpaparicchedo
 
-अगला स्रोत p7920; शेष अनुवाद जारी।
+अगला स्रोत p7950; शेष अनुवाद जारी।
 
 1. [अभिधम्मावतारो — ग्रन्थारम्भकथा](hindi/tika-abhidhammavataro-namarupaparicchedo/154-abhidhammavataro-arambha.md) — p0–p9।
 2. [अभिधम्मावतारो — चित्तनिद्देस का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/155-abhidhammavataro-citta-pariccheda.md) — p10–p19।
@@ -1253,6 +1253,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 506. [परमत्त्थविनिच्छय — भूमि-पुग्गल और चित्त की उपलब्धता](hindi/tika-abhidhammavataro-namarupaparicchedo/697-paramatthavinicchaya-bhumi-puggala-citta.md) — p7830–p7859।
 507. [परमत्त्थविनिच्छय — भूमियों में चित्तों की संख्या](hindi/tika-abhidhammavataro-namarupaparicchedo/698-paramatthavinicchaya-bhumi-citta-sankhya.md) — p7860–p7889।
 508. [परमत्त्थविनिच्छय — व्यक्ति-भेद से चित्तों की उपलब्धता](hindi/tika-abhidhammavataro-namarupaparicchedo/699-paramatthavinicchaya-puggala-citta-sambhava.md) — p7890–p7919।
+509. [परमत्त्थविनिच्छय — भूमि-पुग्गल-संभवकथा का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/700-paramatthavinicchaya-bhumi-puggala-sambhava.md) — p7920–p7949।
 
 ### Abhidhammatthasaṅgaho
 
