@@ -1,4 +1,5 @@
 # Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 510)
+- Batch 511 `[3770,3780)` is complete: 1074 Hindi files / 10454 source positions; 14122 remain. GitHub commit `7fa74e361`; Cloudflare Worker version `1f558fbd-cb84-4700-9bcc-5b17819b858f` is live. Next boundary `[3780,3790)`.
 - Website catalog organization updated and published: each source chapter/परिच्छेद is now a flat titled section with numbered texts directly below it; nested disclosure panels and artificial subgroups removed. Build/check and 9 Worker authentication tests passed. GitHub commit `b6da64205`; live Worker deployed and anonymous access correctly returns 401.
 - Latest batch `tika-abhidhammavataro-namarupaparicchedo [3760,3770)` is complete; next boundary `[3770,3780)`. Coverage: 1073 Hindi files / 10444 source positions; 14132 remain out of 24576.
 - Batch 510 applies the mixed collection to citta-upāda classification, including ahetuka, dvihetuka, tihetuka and jhāna groupings. Hindi translation, separate भावार्थ, required terminology and one source meaning check are saved. Independent expert review is not claimed.
