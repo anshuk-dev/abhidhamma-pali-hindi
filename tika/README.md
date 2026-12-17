@@ -9,7 +9,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
-| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 368 |
+| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 369 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
@@ -743,7 +743,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāro-nāmarūpaparicchedo
 
-अगला स्रोत p3680; शेष अनुवाद जारी।
+अगला स्रोत p3690; शेष अनुवाद जारी।
 
 1. [अभिधम्मावतारो — ग्रन्थारम्भकथा](hindi/tika-abhidhammavataro-namarupaparicchedo/154-abhidhammavataro-arambha.md) — p0–p9।
 2. [अभिधम्मावतारो — चित्तनिद्देस का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/155-abhidhammavataro-citta-pariccheda.md) — p10–p19।
@@ -1113,3 +1113,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 366. [नामरूपपरिच्छेद — लक्षण-विभाग का समापन और भेदसंग्रह-विभाग का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/519-namarupa-lakkhana-samapti-bhedasangaha-arambha.md) — p3650–p3659।
 367. [नामरूपपरिच्छेद — भेदसंग्रह, परामर्श और आसव](hindi/tika-abhidhammavataro-namarupaparicchedo/520-namarupa-bhedasangaha-paramasa-asava.md) — p3660–p3669।
 368. [नामरूपपरिच्छेद — ओघ, योग, उपादान और कायग्रन्थ](hindi/tika-abhidhammavataro-namarupaparicchedo/521-namarupa-ogha-yoga-upadana-kayagantha.md) — p3670–p3679।
+369. [नामरूपपरिच्छेद — उपादान के भेद, नीवरण और अनुसय](hindi/tika-abhidhammavataro-namarupaparicchedo/522-namarupa-nivarana-anusaya.md) — p3680–p3689।

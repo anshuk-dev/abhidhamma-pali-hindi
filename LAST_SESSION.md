@@ -1,6 +1,12 @@
-# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 501)
-- Latest batch `tika-abhidhammavataro-namarupaparicchedo [3670,3680)` is complete; next boundary `[3680,3690)`. Catalog: 1064 Hindi files / 10344 source positions; 14232 remain. Translation goal ACTIVE.
-- Build/check and 9 Worker tests passed. GitHub commit `1fe567632` and Cloudflare Worker version `e88c5996-30aa-4e6d-bd5c-b36ca4468941` are live; anonymous and signed routes verified. Next boundary `[3680,3690)`.
+# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 502)
+- Latest batch `tika-abhidhammavataro-namarupaparicchedo [3680,3690)` is complete; next boundary `[3690,3700)`. Catalog: 1065 Hindi files / 10354 source positions; 14222 remain. Translation goal ACTIVE.
+- Build/check and 9 Worker tests passed. This batch is awaiting GitHub and same-Worker publication.
+
+## Historical checkpoint notes
+- Latest batch `tika-abhidhammavataro-namarupaparicchedo [3670,3680)` is complete; next boundary `[3680,3690)`. Coverage: 1064 Hindi files / 10344 source positions; 14232 remain out of 24576.
+- Batch 501 covers ogha, yoga, upādāna and kāyagantha in Bhedasaṅgahavibhāga. Hindi translation, separate भावार्थ, required terminology and one source meaning check are saved. Independent expert review is not claimed.
+- Build/check and all 9 Worker authentication tests passed. GitHub commit `1fe567632` and Cloudflare Worker version `e88c5996-30aa-4e6d-bd5c-b36ca4468941` are live. Anonymous 401, signed batch page 200, and catalog coverage `translated_to=3680` verified.
+- Tika translation goal is ACTIVE. Continue from the next safe boundary; no new automation, repo or Site.
 
 ## Historical checkpoint notes
 - Latest batch `tika-abhidhammavataro-namarupaparicchedo [3660,3670)` is complete; next boundary `[3670,3680)`. Coverage: 1063 Hindi files / 10334 source positions; 14242 remain out of 24576.
