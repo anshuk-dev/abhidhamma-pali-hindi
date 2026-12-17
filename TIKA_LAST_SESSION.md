@@ -1,4 +1,10 @@
-# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 507)
+# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 508)
+- Latest batch `tika-abhidhammavataro-namarupaparicchedo [3740,3750)` is complete; next boundary `[3750,3760)`. Coverage: 1071 Hindi files / 10424 source positions; 14152 remain out of 24576.
+- Batch 508 covers the remaining indriya classification and the nine bala dhammas in Bhedasaṅgahavibhāga. Hindi translation, separate भावार्थ, required terminology and one source meaning check are saved. Independent expert review is not claimed.
+- Build/check and all 9 Worker authentication tests passed. GitHub publication and Cloudflare deployment for this batch are pending in the current turn.
+- Tika translation goal is ACTIVE. Continue from the next safe boundary; no new automation, repo or Site.
+
+## Historical checkpoint notes
 - Latest batch `tika-abhidhammavataro-namarupaparicchedo [3730,3740)` is complete; next boundary `[3740,3750)`. Coverage: 1070 Hindi files / 10414 source positions; 14162 remain out of 24576.
 - Batch 507 covers the four āhāras and the beginning of the indriya classification in Bhedasaṅgahavibhāga. Hindi translation, separate भावार्थ, required terminology and one source meaning check are saved. Independent expert review is not claimed.
 - Build/check and all 9 Worker authentication tests passed. GitHub commit `06e3f6010` and Cloudflare Worker version `c24266dd-85a6-4882-92b6-7dc9e4a513ba` are live. Anonymous 401, signed batch page 200, and catalog coverage `translated_to=3740` verified.
