@@ -9,7 +9,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
-| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 516 |
+| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 517 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 16 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
@@ -743,7 +743,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāro-nāmarūpaparicchedo
 
-अगला स्रोत p8160; शेष अनुवाद जारी।
+अगला स्रोत p8190; शेष अनुवाद जारी।
 
 1. [अभिधम्मावतारो — ग्रन्थारम्भकथा](hindi/tika-abhidhammavataro-namarupaparicchedo/154-abhidhammavataro-arambha.md) — p0–p9।
 2. [अभिधम्मावतारो — चित्तनिद्देस का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/155-abhidhammavataro-citta-pariccheda.md) — p10–p19।
@@ -1261,6 +1261,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 514. [परमत्त्थविनिच्छय — सावद्य चित्तों का संग्रह](hindi/tika-abhidhammavataro-namarupaparicchedo/705-paramatthavinicchaya-savajja-sangaha.md) — p8070–p8099।
 515. [परमत्त्थविनिच्छय — चैतसिक-संग्रह का समापन और प्रभेदकथा का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/706-paramatthavinicchaya-pabheda-aarambha.md) — p8100–p8129।
 516. [परमत्त्थविनिच्छय — प्रभेदकथा का विस्तृत वर्गीकरण](hindi/tika-abhidhammavataro-namarupaparicchedo/707-paramatthavinicchaya-pabheda-vistara.md) — p8130–p8159।
+517. [परमत्त्थविनिच्छय — प्रभेदकथा का समापन और राशि-स्वरूपकथा का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/708-paramatthavinicchaya-abhinna-rasi.md) — p8160–p8189।
 
 ### Abhidhammatthasaṅgaho
 
