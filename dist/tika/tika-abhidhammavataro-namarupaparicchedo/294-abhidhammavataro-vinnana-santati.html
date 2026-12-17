@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammavataro-namarupaparicchedo" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>अभिधम्मावतारो — विज्ञान-सन्तति में न एकता, न पूर्ण भिन्नता · अभिधम्मावतारो — विज्ञान-सन्तति में न एकता, न पूर्ण भिन्नता</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=c55b8bebfb94"><script src="reader.js?v=df86c1470fa1" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">अभिधम्मावतारो — विज्ञान-सन्तति में न एकता, न पूर्ण भिन्नता</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>अभिधम्मावतारो — विज्ञान-सन्तति में न एकता, न पूर्ण भिन्नता</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-294-abhidhammavataro-vinnana-santati.html">संबंधित मूल पाली</a><a href="documents/294-abhidhammavataro-vinnana-santati.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-3">प्रमुख पारिभाषिक शब्द</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammavataro-namarupaparicchedo#p1400"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p1400"></span></p>
+<blockquote>
+<p>Paṭighosadīpamuddādī, bhavantettha nidassanā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1401"></span></p>
+<blockquote>
+<p>Yathā āgantvā aññatra, honti saddādihetukā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1402"></span></p>
+<blockquote>
+<p>Evameva ca viññāṇaṃ, veditabbaṃ vibhāvinā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1403"></span></p>
+<blockquote>
+<p>Santānabandhato natthi, ekatā vāpi nānatā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1404"></span></p>
+<blockquote>
+<p>Sati santānabandhe tu, ekantenekatā siyā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1405"></span></p>
+<blockquote>
+<p>Khīrato dadhisambhūtaṃ, na bhaveyya kadācipi.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1406"></span></p>
+<blockquote>
+<p>Athāpi pana ekanta-nānatā sā bhaveyya ce;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1407"></span></p>
+<blockquote>
+<p>Khīrasāmī naro neva, dadhisāmī bhaveyya so.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1408"></span></p>
+<blockquote>
+<p>Tasmā ettha panekanta-ekatānānatāpi vā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1409"></span></p>
+<blockquote>
+<p>Na ceva upagantabbā, viññunā samayaññunā.</p>
+</blockquote>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p1400"></span></p>
+<blockquote>
+<p>पटिघोसदीपमुद्दादी, भवन्तेत्थ निदस्सना;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1401"></span></p>
+<blockquote>
+<p>यथा आगन्त्वा अञ्ञत्र, होन्ति सद्दादिहेतुका.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1402"></span></p>
+<blockquote>
+<p>एवमेव च विञ्ञाणं, वेदितब्बं विभाविना;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1403"></span></p>
+<blockquote>
+<p>सन्तानबन्धतो नत्थि, एकता वापि नानता.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1404"></span></p>
+<blockquote>
+<p>सति सन्तानबन्धे तु, एकन्तेनेकता सिया;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1405"></span></p>
+<blockquote>
+<p>खीरतो दधिसम्भूतं, न भवेय्य कदाचिपि.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1406"></span></p>
+<blockquote>
+<p>अथापि पन एकन्त-नानता सा भवेय्य चे;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1407"></span></p>
+<blockquote>
+<p>खीरसामी नरो नेव, दधिसामी भवेय्य सो.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1408"></span></p>
+<blockquote>
+<p>तस्मा एत्थ पनेकन्त-एकतानानतापि वा;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1409"></span></p>
+<blockquote>
+<p>न चेव उपगन्तब्बा, विञ्ञुना समयञ्ञुना.</p>
+</blockquote>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>प्रतिध्वनि, दीपक की लौ और मुहर की छाप आदि इसके उदाहरण हैं। वे किसी दूसरी जगह प्रकट होते हैं, फिर भी उनका सम्बन्ध ध्वनि आदि कारणों से बना रहता है।</p>
+<p>इसी प्रकार विवेकी व्यक्ति को विज्ञान के विषय में समझना चाहिए: चित्त-सन्तति का सम्बन्ध बना रहता है, पर उसमें न तो कोई स्थायी एक ही सत्ता है, न पूर्णतः अलग-अलग सत्ताएँ।</p>
+<p>यदि सन्तति का सम्बन्ध होते ही उसे पूर्ण एकता मान लिया जाए, तो दही कभी दूध से उत्पन्न नहीं होना चाहिए।</p>
+<p>और यदि उसे पूर्ण भिन्नता ही माना जाए, तो जो व्यक्ति दूध का स्वामी है, वही दही का स्वामी नहीं कहा जा सकेगा।</p>
+<p>इसलिए जो व्यक्ति सिद्धान्त के मर्म को जानता है, उसे यहाँ न पूर्ण एकता स्वीकार करनी चाहिए, न पूर्ण भिन्नता।</p>
+<h2 id="section-2">संक्षिप्त भावार्थ</h2>
+<p>विज्ञान-सन्तति में कारण-सम्बन्ध है, लेकिन कोई अपरिवर्तित चित्त एक भव से दूसरे भव तक नहीं जाता। इसे समझाने के लिए प्रतिध्वनि, दीपक और मुहर की छाप जैसे उदाहरण दिए गए हैं—परिणाम कारण से जुड़ा है, फिर भी वही वस्तु नहीं है। दूध-दही का उदाहरण दिखाता है कि केवल एकता मानना गलत है; दूध के स्वामी और दही के स्वामी का उदाहरण दिखाता है कि पूर्ण भिन्नता मानना भी गलत है। सही समझ दोनों अतियों से परे कारण-सम्बद्ध प्रवाह की है।</p>
+<h2 id="section-3">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>विज्ञान-सन्तति:</strong> कारण-पच्चयों से क्षण-क्षण उत्पन्न होने वाला चित्त-प्रवाह।</li>
+<li><strong>एकता और नानात्व:</strong> किसी स्थायी, अपरिवर्तित सत्ता का बने रहना अथवा हर क्षण को पूर्णतः असम्बद्ध मानना—दोनों अतियाँ यहाँ अस्वीकार हैं।</li>
+<li><strong>प्रतिध्वनि, दीप और मुहर की छाप:</strong> कारण से सम्बन्धित परिणाम के उदाहरण; इनमें न पूर्ण समानता है, न कारण से पूर्ण विच्छेद।</li>
+</ul>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <a href="https://tipitaka.app/romn/tika-abhidhammavataro-namarupaparicchedo#p1400">tipitaka.app — अभिधम्मावतारो–नामरूपपरिच्छेदो</a>। स्रोत-सीमा: p1400–p1409, अर्थात <code>[1400,1410)</code>। स्रोत SHA-256: <code>cea0823c6ec88155aaa89e07f8032d1182b17755809bb7e0f33e06b7cd541ac1</code>।</p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="293-abhidhammavataro-cuti-patisandhi-sambandha.html"><small>← पिछला पाठ</small><span>अभिधम्मावतारो — च्युति और प्रतिसन्धि का कारण-सम्बन्ध</span></a><a class="up" href="index.html">अभिधम्मावतारो–नामरूपपरिच्छेदो की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
