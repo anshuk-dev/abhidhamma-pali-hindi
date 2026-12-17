@@ -9,7 +9,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
-| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 457 |
+| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 458 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 0 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
@@ -743,7 +743,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāro-nāmarūpaparicchedo
 
-अगला स्रोत p6390; शेष अनुवाद जारी।
+अगला स्रोत p6420; शेष अनुवाद जारी।
 
 1. [अभिधम्मावतारो — ग्रन्थारम्भकथा](hindi/tika-abhidhammavataro-namarupaparicchedo/154-abhidhammavataro-arambha.md) — p0–p9।
 2. [अभिधम्मावतारो — चित्तनिद्देस का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/155-abhidhammavataro-citta-pariccheda.md) — p10–p19।
@@ -1202,3 +1202,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 455. [मुदिता और उपेक्षा-भावना](hindi/tika-abhidhammavataro-namarupaparicchedo/630-abhidhammavataro-mudita-upeksha.md) — p6300–p6329।
 456. [उपेक्षा की समचित्तता और अप्पमञ्ञाओं की सीमा](hindi/tika-abhidhammavataro-namarupaparicchedo/631-abhidhammavataro-upeksha-sima.md) — p6330–p6359।
 457. [ब्रह्मविहारों की परिभाषा और फल](hindi/tika-abhidhammavataro-namarupaparicchedo/632-abhidhammavataro-brahmavihara-phala.md) — p6360–p6389।
+458. [अप्पमञ्ञाओं के पुण्यफल और आहार की अशुभ-भावना](hindi/tika-abhidhammavataro-namarupaparicchedo/633-abhidhammavataro-appamanna-ahare-patikula.md) — p6390–p6419।
