@@ -1,4 +1,6 @@
-# Current checkpoint — 18 December 2026 (Abhidhammatthasaṅgaho batch 693; long-scroll reader)
+# Current checkpoint — 18 December 2026 (Abhidhammatthasaṅgaho batch 694; global split-reader modes)
+- Local batch `[870,930)` is complete in `694-gantharambha-paramatthadhamma-cittabheda.md`; this collection now covers `[0,930)` with 30 Hindi files. Overall catalog: 1327 files / 18327 source positions. Build passed. Next `[930,960)`. The default remains continuous page scrolling; the global रूप-रंग panel now also offers “दोनों panes को अलग-अलग scroll करें” with per-pane scroll wells.
+- GitHub commit `3241a9764` pushed. Cloudflare Worker version `67b73da4-053a-45ce-b67a-cc7a01cd4e6b` published with this batch and the global pane-scroll option.
 - Local batch `[840,870)` is complete in `693-vimokkha-puggala-samapatti-nigamana.md`; this collection now covers `[0,870)` with 29 Hindi files. Overall catalog: 1326 files / 18267 source positions. Continuous split-page scrolling remains enabled. Build passed. Next `[870,900)`.
 - Cloudflare version `fc48312d-661f-4c6a-94bf-5a8024066482` now contains this batch and the global long-scroll reader; live DNS verification is unavailable from this environment.
 - Local batch `[330,360)` for `tika-abhidhammatthasangaho` is complete in `676-abhidhammatthasangaho-tadaramman-javana-puggala.md`. Catalog: 1197 Hindi files / 14414 source positions; next `[360,390)`. Library build passed. GitHub/Worker publication remains deferred until network returns.
