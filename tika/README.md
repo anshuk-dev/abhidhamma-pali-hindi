@@ -9,7 +9,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 3 | Pañcapakaraṇa-mūlaṭīkā | [सहेजा गया](pali/03-tika-ap-pp.md) | 1487 | 157 |
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
-| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 495 |
+| 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 496 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 16 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
@@ -743,7 +743,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāro-nāmarūpaparicchedo
 
-अगला स्रोत p7530; शेष अनुवाद जारी।
+अगला स्रोत p7560; शेष अनुवाद जारी।
 
 1. [अभिधम्मावतारो — ग्रन्थारम्भकथा](hindi/tika-abhidhammavataro-namarupaparicchedo/154-abhidhammavataro-arambha.md) — p0–p9।
 2. [अभिधम्मावतारो — चित्तनिद्देस का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/155-abhidhammavataro-citta-pariccheda.md) — p10–p19।
@@ -1240,6 +1240,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 493. [परमत्त्थविनिच्छय — चित्तविभाग का समापन और प्रकीर्णककथा](hindi/tika-abhidhammavataro-namarupaparicchedo/684-paramatthavinicchaya-citta-sankhya-pariccheda.md) — p7440–p7469।
 494. [परमत्त्थविनिच्छय — चित्त के कार्य, धातु और रूपोत्पत्ति](hindi/tika-abhidhammavataro-namarupaparicchedo/685-paramatthavinicchaya-kicca-dhatu-rupa.md) — p7470–p7499।
 495. [परमत्त्थविनिच्छय — प्रकीर्णककथा और कर्मफल](hindi/tika-abhidhammavataro-namarupaparicchedo/686-paramatthavinicchaya-pakinna-kamma-phala.md) — p7500–p7529।
+496. [परमत्त्थविनिच्छय — वीथिसंग्रहकथा का आरम्भ](hindi/tika-abhidhammavataro-namarupaparicchedo/687-paramatthavinicchaya-vithi-sangaha.md) — p7530–p7559।
 
 ### Abhidhammatthasaṅgaho
 
