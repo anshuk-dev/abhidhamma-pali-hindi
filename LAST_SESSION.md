@@ -1,6 +1,12 @@
-# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 504)
-- Latest batch `tika-abhidhammavataro-namarupaparicchedo [3700,3710)` is complete; next boundary `[3710,3720)`. Catalog: 1067 Hindi files / 10374 source positions; 14202 remain. Translation goal ACTIVE.
-- Build/check and 9 Worker tests passed. GitHub commit `6426fc9ee` and Cloudflare Worker version `c4a4c62e-f18d-4062-90e0-ffd9dcb2ebdf` are live; anonymous and signed routes verified. Next boundary `[3710,3720)`.
+# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 505)
+- Latest batch `tika-abhidhammavataro-namarupaparicchedo [3710,3720)` is complete; next boundary `[3720,3730)`. Catalog: 1068 Hindi files / 10384 source positions; 14192 remain. Translation goal ACTIVE.
+- Website lists now group directly by source chapter/परिच्छेद, with numbered texts inside. Build/check and 9 Worker tests passed. This batch/UI is awaiting GitHub and same-Worker publication.
+
+## Historical checkpoint notes
+- Latest batch `tika-abhidhammavataro-namarupaparicchedo [3700,3710)` is complete; next boundary `[3710,3720)`. Coverage: 1067 Hindi files / 10374 source positions; 14202 remain out of 24576.
+- Batch 504 completes the tenfold grouping of akusala dhammas in Bhedasaṅgahavibhāga. Hindi translation, separate भावार्थ, required terminology and one source meaning check are saved. Independent expert review is not claimed.
+- Build/check and all 9 Worker authentication tests passed. GitHub commit `6426fc9ee` and Cloudflare Worker version `c4a4c62e-f18d-4062-90e0-ffd9dcb2ebdf` are live. Anonymous 401, signed batch page 200, and catalog coverage `translated_to=3710` verified.
+- Tika translation goal is ACTIVE. Continue from the next safe boundary; no new automation, repo or Site.
 
 ## Historical checkpoint notes
 - Latest batch `tika-abhidhammavataro-namarupaparicchedo [3690,3700)` is complete; next boundary `[3700,3710)`. Coverage: 1066 Hindi files / 10364 source positions; 14212 remain out of 24576.

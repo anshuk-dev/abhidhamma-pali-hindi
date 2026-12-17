@@ -146,7 +146,10 @@ def organize_catalogs(content):
         for row_html in rows:
             section = re.search(r'data-section="([^"]*)"', row_html)
             label = html.unescape(section[1]) if section else ''
-            if not groups or groups[-1][0] != label or len(groups[-1][1]) >= 25:
+            # Keep one disclosure per source chapter/परिच्छेद. The numbered
+            # texts belong inside it; splitting every 25 rows made the
+            # hierarchy deeper and obscured the chapter structure.
+            if not groups or groups[-1][0] != label:
                 groups.append((label, []))
             groups[-1][1].append(row_html)
         blocks, offset = [], 0
@@ -155,14 +158,14 @@ def organize_catalogs(content):
             last = re.search(r'<strong>(.*?)</strong>', items[-1], re.S)
             text = lambda m: html.unescape(re.sub('<[^>]+>', '', m[1])) if m else ''
             heading = label or text(first)
-            span = f'पाठ {offset + 1}–{offset + len(items)}'
+            span = f'परिच्छेद · पाठ {offset + 1}–{offset + len(items)}'
             preview = text(first) + (' … ' + text(last) if len(items) > 1 else '')
             blocks.append('<details class="catalog-group">'
                           f'<summary><strong>{html.escape(heading)}</strong><span>{span}</span></summary>'
                           f'<p class="catalog-preview">{html.escape(preview)}</p>'
                           f'<ol class="chapter-list" start="{offset + 1}">{"".join(items)}</ol></details>')
             offset += len(items)
-        return ('<div class="catalog-organized"><p class="help">खंड खोलकर पाठ चुनें, या ऊपर खोजें।</p>'
+        return ('<div class="catalog-organized"><p class="help">परिच्छेद खोलकर उसके क्रमांकित पाठ चुनें, या ऊपर खोजें।</p>'
                 '<div class="catalog-tools"><button type="button" data-catalog-action="open">सभी खंड खोलें</button>'
                 '<button type="button" data-catalog-action="close">सभी खंड समेटें</button></div>'
                 + ''.join(blocks) + '</div>')
