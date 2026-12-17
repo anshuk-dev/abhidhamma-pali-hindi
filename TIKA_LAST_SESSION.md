@@ -1,5 +1,5 @@
-# Current checkpoint — 18 December 2026 (Abhidhammatthasaṅgaho batch 692; long-scroll reader)
-- Local batch `[810,840)` is complete in `692-vipassana-visuddhi-vimokkha.md`; this collection now covers `[0,840)` with 28 Hindi files. Overall catalog: 1325 files / 18237 source positions. The split reader now uses one continuous page scroll instead of nested short pane scrolls. Build passed. Next `[840,870)`.
+# Current checkpoint — 18 December 2026 (Abhidhammatthasaṅgaho batch 693; long-scroll reader)
+- Local batch `[840,870)` is complete in `693-vimokkha-puggala-samapatti-nigamana.md`; this collection now covers `[0,870)` with 29 Hindi files. Overall catalog: 1326 files / 18267 source positions. Continuous split-page scrolling remains enabled. Build passed. Next `[870,900)`.
 - Cloudflare version `da55137c-424c-40be-90ee-99d8ef94949c` now contains this batch and the long-scroll reader; live DNS verification is unavailable from this environment.
 - Local batch `[330,360)` for `tika-abhidhammatthasangaho` is complete in `676-abhidhammatthasangaho-tadaramman-javana-puggala.md`. Catalog: 1197 Hindi files / 14414 source positions; next `[360,390)`. Library build passed. GitHub/Worker publication remains deferred until network returns.
 - Local batch `[300,330)` for `tika-abhidhammatthasangaho` is complete in `675-abhidhammatthasangaho-vithi-chakka.md`. Catalog: 1196 Hindi files / 14384 source positions; next `[330,360)`. Library build passed. GitHub/Worker publication remains deferred until network returns.
