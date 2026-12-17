@@ -1,4 +1,10 @@
-# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 508)
+# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 509)
+- Latest batch `tika-abhidhammavataro-namarupaparicchedo [3750,3760)` is complete; next boundary `[3760,3770)`. Coverage: 1072 Hindi files / 10434 source positions; 14142 remain out of 24576.
+- Batch 509 covers adhipati and the sevenfold mixed collection in Bhedasaṅgahavibhāga. Hindi translation, separate भावार्थ, required terminology and one source meaning check are saved. Independent expert review is not claimed.
+- Build/check and all 9 Worker authentication tests passed. GitHub publication and Cloudflare deployment for this batch are pending in the current turn.
+- Tika translation goal is ACTIVE. Continue from the next safe boundary; no new automation, repo or Site.
+
+## Historical checkpoint notes
 - Latest batch `tika-abhidhammavataro-namarupaparicchedo [3740,3750)` is complete; next boundary `[3750,3760)`. Coverage: 1071 Hindi files / 10424 source positions; 14152 remain out of 24576.
 - Batch 508 covers the remaining indriya classification and the nine bala dhammas in Bhedasaṅgahavibhāga. Hindi translation, separate भावार्थ, required terminology and one source meaning check are saved. Independent expert review is not claimed.
 - Build/check and all 9 Worker authentication tests passed. GitHub commit `1b45d65ec` and Cloudflare Worker version `2bf9f5d0-41eb-4c3c-8b51-e0573367f83d` are live. Anonymous 401, signed batch page 200, and catalog coverage `translated_to=3750` verified.
