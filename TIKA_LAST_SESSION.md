@@ -1,5 +1,5 @@
-# Current checkpoint — 18 December 2026 (Abhidhammāvatāro batch 786)
-- Local batch `[10500,10530)` is complete in `786-vinnana-khandha-nibbana-arambha.md`. Catalog: 1307 files / 17714 source positions; collection covers `[0,10530)` of 10693 with 163 remaining. Build passed. Next `[10530,10560)`.
+# Current checkpoint — 18 December 2026 (Abhidhammāvatāro batch 787)
+- Local batch `[10530,10560)` is complete in `787-namarupa-ditthi-kankha-visuddhi.md`. Catalog: 1308 files / 17744 source positions; collection covers `[0,10560)` of 10693 with 133 remaining. Build passed. Next `[10560,10590)`.
 - Cloudflare version `ea8d549d-ce9f-4b5a-850c-6f95b518554b` now contains this batch; live DNS verification is unavailable from this environment.
 - Local batch `[330,360)` for `tika-abhidhammatthasangaho` is complete in `676-abhidhammatthasangaho-tadaramman-javana-puggala.md`. Catalog: 1197 Hindi files / 14414 source positions; next `[360,390)`. Library build passed. GitHub/Worker publication remains deferred until network returns.
 - Local batch `[300,330)` for `tika-abhidhammatthasangaho` is complete in `675-abhidhammatthasangaho-vithi-chakka.md`. Catalog: 1196 Hindi files / 14384 source positions; next `[330,360)`. Library build passed. GitHub/Worker publication remains deferred until network returns.
