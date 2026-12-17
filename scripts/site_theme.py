@@ -160,14 +160,12 @@ def organize_catalogs(content):
             heading = label or text(first)
             span = f'परिच्छेद · पाठ {offset + 1}–{offset + len(items)}'
             preview = text(first) + (' … ' + text(last) if len(items) > 1 else '')
-            blocks.append('<details class="catalog-group">'
-                          f'<summary><strong>{html.escape(heading)}</strong><span>{span}</span></summary>'
+            blocks.append('<section class="catalog-group">'
+                          f'<div class="catalog-group-heading"><h3>{html.escape(heading)}</h3><span>{span}</span></div>'
                           f'<p class="catalog-preview">{html.escape(preview)}</p>'
-                          f'<ol class="chapter-list" start="{offset + 1}">{"".join(items)}</ol></details>')
+                          f'<ol class="chapter-list" start="{offset + 1}">{"".join(items)}</ol></section>')
             offset += len(items)
-        return ('<div class="catalog-organized"><p class="help">परिच्छेद खोलकर उसके क्रमांकित पाठ चुनें, या ऊपर खोजें।</p>'
-                '<div class="catalog-tools"><button type="button" data-catalog-action="open">सभी खंड खोलें</button>'
-                '<button type="button" data-catalog-action="close">सभी खंड समेटें</button></div>'
+        return ('<div class="catalog-organized"><p class="help">परिच्छेद के शीर्षक के नीचे उसके क्रमांकित पाठ सीधे चुनें, या ऊपर खोजें।</p>'
                 + ''.join(blocks) + '</div>')
     return re.sub(r'<ol class="(chapter-list[^"]*)">(.*?)</ol>', organize, content, flags=re.S)
 

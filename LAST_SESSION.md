@@ -1,4 +1,5 @@
 # Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 510)
+- Website catalog organization updated: each source chapter/परिच्छेद is now a flat titled section with numbered texts directly below it; nested disclosure panels and artificial subgroups removed. Build/check and 9 Worker authentication tests passed; publication is next.
 - Latest batch `tika-abhidhammavataro-namarupaparicchedo [3760,3770)` is complete; next boundary `[3770,3780)`. Catalog: 1073 Hindi files / 10444 source positions; 14132 remain. Translation goal ACTIVE.
 - Build/check and 9 Worker tests passed. GitHub commit `53805d235` and Cloudflare Worker version `442abee8-823f-4266-9e77-35e9b178a0e2` are live; anonymous and signed routes verified. Next boundary `[3770,3780)`.
 
