@@ -1,6 +1,12 @@
-# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 499)
-- Latest batch `tika-abhidhammavataro-namarupaparicchedo [3650,3660)` is complete; next boundary `[3660,3670)`. Catalog: 1062 Hindi files / 10324 source positions; 14252 remain. Translation goal ACTIVE.
-- Build/check and 9 Worker tests passed. GitHub commit `36b52b5ee` and Cloudflare Worker version `f7dbb477-cffa-4633-a8e4-5dec840a1896` are live; anonymous and signed routes verified. Next boundary `[3660,3670)`.
+# Current checkpoint — 17 December 2026 (Abhidhammāvatāro batch 500)
+- Latest batch `tika-abhidhammavataro-namarupaparicchedo [3660,3670)` is complete; next boundary `[3670,3680)`. Catalog: 1063 Hindi files / 10334 source positions; 14242 remain. Translation goal ACTIVE.
+- Build/check and 9 Worker tests passed. This batch is awaiting GitHub and same-Worker publication.
+
+## Historical checkpoint notes
+- Latest batch `tika-abhidhammavataro-namarupaparicchedo [3650,3660)` is complete; next boundary is `[3660,3670)`. Coverage: 1062 Hindi files / 10324 source positions; 14252 remain out of 24576.
+- Batch 499 includes the end of the lakkhaṇa/rasā/upaṭṭhāna section and the start of the third chapter, Bhedasaṅgahavibhāga. Hindi translation, separate भावार्थ, required terminology and one source meaning check are saved. Independent expert review is not claimed.
+- Build/check and all 9 Worker authentication tests passed. GitHub commit `36b52b5ee` and Cloudflare Worker version `f7dbb477-cffa-4633-a8e4-5dec840a1896` are live. Anonymous 401, signed batch page 200, and catalog coverage `translated_to=3660` verified.
+- Tika translation goal is ACTIVE. Continue from the next safe boundary; no new automation, repo or Site.
 
 ## Historical checkpoint notes
 - Latest batch `tika-abhidhammavataro-namarupaparicchedo [3340,3350)` is complete; next boundary is `[3350,3360)`. Coverage: 1031 Hindi files / 10,013 source positions; 14,563 remain.
