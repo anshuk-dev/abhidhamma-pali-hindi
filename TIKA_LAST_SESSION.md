@@ -1,4 +1,5 @@
-# Current checkpoint — 18 December 2026 (Abhidhammatthasaṅgaho batch 697; global split-reader modes)
+# Current checkpoint — 18 December 2026 (Abhidhammatthasaṅgaho batch 693 revised; parallel fidelity reset)
+- Reworked canonical batch `[840,870)` in `693-vimokkha-puggala-samapatti-nigamana.md` as a fuller source-parallel translation; removed the earlier summary-style batches `[870,1096)` for retranslation. Catalog is 1326 Hindi files / 18267 source positions. Next `[870,900)`. Reader now supports continuous page scroll by default and explicit independent left/right pane scrolling from the global रूप-रंग panel.
 - Local batch `[1036,1096)` is complete in `697-sobhana-cetasika-sampayoga-sangaha.md`; this collection now covers `[0,1096)` with 33 Hindi files. Overall catalog: 1330 files / 18493 source positions. Build passed. Next `[1096,1156)`.
 - GitHub commit `7ac470ee3` pushed. Cloudflare Worker version `d6161c89-4551-46fb-ab0a-3b839ed4b1a0` published.
 - Local batch `[976,1036)` is complete in `696-arupavacara-lokuttara-cetasika-akusala.md`; this collection now covers `[0,1036)` with 32 Hindi files. Overall catalog: 1329 files / 18433 source positions. Build passed. Next `[1036,1096)`.

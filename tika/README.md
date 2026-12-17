@@ -10,7 +10,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
-| 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 33 |
+| 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 29 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
 
@@ -1349,7 +1349,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammatthasaṅgaho
 
-अगला स्रोत p1096; शेष अनुवाद जारी।
+अगला स्रोत p870; शेष अनुवाद जारी।
 
 1. [अभिधम्मत्थसंगहो — चित्तपरिच्छेद का आरम्भ](hindi/tika-abhidhammatthasangaho/665-abhidhammatthasangaho-cittaparicchedo-aarambha.md) — p0–p29।
 2. [अभिधम्मत्थसंगहो — चित्तपरिच्छेद का विस्तार](hindi/tika-abhidhammatthasangaho/666-abhidhammatthasangaho-cittaparicchedo-vistara.md) — p30–p59।
@@ -1379,8 +1379,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 26. [अभिधम्मत्थसंगहो — प्रत्ययपरिच्छेद का समापन और कर्मस्थान](hindi/tika-abhidhammatthasangaho/690-kammatthana-samatha.md) — p750–p779।
 27. [अभिधम्मत्थसंगहो — भावना-भेद, निमित्त और शमथ-कर्मस्थान का समापन](hindi/tika-abhidhammatthasangaho/691-kammatthana-bhavana-gocara.md) — p780–p809।
 28. [अभिधम्मत्थसंगहो — विपश्यना-विशुद्धि और विमोक्ष-भेद](hindi/tika-abhidhammatthasangaho/692-vipassana-visuddhi-vimokkha.md) — p810–p839।
-29. [अभिधम्मत्थसंगहो — विमोक्ष, आर्य व्यक्ति, समापत्ति और निगमन](hindi/tika-abhidhammatthasangaho/693-vimokkha-puggala-samapatti-nigamana.md) — p840–p869।
-30. [ग्रन्थारम्भकथा, परमार्थधर्म और चित्त-विभाग](hindi/tika-abhidhammatthasangaho/694-gantharambha-paramatthadhamma-cittabheda.md) — p870–p929।
-31. [अकुशल, अहेतुक, शोभन और रूपावचर चित्त](hindi/tika-abhidhammatthasangaho/695-akusala-ahetuka-sobhana-rupavacara.md) — p930–p975।
-32. [अरूपावचर, लोकोत्तर और चेतसिक-विभाग](hindi/tika-abhidhammatthasangaho/696-arupavacara-lokuttara-cetasika-akusala.md) — p976–p1035।
-33. [शोभन चेतसिक, संयोग और संग्रह-विभाग](hindi/tika-abhidhammatthasangaho/697-sobhana-cetasika-sampayoga-sangaha.md) — p1036–p1095।
+29. [विमोक्ष, आर्य व्यक्ति, समापत्ति और निगमन](hindi/tika-abhidhammatthasangaho/693-vimokkha-puggala-samapatti-nigamana.md) — p840–p869।
