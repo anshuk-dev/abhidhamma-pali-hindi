@@ -1,4 +1,6 @@
-# Current checkpoint — 18 December 2026 (Abhidhammatthasaṅgaho batch 696; global split-reader modes)
+# Current checkpoint — 18 December 2026 (Abhidhammatthasaṅgaho batch 697; global split-reader modes)
+- Local batch `[1036,1096)` is complete in `697-sobhana-cetasika-sampayoga-sangaha.md`; this collection now covers `[0,1096)` with 33 Hindi files. Overall catalog: 1330 files / 18493 source positions. Build passed. Next `[1096,1156)`.
+- GitHub commit `7ac470ee3` pushed. Cloudflare Worker version `d6161c89-4551-46fb-ab0a-3b839ed4b1a0` published.
 - Local batch `[976,1036)` is complete in `696-arupavacara-lokuttara-cetasika-akusala.md`; this collection now covers `[0,1036)` with 32 Hindi files. Overall catalog: 1329 files / 18433 source positions. Build passed. Next `[1036,1096)`.
 - GitHub commit `c061b1ca2` pushed. Cloudflare Worker version `e20e25ff-fdf2-489c-ab5d-95519caa4242` published.
 - Local batch `[930,976)` is complete in `695-akusala-ahetuka-sobhana-rupavacara.md`; this collection now covers `[0,976)` with 31 Hindi files. Overall catalog: 1328 files / 18373 source positions. Build passed. Next `[976,1036)`.
