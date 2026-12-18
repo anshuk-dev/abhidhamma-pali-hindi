@@ -7,6 +7,7 @@
 - Latest batch `[570,600)` is published in Cloudflare deployment `8d78b138-96d0-43dd-b541-ca73e2e29cb3`.
 - Latest batch `[600,630)` is published in Cloudflare deployment `cfb46466-8b83-42aa-a8d7-8074868a19e5`.
 - Latest batch `[630,660)` is published in Cloudflare deployment `2cb113e4-cbcb-4506-9f8f-32369626d02b`.
+- Latest batch `[660,690)` is published in Cloudflare deployment `fe2a9c34-9fe1-49f6-8c7a-8b7348329e42`.
 - `tika-abhidhammavatara-puranatika` batches `[0,180)` are complete; batch `[150,180)` is in `006-ekavidha-kicca-bheda.md`. Catalog: 1365 Hindi files / 19415 source positions. Next `[180,210)`. Abhidhammatthasaṅgaho remains complete. Build passed. Split readers default to independent left/right scrolling; the रूप-रंग checkbox can switch back to continuous page scrolling.
 - `tika-abhidhammavatara-puranatika` batches `[0,150)` are complete; batch `[120,150)` is in `005-cetasika-indriya-jhana-magga.md`. Catalog: 1364 Hindi files / 19385 source positions. Next `[150,180)`. Abhidhammatthasaṅgaho remains complete. Build passed. Split readers default to independent left/right scrolling; the रूप-रंग checkbox can switch back to continuous page scrolling.
 - `tika-abhidhammavatara-puranatika` batches `[0,120)` are complete; batch `[90,120)` is in `004-cetasika-lakkhana-vibhaga.md`. Catalog: 1363 Hindi files / 19355 source positions. Next `[120,150)`. Abhidhammatthasaṅgaho remains complete. Build passed. Split readers default to independent left/right scrolling; the रूप-रंग checkbox can switch back to continuous page scrolling.
