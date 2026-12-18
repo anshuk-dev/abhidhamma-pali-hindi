@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammamatikapali" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>मोहविच्छेदनी — समापन-प्रशस्ति · मोहविच्छेदनी — समापन-प्रशस्ति</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">मोहविच्छेदनी — समापन-प्रशस्ति</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>मोहविच्छेदनी — समापन-प्रशस्ति</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-093-mohavicchedani-gatha-prashasti.html">संबंधित मूल पाली</a><a href="documents/093-mohavicchedani-gatha-prashasti.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-3">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-4">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammamatikapali#p2760"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p2760"></span></p>
+<blockquote>
+<p>Mātikāvaṇṇanā yā sā, yāva niṭṭhaṃ yathābalaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2761"></span></p>
+<blockquote>
+<p>Sabbatthasaṅgahā esā, anākulapadakkamā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2762"></span></p>
+<blockquote>
+<p>Yaṃ pattaṃ kusalaṃ tena, patvā sambodhimuttamaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2763"></span></p>
+<blockquote>
+<p>Niṭṭhaṃ pāpeyyamakhile, pāṇino hitacetasā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2764"></span></p>
+<blockquote>
+<p>Nānājanādhiramaṇīyatarassa,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2765"></span></p>
+<blockquote>
+<p><strong>Coḷaraṭṭhassa</strong> bhāramadhivāhakulandharassa;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2766"></span></p>
+<blockquote>
+<p>Kāveripūtasalilena hitālayassa,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2767"></span></p>
+<blockquote>
+<p>Rājādhirājavaravaṃsasupīṇitassa.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2768"></span></p>
+<blockquote>
+<p>Majjhamhi  coḷakakalaṅkanibhena maggaṃ,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2769"></span></p>
+<blockquote>
+<p>Pūraṃ visālavibhavehi mahākulehi;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2770"></span></p>
+<blockquote>
+<p>Pākāracakkaparikhāhi ca gopurehi,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2771"></span></p>
+<blockquote>
+<p>Yuttaṃ janākulasusajjitarājamaggaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2772"></span></p>
+<blockquote>
+<p>Sabbūpabhogaparibhogadhanehi nānā-</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2773"></span></p>
+<blockquote>
+<p>Vaṇṇehi puṇṇavividhāpaṇikehi sobhaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2774"></span></p>
+<blockquote>
+<p>Coḷādhināgapuranandananāthabhūtaṃ,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2775"></span></p>
+<blockquote>
+<p>Ye tattha sogatavihāravarābhirāmā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2776"></span></p>
+<blockquote>
+<p>Tesaṃ  mukhe janamanoharasatthubimba-</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2777"></span></p>
+<blockquote>
+<p>Sambhāvite mahati sajjanamānanīye;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2778"></span></p>
+<blockquote>
+<p>Vijjālayehi udayācalasannibhehi,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2779"></span></p>
+<blockquote>
+<p>Kelāsakūṭasikharopamacetiyehi.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2780"></span></p>
+<blockquote>
+<p>Pāsādahammiyavarehi ca maṇḍapehi,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2781"></span></p>
+<blockquote>
+<p>Jambambatālapanasāditarāvalīhi;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2782"></span></p>
+<blockquote>
+<p>Nandopanandabhujagassa varassa bhoga-</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2783"></span></p>
+<blockquote>
+<p>Cakkāvalīsamasudhākatagopurehi.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2784"></span></p>
+<blockquote>
+<p>Yutte visālasikatāsitamāḷakehi,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2785"></span></p>
+<blockquote>
+<p>Yutte susīlayatisaṅghanisevitamhi;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2786"></span></p>
+<blockquote>
+<p>Kalyāṇakammaniratehi haṭūpahāre,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2787"></span></p>
+<blockquote>
+<p><strong>Nāgajjuna</strong>vhayavihāravare vasanto.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2788"></span></p>
+<blockquote>
+<p>Nāmena yo dhutadharaggasamānanāmo,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2789"></span></p>
+<blockquote>
+<p>Candova pākaṭanabhoditavītapañño;</p>
+</blockquote>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p2760"></span></p>
+<blockquote>
+<p>मातिकावण्णना या सा, याव निट्ठं यथाबलं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2761"></span></p>
+<blockquote>
+<p>सब्बत्थसङ्गहा एसा, अनाकुलपदक्कमा.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2762"></span></p>
+<blockquote>
+<p>यं पत्तं कुसलं तेन, पत्वा सम्बोधिमुत्तमं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2763"></span></p>
+<blockquote>
+<p>निट्ठं पापेय्यमखिले, पाणिनो हितचेतसा.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2764"></span></p>
+<blockquote>
+<p>नानाजनाधिरमणीयतरस्स,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2765"></span></p>
+<blockquote>
+<p><strong>चोळरट्ठस्स</strong> भारमधिवाहकुलन्धरस्स;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2766"></span></p>
+<blockquote>
+<p>कावेरिपूतसलिलेन हितालयस्स,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2767"></span></p>
+<blockquote>
+<p>राजाधिराजवरवंससुपीणितस्स.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2768"></span></p>
+<blockquote>
+<p>मज्झम्हि  चोळककलङ्कनिभेन मग्गं,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2769"></span></p>
+<blockquote>
+<p>पूरं विसालविभवेहि महाकुलेहि;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2770"></span></p>
+<blockquote>
+<p>पाकारचक्कपरिखाहि च गोपुरेहि,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2771"></span></p>
+<blockquote>
+<p>युत्तं जनाकुलसुसज्जितराजमग्गं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2772"></span></p>
+<blockquote>
+<p>सब्बूपभोगपरिभोगधनेहि नाना-</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2773"></span></p>
+<blockquote>
+<p>वण्णेहि पुण्णविविधापणिकेहि सोभं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2774"></span></p>
+<blockquote>
+<p>चोळाधिनागपुरनन्दननाथभूतं,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2775"></span></p>
+<blockquote>
+<p>ये तत्थ सोगतविहारवराभिरामा.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2776"></span></p>
+<blockquote>
+<p>तेसं  मुखे जनमनोहरसत्थुबिम्ब-</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2777"></span></p>
+<blockquote>
+<p>सम्भाविते महति सज्जनमाननीये;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2778"></span></p>
+<blockquote>
+<p>विज्जालयेहि उदयाचलसन्निभेहि,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2779"></span></p>
+<blockquote>
+<p>केलासकूटसिखरोपमचेतियेहि.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2780"></span></p>
+<blockquote>
+<p>पासादहम्मियवरेहि च मण्डपेहि,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2781"></span></p>
+<blockquote>
+<p>जम्बम्बतालपनसादितरावलीहि;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2782"></span></p>
+<blockquote>
+<p>नन्दोपनन्दभुजगस्स वरस्स भोग-</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2783"></span></p>
+<blockquote>
+<p>चक्कावलीसमसुधाकतगोपुरेहि.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2784"></span></p>
+<blockquote>
+<p>युत्ते विसालसिकतासितमाळकेहि,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2785"></span></p>
+<blockquote>
+<p>युत्ते सुसीलयतिसङ्घनिसेवितम्हि;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2786"></span></p>
+<blockquote>
+<p>कल्याणकम्मनिरतेहि हटूपहारे,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2787"></span></p>
+<blockquote>
+<p><strong>नागज्जुन</strong>व्हयविहारवरे वसन्तो.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2788"></span></p>
+<blockquote>
+<p>नामेन यो धुतधरग्गसमाननामो,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2789"></span></p>
+<blockquote>
+<p>चन्दोव पाकटनभोदितवीतपञ्ञो;</p>
+</blockquote>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>जिस प्रकार सामर्थ्य के अनुसार यह मातिका-व्याख्या पूर्णता तक पहुँचाई गई है, उसी प्रकार यह सर्वार्थ-संग्राहक और स्पष्ट पदक्रम वाली बनी रहे।</p>
+<p>इस कार्य से जो कुशल प्राप्त हुआ है, उसके बल पर मैं सर्वोच्च सम्बोधि प्राप्त करूँ और समस्त प्राणी हितकारी चित्त से पूर्ण निर्वाण-सिद्धि तक पहुँचें।</p>
+<p>यह रचना चोल देश की उस भूमि में हुई, जो अनेक लोगों के लिए अत्यन्त रमणीय है; जो कुलीन और भार-वहन में समर्थ लोगों का आश्रय है; कावेरी के पवित्र जल से समृद्ध है और राजाधिराजों के श्रेष्ठ वंश से पोषित है।</p>
+<p>उस देश के मध्य में राजमार्ग चोल-भूमि के चमकते हुए धब्बे के समान दिखाई देता है। वह बड़े वैभव वाले कुलों से भरा, विस्तृत और समृद्ध है; प्राकारों, परिखाओं और गोपुरों से युक्त है तथा लोगों की भीड़ से सुसज्जित राज-पथ है।</p>
+<p>वहाँ के बाजार अनेक प्रकार के रंग-बिरंगे सामान और उपभोग की वस्तुओं से भरे हुए शोभायमान हैं। वह चोलों के महानगर का आनन्द और आश्रय-स्थान है, जहाँ अनेक श्रेष्ठ और मनोहर बौद्ध विहार स्थित हैं।</p>
+<p>उन विहारों के प्रवेश-द्वारों पर जन-मन को आकर्षित करने वाले और सज्जनों द्वारा सम्मानित बुद्ध-प्रतिमा-वाले विशाल मंदिर हैं। वे ऐसे विद्यास्थानों और चैत्य-शिखरों से सुशोभित हैं जो उदयाचल पर्वत के समान प्रतीत होते हैं और कैलास-शिखर की उपमा पाते हैं।</p>
+<p>वहाँ उत्तम प्रासाद, भवन और मंडप हैं; आम, जम्बू, ताड़ और कटहल के वृक्षों की पंक्तियाँ हैं; तथा ऐसे गोपुर हैं जिनकी उज्ज्वल धवलता नागराज नन्द और उपनन्द के महान फण-विस्तार और चक्रवाल पर्वत की श्वेतता जैसी है।</p>
+<p>विस्तृत, उजली और स्वच्छ बालुका से बने प्रांगणों तथा सदाचारी तपस्वी-संघों से सेवित उस स्थान में, जो कल्याणकारी कर्मों में निरत और श्रद्धापूर्वक अर्पित उपहारों से सम्पन्न है, मैं नागज्जुन नामक श्रेष्ठ विहार में निवास करता हुआ यह रचना कर रहा हूँ।</p>
+<p>मेरा नाम ऐसा है जो धुतधारी श्रेष्ठ साधुओं के नाम के समान प्रसिद्ध है; और मेरी प्रज्ञा उस चन्द्रमा के समान है जो निर्मल आकाश में प्रकाशित होकर अन्धकार को दूर करता है।</p>
+<h2 id="section-2">संक्षिप्त भावार्थ</h2>
+<p>समापन-गाथाएँ पहले ग्रंथ की मंगलकामना और सभी प्राणियों के कल्याण की आकांक्षा व्यक्त करती हैं। इसके बाद लेखक चोल देश, उसके नगर, विहारों, शिक्षास्थलों और नागज्जुन-विहार का काव्यात्मक वर्णन करते हुए अपने निवास और रचना-परिसर का परिचय देता है।</p>
+<h2 id="section-3">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>मातिका-व्याख्या</strong> — अभिधम्म की संक्षिप्त विषय-सूची का विस्तृत अर्थ-विवेचन।</li>
+<li><strong>संबोधि</strong> — पूर्ण जागरण या सर्वोच्च बोधि।</li>
+<li><strong>धुतधारी</strong> — धुतंग-व्रतों का पालन करने वाला साधु।</li>
+<li><strong>चैत्य</strong> — बुद्ध या बौद्ध स्मृति से सम्बद्ध पूजनीय स्मारक।</li>
+</ul>
+<h2 id="section-4">दार्शनिक टिप्पणी</h2>
+<p>यह अंश मुख्यतः प्रशस्ति-काव्य है। नगर, विहार और लेखक का वर्णन ऐतिहासिक-सांस्कृतिक प्रसंग देता है; इसे अभिधम्म के सिद्धान्त-वाक्य के रूप में नहीं पढ़ना चाहिए।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammamatikapali</code>, <code>[2760,2790)</code>; मूल स्रोत: <a href="https://tipitaka.app/romn/tika-abhidhammamatikapali#p2760">तिपिटक</a>; स्रोत-पैकेट SHA-256: <code>4aeb77112c5a3b5de87f31aab08769a0508a3ecfe0462abea158310073cbc225</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="092-patthana-paccanika-anuloma-nigamana.html"><small>← पिछला पाठ</small><span>अभिधम्ममातिका — पच्चनीकानुलोम और ग्रंथ-समापन</span></a><a class="up" href="index.html">अभिधम्ममातिकापाळि की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
