@@ -12,7 +12,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 86 |
-| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 64 |
+| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 65 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
 
@@ -1507,7 +1507,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammamātikāpāḷi
 
-अगला स्रोत p1920; शेष अनुवाद जारी।
+अगला स्रोत p1950; शेष अनुवाद जारी।
 
 1. [अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका](hindi/tika-abhidhammamatikapali/001-dhammasangani-matika-aarambha.md) — p0–p29।
 2. [क्लेश-गुच्छक से विभंग-मातिका तक](hindi/tika-abhidhammamatikapali/002-kilesa-vibhangadi-matika.md) — p30–p59।
@@ -1573,3 +1573,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 62. [मोहविच्छेदनी: दुःख, समुदय, निरोध और मार्ग-सच्च](hindi/tika-abhidhammamatikapali/062-sacca-dukkha-nirodha-magga.md) — p1830–p1859।
 63. [मोहविच्छेदनी: सच्च-नय, इन्द्रिय-विभंग और पच्चयाकार का आरम्भ](hindi/tika-abhidhammamatikapali/063-sacca-indriya-paccayakara.md) — p1860–p1889।
 64. [मोहविच्छेदनी: पच्चयाकार के चतुष्क और पच्चय-भेद](hindi/tika-abhidhammamatikapali/064-paccayakara-visesa-paccaya.md) — p1890–p1919।
+65. [पच्चयाकार-विभंग और सतिपट्ठान-विभंग की अट्ठकथा-टीका](hindi/tika-abhidhammamatikapali/065-paccayakara-satipatthana-vibhanga.md) — p1920–p1949।
