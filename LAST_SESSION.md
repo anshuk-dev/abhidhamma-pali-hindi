@@ -1,6 +1,6 @@
 # Current checkpoint — 18 December 2026 (Abhidhammāvatāra-purāṇaṭīkā batch 084 complete)
 - `tika-abhidhammavatara-puranatika` batches `[0,2520)` are complete; batch `[2490,2520)` is in `084-sacca-abhisamaya-paccaya-nirdesha.md`. Catalog: 1443 Hindi files / 21755 source positions. Next `[2520,2550)`. Build passed. Split readers default to independent left/right scrolling; रूप-रंग settings can switch to continuous page scrolling.
-- GitHub commit: pending for batch 084; Cloudflare deployment: pending for batch 084; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
+- GitHub commit: `519c8d6bd`; Cloudflare deployment: `04294917-4345-45c0-8604-f1df68a69f6e`; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
 - Latest batch `[420,450)` is published in Cloudflare deployment `9a44186e-7231-4f9c-bea6-b307f61e4ff5`.
 - Latest batch `[480,510)` is published in Cloudflare deployment `18fcc2f8-2d5e-4514-a062-b40255701d95`.
 - Latest batch `[540,570)` is published in Cloudflare deployment `82275440-bf1a-4c2e-9c50-66f9221894b5`.
