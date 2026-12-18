@@ -1,6 +1,6 @@
 # Current checkpoint — 18 December 2026 (Abhidhammamātikāpāḷi batch 002 complete)
 - `tika-abhidhammavatara-puranatika` is complete through `[0,2574)`. Final collection `tika-abhidhammamatikapali` is translated through `[0,60)`; batch `[30,60)` is in `002-kilesa-vibhangadi-matika.md`. Catalog: 1447 Hindi files / 21869 source positions. Next `[60,90)`. Build passed. Split readers default to independent left/right scrolling; रूप-रंग settings can switch to continuous page scrolling.
-- GitHub commit: pending for mātikā batch 002; Cloudflare deployment: pending for mātikā batch 002; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
+- GitHub commit: `6cca94bfc`; Cloudflare deployment: `d0144ad5-8b11-413e-8ad5-a6de3782045a`; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
 - Latest batch `[420,450)` is published in Cloudflare deployment `9a44186e-7231-4f9c-bea6-b307f61e4ff5`.
 - Latest batch `[480,510)` is published in Cloudflare deployment `18fcc2f8-2d5e-4514-a062-b40255701d95`.
 - Latest batch `[540,570)` is published in Cloudflare deployment `82275440-bf1a-4c2e-9c50-66f9221894b5`.
