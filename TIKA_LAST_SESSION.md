@@ -1,6 +1,6 @@
 # Current checkpoint — 18 December 2026 (Abhidhammamātikāpāḷi batch 005 complete)
 - `tika-abhidhammavatara-puranatika` is complete through `[0,2574)`. Final collection `tika-abhidhammamatikapali` is translated through `[0,150)`; batch `[120,150)` is in `005-khuddaka-dhammahadaya-dhatukatha.md`. Catalog: 1450 Hindi files / 21959 source positions. Next `[150,180)`. Build passed. Split readers default to independent left/right scrolling; रूप-रंग settings can switch to continuous page scrolling.
-- GitHub commit: pending for mātikā batch 005; Cloudflare deployment: pending for mātikā batch 005; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
+- GitHub commit: `1cd7894dd`; Cloudflare deployment: `e3fbc9e2-b9ed-461f-b2d9-785929c7a62f`; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
 - Latest batch `[420,450)` is published in Cloudflare deployment `9a44186e-7231-4f9c-bea6-b307f61e4ff5`.
 - Latest batch `[480,510)` is published in Cloudflare deployment `18fcc2f8-2d5e-4514-a062-b40255701d95`.
 - Latest batch `[540,570)` is published in Cloudflare deployment `82275440-bf1a-4c2e-9c50-66f9221894b5`.
