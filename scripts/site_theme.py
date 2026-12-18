@@ -47,12 +47,13 @@ FONT_IDS = json.dumps([key for key, _ in FONTS])
 THEME_INIT = ("<script>try{var d=document.documentElement,s=localStorage,"
               "t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),"
               "f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),"
-              "z=Number(s.getItem('abhidhamma-font-size'));"
+              "z=Number(s.getItem('abhidhamma-font-size')),l=s.getItem('abhidhamma-line-spacing');"
               f"if({THEME_IDS}.includes(t))d.dataset.theme=t;"
               f"d.dataset.colorMode={DARK_IDS}.includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';"
               f"if({FONT_IDS}.includes(f))d.dataset.font=f;"
               "if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;"
-              "if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')"
+              "if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px');"
+              "if(['1.6','1.9','2.2'].includes(l))d.style.setProperty('--reading-leading',l)"
               "}catch(e){}</script>")
 
 
@@ -103,6 +104,8 @@ def page(*, book, book_title, title, body, kind='reading', heading=None, kicker=
 <label for="width-choice">पढ़ने की चौड़ाई</label>
 <select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
 <div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<label for="leading-choice">पंक्तियों की दूरी</label>
+<select id="leading-choice"><option value="1.6">सघन · 1.6</option><option value="1.9">सामान्य · 1.9</option><option value="2.2">खुली · 2.2</option></select>
 <div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
 <select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
 </div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
@@ -128,7 +131,11 @@ def page(*, book, book_title, title, body, kind='reading', heading=None, kicker=
 <a href="/atthakatha/index.html" data-shelf-item="अट्ठकथा">अट्ठकथा</a>
 <a href="/tika/index.html" data-shelf-item="टीका">टीका</a></nav>
 <nav class="page-outline" aria-label="इस पाठ की hierarchy"><div class="outline-title">इस पाठ की hierarchy</div><ol id="page-outline-list"></ol></nav>
-<p id="shelf-empty" hidden>इस नाम का ग्रंथ नहीं मिला।</p></details>'''
+<p id="shelf-empty" hidden>इस नाम का ग्रंथ नहीं मिला।</p>
+<section class="shelf-personal" aria-label="आपका पठन"><h2>आपका पठन</h2>
+<div class="shelf-personal-group"><h3>बुकमार्क</h3><ul id="bookmark-list" class="shelf-personal-list"></ul><p id="bookmark-empty" class="shelf-personal-empty">अभी कोई बुकमार्क नहीं। ऊपर “बुकमार्क” दबाकर यह पाठ सहेजें।</p></div>
+<div class="shelf-personal-group"><h3>हाल में पढ़ा</h3><ul id="history-list" class="shelf-personal-list"></ul><p id="history-empty" class="shelf-personal-empty">पढ़े हुए पाठ यहाँ दिखेंगे।</p></div>
+<p class="shelf-personal-note">बुकमार्क और इतिहास केवल इसी ब्राउज़र में रहते हैं।</p></section></details>'''
     return f'''<!doctype html>
 <html lang="hi" data-book="{book}" data-page="{kind}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -137,8 +144,9 @@ def page(*, book, book_title, title, body, kind='reading', heading=None, kicker=
 <link rel="stylesheet" href="{prefix}style.css?v={version('style.css')}"><script src="{prefix}reader.js?v={version('reader.js')}" defer></script></head>
 <body><a class="skip" href="#main">{esc(skip)}</a>
 <header class="site-header"><div class="bar"><a class="site-brand" href="/index.html">अभिधम्म ग्रंथालय</a><nav class="crumbs" aria-label="ग्रंथालय में स्थान">{crumbs}</nav>
-<div class="quick-controls" aria-label="पाठ के त्वरित विकल्प"><a class="quick-index" href="{prefix}index.html">विषय-सूची</a><button type="button" id="quick-theme" aria-label="रात की थीम चालू करें" aria-pressed="false">रात</button><button type="button" id="quick-dec" aria-label="अक्षर छोटे करें">अ−</button><button type="button" id="quick-inc" aria-label="अक्षर बड़े करें">अ+</button><label class="quick-view-label" for="quick-view">पाठ <select id="quick-view"><option value="both">दोनों</option><option value="hindi">हिंदी</option><option value="pali">पाली</option></select></label></div>
+<div class="quick-controls" aria-label="पाठ के त्वरित विकल्प"><a class="quick-index" href="{prefix}index.html">विषय-सूची</a><button type="button" id="bookmark-toggle" aria-pressed="false" title="यह पाठ बुकमार्क करें (B)">बुकमार्क</button><button type="button" id="quick-theme" aria-label="रात की थीम चालू करें" aria-pressed="false">रात</button><button type="button" id="quick-dec" aria-label="अक्षर छोटे करें">अ−</button><button type="button" id="quick-inc" aria-label="अक्षर बड़े करें">अ+</button><label class="quick-view-label" for="quick-view">पाठ <select id="quick-view"><option value="both">दोनों</option><option value="hindi">हिंदी</option><option value="pali">पाली</option></select></label></div>
 <details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प">{preferences}</div></details></div></header>
+<div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
 <div class="site-layout"><aside class="site-shelf" aria-label="ग्रंथालय की अनुक्रमणिका">{shelf}</aside><main id="main" tabindex="-1"><div class="page-heading"><h1>{heading or esc(title)}</h1>{top}{sub}</div>
 {body}
 </main></div>
