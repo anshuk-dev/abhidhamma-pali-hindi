@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammatthasangaho" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>रूप-समुत्थान, चित्त और इरियापथ · रूप-समुत्थान, चित्त और इरियापथ</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">रूप-समुत्थान, चित्त और इरियापथ</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>रूप-समुत्थान, चित्त और इरियापथ</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-715-rupa-samutthana-citta-iriyapatha.html">संबंधित मूल पाली</a><a href="documents/715-rupa-samutthana-citta-iriyapatha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">चित्त के क्षण और रूप की उत्पत्ति</a></li><li class="toc-h3"><a href="#section-3">कौन-से चित्त रूप उत्पन्न नहीं करते</a></li><li class="toc-h3"><a href="#section-4">इरियापथ और विज्ञप्ति</a></li><li class="toc-h3"><a href="#section-5">हास्य उत्पन्न करने वाले चित्त</a></li><li class="toc-h3"><a href="#section-6">ऋतु, कर्म और आहार से उत्पन्न रूप</a></li><li class="toc-h3"><a href="#section-7">लक्षणरूप स्वयं उत्पन्न नहीं होते</a></li><li class="toc-h2"><a href="#section-8">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-9">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-10">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammatthasangaho#p1500"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p1500"></span></p>
+<blockquote>
+<p>‘‘Aññathattassa ekasmiṃ, dhamme anupaladdhito;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1501"></span></p>
+<blockquote>
+<p>Paññāṇavacanā ceva, pabandhaṭṭhiti tatthapi.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1502"></span></p>
+<blockquote>
+<p>‘‘Vuttā tasmā na cittassa, ṭhiti dissati pāḷiyaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1503"></span></p>
+<blockquote>
+<p>Abhidhamme abhāvopi, nisedhoyeva sabbathā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1504"></span></p>
+<blockquote>
+<p>‘‘Yadā samudayo yassa, nirujjhati tadāssa kiṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1505"></span></p>
+<blockquote>
+<p>Dukkhamuppajjatītyettha, pañhe noti nisedhato.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1506"></span></p>
+<blockquote>
+<p>‘‘Rūpuppādo na bhaṅgasmiṃ, tasmā sabbepi paccayā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1507"></span></p>
+<blockquote>
+<p>Uppādeyeva cittassa, rūpahetūti kecana.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1508"></span></p>
+<blockquote>
+<p>‘‘Vuccate tattha ekasmiṃ, dhammeyeva yathā matā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1509"></span></p>
+<blockquote>
+<p>Uppādāvatthato bhinnā, bhaṅgāvatthā tatheva tu.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1510"></span></p>
+<blockquote>
+<p>‘‘Bhaṅgassābhimukhāvatthā, icchitabbā ayaṃ ṭhiti;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1511"></span></p>
+<blockquote>
+<p>Nayadassanato esā, vibhaṅge na tu desitā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1512"></span></p>
+<blockquote>
+<p>‘‘Lakkhaṇaṃ saṅkhatasseva, vattumuppādaādinaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1513"></span></p>
+<blockquote>
+<p>Desitattā na tatthāpi, pabandhassa ṭhitīritā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1514"></span></p>
+<blockquote>
+<p>‘‘Upasaggassa dhātūnamattheyeva pavattito;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1515"></span></p>
+<blockquote>
+<p>Paññāyatīti cetassa, attho viññāyate iti.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1516"></span></p>
+<blockquote>
+<p>‘‘Bhaṅge  rūpassa nuppādo, cittajānaṃ vasena vā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1517"></span></p>
+<blockquote>
+<p>Āruppaṃvābhisandhāya, bhāsito yamakassa hi.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1518"></span></p>
+<blockquote>
+<p>‘‘Sabhāvoyaṃ yathālābha-yojanāti tato nahi;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1519"></span></p>
+<blockquote>
+<p>Na cittaṭṭhiti bhaṅge ca, na rūpassa asambhavo’’ti.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1520"></span>
+Rūpavirāgabhāvanānibbattattā hetuno tabbidhuratāya, anokāsatāya ca arūpavipākā, rūpajanane visesapaccayehi jhānaṅgehi sampayogābhāvato dvipañcaviññāṇāni cāti cuddasa cittāni rūpaṃ na samuṭṭhāpentīti vuttaṃ <strong>‘‘āruppavipākadvipañcaviññāṇavajjita’’</strong>nti. Paṭisandhicittaṃ, pana cuticittañca ekūnavīsati bhavaṅgasseva antogadhattā cittantaraṃ na hotīti na tassa vajjanaṃ kataṃ. Kiñcāpi na kataṃ, pacchājātapaccayarahitaṃ, pana āhārādīhi ca anupatthaddhaṃ dubbalavatthuṃ nissāya pavattattā, attano ca āgantukatāya kammajarūpehi cittasamuṭṭhānarūpānaṃ ṭhānaṃ gahetvā ṭhitattā ca paṭisandhicittaṃ rūpasamuṭṭhāpakaṃ na hoti. Cuticitte pana <strong>aṭṭhakathāyaṃ</strong> (dha. sa. aṭṭha. 636; vibha. aṭṭha. 26 pakiṇṇakakathā) tāva ‘‘vūpasantavaṭṭamūlasmiṃ santāne sātisayaṃ santavuttitāya khīṇāsavasseva cuticittaṃ rūpaṃ na samuṭṭhāpetī’’ti (dha. sa. mūlaṭī. 636) vuttaṃ. <strong>Ānandācariyā</strong>dayo pana ‘‘sabbesampi cuticittaṃ rūpaṃ na samuṭṭhāpetī’’ti vadanti. Vinicchayo pana nesaṃ saṅkhepato <strong>mūlaṭīkādīsu,</strong> vitthārato ca <strong>abhidhammatthavikāsiniyaṃ</strong> vuttanayena daṭṭhabbo. <strong>Paṭhamabhavaṅgamupādāyā</strong>ti paṭisandhiyā anantaranibbattapaṭhamabhavaṅgato paṭṭhāya. <strong>Jāyantameva samuṭṭhāpeti,</strong> na pana ṭhitaṃ, bhijjamānaṃ vā anantarādipaccayalābhena uppādakkhaṇeyeva janakasāmatthiyayogato.</p>
+<p><span class="unit-anchor" id="roman-p1521"></span>
+Iriyāya kāyikakiriyāya pavattipathabhāvato <strong>iriyāpatho,</strong> gamanādi, atthato tadavatthā rūpappavatti. Tampi  <strong>sandhāreti</strong> yathāpavattaṃ upatthambheti. Yathā hi vīthicittehi abbokiṇṇe bhavaṅge pavattamāne aṅgāni osīdanti, na evametesu dvattiṃsavidhesu, vakkhamānesu ca chabbīsatiyā jāgaraṇacittesu pavattamānesu. Tadā pana aṅgāni upatthaddhāni yathāpavattairiyāpathabhāveneva pavattanti.</p>
+<p><span class="unit-anchor" id="roman-p1522"></span>
+<strong>Viññattimpi samuṭṭhāpenti,</strong> na kevalaṃ rūpiriyāpathāneva. Avisesavacanepi panettha manodvārappavattāneva  voṭṭhabbanajavanāni viññattisamuṭṭhāpakāni, tathā hāsajanakāni ca pañcadvārappavattānaṃ paridubbalabhāvatoti daṭṭhabbaṃ. Kāmañcettha rūpavinimutto iriyāpatho, viññatti vā natthi, tathāpi na sabbaṃ rūpasamuṭṭhāpakaṃ cittaṃ iriyāpathūpatthambhakaṃ, viññattivikārajanakañca hoti. Yaṃ pana cittaṃ viññattijanakaṃ, taṃ ekaṃsato iriyāpathūpatthambhakaṃ iriyāpathassa viññattiyā saha avinābhāvato. Iriyāpathūpatthambhakañca rūpajanakanti imassa visesadassanatthaṃ rūpato iriyāpathaviññattīnaṃ visuṃ gahaṇaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1523"></span>
+<strong>Terasā</strong>ti kusalato cattāri, akusalato cattāri, kiriyato pañcāti terasa. Tesu hi puthujjanā aṭṭhahi kusalākusalehi hasanti, sekkhā diṭṭhisahagatavajjitehi, asekkhā pana pañcahi kiriyacittehi, tatthāpi buddhā catūhi sahetukakiriyacitteheva hasanti, na ahetukena ‘‘atītaṃsādīsu appaṭihatañāṇaṃ patvā imehi tīhi dhammehi samannāgatassa buddhassa bhagavato sabbaṃ kāyakammaṃ ñāṇapubbaṅgamaṃ ñāṇānuparivattī’’ti vacanato (mahāni. 69; cūḷani. mogharājamāṇavapucchāniddesa 85; paṭi. ma. 3.5). Na hi vicāraṇapaññārahitassa hasituppādassa buddhānaṃ pavatti yuttāti vadanti. Hasituppādacittena pana pavattiyamānampi tesaṃ sitakaraṇaṃ pubbenivāsaanāgataṃsasabbaññutaññāṇānaṃ anuvattakattā ñāṇānuparivattiyevāti. Evañca katvā <strong>aṭṭhakathāyaṃ</strong>  (dha. sa. aṭṭha. 568) ‘‘tesaṃ ñāṇānaṃ ciṇṇapariyante idaṃ cittaṃ hāsayamānaṃ uppajjatī’’ti vuttaṃ, tasmā na tassa buddhānaṃ pavatti sakkā nivāretuṃ.</p>
+<p><span class="unit-anchor" id="roman-p1524"></span>
+Pacchājātādipaccayūpatthambhalābhena ṭhitikkhaṇeyeva utuojānaṃ balavabhāvoti vuttaṃ <strong>‘‘tejodhātu ṭhitippattā’’</strong>tyādi.</p>
+<p><span class="unit-anchor" id="roman-p1525"></span>
+Tattha <strong>hadayaindriyarūpāni</strong> nava kammatoyeva jātattā <strong>kammajāneva</strong>. Yañhi jātaṃ, jāyati, jāyissati ca, taṃ ‘‘kammaja’’nti vuccati yathā duddhanti.</p>
+<p><span class="unit-anchor" id="roman-p1526"></span>
+Paccuppannapaccayāpekkhattā lahutādittayaṃ kammajaṃ na hoti, itarathā sabbadābhāvīhi bhavitabbanti vuttaṃ <strong>‘‘lahutādittayaṃ utucittāhārehi sambhotī’’</strong>ti.</p>
+<p><span class="unit-anchor" id="roman-p1527"></span>
+Ekantakammajāni  nava, catujesu kammajāni navāti aṭṭhārasa kammajāni, pañcavikārarūpasaddaavinibbhogarūpaākāsavasena pannarasa cittajāni, saddo, lahutādittayaṃ, avinibbhogākāsarūpāni navāti terasa utujāni, lahutādittayaavinibbhogākāsavasena dvādasa āhārajāni.</p>
+<p><span class="unit-anchor" id="roman-p1528"></span>
+Kevalaṃ <strong>jāyamānādirūpānaṃ</strong> jāyamānaparipaccamānabhijjamānarūpānaṃ <strong>sabhāvattā</strong> sabhāvamattaṃ vinā attano jātiādilakkhaṇābhāvato <strong>lakkhaṇāni kehici</strong> paccayehi na jāyantīti pakāsitaṃ. Uppādādiyuttānañhi cakkhādīnaṃ jātiādīni lakkhaṇāni vijjanti, na evaṃ jātiādīnaṃ. Yadi tesampi jātiādīni siyuṃ, evaṃ anavatthānameva āpajjeyya. Yaṃ pana ‘‘rūpāyatanaṃ…pe… kabaḷīkāro āhāro. Ime dhammā cittasamuṭṭhānā’’tyādīsu (dha. sa. 1201) jātiyā kutocijātattaṃ anuññātaṃ, tampi rūpajanakapaccayānaṃ rūpuppādanaṃ pati anuparatabyāpārānaṃ paccayabhāvūpagamanakkhaṇe jāyamānadhammavikārabhāvena upalabbhamānataṃ sandhāyāti daṭṭhabbaṃ. Yampi ‘‘jāti, bhikkhave, aniccā saṅkhatā paṭiccasamuppannā. Jarāmaraṇaṃ, bhikkhave, aniccaṃ saṅkhataṃ paṭiccasamuppanna’’nti vacanaṃ (saṃ. ni. 2.20), tatthāpi paṭiccasamuppannānaṃ lakkhaṇabhāvatoti ayametthābhisandhi. Tenāhu porāṇā –</p>
+<p><span class="unit-anchor" id="roman-p1529"></span></p>
+<blockquote>
+<p>‘‘Pāṭhe kutoci jātattaṃ, jātiyā pariyāyato;</p>
+</blockquote>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p1500"></span></p>
+<blockquote>
+<p>‘‘अञ्ञथत्तस्स एकस्मिं, धम्मे अनुपलद्धितो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1501"></span></p>
+<blockquote>
+<p>पञ्ञाणवचना चेव, पबन्धट्ठिति तत्थपि.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1502"></span></p>
+<blockquote>
+<p>‘‘वुत्ता तस्मा न चित्तस्स, ठिति दिस्सति पाळियं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1503"></span></p>
+<blockquote>
+<p>अभिधम्मे अभावोपि, निसेधोयेव सब्बथा.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1504"></span></p>
+<blockquote>
+<p>‘‘यदा समुदयो यस्स, निरुज्झति तदास्स किं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1505"></span></p>
+<blockquote>
+<p>दुक्खमुप्पज्जतीत्येत्थ, पञ्हे नोति निसेधतो.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1506"></span></p>
+<blockquote>
+<p>‘‘रूपुप्पादो न भङ्गस्मिं, तस्मा सब्बेपि पच्चया;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1507"></span></p>
+<blockquote>
+<p>उप्पादेयेव चित्तस्स, रूपहेतूति केचन.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1508"></span></p>
+<blockquote>
+<p>‘‘वुच्चते तत्थ एकस्मिं, धम्मेयेव यथा मता;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1509"></span></p>
+<blockquote>
+<p>उप्पादावत्थतो भिन्ना, भङ्गावत्था तथेव तु.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1510"></span></p>
+<blockquote>
+<p>‘‘भङ्गस्साभिमुखावत्था, इच्छितब्बा अयं ठिति;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1511"></span></p>
+<blockquote>
+<p>नयदस्सनतो एसा, विभङ्गे न तु देसिता.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1512"></span></p>
+<blockquote>
+<p>‘‘लक्खणं सङ्खतस्सेव, वत्तुमुप्पादआदिनं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1513"></span></p>
+<blockquote>
+<p>देसितत्ता न तत्थापि, पबन्धस्स ठितीरिता.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1514"></span></p>
+<blockquote>
+<p>‘‘उपसग्गस्स धातूनमत्थेयेव पवत्तितो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1515"></span></p>
+<blockquote>
+<p>पञ्ञायतीति चेतस्स, अत्थो विञ्ञायते इति.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1516"></span></p>
+<blockquote>
+<p>‘‘भङ्गे  रूपस्स नुप्पादो, चित्तजानं वसेन वा;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1517"></span></p>
+<blockquote>
+<p>आरुप्पंवाभिसन्धाय, भासितो यमकस्स हि.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1518"></span></p>
+<blockquote>
+<p>‘‘सभावोयं यथालाभ-योजनाति ततो नहि;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1519"></span></p>
+<blockquote>
+<p>न चित्तट्ठिति भङ्गे च, न रूपस्स असम्भवो’’ति.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1520"></span>
+रूपविरागभावनानिब्बत्तत्ता हेतुनो तब्बिधुरताय, अनोकासताय च अरूपविपाका, रूपजनने विसेसपच्चयेहि झानङ्गेहि सम्पयोगाभावतो द्विपञ्चविञ्ञाणानि चाति चुद्दस चित्तानि रूपं न समुट्ठापेन्तीति वुत्तं <strong>‘‘आरुप्पविपाकद्विपञ्चविञ्ञाणवज्जित’’</strong>न्ति. पटिसन्धिचित्तं, पन चुतिचित्तञ्च एकूनवीसति भवङ्गस्सेव अन्तोगधत्ता चित्तन्तरं न होतीति न तस्स वज्जनं कतं. किञ्चापि न कतं, पच्छाजातपच्चयरहितं, पन आहारादीहि च अनुपत्थद्धं दुब्बलवत्थुं निस्साय पवत्तत्ता, अत्तनो च आगन्तुकताय कम्मजरूपेहि चित्तसमुट्ठानरूपानं ठानं गहेत्वा ठितत्ता च पटिसन्धिचित्तं रूपसमुट्ठापकं न होति. चुतिचित्ते पन <strong>अट्ठकथायं</strong> (ध. स. अट्ठ. 636; विभ. अट्ठ. 26 पकिण्णककथा) ताव ‘‘वूपसन्तवट्टमूलस्मिं सन्ताने सातिसयं सन्तवुत्तिताय खीणासवस्सेव चुतिचित्तं रूपं न समुट्ठापेती’’ति (ध. स. मूलटी. 636) वुत्तं. <strong>आनन्दाचरिया</strong>दयो पन ‘‘सब्बेसम्पि चुतिचित्तं रूपं न समुट्ठापेती’’ति वदन्ति. विनिच्छयो पन नेसं सङ्खेपतो <strong>मूलटीकादीसु,</strong> वित्थारतो च <strong>अभिधम्मत्थविकासिनियं</strong> वुत्तनयेन दट्ठब्बो. <strong>पठमभवङ्गमुपादाया</strong>ति पटिसन्धिया अनन्तरनिब्बत्तपठमभवङ्गतो पट्ठाय. <strong>जायन्तमेव समुट्ठापेति,</strong> न पन ठितं, भिज्जमानं वा अनन्तरादिपच्चयलाभेन उप्पादक्खणेयेव जनकसामत्थिययोगतो.</p>
+<p><span class="unit-anchor" id="deva-p1521"></span>
+इरियाय कायिककिरियाय पवत्तिपथभावतो <strong>इरियापथो,</strong> गमनादि, अत्थतो तदवत्था रूपप्पवत्ति. तम्पि  <strong>सन्धारेति</strong> यथापवत्तं उपत्थम्भेति. यथा हि वीथिचित्तेहि अब्बोकिण्णे भवङ्गे पवत्तमाने अङ्गानि ओसीदन्ति, न एवमेतेसु द्वत्तिंसविधेसु, वक्खमानेसु च छब्बीसतिया जागरणचित्तेसु पवत्तमानेसु. तदा पन अङ्गानि उपत्थद्धानि यथापवत्तइरियापथभावेनेव पवत्तन्ति.</p>
+<p><span class="unit-anchor" id="deva-p1522"></span>
+<strong>विञ्ञत्तिम्पि समुट्ठापेन्ति,</strong> न केवलं रूपिरियापथानेव. अविसेसवचनेपि पनेत्थ मनोद्वारप्पवत्तानेव  वोट्ठब्बनजवनानि विञ्ञत्तिसमुट्ठापकानि, तथा हासजनकानि च पञ्चद्वारप्पवत्तानं परिदुब्बलभावतोति दट्ठब्बं. कामञ्चेत्थ रूपविनिमुत्तो इरियापथो, विञ्ञत्ति वा नत्थि, तथापि न सब्बं रूपसमुट्ठापकं चित्तं इरियापथूपत्थम्भकं, विञ्ञत्तिविकारजनकञ्च होति. यं पन चित्तं विञ्ञत्तिजनकं, तं एकंसतो इरियापथूपत्थम्भकं इरियापथस्स विञ्ञत्तिया सह अविनाभावतो. इरियापथूपत्थम्भकञ्च रूपजनकन्ति इमस्स विसेसदस्सनत्थं रूपतो इरियापथविञ्ञत्तीनं विसुं गहणं.</p>
+<p><span class="unit-anchor" id="deva-p1523"></span>
+<strong>तेरसा</strong>ति कुसलतो चत्तारि, अकुसलतो चत्तारि, किरियतो पञ्चाति तेरस. तेसु हि पुथुज्जना अट्ठहि कुसलाकुसलेहि हसन्ति, सेक्खा दिट्ठिसहगतवज्जितेहि, असेक्खा पन पञ्चहि किरियचित्तेहि, तत्थापि बुद्धा चतूहि सहेतुककिरियचित्तेहेव हसन्ति, न अहेतुकेन ‘‘अतीतंसादीसु अप्पटिहतञाणं पत्वा इमेहि तीहि धम्मेहि समन्नागतस्स बुद्धस्स भगवतो सब्बं कायकम्मं ञाणपुब्बङ्गमं ञाणानुपरिवत्ती’’ति वचनतो (महानि. 69; चूळनि. मोघराजमाणवपुच्छानिद्देस 85; पटि. म. 3.5). न हि विचारणपञ्ञारहितस्स हसितुप्पादस्स बुद्धानं पवत्ति युत्ताति वदन्ति. हसितुप्पादचित्तेन पन पवत्तियमानम्पि तेसं सितकरणं पुब्बेनिवासअनागतंससब्बञ्ञुतञ्ञाणानं अनुवत्तकत्ता ञाणानुपरिवत्तियेवाति. एवञ्च कत्वा <strong>अट्ठकथायं</strong>  (ध. स. अट्ठ. 568) ‘‘तेसं ञाणानं चिण्णपरियन्ते इदं चित्तं हासयमानं उप्पज्जती’’ति वुत्तं, तस्मा न तस्स बुद्धानं पवत्ति सक्का निवारेतुं.</p>
+<p><span class="unit-anchor" id="deva-p1524"></span>
+पच्छाजातादिपच्चयूपत्थम्भलाभेन ठितिक्खणेयेव उतुओजानं बलवभावोति वुत्तं <strong>‘‘तेजोधातु ठितिप्पत्ता’’</strong>त्यादि.</p>
+<p><span class="unit-anchor" id="deva-p1525"></span>
+तत्थ <strong>हदयइन्द्रियरूपानि</strong> नव कम्मतोयेव जातत्ता <strong>कम्मजानेव</strong>. यञ्हि जातं, जायति, जायिस्सति च, तं ‘‘कम्मज’’न्ति वुच्चति यथा दुद्धन्ति.</p>
+<p><span class="unit-anchor" id="deva-p1526"></span>
+पच्चुप्पन्नपच्चयापेक्खत्ता लहुतादित्तयं कम्मजं न होति, इतरथा सब्बदाभावीहि भवितब्बन्ति वुत्तं <strong>‘‘लहुतादित्तयं उतुचित्ताहारेहि सम्भोती’’</strong>ति.</p>
+<p><span class="unit-anchor" id="deva-p1527"></span>
+एकन्तकम्मजानि  नव, चतुजेसु कम्मजानि नवाति अट्ठारस कम्मजानि, पञ्चविकाररूपसद्दअविनिब्भोगरूपआकासवसेन पन्नरस चित्तजानि, सद्दो, लहुतादित्तयं, अविनिब्भोगाकासरूपानि नवाति तेरस उतुजानि, लहुतादित्तयअविनिब्भोगाकासवसेन द्वादस आहारजानि.</p>
+<p><span class="unit-anchor" id="deva-p1528"></span>
+केवलं <strong>जायमानादिरूपानं</strong> जायमानपरिपच्चमानभिज्जमानरूपानं <strong>सभावत्ता</strong> सभावमत्तं विना अत्तनो जातिआदिलक्खणाभावतो <strong>लक्खणानि केहिचि</strong> पच्चयेहि न जायन्तीति पकासितं. उप्पादादियुत्तानञ्हि चक्खादीनं जातिआदीनि लक्खणानि विज्जन्ति, न एवं जातिआदीनं. यदि तेसम्पि जातिआदीनि सियुं, एवं अनवत्थानमेव आपज्जेय्य. यं पन ‘‘रूपायतनं…पे… कबळीकारो आहारो. इमे धम्मा चित्तसमुट्ठाना’’त्यादीसु (ध. स. 1201) जातिया कुतोचिजातत्तं अनुञ्ञातं, तम्पि रूपजनकपच्चयानं रूपुप्पादनं पति अनुपरतब्यापारानं पच्चयभावूपगमनक्खणे जायमानधम्मविकारभावेन उपलब्भमानतं सन्धायाति दट्ठब्बं. यम्पि ‘‘जाति, भिक्खवे, अनिच्चा सङ्खता पटिच्चसमुप्पन्ना. जरामरणं, भिक्खवे, अनिच्चं सङ्खतं पटिच्चसमुप्पन्न’’न्ति वचनं (सं. नि. 2.20), तत्थापि पटिच्चसमुप्पन्नानं लक्खणभावतोति अयमेत्थाभिसन्धि. तेनाहु पोराणा –</p>
+<p><span class="unit-anchor" id="deva-p1529"></span></p>
+<blockquote>
+<p>‘‘पाठे कुतोचि जातत्तं, जातिया परियायतो;</p>
+</blockquote>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">चित्त के क्षण और रूप की उत्पत्ति</h3>
+<p>कुछ आचार्य कहते हैं कि चित्त का स्वतंत्र स्थिति-क्षण नहीं है, क्योंकि एक ही धर्म में “अन्यथा होने” का कोई अलग धर्म दिखाई नहीं देता; निरन्तर चलने वाला प्रवाह ही स्थिति के अर्थ को पूरा करता है। इसलिए पाली में चित्त की स्थिति अलग से नहीं कही गई। अभिधम्म में किसी बात का स्पष्ट अभाव भी प्रायः निषेध के रूप में ही व्यक्त किया जाता है।</p>
+<p>यदि किसी धर्म का समुत्थान रुक जाए, तो उसी क्षण उसके फल का भी निरोध होता है—जैसे “दुःख उत्पन्न होता है?” के प्रश्न में निषेध द्वारा उत्तर दिया जाता है। इसी आधार पर कुछ लोग मानते हैं कि रूप केवल चित्त के उत्पाद-क्षण में ही उत्पन्न होता है; भंग-क्षण में रूपोत्पत्ति नहीं होती, इसलिए सभी पच्चय उत्पाद-क्षण में ही रूप के कारण बनते हैं।</p>
+<p>इसका समाधान यह है कि एक ही धर्म की अवस्थाएँ अलग-अलग नाम से कही जाती हैं। उत्पाद-क्षण से भिन्न अवस्था भंग की ओर बढ़ती हुई स्थिति है; इसी को यहाँ स्थिति कहा जा सकता है। यह स्वतंत्र पदार्थ नहीं, बल्कि उसी धर्म की भंगाभिमुख अवस्था है। विभंग में इसका अलग देशना न होना केवल पद्धति का अन्तर है। वहाँ उत्पत्ति आदि को संखत धर्म के लक्षण के रूप में बताया गया है, निरन्तर प्रवाह की स्थिति के रूप में नहीं।</p>
+<p>यदि कोई कहे कि “उत्पाद, व्यय और स्थित वस्तु का अन्यथा होना” कहे जाने से चित्त का स्थिति-क्षण सिद्ध होता है, तो उत्तर है कि “उत्पाद” आदि शब्द यहाँ संखत धर्म के लक्षण हैं। उपसर्गों के प्रयोग से धातु के मूल अर्थ में जो विशेषता आती है, उसी से उनके आशय को समझना चाहिए। यमक में “रूप के भंग में रूप उत्पन्न नहीं होता” जैसी चर्चा चित्तज रूप के सामान्य नियम को बताने के लिए है; उसका उद्देश्य अरूप-विपाक या विशेष प्रसंगों को अलग करना है। इसलिए उससे न तो चित्त का स्थिति-क्षण नष्ट होता है, न रूप के अन्य क्षणों में उत्पन्न होने की सम्भावना सर्वथा समाप्त होती है।</p>
+<h3 id="section-3">कौन-से चित्त रूप उत्पन्न नहीं करते</h3>
+<p>रूप-विराग-भावना से उत्पन्न होने के कारण अरूप-विपाक चित्त रूप-जनन से सम्बन्धित विशेष पच्चयों से रहित होते हैं। इसी प्रकार पाँचों इन्द्रिय-विज्ञान रूप उत्पन्न नहीं करते, क्योंकि उनमें रूप उत्पन्न कराने वाले ध्यान-अंगों का संयोग नहीं होता। इसलिए चौदह चित्त—अरूप-विपाक के चार और पाँच द्वय-विज्ञान के दस—रूप-समुत्थापक नहीं हैं।</p>
+<p>प्रतिसन्धि और च्युति चित्त अलग से नहीं गिने गए, क्योंकि उन्नीस विपाक-चित्तों में वे भवंग के ही अन्तर्गत आते हैं। फिर भी प्रतिसन्धि-चित्त रूप क्यों नहीं उत्पन्न करता, यह समझना चाहिए। वह पश्चाजात-पच्चय से रहित, अपेक्षाकृत दुर्बल आधार पर प्रवृत्त होता है और कर्मज रूपों के बीच अतिथि की तरह आकर स्थित रहता है; इसलिए वह अपने से उत्पन्न होने वाले चित्तज रूपों को स्थिर आधार नहीं दे सकता।</p>
+<p>च्युति-चित्त के विषय में अट्ठकथा कहती है कि केवल खीणासव की च्युति, जिसका संसार-मूल पूर्णतः शान्त हो चुका है, रूप उत्पन्न नहीं करती। आनन्दाचार्य आदि का मत अधिक व्यापक है—वे सभी च्युति-चित्तों को रूप-समुत्थान से रहित मानते हैं। इस मतभेद का विस्तृत निर्णय मूलटीका और अभिधम्मत्थविकासिनी में देखना चाहिए; यहाँ केवल उसका संकेत है।</p>
+<p>प्रतिसन्धि के तुरन्त बाद उत्पन्न होने वाले पहले भवंग से लेकर आगे के भवंग-चित्तों तक, सामान्य चित्त उत्पाद-क्षण में ही रूप उत्पन्न करता है। ठहर चुके या भंग की ओर जा रहे चित्त में वह जनक-सामर्थ्य नहीं रहता, क्योंकि रूप-जनन के लिए आवश्यक अनन्तर आदि पच्चय उत्पाद-क्षण में ही उपलब्ध होते हैं।</p>
+<h3 id="section-4">इरियापथ और विज्ञप्ति</h3>
+<p>चलना, खड़ा होना, बैठना और लेटना आदि शारीरिक क्रियाओं का जो प्रवाह शरीर को अपनी अवस्था में संभाले रखता है, वह <strong>इरियापथ</strong> है। जब भवंग बिना किसी वीथि-चित्त के लगातार चलता है, तब अंग ढीले पड़ सकते हैं; पर जाग्रत अवस्था के उन बत्तीस चित्तों और आगे बताए जाने वाले छब्बीस चित्तों के प्रवाह में इरियापथ शरीर को सहारा देता है और अंग अपनी स्थिति में बने रहते हैं।</p>
+<p>ये चित्त केवल रूप-आधारित इरियापथ को ही नहीं संभालते, बल्कि विज्ञप्ति भी उत्पन्न कर सकते हैं। यद्यपि सभी चित्तों के लिए सामान्य कथन किया गया है, वास्तव में मनोद्वार में चलने वाले वोत्तपनीय और जवन-चित्त ही विज्ञप्ति के प्रधान जनक हैं। पाँचद्वारिक चित्त अपेक्षाकृत दुर्बल होने से वे इस कार्य में सामान्यतः समर्थ नहीं होते। विज्ञप्ति रूप से अलग कोई स्वतंत्र इरियापथ नहीं है, फिर भी वर्गीकरण में दोनों को अलग लिया जाता है, क्योंकि कुछ चित्त इरियापथ को सहारा देते हैं पर विज्ञप्ति उत्पन्न नहीं करते; विज्ञप्ति-जनक चित्त दोनों कार्य अवश्य करते हैं।</p>
+<h3 id="section-5">हास्य उत्पन्न करने वाले चित्त</h3>
+<p>रूप-समुत्थान करने वाले चित्तों में तेरह चित्त ऐसे हैं जो हँसी उत्पन्न कर सकते हैं—कुशल के चार, अकुशल के चार और क्रिया के पाँच। पुथुज्जन आठ कुशल-अकुशल चित्तों से हँसते हैं। शैक्ष्य व्यक्ति दृष्टि-संयुक्त चित्तों को छोड़कर शेष कुशल-अकुशल चित्तों से हँसते हैं। अशैक्ष्य पाँच क्रिया-चित्तों से हँसते हैं। बुद्ध केवल चार सहेतुक क्रिया-चित्तों से मुस्कराते हैं; अहेतुक चित्त से नहीं।</p>
+<p>बुद्धों की मुस्कान विचार-विमर्श और प्रज्ञा से रहित नहीं होती। वह पूर्वनिवास, अनागतांश और सर्वज्ञता-ज्ञान के अनुगमन में उत्पन्न होती है; इसलिए उसका सम्बन्ध ज्ञान से बना रहता है। अट्ठकथा कहती है कि उन ज्ञानों की अभ्यास-परिपक्वता पर यह हास्यजनक चित्त उत्पन्न होता है। अतः बुद्धों में मुस्कान की उत्पत्ति को रोकने का कोई उचित कारण नहीं है।</p>
+<h3 id="section-6">ऋतु, कर्म और आहार से उत्पन्न रूप</h3>
+<p>जब तेजोधातु स्थिति-क्षण को प्राप्त होती है और पश्चाजात आदि पच्चयों का सहारा मिल जाता है, तब ऋतु और ओजा बलवान होकर रूपों को टिकाते हैं। हृदय-वस्तु और इन्द्रियरूप सहित नौ रूप केवल कर्म से उत्पन्न होते हैं, क्योंकि जो उत्पन्न हुआ, उत्पन्न हो रहा है या उत्पन्न होगा—इन सबको कर्मज कहा जाता है।</p>
+<p>लघुता, मृदुता और कर्मण्यता कर्मज नहीं हैं; वे वर्तमान ऋतु, चित्त और आहार के पच्चय से उत्पन्न होती हैं। यदि वे कर्मज होतीं, तो हर समय उपस्थित रहनी पड़तीं। नौ रूप केवल कर्मज हैं और चार कारणों में से कर्म से उत्पन्न होने वाले नौ अन्य रूपों सहित कर्मज रूप अठारह होते हैं। पाँच विकाररूप, शब्द, अविनिभोगरूप और आकाश मिलकर चित्तज रूपों के पन्द्रह प्रकार बनते हैं। शब्द, लघुता-मृदुता-कर्मण्यता, अविनिभोगरूप और आकाश—ये तेरह ऋतुज रूप हैं। लघुता-मृदुता-कर्मण्यता, अविनिभोगरूप और आकाश—ये बारह आहारज रूप हैं।</p>
+<h3 id="section-7">लक्षणरूप स्वयं उत्पन्न नहीं होते</h3>
+<p>उत्पन्न हो रहे, परिपक्व हो रहे और भंग हो रहे रूपों के अपने स्वभाव और जन्म आदि लक्षण होते हैं। जन्म, जरा और भंग स्वयं किसी अलग पच्चय से उत्पन्न नहीं होते; वे उन रूपों की अवस्थाएँ बताने वाले लक्षण हैं। यदि जन्म के भी अपना जन्म, जरा और भंग मान लिए जाएँ, तो अनन्त प्रतिगमन होगा। धम्मसंगणी में जहाँ जन्म को किसी कारण से उत्पन्न कहा गया है, वहाँ उसका आशय यह है कि रूप-जनक पच्चय जब अपना कार्य पूरा करते हैं, उसी समय उत्पन्न हो रहे धर्म में जन्म का विकार दिखाई देता है।</p>
+<h2 id="section-8">संक्षिप्त भावार्थ</h2>
+<p>इस अंश में चित्त के उत्पाद, स्थिति और भंग-क्षण का सम्बन्ध, रूप उत्पन्न न करने वाले चित्त, इरियापथ और विज्ञप्ति, बुद्धों तथा अन्य प्राणियों की हँसी के चित्त, और कर्म-चित्त-ऋतु-आहार से उत्पन्न रूपों का वर्गीकरण समझाया गया है। अन्त में स्पष्ट किया गया है कि जन्म, जरा और भंग अलग से उत्पन्न पदार्थ नहीं, बल्कि उत्पन्न रूपों की अवस्थाओं के लक्षण हैं।</p>
+<h2 id="section-9">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>रूप-समुत्थान:</strong> किसी कारण-पच्चय से रूप का उत्पन्न होना।</li>
+<li><strong>इरियापथ:</strong> शरीर की गतिशील अवस्था को बनाए रखने वाला रूप-प्रवाह।</li>
+<li><strong>विज्ञप्ति:</strong> शरीर या वाणी के माध्यम से अभिप्राय का संकेत।</li>
+<li><strong>लक्षणरूप:</strong> जन्म, जरा और भंग जैसे रूप-धर्मों की अवस्थाएँ बताने वाले लक्षण।</li>
+</ul>
+<h2 id="section-10">दार्शनिक टिप्पणी</h2>
+<p>यहाँ “चित्त रूप उत्पन्न करता है” का अर्थ स्थूल शरीर को एक क्षण में बनाना नहीं है। अभिधम्म का आशय यह है कि विशेष चित्त-क्षण अपने अनुकूल रूप-कलाप के लिए जनक-पच्चय बनते हैं। इसी कारण उत्पाद-क्षण, स्थिति और भंग के बीच सूक्ष्म कार्य-भेद रखा गया है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammatthasangaho</code>, <code>[1500,1530)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammatthasangaho#p1500<br />
+स्रोत-पैकेट SHA-256: <code>596d724d820541ce84bfaf272af3e3930aef44cf21211af2aa3d626ca8f586ba</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="714-rupa-vibhaga-sampatti-samutthana.html"><small>← पिछला पाठ</small><span>रूप-विभाग का विस्तार और रूप-समुत्थान</span></a><a class="up" href="index.html">अभिधम्मत्थसंगहो की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
