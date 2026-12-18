@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammatthasangaho" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>समुच्चय-परिच्छेद: अकुशल और मिश्र धर्मों का संग्रह · समुच्चय-परिच्छेद: अकुशल और मिश्र धर्मों का संग्रह</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">समुच्चय-परिच्छेद: अकुशल और मिश्र धर्मों का संग्रह</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>समुच्चय-परिच्छेद: अकुशल और मिश्र धर्मों का संग्रह</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-717-samuccaya-akusala-missaka.html">संबंधित मूल पाली</a><a href="documents/717-samuccaya-akusala-missaka.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">7. समुच्चय-परिच्छेद</a></li><li class="toc-h3"><a href="#section-3">अकुशल-संग्रह</a></li><li class="toc-h3"><a href="#section-4">मिश्र-संग्रह</a></li><li class="toc-h3"><a href="#section-5">इन्द्रिय-संग्रह की भूमिका</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-8">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammatthasangaho#p1560"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p1560"></span></p>
+<h2 id="roman-section-1">7. Samuccayaparicchedavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1561"></span>
+<strong>Salakkhaṇā</strong> cintanādisalakkhaṇā cittacetasikanipphannarūpanibbānavasena dvāsattatipabhedā <strong>vatthudhammā</strong> sabhāvadhammā vuttā, idāni tesaṃ <strong>yathāyogaṃ</strong> sabhāvadhammānaṃ ekekasamuccayavasena yogānurūpato akusalasaṅgahādibhedaṃ <strong>samuccayaṃ</strong> rāsiṃ pavakkhāmīti yojanā.</p>
+<p><span class="unit-anchor" id="roman-p1562"></span>
+Akusalānameva  sabhāgadhammavasena saṅgaho <strong>akusalasaṅgaho</strong>. Kusalādivasena missakānaṃ saṅgaho <strong>missakasaṅgaho,</strong> saccābhisambodhisaṅkhātassa ariyamaggassa pakkhe bhavānaṃ bodhipakkhiyānaṃ dhammānaṃ satipaṭṭhānādibhedānaṃ sabhāgavatthuvasena saṅgaho <strong>bodhipakkhiyasaṅgaho</strong>. Khandhādivasena sabbesaṃ saṅgaho <strong>sabbasaṅgaho</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1563"></span></p>
+<h2 id="roman-section-2">Akusalasaṅgahavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1564"></span>
+Pubbakoṭiyā  apaññāyanato cirapārivāsiyaṭṭhena, vaṇato vā vissandamānayūsā viya cakkhādito visayesu vissandanato <strong>āsavā</strong>. Atha vā bhavato ābhavaggaṃ dhammato āgotrabhuṃ savanti pavattantīti <strong>āsavā</strong>. Avadhiattho cettha <strong>ā</strong>-kāro, avadhi ca mariyādābhividhivasena duvidho. Tattha ‘‘āpāṭaliputtaṃ vuṭṭho devo’’tyādīsu viya kiriyaṃ bahi katvā pavatto <strong>mariyādo</strong>. ‘‘Ābhavaggaṃ saddo abbhuggato’’tyādīsu viya kiriyaṃ byāpetvā pavatto <strong>abhividhi</strong>. Idha pana abhividhimhi daṭṭhabbo. Tathā hete nibbattiṭṭhānabhūte ca bhavagge, gotrabhumhi ca ārammaṇabhūte pavattanti. Vijjamānesu ca aññesu ābhavaggaṃ, āgotrabhuñca savantesu mānādīsu attattaniyaggahaṇavasena abhibyāpanato madakaraṇaṭṭhena āsavasadisatāya ca eteyeva āsavabhāvena niruḷhāti daṭṭhabbaṃ. Kāmoyeva āsavo <strong>kāmāsavo,</strong> kāmarāgo. Rūpārūpabhavesu chandarāgo <strong>bhavāsavo</strong>. Jhānanikantisassatadiṭṭhisahagato ca rāgo ettheva saṅgayhati. Tattha paṭhamo upapattibhavesu rāgo, dutiyo kammabhave, tatiyo bhavadiṭṭhisahagato. Dvāsaṭṭhividhā diṭṭhi <strong>diṭṭhāsavo</strong>. Dukkhādīsu catūsu saccesu, pubbante, aparante, pubbāparante, paṭiccasamuppādesu cāti aṭṭhasu ṭhānesu aññāṇaṃ <strong>avijjāsavo</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1565"></span>
+Ottharitvā haraṇato, ohananato vā heṭṭhā katvā hananato osīdāpanato ‘‘ogho’’ti vuccati jalappavāho, ete ca satte ottharitvā hanantā vaṭṭasmiṃ satte osīdāpentā viya hontīti oghasadisatāya <strong>oghā</strong>, āsavāyeva panettha yathāvuttaṭṭhena ‘‘oghā’’ti ca vuccanti.</p>
+<p><span class="unit-anchor" id="roman-p1566"></span>
+Vaṭṭasmiṃ, bhavayantake vā satte kammavipākena bhavantarādīhi, dukkhena vā satte yojentīti <strong>yogā,</strong> heṭṭhā vuttadhammāva.</p>
+<p><span class="unit-anchor" id="roman-p1567"></span>
+Nāmakāyena  rūpakāyaṃ, paccuppannakāyena vā anāgatakāyaṃ ganthenti duppamuñcaṃ veṭhentīti <strong>kāyaganthā</strong>. Gosīlādinā sīlena, vatena, tadubhayena ca suddhīti evaṃ parato asabhāvato āmasanaṃ <strong>parāmāso</strong>. ‘‘Idameva saccaṃ, moghamañña’’nti abhinivisanaṃ daḷhaggāho <strong>idaṃ saccābhiniveso</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1568"></span>
+Maṇḍūkaṃ pannago viya bhusaṃ daḷhaṃ ārammaṇaṃ ādiyantīti upādānāni. Kāmoyeva upādānaṃ, kāme upādiyatīti vā <strong>kāmupādānaṃ</strong>. ‘‘Iminā me sīlavatādinā saṃsārasuddhī’’ti evaṃ sīlavatādīnaṃ gahaṇaṃ <strong>sīlabbatupādānaṃ</strong>. Vadanti etenāti vādo, khandhehi byatirittābyatirittavasena vīsati parikappitassa attano vādo attavādo. Soyeva upādānanti <strong>attavādupādānaṃ</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1569"></span>
+Jhānādivasena uppajjanakakusalacittaṃ nisedhenti tathā tassa uppajjituṃ na dentīti <strong>nīvaraṇāni,</strong> paññācakkhuno vā āvaraṇaṭṭhena <strong>nīvaraṇā</strong>. Pañcasu kāmaguṇesu adhimattarāgasaṅkhāto kāmoyeva chandanaṭṭhena chando cāti kāmacchando. Soyeva nīvaraṇanti <strong>kāmacchandanīvaraṇaṃ</strong>. Byāpajjati vinassati etena cittanti byāpādo, ‘‘anatthaṃ me acarī’’tyādinayappavattanavavidhaāghātavatthupadaṭṭhānatāya navavidho, aṭṭhānakopena saha dasavidho vā doso, soyeva  nīvaraṇanti <strong>byāpādanīvaraṇaṃ</strong>. Thinamiddhameva nīvaraṇaṃ <strong>thinamiddhanīvaraṇaṃ</strong>. Tathā <strong>uddhaccakukkuccanīvaraṇaṃ</strong>. Kasmā panete bhinnadhammā dve dve ekanīvaraṇabhāvena vuttāti? Kiccāhārapaṭipakkhānaṃ samānabhāvato. Thinamiddhānañhi cittuppādassa layāpādanakiccaṃ samānaṃ, uddhaccakukkuccānaṃ avūpasantabhāvakāraṇaṃ. Tathā purimānaṃ dvinnaṃ tandīvijambhitā āhāro, hetūtyattho, pacchimānaṃ ñātibyasanādivitakkanaṃ. Purimānañca dvinnaṃ vīriyaṃ paṭipakkhabhūtaṃ, pacchimānaṃ samathoti, tenāhu porāṇā –</p>
+<p><span class="unit-anchor" id="roman-p1570"></span></p>
+<blockquote>
+<p>‘‘Kiccāhāravipakkhānaṃ, ekattā ekamettha hi;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1571"></span></p>
+<blockquote>
+<p>Katamuddhaccakukkuccaṃ, thinamiddhañca tādinā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1572"></span></p>
+<blockquote>
+<p>‘‘Līnatāsantatā kiccaṃ, tandī ñātivitakkanaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1573"></span></p>
+<blockquote>
+<p>Hetu vīriyasamathā, ime tesaṃ virodhino’’ti.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1574"></span>
+Appahīnaṭṭhena  anu anu santāne sentīti <strong>anusayā,</strong> anurūpaṃ kāraṇaṃ labhitvā uppajjantītyattho. Appahīnā hi kilesā kāraṇalābhe sati upajjanārahā santāne anu anu sayitā viya hontīti tadavatthā ‘‘anusayā’’ti vuccanti. Te pana nippariyāyato anāgatā kilesā, atītapaccuppannāpi taṃsabhāvattā tathā vuccanti. Na hi kālabhedena dhammānaṃ sabhāvabhedo atthi, yadi appahīnaṭṭhena anusayā, nanu sabbepi kilesā appahīnā anusayā bhaveyyunti? Na mayaṃ appahīnatāmattena ‘‘anusayā’’ti vadāma, atha kho appahīnaṭṭhena thāmagatā kilesā anusayāti. <strong>Thāmagamanañca</strong> anaññasādhāraṇo kāmarāgādīnameva āveṇiko sabhāvoti alaṃ vivādena. Kāmarāgoyeva anusayo <strong>kāmarāgānusayo</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1575"></span>
+Saṃyojenti bandhantīti <strong>saṃyojanāni</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1576"></span>
+Cittaṃ  kilissati upatappati, bādhīyati vā etehīti <strong>kilesā</strong>.</p>
+<p><span class="unit-anchor" id="roman-p1577"></span>
+<strong>Kāmabhavanāmenā</strong>ti kāmabhavasaṅkhātānaṃ ārammaṇānaṃ nāmena. <strong>Tathāpavatta</strong>nti sīlabbatādīnaṃ parato āmasanādivasena pavattaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1578"></span>
+Āsavā ca oghā ca yogā ca ganthā ca <strong>vatthuto</strong> dhammato vuttanayena tayo. <strong>Tathā upādānā</strong> duve vuttā taṇhādiṭṭhivasena. <strong>Nīvaraṇā aṭṭha siyuṃ</strong> thinamiddhauddhaccakukkuccānaṃ visuṃ gahaṇato. <strong>Anusayā chaḷeva honti</strong> kāmarāgabhavarāgānusayānaṃ taṇhāsabhāvena ekato gahitattā. <strong>Nava saṃyojanā matā</strong> ubhayattha vuttānaṃ taṇhāsabhāvānaṃ, diṭṭhisabhāvānañca ekekaṃ saṅgahitattā. Kilesā pana suttantavasena, abhidhammavasenapi dasa. <strong>Iti</strong> evaṃ <strong>pāpānaṃ</strong> akusalānaṃ saṅgaho navadhā vutto. Ettha ca –</p>
+<p><span class="unit-anchor" id="roman-p1579"></span></p>
+<blockquote>
+<p>Navāṭṭhasaṅgahā lobha-diṭṭhiyo sattasaṅgahā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1580"></span></p>
+<blockquote>
+<p>Avijjā paṭigho pañca-saṅgaho catusaṅgahā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1581"></span></p>
+<blockquote>
+<p>Kaṅkhā tisaṅgahā mānuddhaccā thinaṃ dvisaṅgahaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1582"></span></p>
+<blockquote>
+<p>Kukkuccamiddhāhirikā-nottappissā  nigūhanā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1583"></span></p>
+<blockquote>
+<p>Ekasaṅgahitā pāpā, iccevaṃ navasaṅgahā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1584"></span>
+Akusalasaṅgahavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p1585"></span></p>
+<h2 id="roman-section-3">Missakasaṅgahavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1586"></span>
+Hetūsu vattabbaṃ heṭṭhā vuttameva.</p>
+<p><span class="unit-anchor" id="roman-p1587"></span>
+Ārammaṇaṃ upagantvā cintanasaṅkhātena upanijjhāyanaṭṭhena yathārahaṃ paccanīkadhammajhāpanaṭṭhena ca jhānāni ca tāni aṅgāni ca samuditānaṃ  avayavabhāvena aṅgīyanti ñāyantīti <strong>jhānaṅgāni</strong>. Avayavavinimuttassa ca samudāyassa abhāvepi senaṅgarathaṅgādayo viya visuṃ visuṃ aṅgabhāvena vuccanti ekato hutvā jhānabhāvena. Domanassañcettha akusalajhānaṅgaṃ, sesāni kusalākusalābyākatajhānaṅgāni.</p>
+<p><span class="unit-anchor" id="roman-p1588"></span>
+Sugatiduggatīnaṃ, nibbānassa ca abhimukhaṃ pāpanato maggā, tesaṃ pathabhūtāni aṅgāni, maggassa vā aṭṭhaṅgikassa aṅgāni <strong>maggaṅgāni</strong>. Sammā aviparītato passatīti <strong>sammādiṭṭhi</strong>. Sā pana ‘‘atthi dinna’’ntyādivasena dasavidhā, pariññādikiccavasena catubbidhā vā. Sammā saṅkappenti etenāti <strong>sammāsaṅkappo</strong>. So nekkhammasaṅkappaabyāpādasaṅkappaavihiṃsāsaṅkappavasena tividho. Sammāvācādayo heṭṭhā vibhāvitāva. Sammā vāyamanti etenāti <strong>sammāvāyāmo</strong>. Sammā saranti etāyāti <strong>sammāsati</strong>. Imesaṃ pana bhedaṃ upari vakkhati. Sammā sāmañca ādhīyati etena cittanti <strong>sammāsamādhi,</strong> paṭhamajjhānādivasena pañcavidhā ekaggatā. Micchādiṭṭhiādayo duggatimaggattā maggaṅgāni.</p>
+<p><span class="unit-anchor" id="roman-p1589"></span>
+Dassanādīsu cakkhuviññāṇādīhi, yebhuyyena taṃsahitasantānappavattiyaṃ liṅgādīhi, jīvane jīvantehi kammajarūpasampayuttadhammehi, manane jānane sampayuttadhammehi, sukhitādibhāve sukhitādīhi  sahajātehi, saddahanādīsu saddahanādivasappavattehi teheva, ‘‘anaññātaṃ ñassāmī’’ti pavattiyaṃ tathāpavattehi sahajātehi, ājānane aññabhāvibhāve ca ājānanādivasappavattehi sahajātehi attānaṃ anuvattāpentā dhammā issaraṭṭhena indriyāni nāmāti āha <strong>‘‘cakkhundriya’’</strong>ntyādi. <strong>Aṭṭhakathāyaṃ</strong> (vibha. aṭṭha. 219; visuddhi. 2.525) pana aparepi indaliṅgaṭṭhādayo indriyaṭṭhā vuttā. <strong>Jīvitindriya</strong>nti rūpārūpavasena duvidhaṃ jīvitindriyaṃ. ‘‘Anamatagge saṃsāre anaññātaṃ  amataṃ padaṃ, catusaccadhammameva vā ñassāmī’’ti evamajjhāsayena paṭipannassa indriyaṃ <strong>anaññātaññassāmītindriyaṃ</strong>. Ājānāti paṭhamamaggena diṭṭhamariyādaṃ anatikkamitvā jānāti indriyañcāti <strong>aññindriyaṃ</strong>. Aññātāvino cattāri saccāni paṭivijjhitvā ṭhitassa arahato indriyaṃ <strong>aññātāvindriyaṃ</strong>. Dhammasarūpavibhāvanatthañcettha paññindriyaggahaṇaṃ, puggalajjhāsayakiccavisesavibhāvanatthaṃ anaññātaññassāmītindriyādīnaṃ gahaṇaṃ.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p1560"></span></p>
+<h2 id="deva-section-1">7. समुच्चयपरिच्छेदवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1561"></span>
+<strong>सलक्खणा</strong> चिन्तनादिसलक्खणा चित्तचेतसिकनिप्फन्नरूपनिब्बानवसेन द्वासत्ततिपभेदा <strong>वत्थुधम्मा</strong> सभावधम्मा वुत्ता, इदानि तेसं <strong>यथायोगं</strong> सभावधम्मानं एकेकसमुच्चयवसेन योगानुरूपतो अकुसलसङ्गहादिभेदं <strong>समुच्चयं</strong> रासिं पवक्खामीति योजना.</p>
+<p><span class="unit-anchor" id="deva-p1562"></span>
+अकुसलानमेव  सभागधम्मवसेन सङ्गहो <strong>अकुसलसङ्गहो</strong>. कुसलादिवसेन मिस्सकानं सङ्गहो <strong>मिस्सकसङ्गहो,</strong> सच्चाभिसम्बोधिसङ्खातस्स अरियमग्गस्स पक्खे भवानं बोधिपक्खियानं धम्मानं सतिपट्ठानादिभेदानं सभागवत्थुवसेन सङ्गहो <strong>बोधिपक्खियसङ्गहो</strong>. खन्धादिवसेन सब्बेसं सङ्गहो <strong>सब्बसङ्गहो</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1563"></span></p>
+<h2 id="deva-section-2">अकुसलसङ्गहवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1564"></span>
+पुब्बकोटिया  अपञ्ञायनतो चिरपारिवासियट्ठेन, वणतो वा विस्सन्दमानयूसा विय चक्खादितो विसयेसु विस्सन्दनतो <strong>आसवा</strong>. अथ वा भवतो आभवग्गं धम्मतो आगोत्रभुं सवन्ति पवत्तन्तीति <strong>आसवा</strong>. अवधिअत्थो चेत्थ <strong>आ</strong>-कारो, अवधि च मरियादाभिविधिवसेन दुविधो. तत्थ ‘‘आपाटलिपुत्तं वुट्ठो देवो’’त्यादीसु विय किरियं बहि कत्वा पवत्तो <strong>मरियादो</strong>. ‘‘आभवग्गं सद्दो अब्भुग्गतो’’त्यादीसु विय किरियं ब्यापेत्वा पवत्तो <strong>अभिविधि</strong>. इध पन अभिविधिम्हि दट्ठब्बो. तथा हेते निब्बत्तिट्ठानभूते च भवग्गे, गोत्रभुम्हि च आरम्मणभूते पवत्तन्ति. विज्जमानेसु च अञ्ञेसु आभवग्गं, आगोत्रभुञ्च सवन्तेसु मानादीसु अत्तत्तनियग्गहणवसेन अभिब्यापनतो मदकरणट्ठेन आसवसदिसताय च एतेयेव आसवभावेन निरुळ्हाति दट्ठब्बं. कामोयेव आसवो <strong>कामासवो,</strong> कामरागो. रूपारूपभवेसु छन्दरागो <strong>भवासवो</strong>. झाननिकन्तिसस्सतदिट्ठिसहगतो च रागो एत्थेव सङ्गय्हति. तत्थ पठमो उपपत्तिभवेसु रागो, दुतियो कम्मभवे, ततियो भवदिट्ठिसहगतो. द्वासट्ठिविधा दिट्ठि <strong>दिट्ठासवो</strong>. दुक्खादीसु चतूसु सच्चेसु, पुब्बन्ते, अपरन्ते, पुब्बापरन्ते, पटिच्चसमुप्पादेसु चाति अट्ठसु ठानेसु अञ्ञाणं <strong>अविज्जासवो</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1565"></span>
+ओत्थरित्वा हरणतो, ओहननतो वा हेट्ठा कत्वा हननतो ओसीदापनतो ‘‘ओघो’’ति वुच्चति जलप्पवाहो, एते च सत्ते ओत्थरित्वा हनन्ता वट्टस्मिं सत्ते ओसीदापेन्ता विय होन्तीति ओघसदिसताय <strong>ओघा</strong>, आसवायेव पनेत्थ यथावुत्तट्ठेन ‘‘ओघा’’ति च वुच्चन्ति.</p>
+<p><span class="unit-anchor" id="deva-p1566"></span>
+वट्टस्मिं, भवयन्तके वा सत्ते कम्मविपाकेन भवन्तरादीहि, दुक्खेन वा सत्ते योजेन्तीति <strong>योगा,</strong> हेट्ठा वुत्तधम्माव.</p>
+<p><span class="unit-anchor" id="deva-p1567"></span>
+नामकायेन  रूपकायं, पच्चुप्पन्नकायेन वा अनागतकायं गन्थेन्ति दुप्पमुञ्चं वेठेन्तीति <strong>कायगन्था</strong>. गोसीलादिना सीलेन, वतेन, तदुभयेन च सुद्धीति एवं परतो असभावतो आमसनं <strong>परामासो</strong>. ‘‘इदमेव सच्चं, मोघमञ्ञ’’न्ति अभिनिविसनं दळ्हग्गाहो <strong>इदं सच्चाभिनिवेसो</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1568"></span>
+मण्डूकं पन्नगो विय भुसं दळ्हं आरम्मणं आदियन्तीति उपादानानि. कामोयेव उपादानं, कामे उपादियतीति वा <strong>कामुपादानं</strong>. ‘‘इमिना मे सीलवतादिना संसारसुद्धी’’ति एवं सीलवतादीनं गहणं <strong>सीलब्बतुपादानं</strong>. वदन्ति एतेनाति वादो, खन्धेहि ब्यतिरित्ताब्यतिरित्तवसेन वीसति परिकप्पितस्स अत्तनो वादो अत्तवादो. सोयेव उपादानन्ति <strong>अत्तवादुपादानं</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1569"></span>
+झानादिवसेन उप्पज्जनककुसलचित्तं निसेधेन्ति तथा तस्स उप्पज्जितुं न देन्तीति <strong>नीवरणानि,</strong> पञ्ञाचक्खुनो वा आवरणट्ठेन <strong>नीवरणा</strong>. पञ्चसु कामगुणेसु अधिमत्तरागसङ्खातो कामोयेव छन्दनट्ठेन छन्दो चाति कामच्छन्दो. सोयेव नीवरणन्ति <strong>कामच्छन्दनीवरणं</strong>. ब्यापज्जति विनस्सति एतेन चित्तन्ति ब्यापादो, ‘‘अनत्थं मे अचरी’’त्यादिनयप्पवत्तनवविधआघातवत्थुपदट्ठानताय नवविधो, अट्ठानकोपेन सह दसविधो वा दोसो, सोयेव  नीवरणन्ति <strong>ब्यापादनीवरणं</strong>. थिनमिद्धमेव नीवरणं <strong>थिनमिद्धनीवरणं</strong>. तथा <strong>उद्धच्चकुक्कुच्चनीवरणं</strong>. कस्मा पनेते भिन्नधम्मा द्वे द्वे एकनीवरणभावेन वुत्ताति? किच्चाहारपटिपक्खानं समानभावतो. थिनमिद्धानञ्हि चित्तुप्पादस्स लयापादनकिच्चं समानं, उद्धच्चकुक्कुच्चानं अवूपसन्तभावकारणं. तथा पुरिमानं द्विन्नं तन्दीविजम्भिता आहारो, हेतूत्यत्थो, पच्छिमानं ञातिब्यसनादिवितक्कनं. पुरिमानञ्च द्विन्नं वीरियं पटिपक्खभूतं, पच्छिमानं समथोति, तेनाहु पोराणा –</p>
+<p><span class="unit-anchor" id="deva-p1570"></span></p>
+<blockquote>
+<p>‘‘किच्चाहारविपक्खानं, एकत्ता एकमेत्थ हि;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1571"></span></p>
+<blockquote>
+<p>कतमुद्धच्चकुक्कुच्चं, थिनमिद्धञ्च तादिना.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1572"></span></p>
+<blockquote>
+<p>‘‘लीनतासन्तता किच्चं, तन्दी ञातिवितक्कनं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1573"></span></p>
+<blockquote>
+<p>हेतु वीरियसमथा, इमे तेसं विरोधिनो’’ति.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1574"></span>
+अप्पहीनट्ठेन  अनु अनु सन्ताने सेन्तीति <strong>अनुसया,</strong> अनुरूपं कारणं लभित्वा उप्पज्जन्तीत्यत्थो. अप्पहीना हि किलेसा कारणलाभे सति उपज्जनारहा सन्ताने अनु अनु सयिता विय होन्तीति तदवत्था ‘‘अनुसया’’ति वुच्चन्ति. ते पन निप्परियायतो अनागता किलेसा, अतीतपच्चुप्पन्नापि तंसभावत्ता तथा वुच्चन्ति. न हि कालभेदेन धम्मानं सभावभेदो अत्थि, यदि अप्पहीनट्ठेन अनुसया, ननु सब्बेपि किलेसा अप्पहीना अनुसया भवेय्युन्ति? न मयं अप्पहीनतामत्तेन ‘‘अनुसया’’ति वदाम, अथ खो अप्पहीनट्ठेन थामगता किलेसा अनुसयाति. <strong>थामगमनञ्च</strong> अनञ्ञसाधारणो कामरागादीनमेव आवेणिको सभावोति अलं विवादेन. कामरागोयेव अनुसयो <strong>कामरागानुसयो</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1575"></span>
+संयोजेन्ति बन्धन्तीति <strong>संयोजनानि</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1576"></span>
+चित्तं  किलिस्सति उपतप्पति, बाधीयति वा एतेहीति <strong>किलेसा</strong>.</p>
+<p><span class="unit-anchor" id="deva-p1577"></span>
+<strong>कामभवनामेना</strong>ति कामभवसङ्खातानं आरम्मणानं नामेन. <strong>तथापवत्त</strong>न्ति सीलब्बतादीनं परतो आमसनादिवसेन पवत्तं.</p>
+<p><span class="unit-anchor" id="deva-p1578"></span>
+आसवा च ओघा च योगा च गन्था च <strong>वत्थुतो</strong> धम्मतो वुत्तनयेन तयो. <strong>तथा उपादाना</strong> दुवे वुत्ता तण्हादिट्ठिवसेन. <strong>नीवरणा अट्ठ सियुं</strong> थिनमिद्धउद्धच्चकुक्कुच्चानं विसुं गहणतो. <strong>अनुसया छळेव होन्ति</strong> कामरागभवरागानुसयानं तण्हासभावेन एकतो गहितत्ता. <strong>नव संयोजना मता</strong> उभयत्थ वुत्तानं तण्हासभावानं, दिट्ठिसभावानञ्च एकेकं सङ्गहितत्ता. किलेसा पन सुत्तन्तवसेन, अभिधम्मवसेनपि दस. <strong>इति</strong> एवं <strong>पापानं</strong> अकुसलानं सङ्गहो नवधा वुत्तो. एत्थ च –</p>
+<p><span class="unit-anchor" id="deva-p1579"></span></p>
+<blockquote>
+<p>नवाट्ठसङ्गहा लोभ-दिट्ठियो सत्तसङ्गहा;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1580"></span></p>
+<blockquote>
+<p>अविज्जा पटिघो पञ्च-सङ्गहो चतुसङ्गहा;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1581"></span></p>
+<blockquote>
+<p>कङ्खा तिसङ्गहा मानुद्धच्चा थिनं द्विसङ्गहं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1582"></span></p>
+<blockquote>
+<p>कुक्कुच्चमिद्धाहिरिका-नोत्तप्पिस्सा  निगूहना;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1583"></span></p>
+<blockquote>
+<p>एकसङ्गहिता पापा, इच्चेवं नवसङ्गहा.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1584"></span>
+अकुसलसङ्गहवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1585"></span></p>
+<h2 id="deva-section-3">मिस्सकसङ्गहवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1586"></span>
+हेतूसु वत्तब्बं हेट्ठा वुत्तमेव.</p>
+<p><span class="unit-anchor" id="deva-p1587"></span>
+आरम्मणं उपगन्त्वा चिन्तनसङ्खातेन उपनिज्झायनट्ठेन यथारहं पच्चनीकधम्मझापनट्ठेन च झानानि च तानि अङ्गानि च समुदितानं  अवयवभावेन अङ्गीयन्ति ञायन्तीति <strong>झानङ्गानि</strong>. अवयवविनिमुत्तस्स च समुदायस्स अभावेपि सेनङ्गरथङ्गादयो विय विसुं विसुं अङ्गभावेन वुच्चन्ति एकतो हुत्वा झानभावेन. दोमनस्सञ्चेत्थ अकुसलझानङ्गं, सेसानि कुसलाकुसलाब्याकतझानङ्गानि.</p>
+<p><span class="unit-anchor" id="deva-p1588"></span>
+सुगतिदुग्गतीनं, निब्बानस्स च अभिमुखं पापनतो मग्गा, तेसं पथभूतानि अङ्गानि, मग्गस्स वा अट्ठङ्गिकस्स अङ्गानि <strong>मग्गङ्गानि</strong>. सम्मा अविपरीततो पस्सतीति <strong>सम्मादिट्ठि</strong>. सा पन ‘‘अत्थि दिन्न’’न्त्यादिवसेन दसविधा, परिञ्ञादिकिच्चवसेन चतुब्बिधा वा. सम्मा सङ्कप्पेन्ति एतेनाति <strong>सम्मासङ्कप्पो</strong>. सो नेक्खम्मसङ्कप्पअब्यापादसङ्कप्पअविहिंसासङ्कप्पवसेन तिविधो. सम्मावाचादयो हेट्ठा विभाविताव. सम्मा वायमन्ति एतेनाति <strong>सम्मावायामो</strong>. सम्मा सरन्ति एतायाति <strong>सम्मासति</strong>. इमेसं पन भेदं उपरि वक्खति. सम्मा सामञ्च आधीयति एतेन चित्तन्ति <strong>सम्मासमाधि,</strong> पठमज्झानादिवसेन पञ्चविधा एकग्गता. मिच्छादिट्ठिआदयो दुग्गतिमग्गत्ता मग्गङ्गानि.</p>
+<p><span class="unit-anchor" id="deva-p1589"></span>
+दस्सनादीसु चक्खुविञ्ञाणादीहि, येभुय्येन तंसहितसन्तानप्पवत्तियं लिङ्गादीहि, जीवने जीवन्तेहि कम्मजरूपसम्पयुत्तधम्मेहि, मनने जानने सम्पयुत्तधम्मेहि, सुखितादिभावे सुखितादीहि  सहजातेहि, सद्दहनादीसु सद्दहनादिवसप्पवत्तेहि तेहेव, ‘‘अनञ्ञातं ञस्सामी’’ति पवत्तियं तथापवत्तेहि सहजातेहि, आजानने अञ्ञभाविभावे च आजाननादिवसप्पवत्तेहि सहजातेहि अत्तानं अनुवत्तापेन्ता धम्मा इस्सरट्ठेन इन्द्रियानि नामाति आह <strong>‘‘चक्खुन्द्रिय’’</strong>न्त्यादि. <strong>अट्ठकथायं</strong> (विभ. अट्ठ. 219; विसुद्धि. 2.525) पन अपरेपि इन्दलिङ्गट्ठादयो इन्द्रियट्ठा वुत्ता. <strong>जीवितिन्द्रिय</strong>न्ति रूपारूपवसेन दुविधं जीवितिन्द्रियं. ‘‘अनमतग्गे संसारे अनञ्ञातं  अमतं पदं, चतुसच्चधम्ममेव वा ञस्सामी’’ति एवमज्झासयेन पटिपन्नस्स इन्द्रियं <strong>अनञ्ञातञ्ञस्सामीतिन्द्रियं</strong>. आजानाति पठममग्गेन दिट्ठमरियादं अनतिक्कमित्वा जानाति इन्द्रियञ्चाति <strong>अञ्ञिन्द्रियं</strong>. अञ्ञाताविनो चत्तारि सच्चानि पटिविज्झित्वा ठितस्स अरहतो इन्द्रियं <strong>अञ्ञाताविन्द्रियं</strong>. धम्मसरूपविभावनत्थञ्चेत्थ पञ्ञिन्द्रियग्गहणं, पुग्गलज्झासयकिच्चविसेसविभावनत्थं अनञ्ञातञ्ञस्सामीतिन्द्रियादीनं गहणं.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h2 id="section-2">7. समुच्चय-परिच्छेद</h2>
+<p>अब तक चित्त, चैतसिक, निप्फन्न रूप और निर्वाण को उनके अपने लक्षणों के आधार पर बहत्तर प्रकार के स्वभावधर्मों के रूप में बताया गया। अब उन्हीं धर्मों को उनके पारस्परिक सम्बन्ध के अनुसार अलग-अलग समूहों में रखा जाएगा। जिस प्रकार का योग हो, उसी के अनुसार अकुशल-संग्रह, मिश्र-संग्रह, बोधिपक्षीय-संग्रह और सर्व-संग्रह प्रस्तुत किए जाएँगे। केवल समान स्वभाव वाले अकुशल धर्मों का समूह <strong>अकुशल-संग्रह</strong> है। कुशल, अकुशल और अव्याकृत को मिलाकर किया गया समूह <strong>मिश्र-संग्रह</strong> है। आर्यमार्ग की ओर ले जाने वाले सतिपट्ठान आदि धर्मों का समूह <strong>बोधिपक्षीय-संग्रह</strong> है। स्कन्ध, आयतन आदि के आधार पर सभी धर्मों का समूह <strong>सर्व-संग्रह</strong> कहलाता है।</p>
+<h3 id="section-3">अकुशल-संग्रह</h3>
+<p>जो धर्म अनादि काल से संचित होकर विषयों में रिसते रहते हैं, जैसे घाव से पस बहता है, वे <strong>आसव</strong> हैं। दूसरे अर्थ में वे भव के निम्नतम स्तर से लेकर गोत्रभू तक निरन्तर बहते रहते हैं। यहाँ “आ” सीमा को फैलाकर बताता है। काम-तृष्णा <strong>कामासव</strong>, रूप और अरूप भव की तृष्णा <strong>भवासव</strong>, बासठ प्रकार की मिथ्यादृष्टि <strong>दिट्ठासव</strong>, और चार आर्यसत्यों, पूर्वान्त, अपरान्त, दोनों अन्तों तथा पटिच्चसमुप्पाद के विषय में अज्ञान <strong>अविज्जासव</strong> है। झान में आसक्ति और शाश्वतवादी दृष्टि से जुड़ी तृष्णा भी भवासव में ही आती है।</p>
+<p>जो बाढ़ की तरह प्राणियों को ढककर संसार में डुबो देते हैं, वे <strong>ओघ</strong> हैं। वास्तव में ये वही आसव हैं, पर उनके बहाकर ले जाने और संसार में डुबोने वाले कार्य के कारण उन्हें अलग नाम दिया गया है। जो प्राणियों को कर्म-विपाक, दूसरे भव और दुःख से बाँधते हैं, वे <strong>योग</strong> हैं।</p>
+<p>नाम-काय से रूप-काय को, और वर्तमान शरीर से आने वाले शरीर को कसकर बाँधने वाले धर्म <strong>कायग्रन्थ</strong> हैं। “गो-शील” आदि को अपनाकर “इसी से शुद्धि होगी” मानना, जबकि वह शुद्धि का वास्तविक कारण नहीं, <strong>परामर्श</strong> है। “यही सत्य है, बाकी सब व्यर्थ” कहकर किसी मत में जड़ता से जम जाना <strong>इदं-सच्चाभिनिवेस</strong> है।</p>
+<p>मेंढक को साँप जिस तरह कसकर पकड़ता है, उसी तरह विषय को दृढ़ता से पकड़ने वाले धर्म <strong>उपादान</strong> हैं। काम-विषयों को पकड़ना <strong>कामोपादान</strong> है। “मेरे शील और व्रत से संसार शुद्ध होगा” मानना <strong>शीलव्रत-उपादान</strong> है। स्कन्धों से अलग या अभिन्न आत्मा की कल्पना कर उसके पक्ष में मत बनाना <strong>आत्मवाद-उपादान</strong> है।</p>
+<p>जो धर्म झान आदि से उत्पन्न होने वाले कुशल चित्त को रोकते हैं, अथवा उसे उत्पन्न होने का अवसर नहीं देते, वे <strong>नीवरण</strong> हैं; वे प्रज्ञा-चक्षु को ढकते भी हैं। पाँच कामगुणों के प्रति तीव्र आकर्षण <strong>कामच्छन्द-नीवरण</strong> है। “उसने मेरा अनर्थ किया” जैसे आघात-विषयों पर आधारित द्वेष <strong>व्यापाद-नीवरण</strong> है। चित्त को जड़ता और आलस्य में डालने वाले थीन-मिद्ध को एक नीवरण कहा गया है। चित्त को चंचल और असन्तुष्ट रखने वाले उद्धच्च-कुक्कुच्च को भी एक नीवरण कहा गया है।</p>
+<p>थीन और मिद्ध का कार्य चित्त को नीचे गिराना है; उद्धच्च और कुक्कुच्च का कार्य उसे अशान्त रखना है। पहले युगल का आहार आलस्य और अंगों की जड़ता है, दूसरे का आहार पुराने दोषों और विपत्तियों पर बार-बार विचार करना। पहले का प्रतिपक्ष वीर्य है, दूसरे का शमथ। इसी कार्य, आहार और प्रतिपक्ष की समानता के कारण दो-दो धर्मों को एक-एक नीवरण कहा जाता है।</p>
+<p>जो क्लेश पूरी तरह छोड़े नहीं गए और उपयुक्त कारण मिलने पर प्रवृत्त होने की शक्ति लेकर सन्तान में दबे रहते हैं, वे <strong>अनुशय</strong> हैं। केवल अप्रहीण होना पर्याप्त नहीं; उनमें दृढ़ता और सक्रिय होने की सामर्थ्य भी होनी चाहिए। कामराग का अनुशय <strong>कामरागानुशय</strong> है। जो धर्म प्राणियों को बाँधते हैं, वे <strong>संयोजन</strong> हैं। जिनसे चित्त मलिन, संतप्त और बाधित होता है, वे <strong>क्लेश</strong> हैं।</p>
+<p>कामभव के नाम से कहे गए संग्रह में कामासव आदि को उनके आलम्बन और प्रवृत्ति के अनुसार समझना चाहिए। आसव, ओघ, योग और कायग्रन्थ—वस्तुतः तीन-तीन धर्म-समूह हैं। उपादान दो हैं, क्योंकि उनमें तृष्णा और दृष्टि का भेद लिया जाता है। नीवरण आठ माने जाते हैं, जब थीन-मिद्ध और उद्धच्च-कुक्कुच्च को अलग-अलग गिना जाए। अनुशय छह हैं, क्योंकि कामराग और भवराग़ तृष्णा-स्वभाव होने से एक साथ लिए जाते हैं। संयोजन नौ हैं; तृष्णा-स्वभाव और दृष्टि-स्वभाव के धर्मों को एक-एक करके ग्रहण किया जाता है। सुत्त और अभिधम्म की पद्धति से क्लेश दस माने जाते हैं। इस प्रकार पाप अर्थात् अकुशल धर्मों का संग्रह नौ प्रकार से बताया गया।</p>
+<p>संक्षेप में लोभ-दृष्टि नौ और आठ समूहों में आती हैं; अविज्जा और पटिघ पाँच और चार समूहों में; कङ्खा तीन में; मान, उद्धच्च और थीन दो में; कुक्कुच्च, मिद्ध, अहिरिक, अनोत्तप्प और ईर्ष्या एक-एक समूह में। यही अकुशल-संग्रह का निष्कर्ष है।</p>
+<h3 id="section-4">मिश्र-संग्रह</h3>
+<p>हेतु का विवेचन पहले किया जा चुका है। अब <strong>झानाङ्ग</strong> समझें। किसी आलम्बन पर मन को टिकाकर विचार करने और विरोधी धर्मों को जला देने के कारण झान कहलाने वाले धर्म, झान के अवयव होने से झानाङ्ग हैं। जैसे सेना या रथ के अलग-अलग अंग मिलकर समग्र व्यवस्था बनाते हैं, वैसे ही समग्र झान से अलग कोई स्वतंत्र पदार्थ न होते हुए भी उसके अवयवों को पृथक नाम दिया जाता है। दोमनस अकुशल झानाङ्ग है; शेष झानाङ्ग कुशल, अकुशल और अव्याकृत—तीनों में पाए जाते हैं।</p>
+<p>जो धर्म प्राणियों को सुगति, दुर्गति या निर्वाण की ओर ले जाने वाले मार्ग के अंग हैं, वे <strong>मार्गाङ्ग</strong> हैं। अष्टाङ्गिक मार्ग में सम्मादिट्ठि वस्तुओं को ठीक और विपरीतता से रहित देखना है। सम्मासंकप्प वह संकल्प है जिसके द्वारा मन ठीक दिशा में लगाया जाता है; इसके नेक्कम्म, अव्यापाद और अविहिंसा—तीन प्रकार हैं। सम्मावाचा आदि का विवेचन पहले हो चुका है। सम्मावायाम वह प्रयास है जिससे साधक सही दिशा में प्रयत्न करता है; सम्मासति वह स्मृति है जो ठीक प्रकार से धारण करती है। सम्मासमाधि वह एकाग्रता है जिससे चित्त ठीक प्रकार स्थिर होता है; झान के भेद से उसकी पाँच अवस्थाएँ कही जाती हैं। मिथ्यादृष्टि आदि दुर्गति की ओर ले जाने वाले होने पर भी अपने विपरीत मार्ग के अंग कहलाते हैं।</p>
+<h3 id="section-5">इन्द्रिय-संग्रह की भूमिका</h3>
+<p>जो धर्म चक्षु-विज्ञान आदि में देखने के कार्य को, लिङ्ग आदि में शरीर की विशेष पहचान को, जीवन में कर्मज रूपों को, जानने में सहजात धर्मों को और सुख-दुःख आदि अवस्थाओं में उनके सहजात धर्मों को अपने अधीन चलाते हैं, वे <strong>इन्द्रिय</strong> कहलाते हैं। चक्षु, श्रोत्र, घ्राण, जिह्वा और काय-इन्द्रिय आदि इसी अधिपत्य के कारण इन्द्रिय हैं। जीवन-इन्द्रिय रूप और अरूप—दो प्रकार की है।</p>
+<p>“अनादि संसार में अज्ञात अमृत-पद या चार आर्यसत्य को जानूँगा” इस अभिप्राय से प्रवृत्त साधक की इन्द्रिय <strong>अनञ्ञातञ्ञस्सामीतीन्द्रिय</strong> है। प्रथम मार्ग से दिखाई देने वाली सीमा को पार किए बिना जानने वाली इन्द्रिय <strong>अञ्ञिन्द्रिय</strong> है। चार सत्यों को भेदकर स्थित अरहन्त की इन्द्रिय <strong>अञ्ञाताविन्द्रिय</strong> है। प्रज्ञेन्द्रिय का ग्रहण धर्म का स्वभाव स्पष्ट करता है, जबकि इन तीन इन्द्रियों का ग्रहण साधक की प्रवृत्ति और कार्य-भेद स्पष्ट करता है।</p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>इस परिच्छेद में अकुशल धर्मों को आसव, ओघ, योग, ग्रन्थ, उपादान, नीवरण, अनुशय, संयोजन और क्लेश के रूप में अलग-अलग समूहीकृत किया गया है। फिर झानाङ्ग, मार्गाङ्ग और इन्द्रिय-संग्रह की भूमिका बताई गई है। वर्गीकरण का उद्देश्य अलग-अलग नाम देना नहीं, बल्कि यह दिखाना है कि एक ही अकुशल धर्म किस कार्य, कारण या बन्धन के कारण विभिन्न समूहों में आता है।</p>
+<h2 id="section-7">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>आसव:</strong> भीतर से बहते हुए संसार को बनाए रखने वाले गहरे क्लेश।</li>
+<li><strong>नीवरण:</strong> कुशल चित्त और प्रज्ञा को ढकने वाले अवरोध।</li>
+<li><strong>अनुशय:</strong> कारण मिलने पर उठने की शक्ति के साथ दबे हुए क्लेश।</li>
+<li><strong>संयोजन:</strong> भवचक्र से बाँधने वाले बन्धन।</li>
+<li><strong>झानाङ्ग/मार्गाङ्ग:</strong> ध्यान और आर्यमार्ग के कार्यकारी अंग।</li>
+</ul>
+<h2 id="section-8">दार्शनिक टिप्पणी</h2>
+<p>एक धर्म का अनेक संग्रहों में आना विरोध नहीं है। “आसव”, “ओघ” और “संयोजन” जैसे नाम उसके अलग-अलग कार्यों और सम्बन्धों को दिखाते हैं। इसी प्रकार नीवरण में दो धर्मों को एक नाम से लेना उनके कार्य और प्रतिपक्ष की समानता पर आधारित है, न कि उनके स्वभाव के पूर्णतः अभिन्न होने पर।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammatthasangaho</code>, <code>[1560,1590)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammatthasangaho#p1560<br />
+स्रोत-पैकेट SHA-256: <code>596d724d820541ce84bfaf272af3e3930aef44cf21211af2aa3d626ca8f586ba</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="716-kalapa-pavatti-nibbana.html"><small>← पिछला पाठ</small><span>कलाप-योजना, रूप-प्रवाह और निर्वाण</span></a><a class="up" href="index.html">अभिधम्मत्थसंगहो की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
