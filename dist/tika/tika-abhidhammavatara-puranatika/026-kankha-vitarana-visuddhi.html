@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammavatara-puranatika" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>दृष्टि-विशुद्धि का समापन और कङ्खावितरण-विशुद्धि · दृष्टि-विशुद्धि का समापन और कङ्खावितरण-विशुद्धि</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">दृष्टि-विशुद्धि का समापन और कङ्खावितरण-विशुद्धि</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>दृष्टि-विशुद्धि का समापन और कङ्खावितरण-विशुद्धि</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-026-kankha-vitarana-visuddhi.html">संबंधित मूल पाली</a><a href="documents/026-kankha-vitarana-visuddhi.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">19. उन्नीसवाँ परिच्छेद — कङ्खावितरण-विशुद्धि का निर्देश</a></li><li class="toc-h2"><a href="#section-3">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-4">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-5">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammavatara-puranatika#p750"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p750"></span>
+<strong>Ekāsītiyā cittenā</strong>ti lokuttaracittavajjitena vipassanābhūmibhūtena ekāsītiyā cittena.</p>
+<p><span class="unit-anchor" id="roman-p751"></span>
+<strong>Sattasammohaghātattha</strong>nti sattoti sammohassa vināsitatthaṃ.</p>
+<p><span class="unit-anchor" id="roman-p752"></span>
+<strong>Nirīhaka</strong>nti īhavirahitaṃ byāpāravirahitaṃ, dārurajjusamāyoge.</p>
+<p><span class="unit-anchor" id="roman-p753"></span>
+<strong>Ubho bhijjanti paccayā</strong>ti aññamaññapaccayakāraṇā.</p>
+<p><span class="unit-anchor" id="roman-p754"></span>
+<strong>Antadvaya</strong>nti kāmasukhallikānuyogaattakilamathānuyogadvayaṃ. <strong>Bhāvaye</strong>ti diṭṭhivisuddhiṃ vaḍḍheyya.</p>
+<p><span class="unit-anchor" id="roman-p755"></span>
+Iti abhidhammāvatāraṭīkāya</p>
+<p><span class="unit-anchor" id="roman-p756"></span>
+Diṭṭhivisuddhiniddesavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p757"></span>
+Aṭṭhārasamo paricchedo.</p>
+<p><span class="unit-anchor" id="roman-p758"></span></p>
+<h2 id="roman-section-1">19. Ekūnavīsatimo paricchedo</h2>
+<p><span class="unit-anchor" id="roman-p759"></span></p>
+<h2 id="roman-section-2">Kaṅkhāvitaraṇavisuddhiniddesavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p760"></span>
+Iccevamādibāttiṃsakoṭṭhāsānaṃ  paccayassa hetupaccaye tāva yogī manasā pariggaṇhāti.</p>
+<p><span class="unit-anchor" id="roman-p761"></span>
+<strong>Hetvaṅkurassa bījaṃ tu</strong> bījaṃ aṅkurassa hetujanakaṃ, pathavādayo aṅkurassa paccayā.</p>
+<p><span class="unit-anchor" id="roman-p762"></span>
+<strong>Pañca</strong>  <strong>dhammā</strong>ti avijjātaṇhupādānakammāhārā hetupaccayā dhammā.</p>
+<p><span class="unit-anchor" id="roman-p763"></span>
+Kammaṃ puttassa janako pitā viya nāmarūpassa janakaṃ.</p>
+<p><span class="unit-anchor" id="roman-p764"></span>
+<strong>Paccayā</strong>ti paccayena.</p>
+<p><span class="unit-anchor" id="roman-p765"></span>
+<strong>Yā sā</strong>ti yā sā kaṅkhā. <strong>Pubbante</strong> pubbakoṭṭhāse.</p>
+<p><span class="unit-anchor" id="roman-p766"></span>
+<strong>Sabbathā</strong> sabbakoṭṭhāsato anavasesāva tassa yogino <strong>sā</strong> kaṅkhā <strong>pahiyyati</strong> nāsīyate.</p>
+<p><span class="unit-anchor" id="roman-p767"></span>
+<strong>Atthasādhikā</strong>ti kusalapakkhe dānādiatthasādhikā, akusalapakkhe pāṇātipātādiatthasādhikā.</p>
+<p><span class="unit-anchor" id="roman-p768"></span>
+<strong>Taṃ vipāka</strong>nti upaghātakakammassa taṃ vipākaṃ uppannaṃ nāma hoti. Evaṃ eko yogī kammavipākavasena nāmarūpassa paccayapariggahaṃ karoti.</p>
+<p><span class="unit-anchor" id="roman-p769"></span>
+<strong>Hetuphalassa sambandhavasenā</strong>ti hetuphalasambandhavasena idaṃ nāmarūpaṃ <strong>kevalaṃ</strong> ekantena pavattati, iti <strong>sammā</strong> aviparītākārena saṃ anupassati.</p>
+<p><span class="unit-anchor" id="roman-p770"></span>
+Pākappavattito  uddhaṃ pākapaṭivedakaṃ <strong>na passati</strong> na jāniyate.</p>
+<p><span class="unit-anchor" id="roman-p771"></span>
+<strong>Appavatti</strong> nāma <strong>na dissati,</strong> upapannaṃ dissati. Titthiyā etamatthaṃ <strong>anaññāya</strong> ajānitvā <strong>asayaṃvasī sattasañña</strong>nti ‘‘satto’’ti saññaṃ gahetvāna sassataucchedadassino aññamaññaṃ virodhino hutvā dvāsaṭṭhidiṭṭhiṃ gaṇhanti.</p>
+<p><span class="unit-anchor" id="roman-p772"></span>
+<strong>Ubho</strong>ti ubho kammavipākā aññamaññato suññā. <strong>Na ca kammaṃ vinā phala</strong>nti kammaṃ vinā phalaṃ na ca hoti.</p>
+<p><span class="unit-anchor" id="roman-p773"></span>
+<strong>Sambhārehī</strong>ti  sūriyādisambhārehi.</p>
+<p><span class="unit-anchor" id="roman-p774"></span>
+Suññaṃ <strong>taṃ</strong> nāmarūpadhammaṃ.</p>
+<p><span class="unit-anchor" id="roman-p775"></span>
+<strong>Hetusambhārapaccayā</strong>ti hetunā ca sambhārapaccayehi ca.</p>
+<p><span class="unit-anchor" id="roman-p776"></span>
+Iti abhidhammāvatāraṭīkāya</p>
+<p><span class="unit-anchor" id="roman-p777"></span>
+Kaṅkhāvitaraṇavisuddhiniddesavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p778"></span>
+Ekūnavīsatimo paricchedo.</p>
+<p><span class="unit-anchor" id="roman-p779"></span></p>
+<h2 id="roman-section-3">20. Vīsatimo paricchedo</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p750"></span>
+<strong>एकासीतिया चित्तेना</strong>ति लोकुत्तरचित्तवज्जितेन विपस्सनाभूमिभूतेन एकासीतिया चित्तेन.</p>
+<p><span class="unit-anchor" id="deva-p751"></span>
+<strong>सत्तसम्मोहघातत्थ</strong>न्ति सत्तोति सम्मोहस्स विनासितत्थं.</p>
+<p><span class="unit-anchor" id="deva-p752"></span>
+<strong>निरीहक</strong>न्ति ईहविरहितं ब्यापारविरहितं, दारुरज्जुसमायोगे.</p>
+<p><span class="unit-anchor" id="deva-p753"></span>
+<strong>उभो भिज्जन्ति पच्चया</strong>ति अञ्ञमञ्ञपच्चयकारणा.</p>
+<p><span class="unit-anchor" id="deva-p754"></span>
+<strong>अन्तद्वय</strong>न्ति कामसुखल्लिकानुयोगअत्तकिलमथानुयोगद्वयं. <strong>भावये</strong>ति दिट्ठिविसुद्धिं वड्ढेय्य.</p>
+<p><span class="unit-anchor" id="deva-p755"></span>
+इति अभिधम्मावतारटीकाय</p>
+<p><span class="unit-anchor" id="deva-p756"></span>
+दिट्ठिविसुद्धिनिद्देसवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p757"></span>
+अट्ठारसमो परिच्छेदो.</p>
+<p><span class="unit-anchor" id="deva-p758"></span></p>
+<h2 id="deva-section-1">19. एकूनवीसतिमो परिच्छेदो</h2>
+<p><span class="unit-anchor" id="deva-p759"></span></p>
+<h2 id="deva-section-2">कङ्खावितरणविसुद्धिनिद्देसवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p760"></span>
+इच्चेवमादिबात्तिंसकोट्ठासानं  पच्चयस्स हेतुपच्चये ताव योगी मनसा परिग्गण्हाति.</p>
+<p><span class="unit-anchor" id="deva-p761"></span>
+<strong>हेत्वङ्कुरस्स बीजं तु</strong> बीजं अङ्कुरस्स हेतुजनकं, पथवादयो अङ्कुरस्स पच्चया.</p>
+<p><span class="unit-anchor" id="deva-p762"></span>
+<strong>पञ्च</strong>  <strong>धम्मा</strong>ति अविज्जातण्हुपादानकम्माहारा हेतुपच्चया धम्मा.</p>
+<p><span class="unit-anchor" id="deva-p763"></span>
+कम्मं पुत्तस्स जनको पिता विय नामरूपस्स जनकं.</p>
+<p><span class="unit-anchor" id="deva-p764"></span>
+<strong>पच्चया</strong>ति पच्चयेन.</p>
+<p><span class="unit-anchor" id="deva-p765"></span>
+<strong>या सा</strong>ति या सा कङ्खा. <strong>पुब्बन्ते</strong> पुब्बकोट्ठासे.</p>
+<p><span class="unit-anchor" id="deva-p766"></span>
+<strong>सब्बथा</strong> सब्बकोट्ठासतो अनवसेसाव तस्स योगिनो <strong>सा</strong> कङ्खा <strong>पहिय्यति</strong> नासीयते.</p>
+<p><span class="unit-anchor" id="deva-p767"></span>
+<strong>अत्थसाधिका</strong>ति कुसलपक्खे दानादिअत्थसाधिका, अकुसलपक्खे पाणातिपातादिअत्थसाधिका.</p>
+<p><span class="unit-anchor" id="deva-p768"></span>
+<strong>तं विपाक</strong>न्ति उपघातककम्मस्स तं विपाकं उप्पन्नं नाम होति. एवं एको योगी कम्मविपाकवसेन नामरूपस्स पच्चयपरिग्गहं करोति.</p>
+<p><span class="unit-anchor" id="deva-p769"></span>
+<strong>हेतुफलस्स सम्बन्धवसेना</strong>ति हेतुफलसम्बन्धवसेन इदं नामरूपं <strong>केवलं</strong> एकन्तेन पवत्तति, इति <strong>सम्मा</strong> अविपरीताकारेन सं अनुपस्सति.</p>
+<p><span class="unit-anchor" id="deva-p770"></span>
+पाकप्पवत्तितो  उद्धं पाकपटिवेदकं <strong>न पस्सति</strong> न जानियते.</p>
+<p><span class="unit-anchor" id="deva-p771"></span>
+<strong>अप्पवत्ति</strong> नाम <strong>न दिस्सति,</strong> उपपन्नं दिस्सति. तित्थिया एतमत्थं <strong>अनञ्ञाय</strong> अजानित्वा <strong>असयंवसी सत्तसञ्ञ</strong>न्ति ‘‘सत्तो’’ति सञ्ञं गहेत्वान सस्सतउच्छेददस्सिनो अञ्ञमञ्ञं विरोधिनो हुत्वा द्वासट्ठिदिट्ठिं गण्हन्ति.</p>
+<p><span class="unit-anchor" id="deva-p772"></span>
+<strong>उभो</strong>ति उभो कम्मविपाका अञ्ञमञ्ञतो सुञ्ञा. <strong>न च कम्मं विना फल</strong>न्ति कम्मं विना फलं न च होति.</p>
+<p><span class="unit-anchor" id="deva-p773"></span>
+<strong>सम्भारेही</strong>ति  सूरियादिसम्भारेहि.</p>
+<p><span class="unit-anchor" id="deva-p774"></span>
+सुञ्ञं <strong>तं</strong> नामरूपधम्मं.</p>
+<p><span class="unit-anchor" id="deva-p775"></span>
+<strong>हेतुसम्भारपच्चया</strong>ति हेतुना च सम्भारपच्चयेहि च.</p>
+<p><span class="unit-anchor" id="deva-p776"></span>
+इति अभिधम्मावतारटीकाय</p>
+<p><span class="unit-anchor" id="deva-p777"></span>
+कङ्खावितरणविसुद्धिनिद्देसवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p778"></span>
+एकूनवीसतिमो परिच्छेदो.</p>
+<p><span class="unit-anchor" id="deva-p779"></span></p>
+<h2 id="deva-section-3">20. वीसतिमो परिच्छेदो</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>“इक्यासी चित्तों” से आशय उन इक्यासी चित्तों से है जिनमें लोकुत्तर चित्तों को छोड़कर विपश्यना की भूमि बनने वाले चित्त सम्मिलित हैं। “सात प्रकार के मोह का नाश करने के लिए” का अर्थ है—सात प्रकार के मोह का विनाश करना। “निरिह” का अर्थ है प्रयत्न और किसी सक्रिय व्यापार से रहित; जैसे लकड़ी और रस्सी के परस्पर जुड़ने में कोई स्वतन्त्र कर्ता नहीं होता।</p>
+<p>“दोनों कारण टूटते हैं” का आशय है कि वे एक-दूसरे के प्रत्यय-कारण होने के कारण टूटते हैं। “दो अन्त” से काम-सुख में लिप्त रहने और आत्म-क्लेश में लगे रहने—इन दोनों अतियों का अर्थ है। साधक को इन दोनों से बचते हुए दृष्टि-विशुद्धि का विकास करना चाहिए। दृष्टि-विशुद्धि का निर्देश यहीं समाप्त हुआ और अठारहवाँ परिच्छेद पूरा हुआ।</p>
+<h3 id="section-2">19. उन्नीसवाँ परिच्छेद — कङ्खावितरण-विशुद्धि का निर्देश</h3>
+<p>अब योगी इन बत्तीस प्रकार के विभागों में सबसे पहले हेतु-प्रत्यय के रूप में कारण का मन से परिग्रह करता है। जैसे बीज अंकुर को उत्पन्न करने वाला हेतु है और पृथ्वी आदि अंकुर के सहायक प्रत्यय हैं, वैसे ही नाम-रूप की उत्पत्ति में भी कारण और सहायक शर्तों का क्रम समझना चाहिए।</p>
+<p>“पाँच धर्म” से अविद्या, तृष्णा, उपादान, कर्म और आहार—इन पाँच हेतु-प्रत्यय-धर्मों का अभिप्राय है। जिस प्रकार पिता पुत्र को जन्म देने वाला होता है, उसी प्रकार कर्म नाम-रूप को उत्पन्न करने वाला है। “प्रत्यय” का अर्थ है—उस कारण-संबंधी शर्त के द्वारा।</p>
+<p>“वह जो संदेह है” से उस संदेह का आशय है जो पूर्वभाग, अर्थात अतीत के विषय में उठता है। योगी के लिए वह संदेह सभी पक्षों से, बिना कुछ शेष छोड़े, नष्ट हो जाता है।</p>
+<p>“अर्थ-साधिका” का अर्थ है—कुशल पक्ष में दान आदि के प्रयोजन को पूरा करने वाली और अकुशल पक्ष में प्राणातिपात आदि के प्रयोजन को पूरा करने वाली। जब उपघातक कर्म का विपाक उत्पन्न हो जाता है, तब वही उसका विपाक कहलाता है। इस प्रकार एक योगी कर्म और उसके विपाक के आधार पर नाम-रूप के प्रत्ययों का परिग्रह करता है।</p>
+<p>हेतु और फल के सम्बन्ध से यह नाम-रूप केवल कारण-फल के क्रम से ही प्रवृत्त होता है—ऐसा योगी उसे यथार्थ, अविपरीत ढंग से देखता है। विपाक के प्रवाह से आगे कोई अलग विपाक-ज्ञाता नहीं दिखाई देता और न जाना जा सकता है।</p>
+<p>अलग से कोई “अप्रवृत्ति” दिखाई नहीं देती; जो उत्पन्न हो चुका है वही दिखाई देता है। बाहरी मतों के अनुयायी इस बात को न समझकर, स्वयं के अधीन न रहने वाले धर्म-समूह को “सत्ता” मान लेते हैं। वे शाश्वतवाद और उच्छेदवाद की दृष्टियों में परस्पर विरोध करते हुए बासठ प्रकार की दृष्टियों को ग्रहण कर लेते हैं।</p>
+<p>“दोनों” से कर्म और विपाक—इन दोनों का अपने-अपने स्वरूप में एक-दूसरे से शून्य होना अभिप्रेत है। फिर भी कर्म के बिना फल नहीं होता; फल कर्म पर निर्भर होकर ही उत्पन्न होता है।</p>
+<p>“सम्भारों से” का अर्थ सूर्य आदि सहायक साधनों से है। वह नाम-रूप-धर्म उन साधनों से रहित, अपने आप में शून्य है। “हेतु और सम्भार-प्रत्ययों से” का अर्थ है—हेतु तथा सहायक प्रत्ययों, दोनों के आधार पर उसका प्रवाह बनता है। कङ्खावितरण-विशुद्धि का निर्देश समाप्त हुआ और उन्नीसवाँ परिच्छेद पूरा हुआ।</p>
+<h2 id="section-3">संक्षिप्त भावार्थ</h2>
+<p>दृष्टि-विशुद्धि के समापन में ग्रंथ कर्म, विपाक और नाम-रूप के कारण-संबंध को स्पष्ट करता है। साधक संदेह को इस प्रकार दूर करता है कि न कोई स्थायी आत्मा अलग से माननी पड़े और न कर्म-फल का सम्बन्ध टूटे। नाम-रूप केवल हेतुओं और सहायक प्रत्ययों पर निर्भर होकर प्रवाहित होता है।</p>
+<h2 id="section-4">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>दृष्टि-विशुद्धि:</strong> यथार्थ दृष्टि का शुद्ध होना, विशेषतः आत्म-दृष्टि और दो अतियों से मुक्त होना।</li>
+<li><strong>कङ्खावितरण-विशुद्धि:</strong> अतीत, वर्तमान और भविष्य के कारण-फल संबंधों को समझकर संदेह का नाश।</li>
+<li><strong>हेतु-प्रत्यय:</strong> उत्पत्ति का मूल कारण और उससे जुड़े सहायक conditions।</li>
+<li><strong>नाम-रूप:</strong> मानसिक प्रक्रियाओं और भौतिक रूप का परस्पर-निर्भर समूह।</li>
+</ul>
+<h2 id="section-5">दार्शनिक टिप्पणी</h2>
+<p>यह अंश कर्म और विपाक को न तो स्वतन्त्र आत्मा का कार्य मानता है, न कारण-विहीन घटना। “कर्म के बिना फल नहीं” और “कर्म-विपाक एक-दूसरे से शून्य हैं”—दोनों कथन साथ मिलकर बताते हैं कि कारण-फल का क्रम बना रहता है, पर किसी स्थायी कर्ता या भोक्ता की आवश्यकता नहीं पड़ती।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammavatara-puranatika</code>, <code>[750,780)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammavatara-puranatika#p750<br />
+स्रोत-पैकेट SHA-256: <code>dd542463a41d1da6e8bd47ca3d49acae65adf616fa4f2f4210e0c9feb14476ff</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="025-anagatanana-diṭṭhivisuddhi.html"><small>← पिछला पाठ</small><span>अभिञ्ञा-आरम्भण और दृष्टि-विशुद्धि का विवेचन</span></a><a class="next" rel="next" href="027-maggamagga-patipada-nanadassana.html"><small>अगला पाठ →</small><span>मार्ग-अमार्ग और प्रतिपदा-ज्ञानदर्शन-विशुद्धि</span></a><a class="up" href="index.html">अभिधम्मावतार-पुराणटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

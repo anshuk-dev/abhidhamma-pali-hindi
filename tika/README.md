@@ -11,7 +11,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
-| 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 24 |
+| 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 39 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
@@ -1416,7 +1416,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāra-purāṇaṭīkā
 
-अगला स्रोत p720; शेष अनुवाद जारी।
+अगला स्रोत p1170; शेष अनुवाद जारी।
 
 1. [चित्त-निर्देश और कामावचर-कुशल चित्त](hindi/tika-abhidhammavatara-puranatika/001-citta-kusala-kamavacara.md) — p0–p29।
 2. [कुशल, अकुशल और रूपावचर-विपाक](hindi/tika-abhidhammavatara-puranatika/002-kusala-akusala-vipaka-rupavacara.md) — p30–p59।
@@ -1442,3 +1442,18 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 22. [रूपावचर समाधि-भावना का आरम्भ](hindi/tika-abhidhammavatara-puranatika/022-rupavacara-samadhi.md) — p630–p659।
 23. [रूपावचर झान-भावना का विस्तार और अरूप-भावना का आरम्भ](hindi/tika-abhidhammavatara-puranatika/023-jhana-bhavana-vistar.md) — p660–p689।
 24. [अरूप-समाधि का समापन और अभिञ्ञा-विभाग](hindi/tika-abhidhammavatara-puranatika/024-arupa-abhinna.md) — p690–p719।
+25. [अभिञ्ञा-आरम्भण और दृष्टि-विशुद्धि का विवेचन](hindi/tika-abhidhammavatara-puranatika/025-anagatanana-diṭṭhivisuddhi.md) — p720–p749।
+26. [दृष्टि-विशुद्धि का समापन और कङ्खावितरण-विशुद्धि](hindi/tika-abhidhammavatara-puranatika/026-kankha-vitarana-visuddhi.md) — p750–p779।
+27. [मार्ग-अमार्ग और प्रतिपदा-ज्ञानदर्शन-विशुद्धि](hindi/tika-abhidhammavatara-puranatika/027-maggamagga-patipada-nanadassana.md) — p780–p809।
+28. [ज्ञानदर्शन-विशुद्धि का समापन, क्लेश-प्रहाण और प्रत्यय](hindi/tika-abhidhammavatara-puranatika/028-magga-kilesa-paccaya-nigamana.md) — p810–p839।
+29. [पुराणटीका का निगमन और अभिनवटीका का आरम्भ](hindi/tika-abhidhammavatara-puranatika/029-purana-nigamana-abhinava-arambha.md) — p840–p869।
+30. [अभिनवटीका: मंगलाचरण और तथागत-पद की व्याख्या](hindi/tika-abhidhammavatara-puranatika/030-abhinava-tathagata-vyakhya.md) — p870–p899।
+31. [अभिनवटीका: बुद्ध-गुण, धम्म और देवों के समक्ष अभिधम्म-देशना](hindi/tika-abhidhammavatara-puranatika/031-abhinava-buddha-dhamma-devadesana.md) — p900–p929।
+32. [अभिनवटीका: अभिधम्म का प्रयोजन और चित्त का आरम्भिक विवेचन](hindi/tika-abhidhammavatara-puranatika/032-abhinava-abhidhamma-prayojana-citta.md) — p930–p959।
+33. [अभिनवटीका: चित्त-विभाग और कुशल-अकुशल का लक्षण](hindi/tika-abhidhammavatara-puranatika/033-citta-vibhaga-kusala-akusala-abyakata.md) — p960–p989।
+34. [अभिनवटीका: कुशल-चित्त के वेदना, ज्ञान और संस्कार-भेद](hindi/tika-abhidhammavatara-puranatika/034-kusala-citta-somanassa-nana.md) — p990–p1019।
+35. [अभिनवटीका: कामावचर चित्त और दस पुण्य-किरिया-वस्तु](hindi/tika-abhidhammavatara-puranatika/035-kamavacara-punnakiriya.md) — p1020–p1049।
+36. [अभिनवटीका: कामावचर चित्त का समापन और रूपावचर-झान की प्रतिपदा](hindi/tika-abhidhammavatara-puranatika/036-rupavacara-jhana-patipada.md) — p1050–p1079।
+37. [अभिनवटीका: झान-अङ्ग, अभिभायतन और विमोक्ख](hindi/tika-abhidhammavatara-puranatika/037-jhana-ang-vimokkha-abhibhayatana.md) — p1080–p1109।
+38. [अभिनवटीका: विमोक्ख, अरूपावचर और लोकुत्तर-कुशल का आरम्भ](hindi/tika-abhidhammavatara-puranatika/038-vimokkha-arupa-lokuttara.md) — p1110–p1139।
+39. [अभिनवटीका: लोकुत्तर विमोक्ख-नाम, मार्ग-अङ्ग और आर्य-फल](hindi/tika-abhidhammavatara-puranatika/039-lokuttara-vimokkha-maggang.md) — p1140–p1169।
