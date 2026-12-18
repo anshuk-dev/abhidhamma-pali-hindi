@@ -10,7 +10,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 4 | Dhammasaṅgaṇī-anuṭīkā | [सहेजा गया](pali/04-tika2-ap-dhs.md) | 725 | 74 |
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
-| 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 54 |
+| 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 55 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 0 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
 
@@ -1349,7 +1349,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammatthasaṅgaho
 
-अगला स्रोत p1620; शेष अनुवाद जारी।
+अगला स्रोत p1650; शेष अनुवाद जारी।
 
 1. [अभिधम्मत्थसंगहो — चित्तपरिच्छेद का आरम्भ](hindi/tika-abhidhammatthasangaho/665-abhidhammatthasangaho-cittaparicchedo-aarambha.md) — p0–p29।
 2. [अभिधम्मत्थसंगहो — चित्तपरिच्छेद का विस्तार](hindi/tika-abhidhammatthasangaho/666-abhidhammatthasangaho-cittaparicchedo-vistara.md) — p30–p59।
@@ -1405,3 +1405,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 52. [कलाप-योजना, रूप-प्रवाह और निर्वाण](hindi/tika-abhidhammatthasangaho/716-kalapa-pavatti-nibbana.md) — p1530–p1559।
 53. [समुच्चय-परिच्छेद: अकुशल और मिश्र धर्मों का संग्रह](hindi/tika-abhidhammatthasangaho/717-samuccaya-akusala-missaka.md) — p1560–p1589।
 54. [समुच्चय-परिच्छेद: बल, बोधिपक्षीय धर्म और सर्व-संग्रह](hindi/tika-abhidhammatthasangaho/718-samuccaya-bala-bodhipakkhiya-sabbasanga.md) — p1590–p1619।
+55. [पच्चय-परिच्छेद: पटिच्चसमुप्पाद और पच्चय-क्रम](hindi/tika-abhidhammatthasangaho/719-paccaya-pariccheda-paticcasamuppada.md) — p1620–p1649।
