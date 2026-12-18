@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammavatara-puranatika" data-page="pali"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>मूल पाली — चैतसिक-निर्देश और चैतसिक-विभाग · मूल पाली — चैतसिक-निर्देश और चैतसिक-विभाग</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">मूल पाली — चैतसिक-निर्देश और चैतसिक-विभाग</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>मूल पाली — चैतसिक-निर्देश और चैतसिक-विभाग</h1></div>
+<nav class="reading-nav" aria-label="मूल और अनुवाद"><a href="index.html">पाठ-सूची</a><a href="004-cetasika-lakkhana-vibhaga.html">हिंदी अनुवाद</a><a href="documents/pali-004-cetasika-lakkhana-vibhaga.md" download>पाली Markdown</a><a href="https://tipitaka.app/deva/tika-abhidhammavatara-puranatika#p90">Tipitaka.app पर स्रोत</a></nav><article class="reading pali"><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="p90"></span>
+Kasmā  kāraṇā? <strong>Yasmā aniyatā keci</strong> yevāpanakā aniyatā, <strong>yasmā</strong> kāraṇā <strong>rāsiṃ</strong> dukavaggādirāsiṃ <strong>na bhajanti</strong> na sevanti, <strong>yasmā</strong> kāraṇā <strong>keci</strong> yevāpanakā dubbalā, tasmā pāḷiyaṃ bhagavatā na vuttā.</p>
+<p><span class="unit-anchor" id="p91"></span>
+<strong>Chandādhimokkhamuditā manasi ca kāro,</strong></p>
+<p><span class="unit-anchor" id="p92"></span></p>
+<blockquote>
+<p>Majjhattatā ca karuṇā viratittayañca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="p93"></span></p>
+<blockquote>
+<p>Puññesu tena niyatāniyatā ca sabbe,</p>
+</blockquote>
+<p><span class="unit-anchor" id="p94"></span></p>
+<blockquote>
+<p>Yevāpanā munivarena na ceva vuttā.</p>
+</blockquote>
+<p><span class="unit-anchor" id="p95"></span>
+Chandādhimokkho  muditā manasikāro majjhattatā karuṇā viratittayañca <strong>puññesu</strong>kusalesu niyatā cattāro aniyatā pañca sabbe yevāpanā na ca eva tena munivarena vuttā.</p>
+<p><span class="unit-anchor" id="p96"></span>
+<strong>Kasmā panettha phassova, paṭhamaṃ samudīrito ettha</strong> etesu cetasikesu, jātiniddhāraṇaṃ, phassova paṭhamaṃ <strong>samudīrito</strong> kathito. Kasmā kāraṇā? <strong>Kira</strong> mayā sutaṃ, ārammaṇe cittassa paṭhamaṃ abhinipātattā phasso paṭhamaṃ samudīrito, <strong>phusitvā pana phassena</strong> phassena ārammaṇaṃ phusitvā yogino vedanāya ārammaṇaṃ <strong>vedaye,</strong> saññāya <strong>sañjānāti,</strong> cetanāya ārammaṇaṃ <strong>cetaye</strong>. <strong>Sahajātānaṃ</strong> cetasikānaṃ phassova <strong>idha</strong> imasmiṃ citte mahesinā paṭhamaṃ vutto. <strong>Hi</strong> kasmā kāraṇā? Yasmā <strong>balavapaccayattā,</strong> tasmā vutto. <strong>Akāraṇamidaṃ sabbaṃ, cittānaṃ tu saheva ca</strong> ‘‘paṭhamābhinipātattā’’ti ca ‘‘balavapaccayattā’’ti ca <strong>idaṃ sabbaṃ</strong> vacanaṃ <strong>akāraṇaṃ</strong> ahetukaṃ ayuttaṃ, kasmā kāraṇā? <strong>Cittajānaṃ</strong> cittehi sahappavattānaṃ cetasikānaṃ <strong>ekuppādādibhāvena</strong> samānuppādasamānanirodhasamānālambaṇasamānavatthukabhāvena pavattito akāraṇaṃ ayuttaṃ. <strong>Ayaṃ tu paṭhamuppanno, ayaṃ pacchāti natthidaṃ ayaṃ</strong> dhammo paṭhamuppanno, <strong>ayaṃ</strong> dhammo pacchākāle uppanno iti <strong>idaṃ</strong> vacanaṃ natthi. Balavapaccayattepi kāraṇaṃ na ca dissati. Desanākkamato ceva paṭhamaṃ samudīrito <strong>iccevaṃ</strong> iti evaṃ iti iminā mayā vuttappakārena phassassa paṭhamaṃ samudīritataṃ <strong>viññunā</strong> vibhāvinā viññeyyaṃ, <strong>visesato</strong> visesena aññathā na viññeyyaṃ. <strong>Na ca pariyesitabboyaṃ, tasmā pubbāparakkamo</strong> yasmā kāraṇā ayaṃ pubbāparakkamo viññunā <strong>na ca pariyesitabbo</strong> na gavesitabbo, dhammā eva vacanatthalakkhaṇādīhi <strong>vijānatā</strong> paṇḍitena pariyesitabbā.</p>
+<p><span class="unit-anchor" id="p97"></span>
+<strong>Iṭṭhākārānubhavanarasā</strong>  iṭṭhārammaṇānubhavanakiccā <strong>subhojanarasaṃ</strong> anubhavanto <strong>rājā viya</strong>. Cetasikaassādapaccupaṭṭhānā cetasikapassaddhipadaṭṭhānā.</p>
+<p><span class="unit-anchor" id="p98"></span>
+<strong>Paccābhiññāṇakaraṇarasā</strong> paṭijānanakiccā <strong>vaḍḍhakissa abhiññāṇakaraṇamiva</strong> vaḍḍhakino sakiṃ sañjānitvāpi dāruharesu suttassa paṭipasāraṇaṃ viyāti adhippāyo. <strong>Yathāgahitanimittavasenā</strong>ti yathāpavattitanimittassa vasena. Manasi abhinivesakaraṇaṃ gayhākārā.</p>
+<p><span class="unit-anchor" id="p99"></span>
+<strong>Āyūhanarasā</strong> pavattanakiccasādhakā. <strong>Mahāvaḍḍhakiādayo viya</strong> yathā mahāvaḍḍhakī sayampi dāruṃ tacchati, parepi dāruṃ tacchāpeti, evaṃ sayampi ārammaṇe sandahati, sampayuttadhammepi abhisandahāpeti.</p>
+<p><span class="unit-anchor" id="p100"></span>
+Āhananaṃ bhuso hananaṃ, pariyāhananaṃ samantā hananaṃ, taṃ raso etassāti <strong>āhananapariyāhananaraso</strong>.</p>
+<p><span class="unit-anchor" id="p101"></span>
+<strong>Ārammaṇānumajjanalakkhaṇo</strong> ārammaṇaparimaddanalakkhaṇo.</p>
+<p><span class="unit-anchor" id="p102"></span>
+<strong>Pinayatīti pīti,</strong> sahajātadhamme ārammaṇe pinayatīti attho. Kāyacitta<strong>pharaṇarasā</strong>. Udaggassa cittassa bhāvo odagyaṃ, taṃ paccupaṭṭhānaṃ etassāti <strong>odagyapaccupaṭṭhānā</strong>.</p>
+<p><span class="unit-anchor" id="p103"></span>
+<strong>Saddahanti</strong> vatthuttayaṃ saddahanti. <strong>Akālusiyapaccupaṭṭhānā</strong> anāvilabhāvapaccupaṭṭhānā. <strong>Saddheyyavatthupadaṭṭhānā</strong> saddahitabbavatthuttayāsannakāraṇā.</p>
+<p><span class="unit-anchor" id="p104"></span>
+<strong>Araññagatasudesako viya</strong> araññe gato maggasudesako viya.</p>
+<p><span class="unit-anchor" id="p105"></span>
+<strong>Attanā avinibbhuttānaṃ dhammāna</strong>nti avigatānaṃ cetasikānaṃ. <strong>Tesa</strong>nti tesaṃ cetasikānaṃ dhammānaṃ. Santepi ca <strong>tesaṃ</strong>  cetasikānaṃ anupālanalakkhaṇādimhi  vidhāne atthikkhaṇeyeva <strong>taṃ</strong> tesaṃ pāletabbānaṃ cetasikānaṃ pavattakkhaṇeyeva taṃ jīvitaṃ <strong>te dhamme</strong> pāletabbe cetasike anupāleti. <strong>Udakaṃ viyā</strong>ti yathā udakaṃ attani uppalādīni anupāleti, tathā anupālanalakkhaṇādimhi vidhāne santepi tesaṃ atthikkhaṇeyeva anupāleti, vijjamānakkhaṇeva anupāletīti adhippāyo. Paccayuppannepi ca dhamme anupāleti, <strong>dhāti viya kumāraṃ</strong> aññāya janitaṃ kumāraṃ rakkhantī dhāti viya, parassa puttaṃ aṅkādinā dhāretīti <strong>dhāti</strong>. <strong>Sayaṃpavattitadhammasambandheneva pavattati</strong> attanā pavattitehi dhammehi sampavattati. <strong>Niyāmako viya</strong> yathā niyāmako ekanāvāya vutthehi janehi saha pavattati, bhaṅgato uddhaṃ taṃ jīvitaṃ na pavattayati, attano ca abhāvā ṭhapayitabbānaṃ cetasikānañca abhāvā, bhaṅgakkhaṇe cetasike na ṭhapeti sayaṃ bhijjamānattā, vaṭṭisneho khīyamāno padīpasikhaṃ na karoti yathā.</p>
+<p><span class="unit-anchor" id="p106"></span>
+<strong>Sommabhāvapaccupaṭṭhāno</strong>ti mudubhāvapaccupaṭṭhāno, sītalabhāvapaccupaṭṭhāno vā.</p>
+<p><span class="unit-anchor" id="p107"></span>
+<strong>Kāyoti cettha vedanādayo tayo khandhā</strong> vedanākkhandho saññākkhandho saṅkhārakkhandho ime khandhā gahitā.</p>
+<p><span class="unit-anchor" id="p108"></span>
+<strong>Nimmaddanarasā</strong>ti nimmaddanakiccā. <strong>Kāyacittānaṃ avūpasamatāuddhaccādikilesapaṭipakkhabhūtā</strong>ti <strong>ādi</strong>ggahaṇena kukkuccaṃ gahetabbaṃ.</p>
+<p><span class="unit-anchor" id="p109"></span>
+Iti abhidhammāvatāraṭīkāya</p>
+<p><span class="unit-anchor" id="p110"></span>
+Cetasikaniddesavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="p111"></span>
+Dutiyo paricchedo.</p>
+<p><span class="unit-anchor" id="p112"></span></p>
+<h2 id="section-1">3. Tatiyo paricchedo</h2>
+<p><span class="unit-anchor" id="p113"></span></p>
+<h2 id="section-2">Cetasikavibhāganiddesavaṇṇanā</h2>
+<p><span class="unit-anchor" id="p114"></span>
+<strong>Sabbe</strong>  <strong>cetasikā vuttā, buddhenādiccabandhunā</strong> ye sabbe cetasikā <strong>ādiccabandhunā</strong> buddhena  vuttā, <strong>te</strong> sabbe cetasikā <strong>nāmasāmaññato</strong> nāmasamānabhāvena <strong>dvepaññāsabhavanti te,</strong> anottappapariyosānā dvipaññāsa bhavanti.</p>
+<p><span class="unit-anchor" id="p115"></span>
+<strong>Catupaññāsadhā kāme, rūpe pañcadaseritā kāme</strong> kāmāvacare catupaññāsa cittāni īritā. <strong>Rūpe</strong> rūpāvacare pañcadasa cittāni īritā bhavanti. <strong>Dvādasārūpe</strong> arūpāvacare dvādasa cittāni bhavanti. <strong>Cattālīsa manāsavā</strong> lokuttaracittāni cattālīsa bhavanti, ekavīsasataṃ sabbe cittuppādā <strong>samāsato</strong> saṅkhepato ekavīsasataṃ hoti. <strong>Etesu tesamuppattiṃ</strong> ito paraṃ <strong>etesu</strong> mayā vuttesu cittesu <strong>tesaṃ</strong> phassādīnaṃ dhammānaṃ uppattiṃ ekaṃ ekaṃ uddharitvā cittacetasikesu bhikkhūnaṃ pāṭavatthāya ahaṃ <strong>pavakkhāmi</strong> desissāmi.</p>
+<p><span class="unit-anchor" id="p116"></span>
+<strong>Ekaggatā</strong> cittekaggatā <strong>manakkāro</strong> manasikāro <strong>jīvitaṃ</strong> phassapañcakaṃ <strong>ete aṭṭha</strong> cetasikā <strong>avinibbhogā</strong> aññamaññato avigatā <strong>ekuppādā</strong> samānuppādā <strong>sahakkhayā</strong> sahavayā.</p>
+<p><span class="unit-anchor" id="p117"></span>
+<strong>Phasso ca vedanā saññā, cetanā jīvitindriyaṃ</strong> ekaggatā manakkāro <strong>ime</strong> cetasikā <strong>sabbasādhāraṇā</strong> sabbacittehi sādhāraṇā, sabbacittānaṃ sādhāraṇā vā.</p>
+<p><span class="unit-anchor" id="p118"></span>
+<strong>Vitakko pañcapaññāsa-cittesu samudīrito. Cāro chasaṭṭhicittesu</strong> vitakko tāva dvipañcaviññāṇavajjitakāmāvacaresu ceva ekādasasu paṭhamajjhānacittesu cāti <strong>pañcapaññāsacittesu</strong>  bhagavatā samudīrito. Vicāro dvipañcaviññāṇavajjitakāmāvacaracittesu ekādasasu paṭhamajjhānacittesu ca ekādasasu dutiyajjhānacittesu cāti <strong>chasaṭṭhicittesu</strong> jāyati. Ettha etasmiṃ vacane saṃsayo natthi.</p>
+<p><span class="unit-anchor" id="p119"></span>
+<strong>Ekapaññāsacittesu, pīti tesaṭṭhiyā sukhaṃ</strong> pītidomanassupekkhāsahagatakāyaviññāṇacatutthajjhānavajjitesu <strong>ekapaññāsacittesu</strong> jāyati. Sukhaṃ domanassadukkhupekkhāsahagatavajjitesu <strong>tesaṭṭhi</strong>cittesu jāyati. <strong>Upekkhā</strong> somanassasukhadukkhasahagatavajjitesu <strong>pañcapaññāsacittesu</strong> jāyati. <strong>Dukkhaṃ</strong> akusalavipākakāyaviññāṇapaṭighasahagatesu <strong>tīsu</strong> cittesu jāyati.</p>
+</article>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
