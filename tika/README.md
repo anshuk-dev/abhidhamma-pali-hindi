@@ -11,7 +11,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
-| 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 50 |
+| 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 61 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
@@ -1416,7 +1416,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāra-purāṇaṭīkā
 
-अगला स्रोत p1500; शेष अनुवाद जारी।
+अगला स्रोत p1830; शेष अनुवाद जारी।
 
 1. [चित्त-निर्देश और कामावचर-कुशल चित्त](hindi/tika-abhidhammavatara-puranatika/001-citta-kusala-kamavacara.md) — p0–p29।
 2. [कुशल, अकुशल और रूपावचर-विपाक](hindi/tika-abhidhammavatara-puranatika/002-kusala-akusala-vipaka-rupavacara.md) — p30–p59।
@@ -1468,3 +1468,14 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 48. [चित्त के आरम्भण, वस्तु, इरियापथ और कार्य](hindi/tika-abhidhammavatara-puranatika/048-citta-arammanavatthu-iriyapatha-kicca.md) — p1410–p1439।
 49. [भूमि, व्यक्ति और चित्तोत्पत्ति](hindi/tika-abhidhammavatara-puranatika/049-bhumi-puggala-citta-utpatti.md) — p1440–p1469।
 50. [भूमि-व्यक्ति-चित्तोत्पत्ति का निष्कर्ष और आरम्भण-विभाग](hindi/tika-abhidhammavatara-puranatika/050-bhumi-puggala-samapti-arammanarambha.md) — p1470–p1499।
+51. [आरम्भण-विभाग — रूप, धर्म और इन्द्रिय-विषय](hindi/tika-abhidhammavatara-puranatika/051-arammanavibhaga-rupa-dhammarammananirdesha.md) — p1500–p1529।
+52. [आरम्भण-विभाग का समापन और विपाकचित्त-प्रवृत्ति का आरम्भ](hindi/tika-abhidhammavatara-puranatika/052-arammanavibhaga-samapti-vipakacitta-arambha.md) — p1530–p1559।
+53. [विपाकचित्त-प्रवृत्ति — कर्म, विपाक और तदालम्बन का नियम](hindi/tika-abhidhammavatara-puranatika/053-vipakacitta-kamma-vipaka-naya.md) — p1560–p1589।
+54. [विपाकचित्त-प्रवृत्ति — वीथि, आरम्भण की शक्ति और विपाक-भेद](hindi/tika-abhidhammavatara-puranatika/054-vipakacitta-vithicitta-arammanabalabheda.md) — p1590–p1619।
+55. [विपाकचित्त-नियम का समापन और प्रकीर्णक-निर्देश का आरम्भ](hindi/tika-abhidhammavatara-puranatika/055-vipakacitta-niyama-pakinna-arambha.md) — p1620–p1649।
+56. [प्रकीर्णक-निर्देश — चित्त-उपमा, उपनिस्सय और अकुशल-विपाक](hindi/tika-abhidhammavatara-puranatika/056-pakinna-citta-upanissaya-akusala-vipaka.md) — p1650–p1679।
+57. [प्रकीर्णक — उद्धच्च-विपाक और हेतु-पच्चय का विवेचन](hindi/tika-abhidhammavatara-puranatika/057-pakinna-uddhacca-hetupaccaya.md) — p1680–p1709।
+58. [पुण्य-विपाक-पच्चय — भव, योनि और विज्ञान-स्थिति](hindi/tika-abhidhammavatara-puranatika/058-punnavipaka-bhava-yoni-vinnana.md) — p1710–p1739।
+59. [पुण्य-विपाक-पच्चय — पुनर्सन्धि, कर्म और सन्तति](hindi/tika-abhidhammavatara-puranatika/059-punnavipaka-patisandhi-kamma-santati.md) — p1740–p1769।
+60. [रूपविभाग — महाभूत और उपादाय-रूप](hindi/tika-abhidhammavatara-puranatika/060-rupavibhaga-mahabhuta-upadarupa.md) — p1770–p1799।
+61. [रूपविभाग — महाभूतों के लक्षण और चक्षु-रूप](hindi/tika-abhidhammavatara-puranatika/061-rupavibhaga-bhuta-lakkhana-cakkhu.md) — p1800–p1829।
