@@ -1,6 +1,6 @@
 # Current checkpoint — 18 December 2026 (Abhidhammāvatāra-purāṇaṭīkā batch 083 complete)
 - `tika-abhidhammavatara-puranatika` batches `[0,2490)` are complete; batch `[2460,2490)` is in `083-jnana-darshana-kilesa-pahana.md`. Catalog: 1442 Hindi files / 21725 source positions. Next `[2490,2520)`. Build passed. Split readers default to independent left/right scrolling; रूप-रंग settings can switch to continuous page scrolling.
-- GitHub commit: `a8e9c2f1d`; Cloudflare deployment: `1d3f1f42-314e-41b8-8708-4c8b296ae502`; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
+- GitHub commit: `083b625a8`; Cloudflare deployment: `a1d52349-7a64-4e9f-84b0-fd4170dd15d2`; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
 - Latest batch `[420,450)` is published in Cloudflare deployment `9a44186e-7231-4f9c-bea6-b307f61e4ff5`.
 - Latest batch `[480,510)` is published in Cloudflare deployment `18fcc2f8-2d5e-4514-a062-b40255701d95`.
 - Latest batch `[540,570)` is published in Cloudflare deployment `82275440-bf1a-4c2e-9c50-66f9221894b5`.
