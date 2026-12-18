@@ -11,7 +11,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
-| 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 45 |
+| 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 46 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
@@ -1416,7 +1416,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāra-purāṇaṭīkā
 
-अगला स्रोत p1350; शेष अनुवाद जारी।
+अगला स्रोत p1380; शेष अनुवाद जारी।
 
 1. [चित्त-निर्देश और कामावचर-कुशल चित्त](hindi/tika-abhidhammavatara-puranatika/001-citta-kusala-kamavacara.md) — p0–p29।
 2. [कुशल, अकुशल और रूपावचर-विपाक](hindi/tika-abhidhammavatara-puranatika/002-kusala-akusala-vipaka-rupavacara.md) — p30–p59।
@@ -1463,3 +1463,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 43. [चेतसिकों का लक्षण और स्पर्श आदि](hindi/tika-abhidhammavatara-puranatika/043-cetasika-lakkhana-phassa-vedana-sanna-cetana-vitakka.md) — p1260–p1289।
 44. [विचार, प्रीति, समाधि, श्रद्धा, स्मृति, वीर्य और प्रज्ञा](hindi/tika-abhidhammavatara-puranatika/044-vicara-piti-samadhi-saddha-sati-viriya-panna.md) — p1290–p1319।
 45. [करुणा, मुदिता, विरति और अकुशल चेतसिक](hindi/tika-abhidhammavatara-puranatika/045-karuna-virati-akusala-cetasika.md) — p1320–p1349।
+46. [अकुशल-विपाक, चेतसिक-विभाग और समूह-आरम्भ](hindi/tika-abhidhammavatara-puranatika/046-akusala-vipaka-cetasika-vibhaga-arambha.md) — p1350–p1379।
