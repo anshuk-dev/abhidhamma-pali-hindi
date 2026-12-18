@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammamatikapali" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>इन्द्रिय-यमक: पदशोधन-मूलचक्र · इन्द्रिय-यमक: पदशोधन-मूलचक्र</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">इन्द्रिय-यमक: पदशोधन-मूलचक्र</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>इन्द्रिय-यमक: पदशोधन-मूलचक्र</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-033-indriya-yamaka-mulacakra.html">संबंधित मूल पाली</a><a href="documents/033-indriya-yamaka-mulacakra.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">अनुलोम</a></li><li class="toc-h3"><a href="#section-3">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-4">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-5">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammamatikapali#p960"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p960"></span></p>
+<h2 id="roman-section-1">Padasodhanamūlacakkavāro</h2>
+<p><span class="unit-anchor" id="roman-p961"></span></p>
+<h2 id="roman-section-2">Anulomaṃ</h2>
+<p><span class="unit-anchor" id="roman-p962"></span>
+Cakkhu  cakkhundriyaṃ, indriyā sotindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p963"></span>
+Cakkhu cakkhundriyaṃ, indriyā ghānindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p964"></span>
+Cakkhu cakkhundriyaṃ, indriyā jivhindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p965"></span>
+Cakkhu cakkhundriyaṃ, indriyā kāyindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p966"></span>
+Cakkhu cakkhundriyaṃ, indriyā manindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p967"></span>
+Cakkhu cakkhundriyaṃ, indriyā itthindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p968"></span>
+Cakkhu cakkhundriyaṃ, indriyā purisindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p969"></span>
+Cakkhu cakkhundriyaṃ, indriyā jīvitindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p970"></span>
+Cakkhu cakkhundriyaṃ, indriyā sukhindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p971"></span>
+Cakkhu cakkhundriyaṃ, indriyā dukkhindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p972"></span>
+Cakkhu cakkhundriyaṃ, indriyā somanassindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p973"></span>
+Cakkhu cakkhundriyaṃ, indriyā domanassindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p974"></span>
+Cakkhu cakkhundriyaṃ, indriyā upekkhindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p975"></span>
+Cakkhu cakkhundriyaṃ, indriyā saddhindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p976"></span>
+Cakkhu cakkhundriyaṃ, indriyā vīriyindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p977"></span>
+Cakkhu cakkhundriyaṃ, indriyā satindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p978"></span>
+Cakkhu cakkhundriyaṃ, indriyā samādhindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p979"></span>
+Cakkhu cakkhundriyaṃ, indriyā paññindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p980"></span>
+Cakkhu cakkhundriyaṃ, indriyā anaññātaññassāmītindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p981"></span>
+Cakkhu cakkhundriyaṃ, indriyā aññindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p982"></span>
+Cakkhu cakkhundriyaṃ, indriyā aññātāvindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p983"></span>
+Sotaṃ  sotindriyaṃ, indriyā cakkhundriyaṃ…pe….</p>
+<p><span class="unit-anchor" id="roman-p984"></span>
+Sotaṃ sotindriyaṃ, indriyā aññātāvindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p985"></span>
+Ghānaṃ ghānindriyaṃ, indriyā cakkhundriyaṃ…pe….</p>
+<p><span class="unit-anchor" id="roman-p986"></span>
+Ghānaṃ ghānindriyaṃ, indriyā aññātāvindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p987"></span>
+Jivhā jivhindriyaṃ, indriyā cakkhundriyaṃ…pe….</p>
+<p><span class="unit-anchor" id="roman-p988"></span>
+Jivhā jivhindriyaṃ, indriyā aññātāvindriyaṃ.</p>
+<p><span class="unit-anchor" id="roman-p989"></span>
+Kāyo kāyindriyaṃ, indriyā cakkhundriyaṃ…pe….</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p960"></span></p>
+<h2 id="deva-section-1">पदसोधनमूलचक्कवारो</h2>
+<p><span class="unit-anchor" id="deva-p961"></span></p>
+<h2 id="deva-section-2">अनुलोमं</h2>
+<p><span class="unit-anchor" id="deva-p962"></span>
+चक्खु  चक्खुन्द्रियं, इन्द्रिया सोतिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p963"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया घानिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p964"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया जिव्हिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p965"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया कायिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p966"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया मनिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p967"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया इत्थिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p968"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया पुरिसिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p969"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया जीवितिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p970"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया सुखिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p971"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया दुक्खिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p972"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया सोमनस्सिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p973"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया दोमनस्सिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p974"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया उपेक्खिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p975"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया सद्धिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p976"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया वीरियिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p977"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया सतिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p978"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया समाधिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p979"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया पञ्ञिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p980"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया अनञ्ञातञ्ञस्सामीतिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p981"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया अञ्ञिन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p982"></span>
+चक्खु चक्खुन्द्रियं, इन्द्रिया अञ्ञाताविन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p983"></span>
+सोतं  सोतिन्द्रियं, इन्द्रिया चक्खुन्द्रियं…पे….</p>
+<p><span class="unit-anchor" id="deva-p984"></span>
+सोतं सोतिन्द्रियं, इन्द्रिया अञ्ञाताविन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p985"></span>
+घानं घानिन्द्रियं, इन्द्रिया चक्खुन्द्रियं…पे….</p>
+<p><span class="unit-anchor" id="deva-p986"></span>
+घानं घानिन्द्रियं, इन्द्रिया अञ्ञाताविन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p987"></span>
+जिव्हा जिव्हिन्द्रियं, इन्द्रिया चक्खुन्द्रियं…पे….</p>
+<p><span class="unit-anchor" id="deva-p988"></span>
+जिव्हा जिव्हिन्द्रियं, इन्द्रिया अञ्ञाताविन्द्रियं.</p>
+<p><span class="unit-anchor" id="deva-p989"></span>
+कायो कायिन्द्रियं, इन्द्रिया चक्खुन्द्रियं…पे….</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">अनुलोम</h3>
+<p>पदशोधन-मूलचक्र में पहले चक्षु और शेष सभी इन्द्रियों के बीच संबंध क्रमशः रखा जाता है:</p>
+<ul>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में श्रोत्र-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में घ्राण-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में जिह्वा-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में काय-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में मन-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में स्त्रीत्व-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में पुरुषत्व-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में जीवन-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में सुख-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में दुःख-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में सौमनस्य-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में दौर्मनस्य-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में उपेक्षा-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में श्रद्धा-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में वीर्य-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में स्मृति-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में समाधि-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में प्रज्ञा-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में अनाज्ञातज्ञास्यामि-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में आज्ञा-इन्द्रिय है।</li>
+<li>चक्षु चक्षु-इन्द्रिय है; इन्द्रियों में ज्ञातावी-इन्द्रिय है।</li>
+</ul>
+<p>इसी प्रकार श्रोत्र, घ्राण और जिह्वा के लिए भी क्रमशः शेष इन्द्रियों के साथ यही मूलचक्र समझना चाहिए:</p>
+<ul>
+<li>श्रोत्र श्रोत्र-इन्द्रिय है; इन्द्रियों में चक्षु-इन्द्रिय से लेकर ज्ञातावी-इन्द्रिय तक क्रमशः प्रत्येक इन्द्रिय है।</li>
+<li>श्रोत्र श्रोत्र-इन्द्रिय है; इन्द्रियों में ज्ञातावी-इन्द्रिय है।</li>
+<li>घ्राण घ्राण-इन्द्रिय है; इन्द्रियों में चक्षु-इन्द्रिय से लेकर ज्ञातावी-इन्द्रिय तक क्रमशः प्रत्येक इन्द्रिय है।</li>
+<li>घ्राण घ्राण-इन्द्रिय है; इन्द्रियों में ज्ञातावी-इन्द्रिय है।</li>
+<li>जिह्वा जिह्वा-इन्द्रिय है; इन्द्रियों में चक्षु-इन्द्रिय से लेकर ज्ञातावी-इन्द्रिय तक क्रमशः प्रत्येक इन्द्रिय है।</li>
+<li>जिह्वा जिह्वा-इन्द्रिय है; इन्द्रियों में ज्ञातावी-इन्द्रिय है।</li>
+<li>काय काय-इन्द्रिय है; इन्द्रियों में चक्षु-इन्द्रिय से लेकर ज्ञातावी-इन्द्रिय तक क्रमशः प्रत्येक इन्द्रिय है।</li>
+</ul>
+<h3 id="section-3">संक्षिप्त भावार्थ</h3>
+<p>मूलचक्र में एक इन्द्रिय को आधार बनाकर उसे अन्य इन्द्रियों के साथ क्रमिक रूप से जोड़ा जाता है। यहाँ चक्षु से आरम्भ करके श्रोत्र, घ्राण, जिह्वा और काय तक के उदाहरण दिए गए हैं; <code>…पे…</code> का अर्थ है कि बीच के सभी पद उसी क्रम में लागू होते हैं।</p>
+<h2 id="section-4">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>मूलचक्र</strong> — किसी एक आधार-पद से शेष पदों की क्रमिक यमक-जाँच।</li>
+<li><strong>इन्द्रियों में</strong> — मूल के <code>indriyā</code> का संदर्भगत प्रयोग; यह केवल “इन्द्रिय के द्वारा” नहीं, बल्कि सूचीबद्ध इन्द्रिय-पदों के साथ संबंध बताता है।</li>
+</ul>
+<h2 id="section-5">दार्शनिक टिप्पणी</h2>
+<p><code>…पे…</code> को हटाकर केवल आरम्भ और अन्त लिख देना मूल की सूची-संरचना को अधूरा कर देता। इसलिए यहाँ उसका अर्थ स्पष्ट किया गया है, जबकि मूल क्रम और अंतिम ज्ञातावी-इन्द्रिय तक की सीमा सुरक्षित रखी गई है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammamatikapali</code>, <code>[960,990)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammamatikapali#p960<br />
+स्रोत-पैकेट SHA-256: <code>4aeb77112c5a3b5de87f31aab08769a0508a3ecfe0462abea158310073cbc225</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="032-indriya-yamaka-padasodhana-paccanika.html"><small>← पिछला पाठ</small><span>इन्द्रिय-यमक: पदशोधन-वार का पच्चनीक</span></a><a class="next" rel="next" href="034-indriya-yamaka-mulacakra-vistara.html"><small>अगला पाठ →</small><span>इन्द्रिय-यमक: पदशोधन-मूलचक्र का विस्तार</span></a><a class="up" href="index.html">अभिधम्ममातिकापाळि की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

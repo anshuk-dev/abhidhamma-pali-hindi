@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammamatikapali" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>मोहविच्छेदनी: अभिधम्म-मातिका का परिचय · मोहविच्छेदनी: अभिधम्म-मातिका का परिचय</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">मोहविच्छेदनी: अभिधम्म-मातिका का परिचय</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>मोहविच्छेदनी: अभिधम्म-मातिका का परिचय</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-042-mohavicchedani-abhidhamma-matika-parichaya.html">संबंधित मूल पाली</a><a href="documents/042-mohavicchedani-abhidhamma-matika-parichaya.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">ग्रन्थारम्भ-कथा की पूर्णता</a></li><li class="toc-h2"><a href="#section-3">1. धम्मसंगणी-मातिका</a></li><li class="toc-h3"><a href="#section-4">तिक-पदों का अर्थ</a></li><li class="toc-h3"><a href="#section-5">मातिका के सात प्रकार</a></li><li class="toc-h3"><a href="#section-6">कुशल-तिक-वर्णना का आरम्भ</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-9">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammamatikapali#p1230"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p1230"></span></p>
+<blockquote>
+<p>Yā tassā vipulatthāya, dhammasaṅgaṇiādihi.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1231"></span></p>
+<blockquote>
+<p>Anekehi pakārehi, pāḷiaṭṭhakathāhi ca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1232"></span></p>
+<blockquote>
+<p>Attho vinicchayo ceva,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1233"></span></p>
+<blockquote>
+<p>Vibhatto sāgarūpamo;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1234"></span></p>
+<blockquote>
+<p>Anantanayavokiṇṇo,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1235"></span></p>
+<blockquote>
+<p>Dukkhogāho yato tato.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1236"></span></p>
+<blockquote>
+<p>Samāsenābhidhammatthaṃ, mātikāmukhatokhilaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1237"></span></p>
+<blockquote>
+<p>Ñātukāmehi suddhehi, antevāsīhi yācito.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1238"></span></p>
+<blockquote>
+<p>Saṅkaḍḍhitvāna  nayato, pāḷiaṭṭhakathāgataṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1239"></span></p>
+<blockquote>
+<p>Atthaṃ vinicchayañceva, samāsena nirākulaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1240"></span></p>
+<blockquote>
+<p>Sāmatthiyagataṃ atthaṃ, nikāyantaranissaṭaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1241"></span></p>
+<blockquote>
+<p>Mahāvihāravāsīnaṃ, kamābhatanayānugaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1242"></span></p>
+<blockquote>
+<p>Dīpayanto nayaññūnaṃ, sadā sammodakāriniṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1243"></span></p>
+<blockquote>
+<p><strong>Mohavicchedaniṃ</strong> nāma, karissāmatthavaṇṇananti.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p1244"></span>
+Ganthārambhakathā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p1245"></span></p>
+<h2 id="roman-section-1">1. Dhammasaṅgaṇīmātikā</h2>
+<p><span class="unit-anchor" id="roman-p1246"></span></p>
+<h2 id="roman-section-2">Tikapadatthavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1247"></span>
+Tattha  <strong>abhidhammassa mātikā</strong>ti ettha kenaṭṭhena <strong>abhidhammo</strong>? Dhammātirekadhammavisesaṭṭhena. Atirekavisesatthadīpako hi ettha abhi-saddo ‘‘bāḷhā me dukkhā vedanā abhikkamanti, no paṭikkamanti (saṃ. ni. 4.87; 5.195, 1022; ma. ni. 3.384, 389), abhikkantavaṇṇā’’tiādīsu (saṃ. ni. 1.1; khu. pā. 5.1; su. ni. maṅgalasutta; vi. va. 857) viya, tasmā yathā samussitesu bahūsu chattesu ceva dhajesu ca yaṃ atirekappamāṇaṃ, visesavaṇṇasaṇṭhānañca chattaṃ, taṃ aticchattaṃ, yo atirekappamāṇo, visesavaṇṇasaṇṭhāno ca dhajo, so atiddhajoti ca vuccati, evameva ayampi dhammo dhammātirekadhammavisesaṭṭhena ‘‘abhidhammo’’ti vuccati. Bhagavatā hi suttantaṃ patvā khandhāyatanadhātusaccaindriyapaccayākārādayo dhammā ekadesena vibhattā, na nippadesena, abhidhammaṃ patvā pana anekehi nayavisesehi nippadesatova vibhattā. Evaṃ dhammātirekadhammavisesaṭṭhena ‘‘abhidhammo’’ti veditabbo.</p>
+<p><span class="unit-anchor" id="roman-p1248"></span>
+Kenaṭṭhena <strong>mātikā</strong>? Mātusamaṭṭhena. Mātā viyāti hi mātikā yathā padumikaṃ mukhanti. Yathā hi mātā nānāvidhe putte pasavati, te pāleti, poseti ca, evamayampi nānāvidhe dhamme, atthe ca pasavati, te ca avinassamāne pāleti, poseti ca, tasmā ‘‘mātikā’’ti vuccati. Mātikaṃ hi nissāya dhammasaṅgaṇīādisattappakaraṇavasena vitthāriyamānā anantāparimāṇā dhammā, atthā ca tāya pasutā, pālitā, positā viya ca honti. Tathā hi <strong>dhammasaṅgaṇippakaraṇe</strong> catasso vibhattiyo cittavibhatti rūpavibhatti nikkheparāsi atthuddhāroti. Tattha nānānayehi ekūnanavuticittavibhāvinī  cittavibhatti vitthāriyamānā anantāparimāṇabhāṇavārā hoti, tadanantaraṃ ekavidhādinā rūpavibhāvinī rūpavibhatti vitthāriyamānā anantāparimāṇabhāṇavārā hoti, tadanantaraṃ mūlakhandhadvārādīni nikkhipitvā desito nikkheparāsi vitthāriyamāno anantāparimāṇabhāṇavāro hoti, tadanantaraṃ tepiṭakassa buddhavacanassa aṭṭhakathābhūto atthuddhāro vitthāriyamāno anantāparimāṇabhāṇavāro hoti. Evamidaṃ dhammasaṅgaṇippakaraṇaṃ vācanāmaggato atirekaterasamattabhāṇavārampi samānaṃ vitthāriyamānaṃ anantāparimāṇabhāṇavāraṃ hoti.</p>
+<p><span class="unit-anchor" id="roman-p1249"></span>
+Tathā <strong>vibhaṅgappakaraṇe</strong> khandhavibhaṅgo āyatanadhātusaccaindriyapaccayākārasatipaṭṭhānasammappadhānaiddhipādabojjhaṅgamaggaṅgajhānaappamaññāsikkhāpadapaṭisambhidāñāṇakhuddakavatthudhammahadayavibhaṅgāti aṭṭhārasa vibhaṅgā vibhattā, te suttantabhājanīyaabhidhammabhājanīyādinānānayehi vitthāriyamānā paccekaṃ anantāparimāṇabhāṇavārā honti. Evamidaṃ vibhaṅgappakaraṇaṃ vācanāmaggato pañcatiṃsamattabhāṇavārampi samānaṃ vitthāriyamānaṃ anantāparimāṇabhāṇavāraṃ hoti.</p>
+<p><span class="unit-anchor" id="roman-p1250"></span>
+Tathā <strong>dhātukathāpakaraṇaṃ</strong> ‘‘saṅgaho asaṅgaho’’tiādinā cuddasavidhena vibhattaṃ vācanāmaggato atirekachabhāṇavāramattampi samānaṃ vitthāriyamānaṃ anantāparimāṇabhāṇavāraṃ hoti.</p>
+<p><span class="unit-anchor" id="roman-p1251"></span>
+Tathā <strong>puggalapaññattippakaraṇaṃ</strong> khandhapaññatti āyatanadhātusaccaindriyapuggalapaññattīti chabbidhena vibhattaṃ vācanāmaggato atirekapañcabhāṇavāramattampi vitthāriyamānaṃ anantāparimāṇabhāṇavāraṃ hoti.</p>
+<p><span class="unit-anchor" id="roman-p1252"></span>
+Tathā  <strong>kathāvatthuppakaraṇaṃ</strong> sakavāde pañca suttasatāni, paravāde pañca suttasatānīti suttasahassaṃ samodhānetvā vibhattaṃ vācanāmaggato saṅgītiāropitanayena dīghanikāyappamāṇampi vitthāriyamānaṃ anantāparimāṇabhāṇavāraṃ hoti.</p>
+<p><span class="unit-anchor" id="roman-p1253"></span>
+Tathā <strong>yamakappakaraṇaṃ</strong> mūlayamakaṃ khandhāyatanadhātusaccasaṅkhāraanusayacittadhammaindriyayamakanti dasavidhena vibhattaṃ vācanāmaggato vīsabhāṇavārasatampi vitthāriyamānaṃ anantāparimāṇabhāṇavāraṃ hoti.</p>
+<p><span class="unit-anchor" id="roman-p1254"></span>
+<strong>Paṭṭhānappakaraṇaṃ</strong>  hetupaccayaārammaṇapaccayādicatuvīsatipaccaye gahetvā tikapaṭṭhānādicatuvīsatividhena vibhattaṃ paccekaṃ katipayabhāṇavārampi vitthāriyamānaṃ anantāparimāṇabhāṇavāraṃ hoti. Evaṃ anantāparimāṇānaṃ dhammānaṃ, atthānañca pasavanato, pālanato, posanato ca ‘‘mātā viyāti mātikā’’ti vuccati. Pālanaposanañcettha sammuṭṭhānaṃ, viraddhānañca pāḷiatthānaṃ mātikānusārena sallakkhetvā samānayanato, rakkhaṇato ca veditabbaṃ. Sā panāyaṃ paricchedato dhammasaṅgaṇīmātikā vibhaṅgamātikā dhātukathāmātikā puggalapaññattimātikā kathāvatthumātikā yamakamātikā paṭṭhānamātikāti sattannaṃ pakaraṇānaṃ ādimhi ṭhapitā sattavidhā hoti.</p>
+<p><span class="unit-anchor" id="roman-p1255"></span>
+Tattha dhammasaṅgaṇīmātikā ādi, sāpi tikamātikā dukamātikāti duvidhā. Tattha dvāvīsati tikā <strong>tikamātikā</strong> nāma. Dvecattālīsasatadukā <strong>dukamātikā</strong> nāma, sā puna āhaccabhāsitā sāvakabhāsitāti duvidhā. Tattha dvāvīsati tikā ceva, ‘‘hetū dhammā na hetū dhammā…pe… saraṇā dhammā araṇā dhammā’’ti ime ca sataṃ  dukāti ayaṃ <strong>āhaccabhāsitā</strong> sammāsambuddhadesitā sattannaṃ pakaraṇānaṃ mātikā nāma, tadanantarā ‘‘vijjābhāgino dhammā avijjābhāgino dhammā…pe… khayeñāṇaṃ anuppādeñāṇa’’nti ime dvācattālīsa suttantikadukā dhammasenāpatisāriputtattherena ṭhapitattā <strong>sāvakabhāsitā</strong> nāma. Ime ṭhapento pana thero na sāmukkaṃsikena attano ñāṇena ṭhapesi, ekuttariyaṃ pana ekakanipātadukanipātasaṅgītisuttadasuttarasuttehi samodhānetvā ābhidhammikattherānaṃ suttantaṃ patvā akilamanatthaṃ ṭhapesi.</p>
+<p><span class="unit-anchor" id="roman-p1256"></span>
+Sā puna sappadesanippadesavasena dve koṭṭhāsā honti. Ettha hi nava tikā, ekasattati ca dukā sappadesānaṃ sāvasesānaṃ nāmarūpānaṃ pariggahitattā <strong>sappadesā</strong> nāma, avasesā terasa tikā, ekasattati ca dukā nippadesānaṃ niravasesānaṃ nāmarūpānaṃ gahitattā <strong>nippadesā</strong> nāma. Tesaṃ vibhāgo tattha tattheva āvi bhavissati. Tathā nāmalābhavasena dvidhā. Sabbeva hi ete tikadukā ādipadavasena, sabbapadavasena cāti dvidhā nāmaṃ labhanti. Tattha ‘‘kusalā dhammā, akusalā dhammā, abyākatā dhammā’’ti ayaṃ tāva <strong>ādipadavasena</strong> laddhanāmo kusalattiko nāma. ‘‘Sukhāya vedanāya sampayuttā dhammā…pe… dhammā’’ti ayaṃ <strong>sabbapadavasena</strong> laddhanāmo vedanāttiko nāma. Evaṃ sabbesampi tikadukānaṃ nāmaṃ veditabbaṃ.</p>
+<p><span class="unit-anchor" id="roman-p1257"></span>
+Sā panesā pañcadasahi paricchedehi vavatthitā. Tikānaṃ hi eko paricchedo, dukānaṃ cuddasa. ‘‘Hetū dhammā nahetū dhammā’’tiādayo hi cha dukā ganthato ca atthato ca aññamaññasambandhena kaṇṇikā viya, ghaṭā viya ca hutvā ṭhitattā ‘‘hetugocchako’’ti vuccati. Tato apare ‘‘sappaccayā dhammā’’tiādayo satta dukā aññamaññaṃ asambandhā  kevalaṃ dukasāmaññena uccinitvā gocchakantare ṭhapitattā, aññehi ca antaradukehi cūḷakattā ‘‘cūḷantaradukā’’ti veditabbā. Tato paraṃ āsavadukādīnaṃ channaṃ dukānaṃ vasena āsavagocchako nāma. Tato saṃyojanadukādīnaṃ channaṃ vasena saṃyojanagocchako nāma. Tathā ganthaoghayoganīvaraṇadukādīnaṃ channaṃ channaṃ vasena ganthaoghayoganīvaraṇagocchakā nāma. Parāmāsadukādīnaṃ pañcannaṃ vasena parāmāsagocchako nāma. Tato paraṃ sārammaṇadukādayo catuddasa dukā mahantaradukā nāma. Tato paraṃ upādānadukādayo cha dukā upādānagocchako nāma. Tato kilesadukādayo aṭṭhadukā kilesagocchako nāma. Tato paraṃ dassanenapahātabbadukādayo aṭṭhārasa dukā abhidhammamātikāya pariyosāne ṭhapitattā piṭṭhidukā nāma. Vijjābhāgiyadukādayo pana dvācattālīsa dukā suttantikadukā nāma. Evametissā pañcadasahi paricchedehi vavatthitāya tāva ayaṃ atthavaṇṇanā bhavissati.</p>
+<p><span class="unit-anchor" id="roman-p1258"></span></p>
+<h2 id="roman-section-3">Kusalattikavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p1259"></span>
+Yasmā panettha tikamātikā ādi, tatthāpi kusalattiko ādi, tasmā kusalattikassa tāva –</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p1230"></span></p>
+<blockquote>
+<p>या तस्सा विपुलत्थाय, धम्मसङ्गणिआदिहि.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1231"></span></p>
+<blockquote>
+<p>अनेकेहि पकारेहि, पाळिअट्ठकथाहि च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1232"></span></p>
+<blockquote>
+<p>अत्थो विनिच्छयो चेव,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1233"></span></p>
+<blockquote>
+<p>विभत्तो सागरूपमो;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1234"></span></p>
+<blockquote>
+<p>अनन्तनयवोकिण्णो,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1235"></span></p>
+<blockquote>
+<p>दुक्खोगाहो यतो ततो.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1236"></span></p>
+<blockquote>
+<p>समासेनाभिधम्मत्थं, मातिकामुखतोखिलं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1237"></span></p>
+<blockquote>
+<p>ञातुकामेहि सुद्धेहि, अन्तेवासीहि याचितो.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1238"></span></p>
+<blockquote>
+<p>सङ्कड्ढित्वान  नयतो, पाळिअट्ठकथागतं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1239"></span></p>
+<blockquote>
+<p>अत्थं विनिच्छयञ्चेव, समासेन निराकुलं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1240"></span></p>
+<blockquote>
+<p>सामत्थियगतं अत्थं, निकायन्तरनिस्सटं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1241"></span></p>
+<blockquote>
+<p>महाविहारवासीनं, कमाभतनयानुगं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1242"></span></p>
+<blockquote>
+<p>दीपयन्तो नयञ्ञूनं, सदा सम्मोदकारिनिं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1243"></span></p>
+<blockquote>
+<p><strong>मोहविच्छेदनिं</strong> नाम, करिस्सामत्थवण्णनन्ति.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p1244"></span>
+गन्थारम्भकथा निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p1245"></span></p>
+<h2 id="deva-section-1">1. धम्मसङ्गणीमातिका</h2>
+<p><span class="unit-anchor" id="deva-p1246"></span></p>
+<h2 id="deva-section-2">तिकपदत्थवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1247"></span>
+तत्थ  <strong>अभिधम्मस्स मातिका</strong>ति एत्थ केनट्ठेन <strong>अभिधम्मो</strong>? धम्मातिरेकधम्मविसेसट्ठेन. अतिरेकविसेसत्थदीपको हि एत्थ अभि-सद्दो ‘‘बाळ्हा मे दुक्खा वेदना अभिक्कमन्ति, नो पटिक्कमन्ति (सं. नि. 4.87; 5.195, 1022; म. नि. 3.384, 389), अभिक्कन्तवण्णा’’तिआदीसु (सं. नि. 1.1; खु. पा. 5.1; सु. नि. मङ्गलसुत्त; वि. व. 857) विय, तस्मा यथा समुस्सितेसु बहूसु छत्तेसु चेव धजेसु च यं अतिरेकप्पमाणं, विसेसवण्णसण्ठानञ्च छत्तं, तं अतिच्छत्तं, यो अतिरेकप्पमाणो, विसेसवण्णसण्ठानो च धजो, सो अतिद्धजोति च वुच्चति, एवमेव अयम्पि धम्मो धम्मातिरेकधम्मविसेसट्ठेन ‘‘अभिधम्मो’’ति वुच्चति. भगवता हि सुत्तन्तं पत्वा खन्धायतनधातुसच्चइन्द्रियपच्चयाकारादयो धम्मा एकदेसेन विभत्ता, न निप्पदेसेन, अभिधम्मं पत्वा पन अनेकेहि नयविसेसेहि निप्पदेसतोव विभत्ता. एवं धम्मातिरेकधम्मविसेसट्ठेन ‘‘अभिधम्मो’’ति वेदितब्बो.</p>
+<p><span class="unit-anchor" id="deva-p1248"></span>
+केनट्ठेन <strong>मातिका</strong>? मातुसमट्ठेन. माता वियाति हि मातिका यथा पदुमिकं मुखन्ति. यथा हि माता नानाविधे पुत्ते पसवति, ते पालेति, पोसेति च, एवमयम्पि नानाविधे धम्मे, अत्थे च पसवति, ते च अविनस्समाने पालेति, पोसेति च, तस्मा ‘‘मातिका’’ति वुच्चति. मातिकं हि निस्साय धम्मसङ्गणीआदिसत्तप्पकरणवसेन वित्थारियमाना अनन्तापरिमाणा धम्मा, अत्था च ताय पसुता, पालिता, पोसिता विय च होन्ति. तथा हि <strong>धम्मसङ्गणिप्पकरणे</strong> चतस्सो विभत्तियो चित्तविभत्ति रूपविभत्ति निक्खेपरासि अत्थुद्धारोति. तत्थ नानानयेहि एकूननवुतिचित्तविभाविनी  चित्तविभत्ति वित्थारियमाना अनन्तापरिमाणभाणवारा होति, तदनन्तरं एकविधादिना रूपविभाविनी रूपविभत्ति वित्थारियमाना अनन्तापरिमाणभाणवारा होति, तदनन्तरं मूलखन्धद्वारादीनि निक्खिपित्वा देसितो निक्खेपरासि वित्थारियमानो अनन्तापरिमाणभाणवारो होति, तदनन्तरं तेपिटकस्स बुद्धवचनस्स अट्ठकथाभूतो अत्थुद्धारो वित्थारियमानो अनन्तापरिमाणभाणवारो होति. एवमिदं धम्मसङ्गणिप्पकरणं वाचनामग्गतो अतिरेकतेरसमत्तभाणवारम्पि समानं वित्थारियमानं अनन्तापरिमाणभाणवारं होति.</p>
+<p><span class="unit-anchor" id="deva-p1249"></span>
+तथा <strong>विभङ्गप्पकरणे</strong> खन्धविभङ्गो आयतनधातुसच्चइन्द्रियपच्चयाकारसतिपट्ठानसम्मप्पधानइद्धिपादबोज्झङ्गमग्गङ्गझानअप्पमञ्ञासिक्खापदपटिसम्भिदाञाणखुद्दकवत्थुधम्महदयविभङ्गाति अट्ठारस विभङ्गा विभत्ता, ते सुत्तन्तभाजनीयअभिधम्मभाजनीयादिनानानयेहि वित्थारियमाना पच्चेकं अनन्तापरिमाणभाणवारा होन्ति. एवमिदं विभङ्गप्पकरणं वाचनामग्गतो पञ्चतिंसमत्तभाणवारम्पि समानं वित्थारियमानं अनन्तापरिमाणभाणवारं होति.</p>
+<p><span class="unit-anchor" id="deva-p1250"></span>
+तथा <strong>धातुकथापकरणं</strong> ‘‘सङ्गहो असङ्गहो’’तिआदिना चुद्दसविधेन विभत्तं वाचनामग्गतो अतिरेकछभाणवारमत्तम्पि समानं वित्थारियमानं अनन्तापरिमाणभाणवारं होति.</p>
+<p><span class="unit-anchor" id="deva-p1251"></span>
+तथा <strong>पुग्गलपञ्ञत्तिप्पकरणं</strong> खन्धपञ्ञत्ति आयतनधातुसच्चइन्द्रियपुग्गलपञ्ञत्तीति छब्बिधेन विभत्तं वाचनामग्गतो अतिरेकपञ्चभाणवारमत्तम्पि वित्थारियमानं अनन्तापरिमाणभाणवारं होति.</p>
+<p><span class="unit-anchor" id="deva-p1252"></span>
+तथा  <strong>कथावत्थुप्पकरणं</strong> सकवादे पञ्च सुत्तसतानि, परवादे पञ्च सुत्तसतानीति सुत्तसहस्सं समोधानेत्वा विभत्तं वाचनामग्गतो सङ्गीतिआरोपितनयेन दीघनिकायप्पमाणम्पि वित्थारियमानं अनन्तापरिमाणभाणवारं होति.</p>
+<p><span class="unit-anchor" id="deva-p1253"></span>
+तथा <strong>यमकप्पकरणं</strong> मूलयमकं खन्धायतनधातुसच्चसङ्खारअनुसयचित्तधम्मइन्द्रिययमकन्ति दसविधेन विभत्तं वाचनामग्गतो वीसभाणवारसतम्पि वित्थारियमानं अनन्तापरिमाणभाणवारं होति.</p>
+<p><span class="unit-anchor" id="deva-p1254"></span>
+<strong>पट्ठानप्पकरणं</strong>  हेतुपच्चयआरम्मणपच्चयादिचतुवीसतिपच्चये गहेत्वा तिकपट्ठानादिचतुवीसतिविधेन विभत्तं पच्चेकं कतिपयभाणवारम्पि वित्थारियमानं अनन्तापरिमाणभाणवारं होति. एवं अनन्तापरिमाणानं धम्मानं, अत्थानञ्च पसवनतो, पालनतो, पोसनतो च ‘‘माता वियाति मातिका’’ति वुच्चति. पालनपोसनञ्चेत्थ सम्मुट्ठानं, विरद्धानञ्च पाळिअत्थानं मातिकानुसारेन सल्लक्खेत्वा समानयनतो, रक्खणतो च वेदितब्बं. सा पनायं परिच्छेदतो धम्मसङ्गणीमातिका विभङ्गमातिका धातुकथामातिका पुग्गलपञ्ञत्तिमातिका कथावत्थुमातिका यमकमातिका पट्ठानमातिकाति सत्तन्नं पकरणानं आदिम्हि ठपिता सत्तविधा होति.</p>
+<p><span class="unit-anchor" id="deva-p1255"></span>
+तत्थ धम्मसङ्गणीमातिका आदि, सापि तिकमातिका दुकमातिकाति दुविधा. तत्थ द्वावीसति तिका <strong>तिकमातिका</strong> नाम. द्वेचत्तालीससतदुका <strong>दुकमातिका</strong> नाम, सा पुन आहच्चभासिता सावकभासिताति दुविधा. तत्थ द्वावीसति तिका चेव, ‘‘हेतू धम्मा न हेतू धम्मा…पे… सरणा धम्मा अरणा धम्मा’’ति इमे च सतं  दुकाति अयं <strong>आहच्चभासिता</strong> सम्मासम्बुद्धदेसिता सत्तन्नं पकरणानं मातिका नाम, तदनन्तरा ‘‘विज्जाभागिनो धम्मा अविज्जाभागिनो धम्मा…पे… खयेञाणं अनुप्पादेञाण’’न्ति इमे द्वाचत्तालीस सुत्तन्तिकदुका धम्मसेनापतिसारिपुत्तत्थेरेन ठपितत्ता <strong>सावकभासिता</strong> नाम. इमे ठपेन्तो पन थेरो न सामुक्कंसिकेन अत्तनो ञाणेन ठपेसि, एकुत्तरियं पन एककनिपातदुकनिपातसङ्गीतिसुत्तदसुत्तरसुत्तेहि समोधानेत्वा आभिधम्मिकत्थेरानं सुत्तन्तं पत्वा अकिलमनत्थं ठपेसि.</p>
+<p><span class="unit-anchor" id="deva-p1256"></span>
+सा पुन सप्पदेसनिप्पदेसवसेन द्वे कोट्ठासा होन्ति. एत्थ हि नव तिका, एकसत्तति च दुका सप्पदेसानं सावसेसानं नामरूपानं परिग्गहितत्ता <strong>सप्पदेसा</strong> नाम, अवसेसा तेरस तिका, एकसत्तति च दुका निप्पदेसानं निरवसेसानं नामरूपानं गहितत्ता <strong>निप्पदेसा</strong> नाम. तेसं विभागो तत्थ तत्थेव आवि भविस्सति. तथा नामलाभवसेन द्विधा. सब्बेव हि एते तिकदुका आदिपदवसेन, सब्बपदवसेन चाति द्विधा नामं लभन्ति. तत्थ ‘‘कुसला धम्मा, अकुसला धम्मा, अब्याकता धम्मा’’ति अयं ताव <strong>आदिपदवसेन</strong> लद्धनामो कुसलत्तिको नाम. ‘‘सुखाय वेदनाय सम्पयुत्ता धम्मा…पे… धम्मा’’ति अयं <strong>सब्बपदवसेन</strong> लद्धनामो वेदनात्तिको नाम. एवं सब्बेसम्पि तिकदुकानं नामं वेदितब्बं.</p>
+<p><span class="unit-anchor" id="deva-p1257"></span>
+सा पनेसा पञ्चदसहि परिच्छेदेहि ववत्थिता. तिकानं हि एको परिच्छेदो, दुकानं चुद्दस. ‘‘हेतू धम्मा नहेतू धम्मा’’तिआदयो हि छ दुका गन्थतो च अत्थतो च अञ्ञमञ्ञसम्बन्धेन कण्णिका विय, घटा विय च हुत्वा ठितत्ता ‘‘हेतुगोच्छको’’ति वुच्चति. ततो अपरे ‘‘सप्पच्चया धम्मा’’तिआदयो सत्त दुका अञ्ञमञ्ञं असम्बन्धा  केवलं दुकसामञ्ञेन उच्चिनित्वा गोच्छकन्तरे ठपितत्ता, अञ्ञेहि च अन्तरदुकेहि चूळकत्ता ‘‘चूळन्तरदुका’’ति वेदितब्बा. ततो परं आसवदुकादीनं छन्नं दुकानं वसेन आसवगोच्छको नाम. ततो संयोजनदुकादीनं छन्नं वसेन संयोजनगोच्छको नाम. तथा गन्थओघयोगनीवरणदुकादीनं छन्नं छन्नं वसेन गन्थओघयोगनीवरणगोच्छका नाम. परामासदुकादीनं पञ्चन्नं वसेन परामासगोच्छको नाम. ततो परं सारम्मणदुकादयो चतुद्दस दुका महन्तरदुका नाम. ततो परं उपादानदुकादयो छ दुका उपादानगोच्छको नाम. ततो किलेसदुकादयो अट्ठदुका किलेसगोच्छको नाम. ततो परं दस्सनेनपहातब्बदुकादयो अट्ठारस दुका अभिधम्ममातिकाय परियोसाने ठपितत्ता पिट्ठिदुका नाम. विज्जाभागियदुकादयो पन द्वाचत्तालीस दुका सुत्तन्तिकदुका नाम. एवमेतिस्सा पञ्चदसहि परिच्छेदेहि ववत्थिताय ताव अयं अत्थवण्णना भविस्सति.</p>
+<p><span class="unit-anchor" id="deva-p1258"></span></p>
+<h2 id="deva-section-3">कुसलत्तिकवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p1259"></span>
+यस्मा पनेत्थ तिकमातिका आदि, तत्थापि कुसलत्तिको आदि, तस्मा कुसलत्तिकस्स ताव –</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">ग्रन्थारम्भ-कथा की पूर्णता</h3>
+<p>यह मातिका धम्मसंगणी आदि अनेक ग्रंथों और उनकी अट्ठकथाओं में अनेक प्रकार से विस्तृत, समुद्र के समान गहन और अनन्त तर्क-पद्धतियों से भरी हुई है। इसी कारण इसका अर्थ ग्रहण करना कठिन है।</p>
+<p>शुद्ध ज्ञान की इच्छा रखने वाले शिष्यों ने अभिधम्म के समस्त अर्थ को मातिका के मुख से संक्षेप में जानने का अनुरोध किया। इसलिए ग्रंथकार ने पाळि और अट्ठकथा में आए अर्थ-विनिश्चय को संक्षेप में, बिना उलझन के, समेटकर प्रस्तुत करने का निश्चय किया—ऐसा अर्थ जो महाविहार-परम्परा से निकला और आचार्य-क्रम से प्राप्त हुआ है, तथा जिसे जानने वालों के लिए सदा आनन्ददायक बनाया गया है। इस रचना का नाम <strong>मोहविच्छेदनी</strong> होगा।</p>
+<p>इस प्रकार ग्रन्थारम्भ-कथा समाप्त होती है।</p>
+<h2 id="section-3">1. धम्मसंगणी-मातिका</h2>
+<h3 id="section-4">तिक-पदों का अर्थ</h3>
+<p>यहाँ “अभिधम्म की मातिका” में <strong>अभिधम्म</strong> का अर्थ है—धम्मों की अपेक्षा अधिक विशिष्ट और विस्तृत धम्म। “अभि” उपसर्ग यहाँ अतिरेक और विशेषता का बोध कराता है। जैसे अनेक छत्रों में जो आकार और रंग से अधिक विशिष्ट हो उसे अतिछत्र कहते हैं, और अनेक ध्वजों में जो अधिक विशिष्ट हो उसे अतिध्वज कहते हैं, वैसे ही सुत्तन्त में धम्मों को केवल एक देश से बताया गया है, जबकि अभिधम्म में उन्हें अनेक विशिष्ट नयों से पूर्ण रूप में विभाजित किया गया है। इसी धम्म-अतिरेक और धम्म-विशेषता के कारण इसे अभिधम्म कहा जाता है।</p>
+<p><strong>मातिका</strong> का अर्थ माता के समान होना है। जैसे माता अनेक प्रकार के बच्चों को जन्म देती, पालती और पोसती है, वैसे ही मातिका अनेक धम्मों और अर्थों को उत्पन्न करती, उन्हें नष्ट होने से बचाती और विकसित करती है। धम्मसंगणी आदि सात प्रकरणों का विस्तार इसी मातिका पर आधारित है; इसलिए उसके द्वारा असंख्य धम्म और अर्थ उत्पन्न, सुरक्षित और पोषित माने जाते हैं।</p>
+<p>धम्मसंगणी में चित्त-विभाग, रूप-विभाग, निक्षेप-राशि और अर्थ-उद्धार—चार विभाग हैं। चित्त और रूप के अनेक भेद, निक्षेप में मूल-खंड-द्वार आदि का क्रम, और अर्थ-उद्धार में पूरे त्रिपिटक के बुद्धवचन का अट्ठकथा-रूप विवेचन—इनका विस्तार वाचन की दृष्टि से सीमित दिखते हुए भी अर्थ की दृष्टि से अनन्त है।</p>
+<p>विभंग में खंध, आयतन, धातु, सत्य, इन्द्रिय, पच्चयाकार, सतिपट्ठान, सम्मप्पधान, इद्धिपाद, बोज्झंग, मग्गंग, झान, अप्पमञ्ञा, सिक्खापद, पटिसम्भिदा-ज्ञान, खुद्दकवत्थु और धम्महदय—18 विभंग हैं। धातुकथा 14 प्रकार से, पुग्गलपञ्ञत्ति 6 प्रकार से, कथावत्थु अपने और पर-पक्ष के 1000 सुत्तों से, यमक 10 प्रकार से और पट्ठान 24 पच्चयों तथा 24 विभागों से विस्तृत है।</p>
+<p>इस प्रकार असंख्य धम्मों और अर्थों को जन्म देने, पालने और पोषण करने के कारण मातिका को माता के समान कहा जाता है। यहाँ “पालन” का अर्थ भूले या गलत समझे गए पाळि-अर्थों को मातिका के अनुसार पहचानकर ठीक करना और सुरक्षित रखना है।</p>
+<h3 id="section-5">मातिका के सात प्रकार</h3>
+<p>परिच्छेद के अनुसार यह सात प्रकरणों के आरम्भ में रखी गई सात प्रकार की मातिका है: धम्मसंगणी-मातिका, विभंग-मातिका, धातुकथा-मातिका, पुग्गलपञ्ञत्ति-मातिका, कथावत्थु-मातिका, यमक-मातिका और पट्ठान-मातिका।</p>
+<p>धम्मसंगणी-मातिका फिर दो प्रकार की है—तिक-मातिका और दुक-मातिका। बाईस तिकाएँ तिक-मातिका हैं। दुक-मातिका में 242 दुक हैं और वह आहच्चभासित तथा सावकभासित—दो प्रकार की है। “हेतु धम्मा–न हेतु धम्मा” से “सरना धम्मा–अरना धम्मा” तक के 100 दुक बुद्ध द्वारा प्रत्यक्ष रूप से कहे गए हैं; “विज्जाभागी धम्मा–अविज्जाभागी धम्मा” से “खयेञाण–अनुप्पादेञाण” तक के 42 सुत्तन्त-दुक सारिपुत्त थेर द्वारा व्यवस्थित किए गए हैं। उन्होंने इन्हें अपने निजी ज्ञान से नहीं, बल्कि एकक-निपात, दुक-निपात और सम्बद्ध सुत्तों को समेटकर अभिधम्मिक थेरों की सुविधा के लिए रखा।</p>
+<p>तिक और दुक फिर <strong>सप्पदेस</strong> और <strong>निप्पदेस</strong> दो भागों में समझे जाते हैं। जिनमें नाम-रूप का कुछ अंश लिया गया है वे सप्पदेस हैं; जिनमें नाम-रूप का कोई अंश शेष नहीं छोड़ा गया वे निप्पदेस हैं। नाम की दृष्टि से भी प्रत्येक तिक-दुक को आदिपद के आधार पर और सभी पदों के आधार पर दो तरह से जाना जाता है—जैसे “कुशल धम्म, अकुशल धम्म, अव्याकृत धम्म” कुशल-तिक है, जबकि “सुख-वेदना से संयुक्त धम्म...” वेदना-तिक है।</p>
+<p>इनका अर्थ पंद्रह परिच्छेदों में व्यवस्थित किया जाएगा: तिकों का एक परिच्छेद और दुकों के चौदह। हेतु-दुक आदि छह दुक परस्पर जुड़े होने से हेतु-गुच्छक कहलाते हैं; आगे के छोटे अन्तर-दुक, आसव-गुच्छक, संयोजन-गुच्छक, ग्रन्थ-ओघ-योग-नीवरण-गुच्छक, परामास-गुच्छक, महाअन्तर-दुक, उपादान-गुच्छक, किलेस-गुच्छक और पिट्ठि-दुक क्रमशः रखे गए हैं। 42 सुत्तन्त-दुक अलग से सुत्तन्त-दुक कहलाते हैं। इसी पंद्रह-परिच्छेदीय क्रम से आगे अर्थ-विवरण होगा।</p>
+<h3 id="section-6">कुशल-तिक-वर्णना का आरम्भ</h3>
+<p>क्योंकि तिक-मातिका सबसे पहले है और उसमें भी कुशल-तिक पहले आता है, इसलिए अब कुशल-तिक का अर्थ-विवरण आरम्भ किया जाता है।</p>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>मोहविच्छेदनी की भूमिका बताती है कि यह ग्रंथ अभिधम्म की विशाल और कठिन परम्परा को मातिका के आधार पर संक्षेप में स्पष्ट करेगा। “अभिधम्म” को अधिक विशिष्ट धम्म और “मातिका” को धम्मों की जननी, पालक और रक्षक समझाया गया है। इसके बाद सात प्रकरणों, तिक-दुक वर्गीकरण, बुद्ध-वचन और सारिपुत्त-स्थापित सुत्तन्त-दुकों की संरचना बताकर कुशल-तिक की व्याख्या शुरू की जाती है।</p>
+<h2 id="section-8">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>अभिधम्म</strong> — धम्मों का अधिक विशिष्ट और पूर्ण विभाजन।</li>
+<li><strong>मातिका</strong> — विषय-सूची ही नहीं, बल्कि धम्म-अर्थों को उत्पन्न और व्यवस्थित करने वाला आधार।</li>
+<li><strong>सप्पदेस / निप्पदेस</strong> — क्रमशः आंशिक और पूर्ण/अवशेषरहित परिग्रह।</li>
+<li><strong>गुच्छक</strong> — परस्पर संबंधित दुकों का समूह।</li>
+</ul>
+<h2 id="section-9">दार्शनिक टिप्पणी</h2>
+<p>मातिका को “माता” कहना केवल काव्यात्मक उपमा नहीं है; अट्ठकथा में यह धम्मों की वर्गीकरण-शक्ति, स्मृति-संरक्षण और गलत अर्थों के सुधार—तीनों का सिद्धान्तगत आधार है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammamatikapali</code>, <code>[1230,1260)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammamatikapali#p1230<br />
+स्रोत-पैकेट SHA-256: <code>4aeb77112c5a3b5de87f31aab08769a0508a3ecfe0462abea158310073cbc225</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="041-indriya-yamaka-samapti-patthana-matika-mohavicchedani-arambha.html"><small>← पिछला पाठ</small><span>इन्द्रिय-यमक की पूर्णता, पच्चय-मातिका और मोहविच्छेदनी का आरम्भ</span></a><a class="next" rel="next" href="043-mohavicchedani-kusalattika-vinicchaya.html"><small>अगला पाठ →</small><span>मोहविच्छेदनी: कुशल-तिक का अर्थ-विनिश्चय</span></a><a class="up" href="index.html">अभिधम्ममातिकापाळि की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

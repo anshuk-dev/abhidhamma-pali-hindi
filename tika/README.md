@@ -12,7 +12,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 86 |
-| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 28 |
+| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 64 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
 
@@ -1507,7 +1507,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammamātikāpāḷi
 
-अगला स्रोत p840; शेष अनुवाद जारी।
+अगला स्रोत p1920; शेष अनुवाद जारी।
 
 1. [अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका](hindi/tika-abhidhammamatikapali/001-dhammasangani-matika-aarambha.md) — p0–p29।
 2. [क्लेश-गुच्छक से विभंग-मातिका तक](hindi/tika-abhidhammamatikapali/002-kilesa-vibhangadi-matika.md) — p30–p59।
@@ -1537,3 +1537,39 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 26. [चित्त-यमक — धम्म-वार का काल-विभाग](hindi/tika-abhidhammamatikapali/026-citta-yamaka-dhamma-kala-vibhaga.md) — p750–p779।
 27. [चित्त-यमक — धम्म-वार की पूर्णता और पुग्गल-धम्म-वार](hindi/tika-abhidhammamatikapali/027-citta-yamaka-puggaladhammavara.md) — p780–p809।
 28. [चित्त-यमक — पुग्गल-धम्म-वार का काल-विभाग](hindi/tika-abhidhammamatikapali/028-citta-yamaka-puggaladhammavara-kala.md) — p810–p839।
+29. [चित्त-यमक की पूर्णता और धम्म-यमक का आरम्भ](hindi/tika-abhidhammamatikapali/029-citta-yamaka-suttanta-abhidhamma-dhammayamaka.md) — p840–p869।
+30. [धम्म-यमक: पदशोधन और शुद्ध-धर्म-वार](hindi/tika-abhidhammamatikapali/030-dhammayamaka-padasodhana-suddhadharma.md) — p870–p899।
+31. [धम्म-यमक की पूर्णता और इन्द्रिय-यमक का आरम्भ](hindi/tika-abhidhammamatikapali/031-dhammayamaka-samapti-indriya-arambha.md) — p900–p929।
+32. [इन्द्रिय-यमक: पदशोधन-वार का पच्चनीक](hindi/tika-abhidhammamatikapali/032-indriya-yamaka-padasodhana-paccanika.md) — p930–p959।
+33. [इन्द्रिय-यमक: पदशोधन-मूलचक्र](hindi/tika-abhidhammamatikapali/033-indriya-yamaka-mulacakra.md) — p960–p989।
+34. [इन्द्रिय-यमक: पदशोधन-मूलचक्र का विस्तार](hindi/tika-abhidhammamatikapali/034-indriya-yamaka-mulacakra-vistara.md) — p990–p1019।
+35. [इन्द्रिय-यमक: मूलचक्र की पूर्णता और पच्चनीक](hindi/tika-abhidhammamatikapali/035-indriya-yamaka-mulacakra-antim-anuloma-paccanika.md) — p1020–p1049।
+36. [इन्द्रिय-यमक: पच्चनीक की पूर्णता और शुद्ध-इन्द्रिय-वार](hindi/tika-abhidhammamatikapali/036-indriya-yamaka-paccanika-suddhindriya.md) — p1050–p1079।
+37. [शुद्ध-इन्द्रिय-वार: अनुलोम और पच्चनीक](hindi/tika-abhidhammamatikapali/037-suddhindriya-anuloma-paccanika.md) — p1080–p1109।
+38. [शुद्ध-इन्द्रिय-मूलचक्र](hindi/tika-abhidhammamatikapali/038-suddhindriya-mulacakra.md) — p1110–p1139।
+39. [शुद्ध-इन्द्रिय-मूलचक्र का विस्तार](hindi/tika-abhidhammamatikapali/039-suddhindriya-mulacakra-vistara.md) — p1140–p1169।
+40. [शुद्ध-इन्द्रिय-मूलचक्र का पच्चनीक-विस्तार](hindi/tika-abhidhammamatikapali/040-suddhindriya-mulacakra-paccanika-vistara.md) — p1170–p1199।
+41. [इन्द्रिय-यमक की पूर्णता, पच्चय-मातिका और मोहविच्छेदनी का आरम्भ](hindi/tika-abhidhammamatikapali/041-indriya-yamaka-samapti-patthana-matika-mohavicchedani-arambha.md) — p1200–p1229।
+42. [मोहविच्छेदनी: अभिधम्म-मातिका का परिचय](hindi/tika-abhidhammamatikapali/042-mohavicchedani-abhidhamma-matika-parichaya.md) — p1230–p1259।
+43. [मोहविच्छेदनी: कुशल-तिक का अर्थ-विनिश्चय](hindi/tika-abhidhammamatikapali/043-mohavicchedani-kusalattika-vinicchaya.md) — p1260–p1289।
+44. [मोहविच्छेदनी: कुशल धम्मों के लक्षण और कार्य](hindi/tika-abhidhammamatikapali/044-mohavicchedani-kusala-dhamma-lakkhana.md) — p1290–p1319।
+45. [मोहविच्छेदनी: कुशल धम्मों का संग्रह, आलम्बन और कर्म-द्वार](hindi/tika-abhidhammamatikapali/045-mohavicchedani-kusala-sangaha-kamma-dvara.md) — p1320–p1349।
+46. [मोहविच्छेदनी: रूपावचर, ब्रह्मविहार और अरूपावचर कुशल](hindi/tika-abhidhammamatikapali/046-mohavicchedani-rupaarupa-brahmavihara.md) — p1350–p1379।
+47. [मोहविच्छेदनी: लोकुत्तर कुशल और अकुशल का आरम्भ](hindi/tika-abhidhammamatikapali/047-mohavicchedani-lokuttara-kusala-akusala-arambha.md) — p1380–p1409।
+48. [मोहविच्छेदनी: अकुशल की पूर्णता और अव्याकृत-विपाक का आरम्भ](hindi/tika-abhidhammamatikapali/048-mohavicchedani-akusala-abyakata-vipaka.md) — p1410–p1439।
+49. [मोहविच्छेदनी: विपाक, किरिया और पकीर्णक-विन्यास](hindi/tika-abhidhammamatikapali/049-mohavicchedani-vipaka-kiriya-pakinaka.md) — p1440–p1469।
+50. [मोहविच्छेदनी: चित्त-वीथि और रूप-अव्याकृत का आरम्भ](hindi/tika-abhidhammamatikapali/050-mohavicchedani-citta-vithi-rupa.md) — p1470–p1499।
+51. [मोहविच्छेदनी: रूप-अव्याकृत की पूर्ण वर्गीकरण-पद्धति और वेदनात्तिक का आरम्भ](hindi/tika-abhidhammamatikapali/051-mohavicchedani-rupa-abyakata-nibbana-vedanattika-arambha.md) — p1500–p1529।
+52. [मोहविच्छेदनी: वेदना-त्रिक से शेख-अशेख तक](hindi/tika-abhidhammamatikapali/052-mohavicchedani-vedana-vipaka-pahatatabba.md) — p1530–p1559।
+53. [मोहविच्छेदनी: शेख, परित्त, मार्ग और हेतुदुक का आरम्भ](hindi/tika-abhidhammamatikapali/053-mohavicchedani-sekha-paritta-hetu.md) — p1560–p1589।
+54. [मोहविच्छेदनी: हेतु-दुक, आसव और संयोजन](hindi/tika-abhidhammamatikapali/054-mohavicchedani-hetu-avasava-samyojana.md) — p1590–p1619।
+55. [मोहविच्छेदनी: संयोजन, ग्रन्थ, ओघ और नीवरण](hindi/tika-abhidhammamatikapali/055-samyojana-gantha-ogha-nivarana.md) — p1620–p1649।
+56. [मोहविच्छेदनी: परामर्श, चित्त, उपादान और क्लेश](hindi/tika-abhidhammamatikapali/056-paramasa-citta-upadana-kilesa.md) — p1650–p1679।
+57. [मोहविच्छेदनी: परामर्श से सुत्तन्तिक दुक तक](hindi/tika-abhidhammamatikapali/057-paramasa-citta-suttantika-vijja-nama.md) — p1680–p1709।
+58. [मोहविच्छेदनी: सुत्तन्तिक-दुकों में कुशलता, प्रज्ञा और विमुक्ति](hindi/tika-abhidhammamatikapali/058-suttantika-kusala-panna-vimutti.md) — p1710–p1739।
+59. [मोहविच्छेदनी: विभंगमातिका और खन्ध-विभंग का आरम्भ](hindi/tika-abhidhammamatikapali/059-vibhanga-matika-khandha-arambha.md) — p1740–p1769।
+60. [मोहविच्छेदनी: खन्धों की उपमाएँ, आयतन और धातु-विभंग](hindi/tika-abhidhammamatikapali/060-vibhanga-khandha-ayatanadhatu-arambha.md) — p1770–p1799।
+61. [मोहविच्छेदनी: धातु-विभंग का निर्णय और चार आर्यसत्य का आरम्भ](hindi/tika-abhidhammamatikapali/061-dhatu-sacca-vibhanga-arambha.md) — p1800–p1829।
+62. [मोहविच्छेदनी: दुःख, समुदय, निरोध और मार्ग-सच्च](hindi/tika-abhidhammamatikapali/062-sacca-dukkha-nirodha-magga.md) — p1830–p1859।
+63. [मोहविच्छेदनी: सच्च-नय, इन्द्रिय-विभंग और पच्चयाकार का आरम्भ](hindi/tika-abhidhammamatikapali/063-sacca-indriya-paccayakara.md) — p1860–p1889।
+64. [मोहविच्छेदनी: पच्चयाकार के चतुष्क और पच्चय-भेद](hindi/tika-abhidhammamatikapali/064-paccayakara-visesa-paccaya.md) — p1890–p1919।

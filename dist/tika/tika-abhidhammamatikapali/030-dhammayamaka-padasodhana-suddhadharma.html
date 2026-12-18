@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammamatikapali" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>धम्म-यमक: पदशोधन और शुद्ध-धर्म-वार · धम्म-यमक: पदशोधन और शुद्ध-धर्म-वार</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">धम्म-यमक: पदशोधन और शुद्ध-धर्म-वार</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>धम्म-यमक: पदशोधन और शुद्ध-धर्म-वार</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-030-dhammayamaka-padasodhana-suddhadharma.html">संबंधित मूल पाली</a><a href="documents/030-dhammayamaka-padasodhana-suddhadharma.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">पदशोधन-मूलचक्र — अनुलोम</a></li><li class="toc-h3"><a href="#section-3">पच्चनीक</a></li><li class="toc-h3"><a href="#section-4">शुद्ध-धर्म-वार — अनुलोम</a></li><li class="toc-h3"><a href="#section-5">शुद्ध-धर्म-वार — पच्चनीक</a></li><li class="toc-h3"><a href="#section-6">शुद्ध-धर्म-मूलचक्र — अनुलोम</a></li><li class="toc-h2"><a href="#section-7">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-8">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-9">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammamatikapali#p870"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p870"></span></p>
+<h2 id="roman-section-1">Padasodhanamūlacakkavāro</h2>
+<p><span class="unit-anchor" id="roman-p871"></span></p>
+<h2 id="roman-section-2">Anulomaṃ</h2>
+<p><span class="unit-anchor" id="roman-p872"></span>
+Kusalā kusalā dhammā. Dhammā akusalā dhammā.</p>
+<p><span class="unit-anchor" id="roman-p873"></span>
+Kusalā kusalā dhammā. Dhammā abyākatā dhammā.</p>
+<p><span class="unit-anchor" id="roman-p874"></span>
+Akusalā akusalā dhammā. Dhammā kusalā dhammā.</p>
+<p><span class="unit-anchor" id="roman-p875"></span>
+Akusalā akusalā dhammā. Dhammā abyākatā dhammā.</p>
+<p><span class="unit-anchor" id="roman-p876"></span>
+Abyākatā abyākatā dhammā. Dhammā kusalā dhammā.</p>
+<p><span class="unit-anchor" id="roman-p877"></span>
+Abyākatā abyākatā dhammā. Dhammā akusalā dhammā.</p>
+<p><span class="unit-anchor" id="roman-p878"></span></p>
+<h2 id="roman-section-3">Paccanīkaṃ</h2>
+<p><span class="unit-anchor" id="roman-p879"></span>
+Na kusalā na kusalā dhammā. Na dhammā na akusalā dhammā.</p>
+<p><span class="unit-anchor" id="roman-p880"></span>
+Na kusalā na kusalā dhammā. Na dhammā na abyākatā dhammā.</p>
+<p><span class="unit-anchor" id="roman-p881"></span>
+Na akusalā na akusalā dhammā. Na dhammā na kusalā dhammā.</p>
+<p><span class="unit-anchor" id="roman-p882"></span>
+Na akusalā na akusalā dhammā. Na dhammā na abyākatā dhammā.</p>
+<p><span class="unit-anchor" id="roman-p883"></span>
+Na abyākatā na abyākatā dhammā. Na dhammā na kusalā dhammā.</p>
+<p><span class="unit-anchor" id="roman-p884"></span>
+Na abyākatā na abyākatā dhammā. Na dhammā na akusalā dhammā.</p>
+<p><span class="unit-anchor" id="roman-p885"></span></p>
+<h2 id="roman-section-4">Suddhadhammavāro</h2>
+<p><span class="unit-anchor" id="roman-p886"></span></p>
+<h2 id="roman-section-5">Anulomaṃ</h2>
+<p><span class="unit-anchor" id="roman-p887"></span>
+Kusalā  dhammā. Dhammā kusalā.</p>
+<p><span class="unit-anchor" id="roman-p888"></span>
+Akusalā dhammā. Dhammā akusalā.</p>
+<p><span class="unit-anchor" id="roman-p889"></span>
+Abyākatā dhammā. Dhammā abyākatā.</p>
+<p><span class="unit-anchor" id="roman-p890"></span></p>
+<h2 id="roman-section-6">Paccanīkaṃ</h2>
+<p><span class="unit-anchor" id="roman-p891"></span>
+Na kusalā na dhammā. Na dhammā na kusalā.</p>
+<p><span class="unit-anchor" id="roman-p892"></span>
+Na akusalā na dhammā. Na dhammā na akusalā.</p>
+<p><span class="unit-anchor" id="roman-p893"></span>
+Na abyākatā na dhammā. Na dhammā na abyākatā.</p>
+<p><span class="unit-anchor" id="roman-p894"></span></p>
+<h2 id="roman-section-7">Suddhadhammamūlacakkavāro</h2>
+<p><span class="unit-anchor" id="roman-p895"></span></p>
+<h2 id="roman-section-8">Anulomaṃ</h2>
+<p><span class="unit-anchor" id="roman-p896"></span>
+Kusalā dhammā. Dhammā akusalā.</p>
+<p><span class="unit-anchor" id="roman-p897"></span>
+Kusalā dhammā. Dhammā abyākatā.</p>
+<p><span class="unit-anchor" id="roman-p898"></span>
+Akusalā dhammā. Dhammā kusalā.</p>
+<p><span class="unit-anchor" id="roman-p899"></span>
+Akusalā dhammā. Dhammā abyākatā.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p870"></span></p>
+<h2 id="deva-section-1">पदसोधनमूलचक्कवारो</h2>
+<p><span class="unit-anchor" id="deva-p871"></span></p>
+<h2 id="deva-section-2">अनुलोमं</h2>
+<p><span class="unit-anchor" id="deva-p872"></span>
+कुसला कुसला धम्मा. धम्मा अकुसला धम्मा.</p>
+<p><span class="unit-anchor" id="deva-p873"></span>
+कुसला कुसला धम्मा. धम्मा अब्याकता धम्मा.</p>
+<p><span class="unit-anchor" id="deva-p874"></span>
+अकुसला अकुसला धम्मा. धम्मा कुसला धम्मा.</p>
+<p><span class="unit-anchor" id="deva-p875"></span>
+अकुसला अकुसला धम्मा. धम्मा अब्याकता धम्मा.</p>
+<p><span class="unit-anchor" id="deva-p876"></span>
+अब्याकता अब्याकता धम्मा. धम्मा कुसला धम्मा.</p>
+<p><span class="unit-anchor" id="deva-p877"></span>
+अब्याकता अब्याकता धम्मा. धम्मा अकुसला धम्मा.</p>
+<p><span class="unit-anchor" id="deva-p878"></span></p>
+<h2 id="deva-section-3">पच्चनीकं</h2>
+<p><span class="unit-anchor" id="deva-p879"></span>
+न कुसला न कुसला धम्मा. न धम्मा न अकुसला धम्मा.</p>
+<p><span class="unit-anchor" id="deva-p880"></span>
+न कुसला न कुसला धम्मा. न धम्मा न अब्याकता धम्मा.</p>
+<p><span class="unit-anchor" id="deva-p881"></span>
+न अकुसला न अकुसला धम्मा. न धम्मा न कुसला धम्मा.</p>
+<p><span class="unit-anchor" id="deva-p882"></span>
+न अकुसला न अकुसला धम्मा. न धम्मा न अब्याकता धम्मा.</p>
+<p><span class="unit-anchor" id="deva-p883"></span>
+न अब्याकता न अब्याकता धम्मा. न धम्मा न कुसला धम्मा.</p>
+<p><span class="unit-anchor" id="deva-p884"></span>
+न अब्याकता न अब्याकता धम्मा. न धम्मा न अकुसला धम्मा.</p>
+<p><span class="unit-anchor" id="deva-p885"></span></p>
+<h2 id="deva-section-4">सुद्धधम्मवारो</h2>
+<p><span class="unit-anchor" id="deva-p886"></span></p>
+<h2 id="deva-section-5">अनुलोमं</h2>
+<p><span class="unit-anchor" id="deva-p887"></span>
+कुसला  धम्मा. धम्मा कुसला.</p>
+<p><span class="unit-anchor" id="deva-p888"></span>
+अकुसला धम्मा. धम्मा अकुसला.</p>
+<p><span class="unit-anchor" id="deva-p889"></span>
+अब्याकता धम्मा. धम्मा अब्याकता.</p>
+<p><span class="unit-anchor" id="deva-p890"></span></p>
+<h2 id="deva-section-6">पच्चनीकं</h2>
+<p><span class="unit-anchor" id="deva-p891"></span>
+न कुसला न धम्मा. न धम्मा न कुसला.</p>
+<p><span class="unit-anchor" id="deva-p892"></span>
+न अकुसला न धम्मा. न धम्मा न अकुसला.</p>
+<p><span class="unit-anchor" id="deva-p893"></span>
+न अब्याकता न धम्मा. न धम्मा न अब्याकता.</p>
+<p><span class="unit-anchor" id="deva-p894"></span></p>
+<h2 id="deva-section-7">सुद्धधम्ममूलचक्कवारो</h2>
+<p><span class="unit-anchor" id="deva-p895"></span></p>
+<h2 id="deva-section-8">अनुलोमं</h2>
+<p><span class="unit-anchor" id="deva-p896"></span>
+कुसला धम्मा. धम्मा अकुसला.</p>
+<p><span class="unit-anchor" id="deva-p897"></span>
+कुसला धम्मा. धम्मा अब्याकता.</p>
+<p><span class="unit-anchor" id="deva-p898"></span>
+अकुसला धम्मा. धम्मा कुसला.</p>
+<p><span class="unit-anchor" id="deva-p899"></span>
+अकुसला धम्मा. धम्मा अब्याकता.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">पदशोधन-मूलचक्र — अनुलोम</h3>
+<p>यहाँ कुशल, अकुशल और अव्याकृत—इन तीन धर्म-वर्गों को एक-दूसरे के साथ जाँचते हुए पदों का क्रमिक परीक्षण किया जाता है:</p>
+<ul>
+<li>कुशल कुशल धर्म हैं; धर्म अकुशल धर्म हैं।</li>
+<li>कुशल कुशल धर्म हैं; धर्म अव्याकृत धर्म हैं।</li>
+<li>अकुशल अकुशल धर्म हैं; धर्म कुशल धर्म हैं।</li>
+<li>अकुशल अकुशल धर्म हैं; धर्म अव्याकृत धर्म हैं।</li>
+<li>अव्याकृत अव्याकृत धर्म हैं; धर्म कुशल धर्म हैं।</li>
+<li>अव्याकृत अव्याकृत धर्म हैं; धर्म अकुशल धर्म हैं।</li>
+</ul>
+<h3 id="section-3">पच्चनीक</h3>
+<p>अब इन्हीं पदों को निषेधात्मक रूप में परखा जाता है:</p>
+<ul>
+<li>जो कुशल नहीं हैं, वे कुशल धर्म नहीं हैं; और धर्म अकुशल धर्म नहीं हैं।</li>
+<li>जो कुशल नहीं हैं, वे कुशल धर्म नहीं हैं; और धर्म अव्याकृत धर्म नहीं हैं।</li>
+<li>जो अकुशल नहीं हैं, वे अकुशल धर्म नहीं हैं; और धर्म कुशल धर्म नहीं हैं।</li>
+<li>जो अकुशल नहीं हैं, वे अकुशल धर्म नहीं हैं; और धर्म अव्याकृत धर्म नहीं हैं।</li>
+<li>जो अव्याकृत नहीं हैं, वे अव्याकृत धर्म नहीं हैं; और धर्म कुशल धर्म नहीं हैं।</li>
+<li>जो अव्याकृत नहीं हैं, वे अव्याकृत धर्म नहीं हैं; और धर्म अकुशल धर्म नहीं हैं।</li>
+</ul>
+<h3 id="section-4">शुद्ध-धर्म-वार — अनुलोम</h3>
+<ul>
+<li>कुशल धर्म हैं; धर्म कुशल हैं।</li>
+<li>अकुशल धर्म हैं; धर्म अकुशल हैं।</li>
+<li>अव्याकृत धर्म हैं; धर्म अव्याकृत हैं।</li>
+</ul>
+<h3 id="section-5">शुद्ध-धर्म-वार — पच्चनीक</h3>
+<ul>
+<li>जो कुशल नहीं हैं, वे धर्म नहीं हैं; और धर्म जो कुशल नहीं हैं।</li>
+<li>जो अकुशल नहीं हैं, वे धर्म नहीं हैं; और धर्म जो अकुशल नहीं हैं।</li>
+<li>जो अव्याकृत नहीं हैं, वे धर्म नहीं हैं; और धर्म जो अव्याकृत नहीं हैं।</li>
+</ul>
+<h3 id="section-6">शुद्ध-धर्म-मूलचक्र — अनुलोम</h3>
+<ul>
+<li>कुशल धर्म हैं; धर्म अकुशल हैं।</li>
+<li>कुशल धर्म हैं; धर्म अव्याकृत हैं।</li>
+<li>अकुशल धर्म हैं; धर्म कुशल हैं।</li>
+<li>अकुशल धर्म हैं; धर्म अव्याकृत हैं।</li>
+</ul>
+<h2 id="section-7">संक्षिप्त भावार्थ</h2>
+<p>धम्म-यमक का यह अंश “कुशल”, “अकुशल”, “अव्याकृत” और “धर्म” पदों के पारस्परिक संबंध को कई दिशाओं में जाँचता है। पहले पदशोधन-मूलचक्र में प्रत्येक वर्ग को दूसरे वर्ग के साथ मिलाकर अनुलोम और पच्चनीक रूप में रखा गया है। फिर शुद्ध-धर्म-वार में केवल “धर्म” पद के साथ सीधा संबंध देखा गया है। अंत में शुद्ध-धर्म-मूलचक्र उसी परीक्षण को वर्गों के परस्पर संबंध की दिशा में आगे बढ़ाता है।</p>
+<h2 id="section-8">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>कुशल (kusala)</strong> — नैतिक और कर्मगत रूप से हितकर अवस्था।</li>
+<li><strong>अकुशल (akusala)</strong> — अहितकर, दोषयुक्त कर्म-अवस्था।</li>
+<li><strong>अव्याकृत (abyākata)</strong> — जिसे कुशल या अकुशल के रूप में नहीं कहा जाता।</li>
+<li><strong>अनुलोम / पच्चनीक</strong> — क्रमशः प्रत्यक्ष अन्वय और निषेधात्मक प्रतिलोम परीक्षण।</li>
+</ul>
+<h2 id="section-9">दार्शनिक टिप्पणी</h2>
+<p>इन वाक्यों का उद्देश्य सामान्य परिभाषा देना नहीं, बल्कि यमक-पद्धति में पदों के तार्किक विस्तार और निषेध की दिशा को सुरक्षित रखना है। इसलिए “धर्म” और “कुशल धर्म” को केवल पर्याय मानना उचित नहीं; प्रत्येक वाक्य में पदों का क्रम ही परीक्षण का विषय है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammamatikapali</code>, <code>[870,900)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammamatikapali#p870<br />
+स्रोत-पैकेट SHA-256: <code>4aeb77112c5a3b5de87f31aab08769a0508a3ecfe0462abea158310073cbc225</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="029-citta-yamaka-suttanta-abhidhamma-dhammayamaka.html"><small>← पिछला पाठ</small><span>चित्त-यमक की पूर्णता और धम्म-यमक का आरम्भ</span></a><a class="next" rel="next" href="031-dhammayamaka-samapti-indriya-arambha.html"><small>अगला पाठ →</small><span>धम्म-यमक की पूर्णता और इन्द्रिय-यमक का आरम्भ</span></a><a class="up" href="index.html">अभिधम्ममातिकापाळि की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
