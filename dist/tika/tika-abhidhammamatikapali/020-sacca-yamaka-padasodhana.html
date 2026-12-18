@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammamatikapali" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>सत्य-यमक — पदशोधन और मूलचक्र का आरम्भ · सत्य-यमक — पदशोधन और मूलचक्र का आरम्भ</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">सत्य-यमक — पदशोधन और मूलचक्र का आरम्भ</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>सत्य-यमक — पदशोधन और मूलचक्र का आरम्भ</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-020-sacca-yamaka-padasodhana.html">संबंधित मूल पाली</a><a href="documents/020-sacca-yamaka-padasodhana.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">पदशोधन-वार — अनुलोम</a></li><li class="toc-h3"><a href="#section-3">पदशोधन-वार — पच्चनीक</a></li><li class="toc-h3"><a href="#section-4">पदशोधन-मूलचक्र — अनुलोम</a></li><li class="toc-h3"><a href="#section-5">पदशोधन-मूलचक्र — पच्चनीक</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-8">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammamatikapali#p570"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p570"></span>
+Dukkhaṃ  dukkhasaccaṃ, dukkhasaccaṃ dukkhaṃ.</p>
+<p><span class="unit-anchor" id="roman-p571"></span>
+Samudayo samudayasaccaṃ, samudayasaccaṃ samudayo.</p>
+<p><span class="unit-anchor" id="roman-p572"></span>
+Nirodho nirodhasaccaṃ, nirodhasaccaṃ nirodho.</p>
+<p><span class="unit-anchor" id="roman-p573"></span>
+Maggo maggasaccaṃ, maggasaccaṃ maggo.</p>
+<p><span class="unit-anchor" id="roman-p574"></span></p>
+<h2 id="roman-section-1">Paccanīkaṃ</h2>
+<p><span class="unit-anchor" id="roman-p575"></span>
+Na  dukkhaṃ na dukkhasaccaṃ, na dukkhasaccaṃ na dukkhaṃ.</p>
+<p><span class="unit-anchor" id="roman-p576"></span>
+Na samudayo na samudayasaccaṃ, na samudayasaccaṃ na samudayo.</p>
+<p><span class="unit-anchor" id="roman-p577"></span>
+Na nirodho na nirodhasaccaṃ, na nirodhasaccaṃ na nirodho.</p>
+<p><span class="unit-anchor" id="roman-p578"></span>
+Na maggo na maggasaccaṃ, na maggasaccaṃ na maggo.</p>
+<p><span class="unit-anchor" id="roman-p579"></span></p>
+<h2 id="roman-section-2">Padasodhanamūlacakkavāro</h2>
+<p><span class="unit-anchor" id="roman-p580"></span></p>
+<h2 id="roman-section-3">Anulomaṃ</h2>
+<p><span class="unit-anchor" id="roman-p581"></span>
+Dukkhaṃ dukkhasaccaṃ, saccā samudayasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p582"></span>
+Dukkhaṃ dukkhasaccaṃ, saccā nirodhasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p583"></span>
+Dukkhaṃ dukkhasaccaṃ, saccā maggasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p584"></span>
+Samudayo samudayasaccaṃ, saccā dukkhasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p585"></span>
+Samudayo samudayasaccaṃ, saccā nirodhasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p586"></span>
+Samudayo samudayasaccaṃ, saccā maggasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p587"></span>
+Nirodho nirodhasaccaṃ, saccā dukkhasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p588"></span>
+Nirodho nirodhasaccaṃ, saccā samudayasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p589"></span>
+Nirodho nirodhasaccaṃ, saccā maggasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p590"></span>
+Maggo maggasaccaṃ, saccā dukkhasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p591"></span>
+Maggo maggasaccaṃ, saccā samudayasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p592"></span>
+Maggo maggasaccaṃ, saccā nirodhasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p593"></span></p>
+<h2 id="roman-section-4">Paccanīkaṃ</h2>
+<p><span class="unit-anchor" id="roman-p594"></span>
+Na  dukkhaṃ na dukkhasaccaṃ, na saccā na samudayasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p595"></span>
+Na dukkhaṃ na dukkhasaccaṃ, na saccā na nirodhasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p596"></span>
+Na dukkhaṃ na dukkhasaccaṃ, na saccā na maggasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p597"></span>
+Na samudayo na samudayasaccaṃ, na saccā na dukkhasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p598"></span>
+Na samudayo na samudayasaccaṃ, na saccā na nirodhasaccaṃ.</p>
+<p><span class="unit-anchor" id="roman-p599"></span>
+Na samudayo na samudayasaccaṃ, na saccā na maggasaccaṃ.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p570"></span>
+दुक्खं  दुक्खसच्चं, दुक्खसच्चं दुक्खं.</p>
+<p><span class="unit-anchor" id="deva-p571"></span>
+समुदयो समुदयसच्चं, समुदयसच्चं समुदयो.</p>
+<p><span class="unit-anchor" id="deva-p572"></span>
+निरोधो निरोधसच्चं, निरोधसच्चं निरोधो.</p>
+<p><span class="unit-anchor" id="deva-p573"></span>
+मग्गो मग्गसच्चं, मग्गसच्चं मग्गो.</p>
+<p><span class="unit-anchor" id="deva-p574"></span></p>
+<h2 id="deva-section-1">पच्चनीकं</h2>
+<p><span class="unit-anchor" id="deva-p575"></span>
+न  दुक्खं न दुक्खसच्चं, न दुक्खसच्चं न दुक्खं.</p>
+<p><span class="unit-anchor" id="deva-p576"></span>
+न समुदयो न समुदयसच्चं, न समुदयसच्चं न समुदयो.</p>
+<p><span class="unit-anchor" id="deva-p577"></span>
+न निरोधो न निरोधसच्चं, न निरोधसच्चं न निरोधो.</p>
+<p><span class="unit-anchor" id="deva-p578"></span>
+न मग्गो न मग्गसच्चं, न मग्गसच्चं न मग्गो.</p>
+<p><span class="unit-anchor" id="deva-p579"></span></p>
+<h2 id="deva-section-2">पदसोधनमूलचक्कवारो</h2>
+<p><span class="unit-anchor" id="deva-p580"></span></p>
+<h2 id="deva-section-3">अनुलोमं</h2>
+<p><span class="unit-anchor" id="deva-p581"></span>
+दुक्खं दुक्खसच्चं, सच्चा समुदयसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p582"></span>
+दुक्खं दुक्खसच्चं, सच्चा निरोधसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p583"></span>
+दुक्खं दुक्खसच्चं, सच्चा मग्गसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p584"></span>
+समुदयो समुदयसच्चं, सच्चा दुक्खसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p585"></span>
+समुदयो समुदयसच्चं, सच्चा निरोधसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p586"></span>
+समुदयो समुदयसच्चं, सच्चा मग्गसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p587"></span>
+निरोधो निरोधसच्चं, सच्चा दुक्खसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p588"></span>
+निरोधो निरोधसच्चं, सच्चा समुदयसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p589"></span>
+निरोधो निरोधसच्चं, सच्चा मग्गसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p590"></span>
+मग्गो मग्गसच्चं, सच्चा दुक्खसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p591"></span>
+मग्गो मग्गसच्चं, सच्चा समुदयसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p592"></span>
+मग्गो मग्गसच्चं, सच्चा निरोधसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p593"></span></p>
+<h2 id="deva-section-4">पच्चनीकं</h2>
+<p><span class="unit-anchor" id="deva-p594"></span>
+न  दुक्खं न दुक्खसच्चं, न सच्चा न समुदयसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p595"></span>
+न दुक्खं न दुक्खसच्चं, न सच्चा न निरोधसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p596"></span>
+न दुक्खं न दुक्खसच्चं, न सच्चा न मग्गसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p597"></span>
+न समुदयो न समुदयसच्चं, न सच्चा न दुक्खसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p598"></span>
+न समुदयो न समुदयसच्चं, न सच्चा न निरोधसच्चं.</p>
+<p><span class="unit-anchor" id="deva-p599"></span>
+न समुदयो न समुदयसच्चं, न सच्चा न मग्गसच्चं.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">पदशोधन-वार — अनुलोम</h3>
+<p>दुःख दुःख-सत्य है और दुःख-सत्य दुःख है। समुदय समुदय-सत्य है और समुदय-सत्य समुदय है। निरोध निरोध-सत्य है और निरोध-सत्य निरोध है। मार्ग मार्ग-सत्य है और मार्ग-सत्य मार्ग है।</p>
+<h3 id="section-3">पदशोधन-वार — पच्चनीक</h3>
+<p>दुःख न दुःख है और न दुःख-सत्य; न दुःख-सत्य दुःख है और न दुःख-सत्य दुःख। समुदय न समुदय है और न समुदय-सत्य; न समुदय-सत्य समुदय है और न समुदय-सत्य समुदय। निरोध न निरोध है और न निरोध-सत्य; न निरोध-सत्य निरोध है और न निरोध-सत्य निरोध। मार्ग न मार्ग है और न मार्ग-सत्य; न मार्ग-सत्य मार्ग है और न मार्ग-सत्य मार्ग।</p>
+<h3 id="section-4">पदशोधन-मूलचक्र — अनुलोम</h3>
+<p>दुःख दुःख-सत्य है और सत्यों में समुदय-सत्य है। दुःख दुःख-सत्य है और सत्यों में निरोध-सत्य है। दुःख दुःख-सत्य है और सत्यों में मार्ग-सत्य है।</p>
+<p>समुदय समुदय-सत्य है और सत्यों में दुःख-सत्य है। समुदय समुदय-सत्य है और सत्यों में निरोध-सत्य है। समुदय समुदय-सत्य है और सत्यों में मार्ग-सत्य है।</p>
+<p>निरोध निरोध-सत्य है और सत्यों में दुःख-सत्य है। निरोध निरोध-सत्य है और सत्यों में समुदय-सत्य है। निरोध निरोध-सत्य है और सत्यों में मार्ग-सत्य है।</p>
+<p>मार्ग मार्ग-सत्य है और सत्यों में दुःख-सत्य है। मार्ग मार्ग-सत्य है और सत्यों में समुदय-सत्य है। मार्ग मार्ग-सत्य है और सत्यों में निरोध-सत्य है। इस प्रकार चारों सत्यों के पारस्परिक अनुलोम संबंध रखे जाते हैं।</p>
+<h3 id="section-5">पदशोधन-मूलचक्र — पच्चनीक</h3>
+<p>दुःख न दुःख है और न दुःख-सत्य; सत्यों में न समुदय-सत्य है। दुःख न दुःख है और न दुःख-सत्य; सत्यों में न निरोध-सत्य है। दुःख न दुःख है और न दुःख-सत्य; सत्यों में न मार्ग-सत्य है।</p>
+<p>समुदय न समुदय है और न समुदय-सत्य; सत्यों में न दुःख-सत्य है। समुदय न समुदय है और न समुदय-सत्य; सत्यों में न निरोध-सत्य है। समुदय न समुदय है और न समुदय-सत्य; सत्यों में न मार्ग-सत्य है। आगे निरोध और मार्ग के लिए भी यही निषेधात्मक क्रम पूरा किया जाता है।</p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>सत्य-यमक चार आर्य सत्यों की सूची से शुरू होकर पहले प्रत्येक सत्य और उसके नामित सत्य-पद की अनुलोम समानता जाँचता है, फिर उसी युग्म का पच्चनीक निषेध रखता है। मूलचक्र में प्रत्येक सत्य को आधार बनाकर बाकी तीन सत्यों के साथ संबंध दिखाया जाता है; इसके बाद वही संबंध निषेधात्मक रूप में दोहराया जाता है।</p>
+<h2 id="section-7">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>दुःख-सत्य</strong> — दुःख का आर्य-सत्य, केवल सामान्य पीड़ा नहीं।</li>
+<li><strong>समुदय-सत्य</strong> — दुःख के उदय का सत्य।</li>
+<li><strong>निरोध-सत्य</strong> — दुःख-निरोध का सत्य।</li>
+<li><strong>मार्ग-सत्य</strong> — निरोध तक ले जाने वाले मार्ग का सत्य।</li>
+</ul>
+<h2 id="section-8">दार्शनिक टिप्पणी</h2>
+<p>“सत्यों में” का प्रयोग चार सत्य-पदों के वर्ग के भीतर संबंध दिखाता है। इसलिए मूलचक्र की पंक्तियाँ किसी सत्य को दूसरे सत्य में बदलने का दावा नहीं करतीं; वे यमक-पद्धति से पद-संबंध की परीक्षा करती हैं।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammamatikapali</code>, <code>[570,600)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammamatikapali#p570<br />
+स्रोत-पैकेट SHA-256: <code>4aeb77112c5a3b5de87f31aab08769a0508a3ecfe0462abea158310073cbc225</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="019-dhatu-yamaka-suddhadhatu-saccayamaka.html"><small>← पिछला पाठ</small><span>धातु-यमक की पूर्णता और सत्य-यमक का आरम्भ</span></a><a class="up" href="index.html">अभिधम्ममातिकापाळि की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
