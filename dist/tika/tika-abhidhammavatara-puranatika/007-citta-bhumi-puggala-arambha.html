@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammavatara-puranatika" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>चित्त के आलम्बन, कृत्य और भूमियों का आरम्भ · चित्त के आलम्बन, कृत्य और भूमियों का आरम्भ</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">चित्त के आलम्बन, कृत्य और भूमियों का आरम्भ</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>चित्त के आलम्बन, कृत्य और भूमियों का आरम्भ</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-007-citta-bhumi-puggala-arambha.html">संबंधित मूल पाली</a><a href="documents/007-citta-bhumi-puggala-arambha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">5. भूमियों और व्यक्तियों के अनुसार चित्तोत्पत्ति</a></li><li class="toc-h2"><a href="#section-3">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-4">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-5">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammavatara-puranatika#p180"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p180"></span>
+Pañcābhiññāvivajjitaṃ sabbaṃ mahaggataṃ, sabbaṃ lokuttarañca <strong>iti</strong> idaṃ cittaṃ ekekārammaṇaṃ bhave.</p>
+<p><span class="unit-anchor" id="roman-p181"></span>
+Idaṃ  chakkaṃ ekekārammaṇaṃ vibhāvinā ñeyyaṃ, manodhātuttayaṃ pañcārammaṇikaṃ nāma bhave.</p>
+<p><span class="unit-anchor" id="roman-p182"></span>
+Kāmāvacaracittāni cattālīsaṃ tathā ekekaṃ sabbāni abhiññāni ca <strong>chaḷārammaṇikānīti</strong> chaḷārammaṇikāni nāma paṇḍitena viññeyyāni.</p>
+<p><span class="unit-anchor" id="roman-p183"></span>
+Sattaviññāṇadhātūsu <strong>pacchimaṃ</strong> manoviññāṇadhātuñca kusalākusalābyākatavasena <strong>tidhā katvā</strong> navavidhaṃ cittaṃ hoti.</p>
+<p><span class="unit-anchor" id="roman-p184"></span>
+Manoviññāṇadhātuyā bhedo puññāpuññavaseneva vipākakiriyabhedato chasattatividho hoti.</p>
+<p><span class="unit-anchor" id="roman-p185"></span>
+Manodhātuṃ vipākakiriyabhedato <strong>dvidhā katvā pubbe</strong> vuttehi navadhā cittehi mānasaṃ dasadhā hoti.</p>
+<p><span class="unit-anchor" id="roman-p186"></span>
+<strong>Pacchimaṃ dhātudvayaṃ</strong> manodhātumanoviññāṇadhātudvayaṃ, manodhātuṃ kusalavipākaakusalavipākakiriyāvasena <strong>tidhā katvā,</strong> manoviññāṇadhātuñca kusalākusalābyākatavasena <strong>tividhā katvā</strong> cakkhusotaghānajivhākāyaviññāṇehi saha cittaṃ ekādasavidhaṃ hoti, <strong>iti</strong> idaṃ vacanaṃ paṇḍito paridīpaye.</p>
+<p><span class="unit-anchor" id="roman-p187"></span>
+Manoviññāṇadhātumpi <strong>kusalākusalādito</strong> kusalākusalavipākakiriyāvasena catudhā vibhajitvāna taṃ  cittaṃ cakkhusotaghānajivhākāyaviññāṇehi saha tippakārāya manodhātuyā ca saha dvādasadhāpi dhīro vade.</p>
+<p><span class="unit-anchor" id="roman-p188"></span>
+Cittaṃ cuddasaṭṭhānabhedena cuddasadhā bhave, paṭisandhiyā vasena ca bhavaṅgavasena ca cutiyā vasena ca āvajjanassa vasena ca pañcannaṃ <strong>dassanādīnaṃ</strong> kiccānaṃ vasena ca sampaṭicchanacetaso vasena ca santīraṇassa vasena ca voṭṭhabbanajavanānaṃ vasena ca, yathā evaṃ tadārammaṇacittassa vasena  cāti <strong>evaṃ</strong> iminā pakārena <strong>ṭhānabhedato</strong> kiccabhedena cuddasadhā cittaṃ hoti, <strong>iti</strong> idaṃ vacanaṃ dhīro <strong>paridīpaye</strong> paridīpeyya.</p>
+<p><span class="unit-anchor" id="roman-p189"></span>
+<strong>Bhūmipuggalanānattavasena</strong> bhūminānattavasena, puggalanānattavasena ca cittānaṃ pavattito idaṃ cittaṃ bahudhā hoti, <strong>iti</strong> vacanañca dhīro <strong>vibhāvaye</strong> pakāseyya.</p>
+<p><span class="unit-anchor" id="roman-p190"></span>
+<strong>Idha</strong> imasmiṃ sāsane yo bhikkhu matimā imasmiṃ ekavidhādinaye <strong>kusalo</strong> cheko hoti, abhidhamme pavattā atthā tassa bhikkhuno <strong>hatthagatā</strong> hatthapaviṭṭhā <strong>āmalakā viya</strong> suddhamaṇikā viya honti.</p>
+<p><span class="unit-anchor" id="roman-p191"></span>
+Iti abhidhammāvatāraṭīkāya</p>
+<p><span class="unit-anchor" id="roman-p192"></span>
+Ekavidhādiniddesavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p193"></span>
+Catuttho paricchedo.</p>
+<p><span class="unit-anchor" id="roman-p194"></span></p>
+<h2 id="roman-section-1">5. Pañcamo paricchedo</h2>
+<p><span class="unit-anchor" id="roman-p195"></span></p>
+<h2 id="roman-section-2">Bhūmipuggalacittuppattiniddesavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p196"></span></p>
+<blockquote>
+<p><strong>Ito paraṃ pavakkhāmi, buddhivuddhikaraṃ nayaṃ;</strong></p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p197"></span></p>
+<blockquote>
+<p><strong>Cittānaṃ bhūmisuppattiṃ, puggalānaṃ vasena ca.</strong></p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p198"></span>
+Ahaṃ  ito paraṃ <strong>buddhivuddhikaraṃ nayaṃ</strong> mativaddhikaraṃ nayaṃ <strong>pavakkhāmi</strong> desessāmi. <strong>Cittānaṃ bhūmisuppattiṃ puggalānaṃ vasena ca</strong> bhūmīsu cittānaṃ uppattiṃ, puggalānaṃ vasena bhūmīsu cittānaṃ uppattiñca pavakkhāmi.</p>
+<p><span class="unit-anchor" id="roman-p199"></span>
+<strong>Devā</strong>  <strong>ceva manussā ca,</strong> tisso ca apāyabhūmiyo honti, <strong>gatiyo pañca</strong> tesaṃ devamanussatiracchānapetanirayagatīnaṃ vasena pañca gatiyo <strong>niddiṭṭhā satthunā</strong> dassitā bhagavatā. <strong>Tayo bhavā</strong> pana kāmarūpārūpabhavavasena tayo satthunā <strong>niddiṭṭhā</strong> dassitā.</p>
+<p><span class="unit-anchor" id="roman-p200"></span>
+<strong>Bhūmiyo tattha tiṃseva, tāsu tiṃseva puggalā tattha</strong> tesu tīsu bhavesu tiṃsa eva bhūmiyo honti, <strong>tāsu</strong> bhūmīsu uppannā puggalā tiṃsa eva honti, etāsu bhūmīsu uppannā sabbe ca pana puggalā paṭisandhikacittānaṃ vasena ekūnavīsati honti. <strong>Paṭisandhi ca nāmesā</strong> esā paṭisandhi ca nāma <strong>duvidhā</strong> dvippakārā <strong>samudīritā</strong> satthunā kathitā.</p>
+<p><span class="unit-anchor" id="roman-p201"></span>
+Acittakā paṭisandhi, sacittakā paṭisandhi ca iti duvidhā paṭisandhi hoti, asaññibrahmānaṃ paṭisandhi <strong>acittakā</strong> rūpapaṭisandhi hoti. <strong>Sesā</strong> rūpapaṭisandhito sesā <strong>sacittakā</strong> sacittakapaṭisandhi <strong>ñeyyā</strong> paṇḍitena jānitabbā. <strong>Sā pana</strong> sacittakā paṭisandhi ekūnavīsati hoti.</p>
+<p><span class="unit-anchor" id="roman-p202"></span>
+<strong>Paṭisandhivaseneva</strong> sacittakapaṭisandhivasena eva vīsati puggalā honti. <strong>Idha</strong> imasmiṃ cittādhikāre cittādhikārattā acittakapaṭisandhi rūpapaṭisandhi <strong>na ca uddhaṭā</strong> na ca kathitā mayā.</p>
+<p><span class="unit-anchor" id="roman-p203"></span>
+<strong>Ahetudvitihetūti, puggalā tividhā siyuṃ</strong> ahetukadvihetukatihetukā iti <strong>tividhā</strong> tippakārā puggalā  <strong>siyuṃ</strong> bhaveyyuṃ. Ariyā pana puggalā aṭṭha <strong>iti</strong> evaṃ iminā mayā vuttappakārena <strong>sabbe</strong> puggalā ekādasa <strong>īritā</strong> kathitā bhagavatā.</p>
+<p><span class="unit-anchor" id="roman-p204"></span>
+<strong>Bhūmīsu</strong> tiṃsabhūmīsu cittānaṃ uppattiṃ etesaṃ pana sabbesaṃ puggalānaṃ pabhedato bhūmīsu cittānaṃ uppattiñca <strong>gaṇhato</strong> gaṇhantassa mama vacanaṃ <strong>nibodhatha,</strong> tumhe jānātha suṇātha.</p>
+<p><span class="unit-anchor" id="roman-p205"></span>
+Tīsu bhūmīsu kati cittāni jāyanti? <strong>Me</strong> mayhaṃ <strong>vada</strong> tāni cittāni tvaṃ kathehi, sabbāsu bhūmīsu cuddasa eva cittāni. Taṃ yathā –</p>
+<p><span class="unit-anchor" id="roman-p206"></span></p>
+<blockquote>
+<p>Voṭṭhabbaṃ  kāmapuññañca, viyuttāni ca diṭṭhiyā;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p207"></span></p>
+<blockquote>
+<p>Uddhaccasahitañceva, honti sabbattha cuddasa.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p208"></span>
+<strong>Sadā vīsati cittāni, kāmeyeva bhave siyuṃ</strong> vīsati cittāni kāmeyeva bhave <strong>sadā</strong> sabbasmiṃ kāle <strong>siyuṃ</strong> bhaveyyunti. Taṃ yathā –</p>
+<p><span class="unit-anchor" id="roman-p209"></span></p>
+<blockquote>
+<p>Kāme aṭṭha mahāpākā, domanassadvayampi ca;</p>
+</blockquote>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p180"></span>
+पञ्चाभिञ्ञाविवज्जितं सब्बं महग्गतं, सब्बं लोकुत्तरञ्च <strong>इति</strong> इदं चित्तं एकेकारम्मणं भवे.</p>
+<p><span class="unit-anchor" id="deva-p181"></span>
+इदं  छक्कं एकेकारम्मणं विभाविना ञेय्यं, मनोधातुत्तयं पञ्चारम्मणिकं नाम भवे.</p>
+<p><span class="unit-anchor" id="deva-p182"></span>
+कामावचरचित्तानि चत्तालीसं तथा एकेकं सब्बानि अभिञ्ञानि च <strong>छळारम्मणिकानीति</strong> छळारम्मणिकानि नाम पण्डितेन विञ्ञेय्यानि.</p>
+<p><span class="unit-anchor" id="deva-p183"></span>
+सत्तविञ्ञाणधातूसु <strong>पच्छिमं</strong> मनोविञ्ञाणधातुञ्च कुसलाकुसलाब्याकतवसेन <strong>तिधा कत्वा</strong> नवविधं चित्तं होति.</p>
+<p><span class="unit-anchor" id="deva-p184"></span>
+मनोविञ्ञाणधातुया भेदो पुञ्ञापुञ्ञवसेनेव विपाककिरियभेदतो छसत्ततिविधो होति.</p>
+<p><span class="unit-anchor" id="deva-p185"></span>
+मनोधातुं विपाककिरियभेदतो <strong>द्विधा कत्वा पुब्बे</strong> वुत्तेहि नवधा चित्तेहि मानसं दसधा होति.</p>
+<p><span class="unit-anchor" id="deva-p186"></span>
+<strong>पच्छिमं धातुद्वयं</strong> मनोधातुमनोविञ्ञाणधातुद्वयं, मनोधातुं कुसलविपाकअकुसलविपाककिरियावसेन <strong>तिधा कत्वा,</strong> मनोविञ्ञाणधातुञ्च कुसलाकुसलाब्याकतवसेन <strong>तिविधा कत्वा</strong> चक्खुसोतघानजिव्हाकायविञ्ञाणेहि सह चित्तं एकादसविधं होति, <strong>इति</strong> इदं वचनं पण्डितो परिदीपये.</p>
+<p><span class="unit-anchor" id="deva-p187"></span>
+मनोविञ्ञाणधातुम्पि <strong>कुसलाकुसलादितो</strong> कुसलाकुसलविपाककिरियावसेन चतुधा विभजित्वान तं  चित्तं चक्खुसोतघानजिव्हाकायविञ्ञाणेहि सह तिप्पकाराय मनोधातुया च सह द्वादसधापि धीरो वदे.</p>
+<p><span class="unit-anchor" id="deva-p188"></span>
+चित्तं चुद्दसट्ठानभेदेन चुद्दसधा भवे, पटिसन्धिया वसेन च भवङ्गवसेन च चुतिया वसेन च आवज्जनस्स वसेन च पञ्चन्नं <strong>दस्सनादीनं</strong> किच्चानं वसेन च सम्पटिच्छनचेतसो वसेन च सन्तीरणस्स वसेन च वोट्ठब्बनजवनानं वसेन च, यथा एवं तदारम्मणचित्तस्स वसेन  चाति <strong>एवं</strong> इमिना पकारेन <strong>ठानभेदतो</strong> किच्चभेदेन चुद्दसधा चित्तं होति, <strong>इति</strong> इदं वचनं धीरो <strong>परिदीपये</strong> परिदीपेय्य.</p>
+<p><span class="unit-anchor" id="deva-p189"></span>
+<strong>भूमिपुग्गलनानत्तवसेन</strong> भूमिनानत्तवसेन, पुग्गलनानत्तवसेन च चित्तानं पवत्तितो इदं चित्तं बहुधा होति, <strong>इति</strong> वचनञ्च धीरो <strong>विभावये</strong> पकासेय्य.</p>
+<p><span class="unit-anchor" id="deva-p190"></span>
+<strong>इध</strong> इमस्मिं सासने यो भिक्खु मतिमा इमस्मिं एकविधादिनये <strong>कुसलो</strong> छेको होति, अभिधम्मे पवत्ता अत्था तस्स भिक्खुनो <strong>हत्थगता</strong> हत्थपविट्ठा <strong>आमलका विय</strong> सुद्धमणिका विय होन्ति.</p>
+<p><span class="unit-anchor" id="deva-p191"></span>
+इति अभिधम्मावतारटीकाय</p>
+<p><span class="unit-anchor" id="deva-p192"></span>
+एकविधादिनिद्देसवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p193"></span>
+चतुत्थो परिच्छेदो.</p>
+<p><span class="unit-anchor" id="deva-p194"></span></p>
+<h2 id="deva-section-1">5. पञ्चमो परिच्छेदो</h2>
+<p><span class="unit-anchor" id="deva-p195"></span></p>
+<h2 id="deva-section-2">भूमिपुग्गलचित्तुप्पत्तिनिद्देसवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p196"></span></p>
+<blockquote>
+<p><strong>इतो परं पवक्खामि, बुद्धिवुद्धिकरं नयं;</strong></p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p197"></span></p>
+<blockquote>
+<p><strong>चित्तानं भूमिसुप्पत्तिं, पुग्गलानं वसेन च.</strong></p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p198"></span>
+अहं  इतो परं <strong>बुद्धिवुद्धिकरं नयं</strong> मतिवद्धिकरं नयं <strong>पवक्खामि</strong> देसेस्सामि. <strong>चित्तानं भूमिसुप्पत्तिं पुग्गलानं वसेन च</strong> भूमीसु चित्तानं उप्पत्तिं, पुग्गलानं वसेन भूमीसु चित्तानं उप्पत्तिञ्च पवक्खामि.</p>
+<p><span class="unit-anchor" id="deva-p199"></span>
+<strong>देवा</strong>  <strong>चेव मनुस्सा च,</strong> तिस्सो च अपायभूमियो होन्ति, <strong>गतियो पञ्च</strong> तेसं देवमनुस्सतिरच्छानपेतनिरयगतीनं वसेन पञ्च गतियो <strong>निद्दिट्ठा सत्थुना</strong> दस्सिता भगवता. <strong>तयो भवा</strong> पन कामरूपारूपभववसेन तयो सत्थुना <strong>निद्दिट्ठा</strong> दस्सिता.</p>
+<p><span class="unit-anchor" id="deva-p200"></span>
+<strong>भूमियो तत्थ तिंसेव, तासु तिंसेव पुग्गला तत्थ</strong> तेसु तीसु भवेसु तिंस एव भूमियो होन्ति, <strong>तासु</strong> भूमीसु उप्पन्ना पुग्गला तिंस एव होन्ति, एतासु भूमीसु उप्पन्ना सब्बे च पन पुग्गला पटिसन्धिकचित्तानं वसेन एकूनवीसति होन्ति. <strong>पटिसन्धि च नामेसा</strong> एसा पटिसन्धि च नाम <strong>दुविधा</strong> द्विप्पकारा <strong>समुदीरिता</strong> सत्थुना कथिता.</p>
+<p><span class="unit-anchor" id="deva-p201"></span>
+अचित्तका पटिसन्धि, सचित्तका पटिसन्धि च इति दुविधा पटिसन्धि होति, असञ्ञिब्रह्मानं पटिसन्धि <strong>अचित्तका</strong> रूपपटिसन्धि होति. <strong>सेसा</strong> रूपपटिसन्धितो सेसा <strong>सचित्तका</strong> सचित्तकपटिसन्धि <strong>ञेय्या</strong> पण्डितेन जानितब्बा. <strong>सा पन</strong> सचित्तका पटिसन्धि एकूनवीसति होति.</p>
+<p><span class="unit-anchor" id="deva-p202"></span>
+<strong>पटिसन्धिवसेनेव</strong> सचित्तकपटिसन्धिवसेन एव वीसति पुग्गला होन्ति. <strong>इध</strong> इमस्मिं चित्ताधिकारे चित्ताधिकारत्ता अचित्तकपटिसन्धि रूपपटिसन्धि <strong>न च उद्धटा</strong> न च कथिता मया.</p>
+<p><span class="unit-anchor" id="deva-p203"></span>
+<strong>अहेतुद्वितिहेतूति, पुग्गला तिविधा सियुं</strong> अहेतुकद्विहेतुकतिहेतुका इति <strong>तिविधा</strong> तिप्पकारा पुग्गला  <strong>सियुं</strong> भवेय्युं. अरिया पन पुग्गला अट्ठ <strong>इति</strong> एवं इमिना मया वुत्तप्पकारेन <strong>सब्बे</strong> पुग्गला एकादस <strong>ईरिता</strong> कथिता भगवता.</p>
+<p><span class="unit-anchor" id="deva-p204"></span>
+<strong>भूमीसु</strong> तिंसभूमीसु चित्तानं उप्पत्तिं एतेसं पन सब्बेसं पुग्गलानं पभेदतो भूमीसु चित्तानं उप्पत्तिञ्च <strong>गण्हतो</strong> गण्हन्तस्स मम वचनं <strong>निबोधथ,</strong> तुम्हे जानाथ सुणाथ.</p>
+<p><span class="unit-anchor" id="deva-p205"></span>
+तीसु भूमीसु कति चित्तानि जायन्ति? <strong>मे</strong> मय्हं <strong>वद</strong> तानि चित्तानि त्वं कथेहि, सब्बासु भूमीसु चुद्दस एव चित्तानि. तं यथा –</p>
+<p><span class="unit-anchor" id="deva-p206"></span></p>
+<blockquote>
+<p>वोट्ठब्बं  कामपुञ्ञञ्च, वियुत्तानि च दिट्ठिया;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p207"></span></p>
+<blockquote>
+<p>उद्धच्चसहितञ्चेव, होन्ति सब्बत्थ चुद्दस.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p208"></span>
+<strong>सदा वीसति चित्तानि, कामेयेव भवे सियुं</strong> वीसति चित्तानि कामेयेव भवे <strong>सदा</strong> सब्बस्मिं काले <strong>सियुं</strong> भवेय्युन्ति. तं यथा –</p>
+<p><span class="unit-anchor" id="deva-p209"></span></p>
+<blockquote>
+<p>कामे अट्ठ महापाका, दोमनस्सद्वयम्पि च;</p>
+</blockquote>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>अभिञ्ञा-चित्तों को छोड़कर सभी महग्गत और सभी लोकुत्तर चित्त एक-एक आलम्बन वाले हैं। मनोधातु-त्रय पाँच आलम्बन वाले हैं। चालीस कामावचर चित्त और सभी अभिञ्ञा चित्त छः आलम्बनों वाले हैं। सात विज्ञान-धातुओं में अन्तिम मनोविज्ञानधातु को कुशल, अकुशल और अव्याकृत—तीन भागों में बाँटने पर चित्त के नौ प्रकार होते हैं। मनोविज्ञानधातु को कुशल, अकुशल, विपाक और क्रिया के भेद से चार प्रकार और मनोधातु को विपाक और क्रिया के भेद से दो प्रकार करने पर चित्त का विस्तृत विभाग समझा जाता है।</p>
+<p>चित्त चौदह कृत्य-स्थान से भी चौदह प्रकार का है: प्रतिसन्धि, भवंग, चुति, आवज्जन, दर्शन आदि पाँच इन्द्रिय-कृत्य, सम्पटिच्छन, सन्तीरण, वोत्तपन्न, जवन और तदारम्मण। भूमियों और व्यक्तियों के भेद से यही चित्त अनेक प्रकार से प्रवृत्त होता है। जो भिक्षु इस एकविध आदि क्रम में कुशल है, उसके लिए अभिधम्म के अर्थ हाथ में रखे स्वच्छ रत्न या आँवले की तरह स्पष्ट और सुगम हो जाते हैं। एकविधादि-निर्देश का चौथा परिच्छेद यहीं पूरा हुआ।</p>
+<h2 id="section-2">5. भूमियों और व्यक्तियों के अनुसार चित्तोत्पत्ति</h2>
+<p>अब बुद्धि-वृद्धि कराने वाला वह क्रम बताया जाएगा जिससे विभिन्न भूमियों और व्यक्तियों के अनुसार चित्तों की उत्पत्ति समझी जा सके। देव और मनुष्य, तथा तीन अपाय—तिर्यक्, प्रेत और निरय—मिलकर पाँच गतियाँ हैं। काम, रूप और अरूप—ये तीन भव हैं। इन तीन भवों में कुल तीस भूमियाँ मानी जाती हैं और उनमें उत्पन्न व्यक्ति भी तीस प्रकार के हैं। सभी व्यक्तियों को प्रतिसन्धि-चित्त के आधार पर गिनें तो उन्नीस प्रकार होते हैं।</p>
+<p>प्रतिसन्धि दो प्रकार की कही गई है: अचित्तक और सचित्तक। असञ्ञी ब्रह्माओं की प्रतिसन्धि केवल रूप-प्रतिसन्धि है, इसलिए अचित्तक है। उसके अतिरिक्त सभी प्रतिसन्धियाँ सचित्तक हैं और उन्नीस प्रकार की हैं। यहाँ विषय चित्त का होने से अचित्तक रूप-प्रतिसन्धि को अलग नहीं गिना गया।</p>
+<p>हेतुओं के आधार पर व्यक्ति तीन प्रकार के हैं—अहेतुक, द्विहेतुक और त्रिहेतुक। आर्य व्यक्ति आठ हैं; इस प्रकार सामान्य और आर्य भेद मिलाकर ग्यारह व्यक्ति बताए गए हैं। इन सभी व्यक्तियों की विभिन्न भूमियों में चित्त-उत्पत्ति का क्रम अब समझाया जाता है।</p>
+<p>प्रश्न है: तीनों भवों की भूमियों में कितने चित्त उत्पन्न होते हैं? उत्तर में कहा गया है कि सभी भूमियों में चौदह चित्त पाए जाते हैं: वोत्तपन्न, कामावचर पुण्य, दृष्टि-विप्पयुत्त चित्त और उद्धच्च-सहगत चित्त।</p>
+<p>कामभव में हर समय बीस चित्त रहते हैं—आठ महाविपाक और दो दौर्मनस्य सहित अन्य कामावचर चित्त। आगे इनके क्रम और विभिन्न गतियों में उपलब्ध चित्तों का विस्तार किया जाएगा।</p>
+<h2 id="section-3">संक्षिप्त भावार्थ</h2>
+<p>इस अंश में चित्त के आलम्बन, मनोविज्ञानधातु के विभाग, चौदह कृत्य-स्थान और भूमियों के अनुसार चित्तोत्पत्ति का परिचय है। काम, रूप और अरूप—तीन भवों की तीस भूमियाँ और प्रतिसन्धि के आधार पर व्यक्तियों का वर्गीकरण किया गया है।</p>
+<h2 id="section-4">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>कृत्य-स्थान:</strong> वह कार्य-भूमिका जिसके अनुसार चित्त की पहचान होती है।</li>
+<li><strong>प्रतिसन्धि:</strong> एक भव से दूसरे भव में चित्त-सन्तति का आरम्भिक जुड़ाव।</li>
+<li><strong>अचित्तक प्रतिसन्धि:</strong> असञ्ञी ब्रह्मा में केवल रूप के रूप में होने वाली प्रतिसन्धि।</li>
+<li><strong>भव/भूमि/गति:</strong> अस्तित्व का व्यापक क्षेत्र, उसकी विशिष्ट अवस्था और जन्म-गन्तव्य।</li>
+</ul>
+<h2 id="section-5">दार्शनिक टिप्पणी</h2>
+<p>“तीस भूमियाँ” और “ग्यारह व्यक्ति” अलग गणना-पद्धतियाँ हैं। भूमियाँ जन्म-क्षेत्र बताती हैं; व्यक्ति-भेद हेतु, आर्यत्व और प्रतिसन्धि की विशेषताओं से बनते हैं।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammavatara-puranatika</code>, <code>[180,210)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammavatara-puranatika#p180<br />
+स्रोत-पैकेट SHA-256: <code>dd542463a41d1da6e8bd47ca3d49acae65adf616fa4f2f4210e0c9feb14476ff</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="006-ekavidha-kicca-bheda.html"><small>← पिछला पाठ</small><span>एकविधादि-विभाग और चित्त-कृत्य</span></a><a class="up" href="index.html">अभिधम्मावतार-पुराणटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
