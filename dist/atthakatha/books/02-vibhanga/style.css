@@ -624,6 +624,16 @@ html[data-reader-width=medium] .site-layout > main { max-width: min(100%, 85rem)
 .parallel-translation { background: var(--translation-surface, var(--surface)); }
 html[data-reading-view=hindi] .parallel-source, html[data-reading-view=pali] .parallel-translation { display: none; }
 html[data-reading-view=hindi] .parallel-reader, html[data-reading-view=pali] .parallel-reader { grid-template-columns: minmax(0,1fr); }
+.parallel-pane .reading { text-align: left; }
+.parallel-pane .reading :is(h1,h2,h3,h4,h5,h6) { text-align: left; font-family: var(--font-text); color: var(--ink); line-height: 1.42; }
+.parallel-pane .reading h1 { margin: 1.8rem 0 .8rem; padding-bottom: .45rem; border-bottom: 2px solid var(--accent); font-size: 1.5em; }
+.parallel-pane .reading h2 { margin: 1.55rem 0 .65rem; padding-left: .75rem; border-left: 4px solid var(--accent); background: var(--accent-soft); font-size: 1.28em; }
+.parallel-pane .reading h3 { margin: 1.35rem 0 .55rem; padding-bottom: .25rem; border-bottom: 1px solid var(--line); color: var(--accent); font-size: 1.13em; }
+.parallel-pane .reading h4 { margin: 1.05rem 0 .4rem; padding-left: 1rem; color: var(--accent); font-size: 1.04em; }
+.parallel-source .reading h1 { font-size: 1.42em; }
+.parallel-source .reading h2 { background: transparent; }
+.parallel-source .reading p:has(> strong:first-child) { margin-left: .35rem; }
+.contents { border-left: 4px solid var(--accent); }
 .reading :is(h2,h3,h4) { scroll-margin-top: 6rem; }
 .unit-anchor, .reading :target { scroll-margin-top: 6rem; }
 .parallel-pane-head h2 { color: var(--accent); }
