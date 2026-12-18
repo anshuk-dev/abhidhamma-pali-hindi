@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammamatikapali" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>शुद्ध-आयतन-वार — पच्चनीक और शुद्ध-आयतन-मूलचक्र · शुद्ध-आयतन-वार — पच्चनीक और शुद्ध-आयतन-मूलचक्र</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">शुद्ध-आयतन-वार — पच्चनीक और शुद्ध-आयतन-मूलचक्र</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>शुद्ध-आयतन-वार — पच्चनीक और शुद्ध-आयतन-मूलचक्र</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-017-suddhayatana-mulacakra.html">संबंधित मूल पाली</a><a href="documents/017-suddhayatana-mulacakra.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">शुद्ध-आयतन-वार — पच्चनीक</a></li><li class="toc-h3"><a href="#section-3">शुद्ध-आयतन-मूलचक्र — अनुलोम</a></li><li class="toc-h3"><a href="#section-4">शुद्ध-आयतन-मूलचक्र — पच्चनीक</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-7">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammamatikapali#p480"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p480"></span>
+Na cakkhu nāyatanaṃ, nāyatanā na cakkhu.</p>
+<p><span class="unit-anchor" id="roman-p481"></span>
+Na sotaṃ nāyatanaṃ, nāyatanā na sotaṃ.</p>
+<p><span class="unit-anchor" id="roman-p482"></span>
+Na ghānaṃ nāyatanaṃ, nāyatanā na ghānaṃ.</p>
+<p><span class="unit-anchor" id="roman-p483"></span>
+Na jivhā nāyatanaṃ, nāyatanā na jivhā.</p>
+<p><span class="unit-anchor" id="roman-p484"></span>
+Na kāyo nāyatanaṃ, nāyatanā na kāyo.</p>
+<p><span class="unit-anchor" id="roman-p485"></span>
+Na rūpaṃ nāyatanaṃ, nāyatanā na rūpaṃ.</p>
+<p><span class="unit-anchor" id="roman-p486"></span>
+Na saddo nāyatanaṃ, nāyatanā na saddo.</p>
+<p><span class="unit-anchor" id="roman-p487"></span>
+Na gandho nāyatanaṃ, nāyatanā na gandho.</p>
+<p><span class="unit-anchor" id="roman-p488"></span>
+Na raso nāyatanaṃ, nāyatanā na raso.</p>
+<p><span class="unit-anchor" id="roman-p489"></span>
+Na  phoṭṭhabbo nāyatanaṃ, nāyatanā na phoṭṭhabbo.</p>
+<p><span class="unit-anchor" id="roman-p490"></span>
+Na mano nāyatanaṃ, nāyatanā na mano.</p>
+<p><span class="unit-anchor" id="roman-p491"></span>
+Na dhammo nāyatanaṃ, nāyatanā na dhammo.</p>
+<p><span class="unit-anchor" id="roman-p492"></span></p>
+<h2 id="roman-section-1">Suddhāyatanamūlacakkavāro</h2>
+<p><span class="unit-anchor" id="roman-p493"></span></p>
+<h2 id="roman-section-2">Anulomaṃ</h2>
+<p><span class="unit-anchor" id="roman-p494"></span>
+Cakkhu  āyatanaṃ, āyatanā sotaṃ…pe….</p>
+<p><span class="unit-anchor" id="roman-p495"></span>
+Cakkhu āyatanaṃ, āyatanā dhammo.</p>
+<p><span class="unit-anchor" id="roman-p496"></span>
+Sotaṃ āyatanaṃ, āyatanā cakkhu…pe….</p>
+<p><span class="unit-anchor" id="roman-p497"></span>
+Sotaṃ āyatanaṃ, āyatanā dhammo.</p>
+<p><span class="unit-anchor" id="roman-p498"></span>
+Ghānaṃ āyatanaṃ, āyatanā cakkhu…pe….</p>
+<p><span class="unit-anchor" id="roman-p499"></span>
+Ghānaṃ āyatanaṃ, āyatanā dhammo…pe….</p>
+<p><span class="unit-anchor" id="roman-p500"></span>
+Dhammo āyatanaṃ, āyatanā cakkhu.</p>
+<p><span class="unit-anchor" id="roman-p501"></span>
+Dhammo āyatanaṃ, āyatanā sotaṃ…pe….</p>
+<p><span class="unit-anchor" id="roman-p502"></span>
+Dhammo āyatanaṃ, āyatanā mano. (Cakkaṃ bandhitabbaṃ.)</p>
+<p><span class="unit-anchor" id="roman-p503"></span></p>
+<h2 id="roman-section-3">Paccanīkaṃ</h2>
+<p><span class="unit-anchor" id="roman-p504"></span>
+Na cakkhu nāyatanaṃ, nāyatanā na sotaṃ…pe….</p>
+<p><span class="unit-anchor" id="roman-p505"></span>
+Na cakkhu nāyatanaṃ, nāyatanā na dhammo.</p>
+<p><span class="unit-anchor" id="roman-p506"></span>
+Na sotaṃ nāyatanaṃ, nāyatanā na cakkhu…pe….</p>
+<p><span class="unit-anchor" id="roman-p507"></span>
+Na sotaṃ nāyatanaṃ, nāyatanā na dhammo.</p>
+<p><span class="unit-anchor" id="roman-p508"></span>
+Na  ghānaṃ nāyatanaṃ, nāyatanā na cakkhu…pe….</p>
+<p><span class="unit-anchor" id="roman-p509"></span>
+Na ghānaṃ nāyatanaṃ, nāyatanā na dhammo…pe….</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p480"></span>
+न चक्खु नायतनं, नायतना न चक्खु.</p>
+<p><span class="unit-anchor" id="deva-p481"></span>
+न सोतं नायतनं, नायतना न सोतं.</p>
+<p><span class="unit-anchor" id="deva-p482"></span>
+न घानं नायतनं, नायतना न घानं.</p>
+<p><span class="unit-anchor" id="deva-p483"></span>
+न जिव्हा नायतनं, नायतना न जिव्हा.</p>
+<p><span class="unit-anchor" id="deva-p484"></span>
+न कायो नायतनं, नायतना न कायो.</p>
+<p><span class="unit-anchor" id="deva-p485"></span>
+न रूपं नायतनं, नायतना न रूपं.</p>
+<p><span class="unit-anchor" id="deva-p486"></span>
+न सद्दो नायतनं, नायतना न सद्दो.</p>
+<p><span class="unit-anchor" id="deva-p487"></span>
+न गन्धो नायतनं, नायतना न गन्धो.</p>
+<p><span class="unit-anchor" id="deva-p488"></span>
+न रसो नायतनं, नायतना न रसो.</p>
+<p><span class="unit-anchor" id="deva-p489"></span>
+न  फोट्ठब्बो नायतनं, नायतना न फोट्ठब्बो.</p>
+<p><span class="unit-anchor" id="deva-p490"></span>
+न मनो नायतनं, नायतना न मनो.</p>
+<p><span class="unit-anchor" id="deva-p491"></span>
+न धम्मो नायतनं, नायतना न धम्मो.</p>
+<p><span class="unit-anchor" id="deva-p492"></span></p>
+<h2 id="deva-section-1">सुद्धायतनमूलचक्कवारो</h2>
+<p><span class="unit-anchor" id="deva-p493"></span></p>
+<h2 id="deva-section-2">अनुलोमं</h2>
+<p><span class="unit-anchor" id="deva-p494"></span>
+चक्खु  आयतनं, आयतना सोतं…पे….</p>
+<p><span class="unit-anchor" id="deva-p495"></span>
+चक्खु आयतनं, आयतना धम्मो.</p>
+<p><span class="unit-anchor" id="deva-p496"></span>
+सोतं आयतनं, आयतना चक्खु…पे….</p>
+<p><span class="unit-anchor" id="deva-p497"></span>
+सोतं आयतनं, आयतना धम्मो.</p>
+<p><span class="unit-anchor" id="deva-p498"></span>
+घानं आयतनं, आयतना चक्खु…पे….</p>
+<p><span class="unit-anchor" id="deva-p499"></span>
+घानं आयतनं, आयतना धम्मो…पे….</p>
+<p><span class="unit-anchor" id="deva-p500"></span>
+धम्मो आयतनं, आयतना चक्खु.</p>
+<p><span class="unit-anchor" id="deva-p501"></span>
+धम्मो आयतनं, आयतना सोतं…पे….</p>
+<p><span class="unit-anchor" id="deva-p502"></span>
+धम्मो आयतनं, आयतना मनो. (चक्कं बन्धितब्बं.)</p>
+<p><span class="unit-anchor" id="deva-p503"></span></p>
+<h2 id="deva-section-3">पच्चनीकं</h2>
+<p><span class="unit-anchor" id="deva-p504"></span>
+न चक्खु नायतनं, नायतना न सोतं…पे….</p>
+<p><span class="unit-anchor" id="deva-p505"></span>
+न चक्खु नायतनं, नायतना न धम्मो.</p>
+<p><span class="unit-anchor" id="deva-p506"></span>
+न सोतं नायतनं, नायतना न चक्खु…पे….</p>
+<p><span class="unit-anchor" id="deva-p507"></span>
+न सोतं नायतनं, नायतना न धम्मो.</p>
+<p><span class="unit-anchor" id="deva-p508"></span>
+न  घानं नायतनं, नायतना न चक्खु…पे….</p>
+<p><span class="unit-anchor" id="deva-p509"></span>
+न घानं नायतनं, नायतना न धम्मो…पे….</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">शुद्ध-आयतन-वार — पच्चनीक</h3>
+<p>चक्षु न आयतन है और आयतनों में न चक्षु है। श्रोत्र न आयतन है और आयतनों में न श्रोत्र है। घ्राण न आयतन है और आयतनों में न घ्राण है। जिह्वा न आयतन है और आयतनों में न जिह्वा है। काय न आयतन है और आयतनों में न काय है।</p>
+<p>रूप न आयतन है और आयतनों में न रूप है। शब्द न आयतन है और आयतनों में न शब्द है। गन्ध न आयतन है और आयतनों में न गन्ध है। रस न आयतन है और आयतनों में न रस है। स्पर्श न आयतन है और आयतनों में न स्पर्श है। मन न आयतन है और आयतनों में न मन है। धर्म न आयतन है और आयतनों में न धर्म है। इस प्रकार प्रत्येक पद को उसके आयतन-पद और आयतनों के भीतर उसके संबंध—दोनों से निषेधात्मक रूप में जाँचा जाता है।</p>
+<h3 id="section-3">शुद्ध-आयतन-मूलचक्र — अनुलोम</h3>
+<p>चक्षु आयतन है और आयतनों में श्रोत्र है—बीच के आयतन-पद इसी क्रम में समझे जाएँ। चक्षु आयतन है और आयतनों में धर्म है।</p>
+<p>श्रोत्र आयतन है और आयतनों में चक्षु है—बीच का क्रम संक्षेपित है। श्रोत्र आयतन है और आयतनों में धर्म है। घ्राण आयतन है और आयतनों में चक्षु है—बीच के पद इसी प्रकार हैं। घ्राण आयतन है और आयतनों में धर्म है—आगे के संबंध भी इसी क्रम से पूरे किए जाएँ।</p>
+<p>धर्म आयतन है और आयतनों में चक्षु है। धर्म आयतन है और आयतनों में श्रोत्र है—बीच के संबंध <code>…pe…</code> से संक्षेपित हैं। धर्म आयतन है और आयतनों में मन है। यहाँ निर्देश है कि पूरे संबंध-क्रम को चक्र के रूप में बाँधा जाए।</p>
+<h3 id="section-4">शुद्ध-आयतन-मूलचक्र — पच्चनीक</h3>
+<p>चक्षु न आयतन है और आयतनों में न श्रोत्र है—बीच के युग्म इसी प्रकार समझे जाएँ। चक्षु न आयतन है और आयतनों में न धर्म है।</p>
+<p>श्रोत्र न आयतन है और आयतनों में न चक्षु है—बीच का क्रम संक्षेपित है। श्रोत्र न आयतन है और आयतनों में न धर्म है। घ्राण न आयतन है और आयतनों में न चक्षु है—बीच के युग्म इसी क्रम में हैं। घ्राण न आयतन है और आयतनों में न धर्म है—आगे का चक्र भी इसी तरह पूरा किया जाना चाहिए।</p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>शुद्ध-आयतन-वार में पहले प्रत्येक पद और उसके आयतन का निषेधात्मक परीक्षण पूरा होता है। उसके बाद मूलचक्र में एक आयतन को आधार बनाकर दूसरे आयतनों से उसका अनुलोम संबंध दिखाया जाता है और फिर उसी संबंध का पच्चनीक प्रस्तुत किया जाता है। <code>…pe…</code> और चक्र-बाँधने का निर्देश बताते हैं कि पाठ संक्षिप्त रूप में पूरे क्रम का प्रतिनिधित्व कर रहा है।</p>
+<h2 id="section-6">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>शुद्ध-आयतन</strong> — आयतन-पद का अपने पद के साथ सीधा परीक्षण।</li>
+<li><strong>मूलचक्र</strong> — किसी एक पद से आरम्भ होने वाला पूरा क्रमिक संबंध-चक्र।</li>
+<li><strong>पच्चनीक</strong> — उसी स्थापना का निषेधात्मक/प्रतिलोम परीक्षण।</li>
+</ul>
+<h2 id="section-7">दार्शनिक टिप्पणी</h2>
+<p>यहाँ <code>āyatanaṃ</code> और <code>āyatanā</code> के रूपों को अलग रखा गया है: पहला “आयतन है” और दूसरा “आयतनों में” संबंध बताता है। इस व्याकरणिक भेद को मिटाने पर यमक का वर्गीकरण-तर्क अस्पष्ट हो जाता है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammamatikapali</code>, <code>[480,510)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammamatikapali#p480<br />
+स्रोत-पैकेट SHA-256: <code>4aeb77112c5a3b5de87f31aab08769a0508a3ecfe0462abea158310073cbc225</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="016-ayatana-mulacakra-suddhayatana.html"><small>← पिछला पाठ</small><span>आयतन-यमक — पदशोधन-मूलचक्र की पूर्णता और शुद्ध-आयतन-वार</span></a><a class="up" href="index.html">अभिधम्ममातिकापाळि की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
