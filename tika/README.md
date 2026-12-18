@@ -12,7 +12,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 86 |
-| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 93 |
+| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 94 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
 
@@ -1507,7 +1507,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammamātikāpāḷi
 
-अगला स्रोत p2790; शेष अनुवाद जारी।
+पूरा उपलब्ध पाठ अनूदित।
 
 1. [अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका](hindi/tika-abhidhammamatikapali/001-dhammasangani-matika-aarambha.md) — p0–p29।
 2. [क्लेश-गुच्छक से विभंग-मातिका तक](hindi/tika-abhidhammamatikapali/002-kilesa-vibhangadi-matika.md) — p30–p59।
@@ -1602,3 +1602,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 91. [पट्ठान: अनुलोम, पच्चनीक और छह गहन नय](hindi/tika-abhidhammamatikapali/091-patthana-anuloma-paccanika-chha-naya.md) — p2700–p2729।
 92. [अभिधम्ममातिका — पच्चनीकानुलोम और ग्रंथ-समापन](hindi/tika-abhidhammamatikapali/092-patthana-paccanika-anuloma-nigamana.md) — p2730–p2759।
 93. [मोहविच्छेदनी — समापन-प्रशस्ति](hindi/tika-abhidhammamatikapali/093-mohavicchedani-gatha-prashasti.md) — p2760–p2789।
+94. [मोहविच्छेदनी — अंतिम प्रशस्ति और पूर्णता](hindi/tika-abhidhammamatikapali/094-mohavicchedani-antima-prashasti.md) — p2790–p2806।
