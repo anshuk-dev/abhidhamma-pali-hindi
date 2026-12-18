@@ -1,6 +1,6 @@
 # Current checkpoint — 18 December 2026 (Abhidhammāvatāra-purāṇaṭīkā batch 038 complete)
 - `tika-abhidhammavatara-puranatika` batches `[0,1140)` are complete; batch `[1110,1140)` is in `038-vimokkha-arupa-lokuttara.md`. Catalog: 1397 Hindi files / 20375 source positions. Next `[1140,1170)`. Abhidhammatthasaṅgaho remains complete. Build passed. Split readers default to independent left/right scrolling; the रूप-रंग checkbox can switch back to continuous page scrolling.
-- Published to private GitHub `anshuk-dev/abhidhamma-pali-hindi` at commit `8aeedf815`; Cloudflare Worker deployment `763f071c-cefd-4eae-890d-b45af22b0d68` is live at `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
+- Published to private GitHub `anshuk-dev/abhidhamma-pali-hindi` at commit `a7c74fee2`; Cloudflare Worker deployment `ad8b95fe-4674-4d61-927c-c48ae42bf472` is live at `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
 - Latest batch `[420,450)` is published in Cloudflare deployment `9a44186e-7231-4f9c-bea6-b307f61e4ff5`.
 - Latest batch `[480,510)` is published in Cloudflare deployment `18fcc2f8-2d5e-4514-a062-b40255701d95`.
 - Latest batch `[540,570)` is published in Cloudflare deployment `82275440-bf1a-4c2e-9c50-66f9221894b5`.
