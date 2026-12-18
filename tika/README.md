@@ -11,7 +11,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
-| 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 40 |
+| 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 41 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
@@ -1416,7 +1416,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāra-purāṇaṭīkā
 
-अगला स्रोत p1200; शेष अनुवाद जारी।
+अगला स्रोत p1230; शेष अनुवाद जारी।
 
 1. [चित्त-निर्देश और कामावचर-कुशल चित्त](hindi/tika-abhidhammavatara-puranatika/001-citta-kusala-kamavacara.md) — p0–p29।
 2. [कुशल, अकुशल और रूपावचर-विपाक](hindi/tika-abhidhammavatara-puranatika/002-kusala-akusala-vipaka-rupavacara.md) — p30–p59।
@@ -1458,3 +1458,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 38. [अभिनवटीका: विमोक्ख, अरूपावचर और लोकुत्तर-कुशल का आरम्भ](hindi/tika-abhidhammavatara-puranatika/038-vimokkha-arupa-lokuttara.md) — p1110–p1139।
 39. [अभिनवटीका: लोकुत्तर विमोक्ख-नाम, मार्ग-अङ्ग और आर्य-फल](hindi/tika-abhidhammavatara-puranatika/039-lokuttara-vimokkha-maggang.md) — p1140–p1169।
 40. [चतुर्भूमिक कुशल, अकुशल और अव्याकृत चित्त](hindi/tika-abhidhammavatara-puranatika/040-catubhumaka-kusala-akusala-abyakata.md) — p1170–p1199।
+41. [विपाक, इन्द्रिय-चेतना और कर्मद्वार](hindi/tika-abhidhammavatara-puranatika/041-vipaka-indriya-kammadvara.md) — p1200–p1229।
