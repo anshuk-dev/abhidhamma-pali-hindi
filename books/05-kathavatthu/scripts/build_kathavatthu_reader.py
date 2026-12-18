@@ -141,7 +141,7 @@ def generate(output):
     for p in output.glob('*.html'):
         for href in re.findall(r'(?:href|src)="([^"]+)"', p.read_text()):
             parts = urlsplit(href)
-            if not parts.scheme and not parts.netloc and parts.path:
+            if not parts.scheme and not parts.netloc and parts.path and not href.startswith('__SITE_ROOT__/'):
                 assert (p.parent / unquote(parts.path)).is_file(), (p, href)
     return entries
 
