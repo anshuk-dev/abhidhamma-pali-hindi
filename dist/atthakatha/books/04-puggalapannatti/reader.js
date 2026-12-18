@@ -12,6 +12,28 @@
   const devanagari = value => digits(String(value));
   const smooth = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
   const page = location.pathname.split('/').pop();
+  const quickTheme = document.getElementById('quick-theme');
+  const quickView = document.getElementById('quick-view');
+  const syncQuickTheme = () => {
+    const dark = root.dataset.colorMode === 'dark';
+    if (quickTheme) { quickTheme.textContent = dark ? 'उजला' : 'रात'; quickTheme.setAttribute('aria-pressed', String(dark)); quickTheme.setAttribute('aria-label', dark ? 'उजली थीम चालू करें' : 'रात की थीम चालू करें'); }
+  };
+  quickTheme?.addEventListener('click', () => {
+    const next = root.dataset.colorMode === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    save('abhidhamma-theme', next);
+    document.getElementById('theme-choice').value = next;
+    document.getElementById('theme-choice').dispatchEvent(new Event('change'));
+    syncQuickTheme();
+  });
+  document.getElementById('quick-dec')?.addEventListener('click', () => document.getElementById('font-dec')?.click());
+  document.getElementById('quick-inc')?.addEventListener('click', () => document.getElementById('font-inc')?.click());
+  if (quickView) {
+    const storedView = read('abhidhamma-reading-view');
+    quickView.value = ['both','hindi','pali'].includes(storedView) ? storedView : 'both';
+    root.dataset.readingView = quickView.value;
+    quickView.addEventListener('change', () => { root.dataset.readingView = quickView.value; save('abhidhamma-reading-view', quickView.value); });
+  }
   const shelf = document.querySelector('.library-shelf');
   if (shelf && matchMedia('(max-width: 1000px)').matches) shelf.open = false;
   const shelfLinks = [...document.querySelectorAll('[data-shelf-item]')];
@@ -119,6 +141,7 @@
     if (accentChoice) accentChoice.value = root.dataset.accent || 'default';
   };
   syncAppearance();
+  syncQuickTheme();
   systemDark.addEventListener?.('change', syncAppearance);
   for (const [select, attribute, key, fallback] of [
     [themeChoice, 'theme', 'abhidhamma-theme', 'system'],
@@ -129,6 +152,7 @@
     else root.dataset[attribute] = select.value;
     save(key, select.value);
     syncAppearance();
+    syncQuickTheme();
   });
   const paneColors = {
     source: { default: '', slate: '#eef3f6', sand: '#f5efe2', sage: '#edf4ef', lavender: '#f1eff8' },
