@@ -12,7 +12,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 86 |
-| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 79 |
+| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 80 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
 
@@ -1507,7 +1507,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammamātikāpāḷi
 
-अगला स्रोत p2370; शेष अनुवाद जारी।
+अगला स्रोत p2400; शेष अनुवाद जारी।
 
 1. [अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका](hindi/tika-abhidhammamatikapali/001-dhammasangani-matika-aarambha.md) — p0–p29।
 2. [क्लेश-गुच्छक से विभंग-मातिका तक](hindi/tika-abhidhammamatikapali/002-kilesa-vibhangadi-matika.md) — p30–p59।
@@ -1588,3 +1588,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 77. [धातुकथा: संग्रहित–असंग्रहित और संयोग–वियोग के सूक्ष्म भेद](hindi/tika-abhidhammamatikapali/077-dhatukatha-sangahita-vippayoga.md) — p2280–p2309।
 78. [धातुकथा: वियोग–संयोग और संग्रह–असंग्रह का समापन](hindi/tika-abhidhammamatikapali/078-dhatukatha-vippayutta-sangaha-puggalapannatti.md) — p2310–p2339।
 79. [पुग्गलपञ्ञत्ति-मातिका: व्यक्ति-प्रकारों का विवेचन](hindi/tika-abhidhammamatikapali/079-puggalapannatti-ekaka-duka-tika.md) — p2340–p2369।
+80. [पुग्गलपञ्ञत्ति से कथावत्थु का आरम्भ](hindi/tika-abhidhammamatikapali/080-puggalapannatti-navaka-kathavatthu-arambha.md) — p2370–p2399।
