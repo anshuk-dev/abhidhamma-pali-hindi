@@ -1,6 +1,6 @@
 # Current checkpoint — 18 December 2026 (Abhidhammāvatāra-purāṇaṭīkā batch 059 complete)
 - `tika-abhidhammavatara-puranatika` batches `[0,1770)` are complete; batch `[1740,1770)` is in `059-punnavipaka-patisandhi-kamma-santati.md`. Catalog: 1418 Hindi files / 21005 source positions. Next `[1770,1800)`. Build passed. Split readers default to independent left/right scrolling; रूप-रंग settings can switch to continuous page scrolling.
-- Publication for this batch will be recorded after GitHub push and Cloudflare deployment. Live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
+- GitHub commit: `27ac79d66`; Cloudflare deployment: `7f4983ca-ee3c-45f1-9238-9161886c1424`; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
 - Latest batch `[420,450)` is published in Cloudflare deployment `9a44186e-7231-4f9c-bea6-b307f61e4ff5`.
 - Latest batch `[480,510)` is published in Cloudflare deployment `18fcc2f8-2d5e-4514-a062-b40255701d95`.
 - Latest batch `[540,570)` is published in Cloudflare deployment `82275440-bf1a-4c2e-9c50-66f9221894b5`.
