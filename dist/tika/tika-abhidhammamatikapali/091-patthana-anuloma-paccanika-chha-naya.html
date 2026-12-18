@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammamatikapali" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>पट्ठान: अनुलोम, पच्चनीक और छह गहन नय · पट्ठान: अनुलोम, पच्चनीक और छह गहन नय</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">पट्ठान: अनुलोम, पच्चनीक और छह गहन नय</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>पट्ठान: अनुलोम, पच्चनीक और छह गहन नय</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-091-patthana-anuloma-paccanika-chha-naya.html">संबंधित मूल पाली</a><a href="documents/091-patthana-anuloma-paccanika-chha-naya.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">दुक-पट्टान</a></li><li class="toc-h3"><a href="#section-3">दुकतिक-पट्टान</a></li><li class="toc-h3"><a href="#section-4">तिकदुक-पट्टान</a></li><li class="toc-h3"><a href="#section-5">तिकतिक-पट्टान और दुकदुक-पट्टान</a></li><li class="toc-h3"><a href="#section-6">पच्चनीक-पट्टान</a></li><li class="toc-h3"><a href="#section-7">अनुलोम-पच्चनीक</a></li><li class="toc-h3"><a href="#section-8">पच्चनीक-अनुलोम</a></li><li class="toc-h2"><a href="#section-9">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-10">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-11">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammamatikapali#p2700"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p2700"></span>
+‘‘Kusalo kusalassa upanissayapaccayena paccayo. Ārammaṇūpanissayo anantarūpanissayo pakatūpanissayo. Ārammaṇūpanissayo – dānaṃ datvā’’tiādinā ārammaṇapaccaye vuttanayena, ‘‘anantarūpanissayo – purimā purimā kusalā khandhā pacchimānaṃ pacchimāna’’ntiādinā  anantarapaccaye vuttanayeneva, ‘‘pakatūpanissayo – saddhaṃ upanissāya…pe… uposathakammaṃ karoti. Jhānaṃ, vipassanaṃ, maggaṃ, abhiññaṃ, samāpattiṃ uppādeti. Sīlaṃ, sutaṃ, cāgaṃ, paññaṃ upanissāya…pe… paṭhamassa jhānassa parikammaṃ paṭhamassa jhānassa upanissayapaccayena paccayo…pe… ākiñcaññāyatanaṃ nevasaññānāsaññāyatanassa…pe… yathākammūpagañāṇaṃ anāgataṃsañāṇassa…pe… paṭhamassa maggassa parikammaṃ paṭhamassa…pe… tatiyo maggo catutthassa. Maggo sekhānaṃ atthapaṭisambhidāya…pe… ṭhānāṭhānakosallassa upanissaya. Kusalo akusalassa…pe… ārammaṇūpanissayo. Pakatūpa…pe… pakatūpanissayo – saddhaṃ upanissāya mānaṃ jappeti. Diṭṭhiṃ gaṇhāti…pe… saddhā sīlaṃ sutaṃ cāgo paññā rāgassa, dosassa, mohassa, mānassa, diṭṭhiyā. Patthanāya…pe… kusalo abyākatassa…pe… ārammaṇūpanissayo. Anantarūpanissayo. Pakatūpa…pe… pakatūpanissayo – saddhaṃ upanissāya attānaṃ ātāpeti…pe… kāyikassa sukhassa, dukkhassa, phalasamāpattiyā. Kusalaṃ kammaṃ vipākassa…pe… maggo arahato atthapaṭisambhidāya paccayo.</p>
+<p><span class="unit-anchor" id="roman-p2701"></span>
+Akusalo  akusalassa…pe… pakatūpanissayo – rāgaṃ upanissāya pāṇaṃ hanati…pe… samphaṃ palapati…pe… saṅghaṃ bhindati. Dosaṃ, mohaṃ, mānaṃ, diṭṭhiṃ, patthanaṃ upanissāya…pe… saṅghaṃ bhindati…pe… pāṇātipāto pāṇātipātassa…pe… saṅghabhedakammassa…pe… paccayo.</p>
+<p><span class="unit-anchor" id="roman-p2702"></span>
+Akusalo kusalassa…pe… pakatūpanissayo – rāgaṃ upanissāya dānaṃ deti…pe… maggaṃ uppādeti…pe… samāpattiṃ uppādeti. Rāgo…pe… patthanā. Saddhāya, sīlassa…pe… paññāya upanissaya. Pāṇaṃ hantvā tassa paṭighātatthāya dānaṃ detī’’tiādinā ca upanissayapaccaye ca,</p>
+<p><span class="unit-anchor" id="roman-p2703"></span>
+‘‘Abyākato abyākatassa purejātapaccayena paccayo…pe… ārammaṇapurejātaṃ – arahā cakkhuṃ…pe… phoṭṭhabbe, vatthuṃ vipassati…pe… dibbena cakkhunā rūpaṃ passati…pe… rūpāyatanaṃ cakkhuviññāṇassa…pe… vatthupurejātaṃ – cakkhāyatanaṃ cakkhuviññāṇassa…pe… vatthu vipākābyākatāna’’ntiādinā purejātapaccaye ca,</p>
+<p><span class="unit-anchor" id="roman-p2704"></span>
+‘‘Kusalo  abyākatassa…pe… pacchājātā kusalā khandhā purejātassa imassa kāyassā’’tiādinā pacchājātapaccaye ca,</p>
+<p><span class="unit-anchor" id="roman-p2705"></span>
+‘‘Kusalo kusalassa…pe… purimā purimā kusalā khandhā’’tiādinā āsevanapaccaye ca,</p>
+<p><span class="unit-anchor" id="roman-p2706"></span>
+‘‘Sahajātā nānākkhaṇikā, sahajātā kusalā cetanā…pe… sampayuttakānaṃ khandhānaṃ cittasamuṭṭhānānañca rūpānaṃ. Nānākkhaṇikā vipākānaṃ khandhānaṃ kaṭattā ca rūpāna’’ntiādinā kammapaccaye ca,</p>
+<p><span class="unit-anchor" id="roman-p2707"></span>
+‘‘Abyākato abyākatassa…pe… eko khandho tiṇṇanna’’ntiādinā vipākapaccaye ca,</p>
+<p><span class="unit-anchor" id="roman-p2708"></span>
+‘‘Kusalo  kusalassā’’tiādinā āhārapaccayādīsu ca, ‘‘kusalo abyākatassa, sahajātaṃ, pacchājātaṃ, sahajātā cittasamuṭṭhānānaṃ rūpānaṃ. Pacchājātā imassa kāyassa…pe… abyākato kusalassa…pe… purejātaṃ vatthu kusalānaṃ khandhānaṃ vippayuttapaccayena paccayo’’tiādinā vippayuttapaccayādīsu ca pāḷigati veditabbā.</p>
+<p><span class="unit-anchor" id="roman-p2709"></span>
+Tattha kusaladhammo nāmesa yasmā uppajjanto ṭhapetvā pacchājātapaccayaṃ, vipākapaccayañca sesehi dvāvīsatiyā paccayehi uppajjati. Kusalassa ca paccayo honto ṭhapetvā purejātapacchājātavipākavippayuttapaccaye sesehi vīsatiyā paccayehi paccayo hoti. Evaṃ kusalo kusalādīnaṃ, akusalo ca akusalādīnaṃ yathānurūpaṃ paccayā honti, tasmā kusalādīnaṃ taṃtaṃpaccayuppannavibhāgaṃ dassetuṃ pañhāvāro vutto. Tattha <strong>sekhā gotrabhu</strong>nti sotāpannaṃ sandhāya vuttaṃ, <strong>vodāna</strong>nti sakadāgāmianāgāmino. Tesaṃ hi gotrabhucittaṃ vodānaṃ nāma. <strong>Maggā vuṭṭhahitvā</strong>ti maggavīthito vuṭṭhāya. Na hi maggānantarā paccavekkhaṇā nāma atthīti ayaṃ anulomapaṭṭhāne kusalattikanayo.</p>
+<p><span class="unit-anchor" id="roman-p2710"></span>
+Vedanāttikādīsu ‘‘sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca sukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā. Sukhāya vedanāya sampayuttaṃ ekaṃ khandhaṃ paṭicca dve khandhā. Dve khandhe  paṭicca eko khandho’’tiādinā kusalattike vuttānusārena paṭiccavārādīsu pañhāvārapariyosānesu sattasu vāresu ekekasmiṃ paccayānulomādīhi ca ekamūlādīhi nayehi ca sabbattikesu labbhamānapadavasena gaṇanānayo yojetvā ñātabbo. Tattha vedanāttike vedanākkhandhassa alabbhanato <strong>‘‘ekaṃ khandhaṃ nissāya dve khandhā’’</strong>tiādi vuttaṃ. Sabbattha viseso  pāḷiaṭṭhakathānusāreneva ñātabboti ayaṃ anulomapaṭilome <strong>tikapaṭṭhānanayo</strong>.</p>
+<p><span class="unit-anchor" id="roman-p2711"></span>
+Dukapaṭṭhāne pana ‘‘hetuṃ dhammaṃ paṭicca hetu dhammo uppajjati hetupaccayā. Alobhaṃ paṭicca adoso. Amoho. Adosaṃ amohaṃ paṭicca alobho. Adoso. Lobhaṃ paṭicca moho. Mohaṃ paṭicca lobho. Dosaṃ paṭicca moho. Mohaṃ paṭicca doso. Paṭisandhikkhaṇe hetuṃ dhammaṃ paṭicca nahetu dhammo uppajjati…pe… hetū ca nahetū ca. Nahetuṃ paṭicca nahetu dhammo na…pe… hetū ca nahetū cā’’tiādinā hetuduke,</p>
+<p><span class="unit-anchor" id="roman-p2712"></span>
+‘‘Sahetukaṃ dhammaṃ paṭicca sahetuko dhammo uppajjati hetupaccayā. Sahetukaṃ ekaṃ khandhaṃ…pe… sahetukaṃ dhammaṃ paṭicca. Ahetuko…pe… cittasamuṭṭhānaṃ rūpaṃ. Paṭisandhikkhaṇe…pe… sahetuko ca, ahetuko ca…pe… ahetukaṃ khandhaṃ paṭicca ahetuko. Vicikicchāsahagataṃ uddhaccasahagataṃ mohaṃ paṭicca sampayuttakā khandhā…pe… cittasamuṭṭhānaṃ. Āhārasamuṭṭhāna’’ntiādinā sahetukadukādīsu ca kenaciviññeyyadukavajjitesu sabbadukesu paccekaṃ paṭiccavārādīsu sattasu mahāvāresu ekekasmiṃ paccayānulomādīsu catūsu nayesu ekamūlakādīhi sabbavārehi kusalattike vuttānusārena yathānurūpaṃ vibhaṅganayo yojetvā ñātabbo. Sabbasmimpi hi paṭṭhāne kenaciviññeyyadukaṃ na labbhatīti ayaṃ <strong>dukapaṭṭhānanayo</strong>.</p>
+<p><span class="unit-anchor" id="roman-p2713"></span>
+Dukatikapaṭṭhāne pana ‘‘hetuṃ kusalaṃ dhammaṃ paṭicca hetu kusalo dhammo uppajjati hetupaccayā’’tiādinā hetudukena saddhiṃ kusalattike kusalaṃ padaṃ yojetvā paṭiccavārādīsu sattasu vāresu paccayānulomādīnaṃ catunnaṃ nayānaṃ vasena labbhamānakapaccayā ekamūlakādinayehi dassitā. Yathā ca kusalaṃ padaṃ, evaṃ akusalaṃ padaṃ, abyākatañca hetudukena yojetvā vuttanayena dassetvā hetukusaladukatikanti ṭhapitaṃ. Pāḷi pana atisaṃkhittā. Yathā kusalattikaṃ, evaṃ ‘‘hetuṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca hetu sukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā’’tiādinā labbhamānakapadavasena vedanāttikādayopi hetudukena  yojetvā hetuvedanadukatikādīni ekavīsatidukatikāni dassitānīti. Yathā ca hetudukena saddhiṃ labbhamānakapadavasena dvāvīsatitikā yojitā, evaṃ sahetukadukādīhi sabbehi saddhiṃ paccekaṃ dvāvīsatitikā yojetabbā. Pāḷi panettha ito paresupi sabbattha atisaṃkhittā. Evaṃ dvāvīsatitike gahetvā dukasate pakkhipitvā dukatikapaṭṭhānaṃ desitanti ayaṃ <strong>dukatikapaṭṭhānanayo</strong>.</p>
+<p><span class="unit-anchor" id="roman-p2714"></span>
+Tikadukapaṭṭhānepi ‘‘kusalaṃ hetuṃ dhammaṃ paṭicca kusalo hetu dhammo uppajjati hetupaccayā’’tiādinā kusalattikena saddhiṃ hetupadaṃ yojetvā paṭiccavārādīsu sattasu mahāvāresu paccayānulomādinayacatukkavasena labbhamānakapaccayā ekamūlādīhi sabbavārehi dassitā. Yathā hetupadaṃ, evaṃ nahetupadampi kusalattikena saddhiṃ yojetvā kusalahetu tikadukanti ṭhapitaṃ. Yathā ca kusalattikena saddhiṃ hetudukaṃ, evaṃ ‘‘sukhāya vedanāya sampayuttaṃ hetuṃ kusalaṃ dhammaṃ paṭiccā’’tiādinā vedanāttikādīhipi taṃ yojetvā vedanāttikadukādīni ekavīsatitikadukādīni dassitāni. Yathā ca hetudukaṃ, evaṃ sahetukādayopi sabbe paccekaṃ dvāvīsatiyā tikehi labbhamānapadavaseneva yojitā. Evaṃ dukasataṃ dvāvīsatiyā tikesu pakkhipitvā tikadukapaṭṭhānaṃ desitanti ayaṃ <strong>tikadukapaṭṭhānanayo</strong>.</p>
+<p><span class="unit-anchor" id="roman-p2715"></span>
+Tikatikapaṭṭhānepi  ‘‘kusalaṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca kusalo sukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā’’tiādinā kusalattikaṃ vedanāttikādīhi sabbattikehi, vedanāttikādayo ca kusalattikādīhi vuttanayena yojetvā paccayā dassitā. Evaṃ tikesu eva tike pakkhipitvā tikatikapaṭṭhānaṃ desitanti ayaṃ <strong>tikatikapaṭṭhānanayo</strong>.</p>
+<p><span class="unit-anchor" id="roman-p2716"></span>
+Dukadukapaṭṭhānepi ‘‘hetuṃ sahetukaṃ dhammaṃ paṭicca hetu sahetuko dhammo uppajjati hetupaccayā’’tiādinā hetudukaṃ sahetukādīhi, sahetukañca hetudukādīhi yojetvā heṭṭhā vuttanayehi paccayā dassitā. Evaṃ dukesu eva duke pakkhipitvā dukadukapaṭṭhānaṃ desitanti ayaṃ <strong>dukadukapaṭṭhānanayo</strong>. Evaṃ tāva anulomapaṭṭhāne –</p>
+<p><span class="unit-anchor" id="roman-p2717"></span></p>
+<blockquote>
+<p>‘‘Tikañca paṭṭhānavaraṃ dukuttamaṃ,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2718"></span></p>
+<blockquote>
+<p>Dukatikañceva  tikadukañca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2719"></span></p>
+<blockquote>
+<p>Tikatikañceva dukadukañca,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2720"></span></p>
+<blockquote>
+<p>Cha <strong>anulomamhi</strong> nayā sugambhīrā’’ti. –</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2721"></span>
+Vuttā cha nayā veditabbā. Paccayavasena panetesu chasu ekekasmiṃ paṭṭhāne paccayānulomādīnaṃ catunnaṃ nayānaṃ vasena etena pariyāyena catuvīsatinayapaṭimaṇḍitamidaṃ dhammānulomapaṭṭhānanti veditabbaṃ. Ayaṃ <strong>anulomapaṭṭhānanayo</strong>.</p>
+<p><span class="unit-anchor" id="roman-p2722"></span>
+Paccanīyapaṭṭhāne pana ‘‘nakusalaṃ dhammaṃ paṭicca nakusalo dhammo uppajjati hetupaccayā. Akusalaṃ abyākataṃ ekaṃ khandhaṃ paṭicca…pe… dve khandhā, cittasamuṭṭhānañca rūpa’’ntiādinā <strong>tikapaṭṭhāne,</strong> ‘‘nahetuṃ dhammaṃ paṭicca nahetu dhammo uppajjati hetupaccayā. Nahetuṃ ekaṃ khandhaṃ paṭicca…pe… cittasamuṭṭhānañca rūpa’’ntiādinā <strong>dukapaṭṭhāne</strong> ca, ‘‘nahetuṃ nakusalaṃ dhammaṃ paṭicca nahetu nakusalo dhammo uppajjati hetupaccayā. Nahetuṃ nakusalaṃ abyākataṃ  ekaṃ khandhaṃ paṭicca tayo khandhā’’tiādinā <strong>dukatikapaṭṭhāne</strong> ca, ‘‘nakusalaṃ nahetuṃ dhammaṃ paṭicca nakusalo nahetu dhammo uppajjatī’’tiādinā <strong>tikadukapaṭṭhāne</strong> ca, ‘‘nakusalaṃ nasukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca nakusalo nasukhāya vedanāya sampayutto dhammo uppajjatī’’tiādinā <strong>tikatikapaṭṭhāne</strong> ca, ‘‘nahetuṃ nasahetukaṃ dhammaṃ paṭicca nahetu nasahetuko dhammo uppajjati hetupaccayā’’tiādinā <strong>dukadukapaṭṭhāne</strong> cāti chasu paccanīyapaṭṭhānesu anulomatikapaṭṭhānādīsu chasu paṭṭhānesu vuttena sabbena pakārena pāḷinayo veditabbo. Idañca kusalādīnaṃ, hetuādīnañca dhammānaṃ paccayuppannabhāvapaṭikkhepavasena pavattattā dhammapaccanīyapaṭṭhānaṃ nāma jātaṃ. Tattha hi <strong>nakusalaṃ dhammaṃ paṭiccā</strong>ti kusalassa paccayapaṭikkhepo. <strong>Nakusalo dhammo uppajjatī</strong>ti kusalassa paccayuppannabhāvapaṭikkhepo. Tathā ‘‘akusalaṃ abyākataṃ ekaṃ khandhaṃ paṭicca…pe… akusalā, abyākatā khandhā cittasamuṭṭhānañca rūpaṃ uppajjatī’’ti evamādinā nayenettha attho veditabbo. Evamettha paccanīyapaṭṭhāne –</p>
+<p><span class="unit-anchor" id="roman-p2723"></span></p>
+<blockquote>
+<p>‘‘Tikañca paṭṭhānavaraṃ dukuttamaṃ,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2724"></span></p>
+<blockquote>
+<p>Dukatikañceva tikadukañca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2725"></span></p>
+<blockquote>
+<p>Tikatikañceva dukadukañca,</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2726"></span></p>
+<blockquote>
+<p>Cha <strong>paccanīyamhi</strong> nayā sugambhīrā’’ti. –</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2727"></span>
+Vuttā  cha nayā veditabbā. Paccayavasena panetthāpi ekekasmiṃ paccayānulomādīnaṃ catunnaṃ catunnaṃ nayānaṃ vasena catuvīsatinayapaṭimaṇḍitamidaṃ dhammapaccanīyapaṭṭhānanti veditabbanti ayaṃ <strong>paccanīyapaṭṭhānanayo</strong>.</p>
+<p><span class="unit-anchor" id="roman-p2728"></span>
+Anulomapaccanīyapaṭṭhāne pana ‘‘kusalaṃ dhammaṃ paṭicca nakusalo dhammo uppajjati hetupaccayā. Kusale khandhe paṭicca cittasamuṭṭhānaṃ rūpa’’ntiādinā <strong>tikapaṭṭhāne,</strong> ‘‘hetuṃ dhammaṃ paṭicca nahetu  dhammo uppajjati hetupaccayā’’tiādinā <strong>dukapaṭṭhāne</strong> ca, ‘‘hetuṃ kusalaṃ dhammaṃ paṭicca nahetu nakusalo dhammo uppajjatī’’tiādinā <strong>dukatikapaṭṭhāne</strong> ca, ‘‘kusalaṃ hetuṃ dhammaṃ paṭicca nakusalo nahetu dhammo uppajjatī’’tiādinā <strong>tikadukapaṭṭhāne</strong> ca, ‘‘kusalaṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca nakusalo nasukhāya vedanāya sampayutto dhammo uppajjatī’’tiādinā <strong>tikatikapaṭṭhāne</strong> ca, ‘‘hetuṃ sahetukaṃ dhammaṃ paṭicca nahetu nasahetuko dhammo uppajjatī’’tiādinā <strong>dukadukapaṭṭhāne</strong> ca heṭṭhā vuttanayena sabbena pakārena pāḷinayo veditabbo. Idaṃ kusalādīnaṃ dhammānaṃ paccayattaṃ appaṭikkhipitvā paccayuppannānaṃ kusalādibhāvapaṭikkhepavasena pavattattā dhammānulomapaccanīyapaṭṭhānaṃ nāma jātaṃ. Tattha hi <strong>kusalaṃ dhammaṃ paṭiccā</strong>ti kusalassa paccayabhāvavidhānaṃ. <strong>Nakusalo dhammo uppajjatī</strong>ti kusalassa paccayuppannabhāvanivāraṇaṃ, tasmā ‘‘kusale khandhe paṭicca cittasamuṭṭhānaṃ rūpa’’ntiādinā vissajjanaṃ vuttanti veditabbanti evamettha anulomapaccanīyapaṭṭhāne –</p>
+<p><span class="unit-anchor" id="roman-p2729"></span></p>
+<blockquote>
+<p>‘‘Tikañca paṭṭhānavaraṃ dukuttamaṃ,</p>
+</blockquote>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p2700"></span>
+‘‘कुसलो कुसलस्स उपनिस्सयपच्चयेन पच्चयो. आरम्मणूपनिस्सयो अनन्तरूपनिस्सयो पकतूपनिस्सयो. आरम्मणूपनिस्सयो – दानं दत्वा’’तिआदिना आरम्मणपच्चये वुत्तनयेन, ‘‘अनन्तरूपनिस्सयो – पुरिमा पुरिमा कुसला खन्धा पच्छिमानं पच्छिमान’’न्तिआदिना  अनन्तरपच्चये वुत्तनयेनेव, ‘‘पकतूपनिस्सयो – सद्धं उपनिस्साय…पे… उपोसथकम्मं करोति. झानं, विपस्सनं, मग्गं, अभिञ्ञं, समापत्तिं उप्पादेति. सीलं, सुतं, चागं, पञ्ञं उपनिस्साय…पे… पठमस्स झानस्स परिकम्मं पठमस्स झानस्स उपनिस्सयपच्चयेन पच्चयो…पे… आकिञ्चञ्ञायतनं नेवसञ्ञानासञ्ञायतनस्स…पे… यथाकम्मूपगञाणं अनागतंसञाणस्स…पे… पठमस्स मग्गस्स परिकम्मं पठमस्स…पे… ततियो मग्गो चतुत्थस्स. मग्गो सेखानं अत्थपटिसम्भिदाय…पे… ठानाठानकोसल्लस्स उपनिस्सय. कुसलो अकुसलस्स…पे… आरम्मणूपनिस्सयो. पकतूप…पे… पकतूपनिस्सयो – सद्धं उपनिस्साय मानं जप्पेति. दिट्ठिं गण्हाति…पे… सद्धा सीलं सुतं चागो पञ्ञा रागस्स, दोसस्स, मोहस्स, मानस्स, दिट्ठिया. पत्थनाय…पे… कुसलो अब्याकतस्स…पे… आरम्मणूपनिस्सयो. अनन्तरूपनिस्सयो. पकतूप…पे… पकतूपनिस्सयो – सद्धं उपनिस्साय अत्तानं आतापेति…पे… कायिकस्स सुखस्स, दुक्खस्स, फलसमापत्तिया. कुसलं कम्मं विपाकस्स…पे… मग्गो अरहतो अत्थपटिसम्भिदाय पच्चयो.</p>
+<p><span class="unit-anchor" id="deva-p2701"></span>
+अकुसलो  अकुसलस्स…पे… पकतूपनिस्सयो – रागं उपनिस्साय पाणं हनति…पे… सम्फं पलपति…पे… सङ्घं भिन्दति. दोसं, मोहं, मानं, दिट्ठिं, पत्थनं उपनिस्साय…पे… सङ्घं भिन्दति…पे… पाणातिपातो पाणातिपातस्स…पे… सङ्घभेदकम्मस्स…पे… पच्चयो.</p>
+<p><span class="unit-anchor" id="deva-p2702"></span>
+अकुसलो कुसलस्स…पे… पकतूपनिस्सयो – रागं उपनिस्साय दानं देति…पे… मग्गं उप्पादेति…पे… समापत्तिं उप्पादेति. रागो…पे… पत्थना. सद्धाय, सीलस्स…पे… पञ्ञाय उपनिस्सय. पाणं हन्त्वा तस्स पटिघातत्थाय दानं देती’’तिआदिना च उपनिस्सयपच्चये च,</p>
+<p><span class="unit-anchor" id="deva-p2703"></span>
+‘‘अब्याकतो अब्याकतस्स पुरेजातपच्चयेन पच्चयो…पे… आरम्मणपुरेजातं – अरहा चक्खुं…पे… फोट्ठब्बे, वत्थुं विपस्सति…पे… दिब्बेन चक्खुना रूपं पस्सति…पे… रूपायतनं चक्खुविञ्ञाणस्स…पे… वत्थुपुरेजातं – चक्खायतनं चक्खुविञ्ञाणस्स…पे… वत्थु विपाकाब्याकतान’’न्तिआदिना पुरेजातपच्चये च,</p>
+<p><span class="unit-anchor" id="deva-p2704"></span>
+‘‘कुसलो  अब्याकतस्स…पे… पच्छाजाता कुसला खन्धा पुरेजातस्स इमस्स कायस्सा’’तिआदिना पच्छाजातपच्चये च,</p>
+<p><span class="unit-anchor" id="deva-p2705"></span>
+‘‘कुसलो कुसलस्स…पे… पुरिमा पुरिमा कुसला खन्धा’’तिआदिना आसेवनपच्चये च,</p>
+<p><span class="unit-anchor" id="deva-p2706"></span>
+‘‘सहजाता नानाक्खणिका, सहजाता कुसला चेतना…पे… सम्पयुत्तकानं खन्धानं चित्तसमुट्ठानानञ्च रूपानं. नानाक्खणिका विपाकानं खन्धानं कटत्ता च रूपान’’न्तिआदिना कम्मपच्चये च,</p>
+<p><span class="unit-anchor" id="deva-p2707"></span>
+‘‘अब्याकतो अब्याकतस्स…पे… एको खन्धो तिण्णन्न’’न्तिआदिना विपाकपच्चये च,</p>
+<p><span class="unit-anchor" id="deva-p2708"></span>
+‘‘कुसलो  कुसलस्सा’’तिआदिना आहारपच्चयादीसु च, ‘‘कुसलो अब्याकतस्स, सहजातं, पच्छाजातं, सहजाता चित्तसमुट्ठानानं रूपानं. पच्छाजाता इमस्स कायस्स…पे… अब्याकतो कुसलस्स…पे… पुरेजातं वत्थु कुसलानं खन्धानं विप्पयुत्तपच्चयेन पच्चयो’’तिआदिना विप्पयुत्तपच्चयादीसु च पाळिगति वेदितब्बा.</p>
+<p><span class="unit-anchor" id="deva-p2709"></span>
+तत्थ कुसलधम्मो नामेस यस्मा उप्पज्जन्तो ठपेत्वा पच्छाजातपच्चयं, विपाकपच्चयञ्च सेसेहि द्वावीसतिया पच्चयेहि उप्पज्जति. कुसलस्स च पच्चयो होन्तो ठपेत्वा पुरेजातपच्छाजातविपाकविप्पयुत्तपच्चये सेसेहि वीसतिया पच्चयेहि पच्चयो होति. एवं कुसलो कुसलादीनं, अकुसलो च अकुसलादीनं यथानुरूपं पच्चया होन्ति, तस्मा कुसलादीनं तंतंपच्चयुप्पन्नविभागं दस्सेतुं पञ्हावारो वुत्तो. तत्थ <strong>सेखा गोत्रभु</strong>न्ति सोतापन्नं सन्धाय वुत्तं, <strong>वोदान</strong>न्ति सकदागामिअनागामिनो. तेसं हि गोत्रभुचित्तं वोदानं नाम. <strong>मग्गा वुट्ठहित्वा</strong>ति मग्गवीथितो वुट्ठाय. न हि मग्गानन्तरा पच्चवेक्खणा नाम अत्थीति अयं अनुलोमपट्ठाने कुसलत्तिकनयो.</p>
+<p><span class="unit-anchor" id="deva-p2710"></span>
+वेदनात्तिकादीसु ‘‘सुखाय वेदनाय सम्पयुत्तं धम्मं पटिच्च सुखाय वेदनाय सम्पयुत्तो धम्मो उप्पज्जति हेतुपच्चया. सुखाय वेदनाय सम्पयुत्तं एकं खन्धं पटिच्च द्वे खन्धा. द्वे खन्धे  पटिच्च एको खन्धो’’तिआदिना कुसलत्तिके वुत्तानुसारेन पटिच्चवारादीसु पञ्हावारपरियोसानेसु सत्तसु वारेसु एकेकस्मिं पच्चयानुलोमादीहि च एकमूलादीहि नयेहि च सब्बत्तिकेसु लब्भमानपदवसेन गणनानयो योजेत्वा ञातब्बो. तत्थ वेदनात्तिके वेदनाक्खन्धस्स अलब्भनतो <strong>‘‘एकं खन्धं निस्साय द्वे खन्धा’’</strong>तिआदि वुत्तं. सब्बत्थ विसेसो  पाळिअट्ठकथानुसारेनेव ञातब्बोति अयं अनुलोमपटिलोमे <strong>तिकपट्ठाननयो</strong>.</p>
+<p><span class="unit-anchor" id="deva-p2711"></span>
+दुकपट्ठाने पन ‘‘हेतुं धम्मं पटिच्च हेतु धम्मो उप्पज्जति हेतुपच्चया. अलोभं पटिच्च अदोसो. अमोहो. अदोसं अमोहं पटिच्च अलोभो. अदोसो. लोभं पटिच्च मोहो. मोहं पटिच्च लोभो. दोसं पटिच्च मोहो. मोहं पटिच्च दोसो. पटिसन्धिक्खणे हेतुं धम्मं पटिच्च नहेतु धम्मो उप्पज्जति…पे… हेतू च नहेतू च. नहेतुं पटिच्च नहेतु धम्मो न…पे… हेतू च नहेतू चा’’तिआदिना हेतुदुके,</p>
+<p><span class="unit-anchor" id="deva-p2712"></span>
+‘‘सहेतुकं धम्मं पटिच्च सहेतुको धम्मो उप्पज्जति हेतुपच्चया. सहेतुकं एकं खन्धं…पे… सहेतुकं धम्मं पटिच्च. अहेतुको…पे… चित्तसमुट्ठानं रूपं. पटिसन्धिक्खणे…पे… सहेतुको च, अहेतुको च…पे… अहेतुकं खन्धं पटिच्च अहेतुको. विचिकिच्छासहगतं उद्धच्चसहगतं मोहं पटिच्च सम्पयुत्तका खन्धा…पे… चित्तसमुट्ठानं. आहारसमुट्ठान’’न्तिआदिना सहेतुकदुकादीसु च केनचिविञ्ञेय्यदुकवज्जितेसु सब्बदुकेसु पच्चेकं पटिच्चवारादीसु सत्तसु महावारेसु एकेकस्मिं पच्चयानुलोमादीसु चतूसु नयेसु एकमूलकादीहि सब्बवारेहि कुसलत्तिके वुत्तानुसारेन यथानुरूपं विभङ्गनयो योजेत्वा ञातब्बो. सब्बस्मिम्पि हि पट्ठाने केनचिविञ्ञेय्यदुकं न लब्भतीति अयं <strong>दुकपट्ठाननयो</strong>.</p>
+<p><span class="unit-anchor" id="deva-p2713"></span>
+दुकतिकपट्ठाने पन ‘‘हेतुं कुसलं धम्मं पटिच्च हेतु कुसलो धम्मो उप्पज्जति हेतुपच्चया’’तिआदिना हेतुदुकेन सद्धिं कुसलत्तिके कुसलं पदं योजेत्वा पटिच्चवारादीसु सत्तसु वारेसु पच्चयानुलोमादीनं चतुन्नं नयानं वसेन लब्भमानकपच्चया एकमूलकादिनयेहि दस्सिता. यथा च कुसलं पदं, एवं अकुसलं पदं, अब्याकतञ्च हेतुदुकेन योजेत्वा वुत्तनयेन दस्सेत्वा हेतुकुसलदुकतिकन्ति ठपितं. पाळि पन अतिसंखित्ता. यथा कुसलत्तिकं, एवं ‘‘हेतुं सुखाय वेदनाय सम्पयुत्तं धम्मं पटिच्च हेतु सुखाय वेदनाय सम्पयुत्तो धम्मो उप्पज्जति हेतुपच्चया’’तिआदिना लब्भमानकपदवसेन वेदनात्तिकादयोपि हेतुदुकेन  योजेत्वा हेतुवेदनदुकतिकादीनि एकवीसतिदुकतिकानि दस्सितानीति. यथा च हेतुदुकेन सद्धिं लब्भमानकपदवसेन द्वावीसतितिका योजिता, एवं सहेतुकदुकादीहि सब्बेहि सद्धिं पच्चेकं द्वावीसतितिका योजेतब्बा. पाळि पनेत्थ इतो परेसुपि सब्बत्थ अतिसंखित्ता. एवं द्वावीसतितिके गहेत्वा दुकसते पक्खिपित्वा दुकतिकपट्ठानं देसितन्ति अयं <strong>दुकतिकपट्ठाननयो</strong>.</p>
+<p><span class="unit-anchor" id="deva-p2714"></span>
+तिकदुकपट्ठानेपि ‘‘कुसलं हेतुं धम्मं पटिच्च कुसलो हेतु धम्मो उप्पज्जति हेतुपच्चया’’तिआदिना कुसलत्तिकेन सद्धिं हेतुपदं योजेत्वा पटिच्चवारादीसु सत्तसु महावारेसु पच्चयानुलोमादिनयचतुक्कवसेन लब्भमानकपच्चया एकमूलादीहि सब्बवारेहि दस्सिता. यथा हेतुपदं, एवं नहेतुपदम्पि कुसलत्तिकेन सद्धिं योजेत्वा कुसलहेतु तिकदुकन्ति ठपितं. यथा च कुसलत्तिकेन सद्धिं हेतुदुकं, एवं ‘‘सुखाय वेदनाय सम्पयुत्तं हेतुं कुसलं धम्मं पटिच्चा’’तिआदिना वेदनात्तिकादीहिपि तं योजेत्वा वेदनात्तिकदुकादीनि एकवीसतितिकदुकादीनि दस्सितानि. यथा च हेतुदुकं, एवं सहेतुकादयोपि सब्बे पच्चेकं द्वावीसतिया तिकेहि लब्भमानपदवसेनेव योजिता. एवं दुकसतं द्वावीसतिया तिकेसु पक्खिपित्वा तिकदुकपट्ठानं देसितन्ति अयं <strong>तिकदुकपट्ठाननयो</strong>.</p>
+<p><span class="unit-anchor" id="deva-p2715"></span>
+तिकतिकपट्ठानेपि  ‘‘कुसलं सुखाय वेदनाय सम्पयुत्तं धम्मं पटिच्च कुसलो सुखाय वेदनाय सम्पयुत्तो धम्मो उप्पज्जति हेतुपच्चया’’तिआदिना कुसलत्तिकं वेदनात्तिकादीहि सब्बत्तिकेहि, वेदनात्तिकादयो च कुसलत्तिकादीहि वुत्तनयेन योजेत्वा पच्चया दस्सिता. एवं तिकेसु एव तिके पक्खिपित्वा तिकतिकपट्ठानं देसितन्ति अयं <strong>तिकतिकपट्ठाननयो</strong>.</p>
+<p><span class="unit-anchor" id="deva-p2716"></span>
+दुकदुकपट्ठानेपि ‘‘हेतुं सहेतुकं धम्मं पटिच्च हेतु सहेतुको धम्मो उप्पज्जति हेतुपच्चया’’तिआदिना हेतुदुकं सहेतुकादीहि, सहेतुकञ्च हेतुदुकादीहि योजेत्वा हेट्ठा वुत्तनयेहि पच्चया दस्सिता. एवं दुकेसु एव दुके पक्खिपित्वा दुकदुकपट्ठानं देसितन्ति अयं <strong>दुकदुकपट्ठाननयो</strong>. एवं ताव अनुलोमपट्ठाने –</p>
+<p><span class="unit-anchor" id="deva-p2717"></span></p>
+<blockquote>
+<p>‘‘तिकञ्च पट्ठानवरं दुकुत्तमं,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2718"></span></p>
+<blockquote>
+<p>दुकतिकञ्चेव  तिकदुकञ्च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2719"></span></p>
+<blockquote>
+<p>तिकतिकञ्चेव दुकदुकञ्च,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2720"></span></p>
+<blockquote>
+<p>छ <strong>अनुलोमम्हि</strong> नया सुगम्भीरा’’ति. –</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2721"></span>
+वुत्ता छ नया वेदितब्बा. पच्चयवसेन पनेतेसु छसु एकेकस्मिं पट्ठाने पच्चयानुलोमादीनं चतुन्नं नयानं वसेन एतेन परियायेन चतुवीसतिनयपटिमण्डितमिदं धम्मानुलोमपट्ठानन्ति वेदितब्बं. अयं <strong>अनुलोमपट्ठाननयो</strong>.</p>
+<p><span class="unit-anchor" id="deva-p2722"></span>
+पच्चनीयपट्ठाने पन ‘‘नकुसलं धम्मं पटिच्च नकुसलो धम्मो उप्पज्जति हेतुपच्चया. अकुसलं अब्याकतं एकं खन्धं पटिच्च…पे… द्वे खन्धा, चित्तसमुट्ठानञ्च रूप’’न्तिआदिना <strong>तिकपट्ठाने,</strong> ‘‘नहेतुं धम्मं पटिच्च नहेतु धम्मो उप्पज्जति हेतुपच्चया. नहेतुं एकं खन्धं पटिच्च…पे… चित्तसमुट्ठानञ्च रूप’’न्तिआदिना <strong>दुकपट्ठाने</strong> च, ‘‘नहेतुं नकुसलं धम्मं पटिच्च नहेतु नकुसलो धम्मो उप्पज्जति हेतुपच्चया. नहेतुं नकुसलं अब्याकतं  एकं खन्धं पटिच्च तयो खन्धा’’तिआदिना <strong>दुकतिकपट्ठाने</strong> च, ‘‘नकुसलं नहेतुं धम्मं पटिच्च नकुसलो नहेतु धम्मो उप्पज्जती’’तिआदिना <strong>तिकदुकपट्ठाने</strong> च, ‘‘नकुसलं नसुखाय वेदनाय सम्पयुत्तं धम्मं पटिच्च नकुसलो नसुखाय वेदनाय सम्पयुत्तो धम्मो उप्पज्जती’’तिआदिना <strong>तिकतिकपट्ठाने</strong> च, ‘‘नहेतुं नसहेतुकं धम्मं पटिच्च नहेतु नसहेतुको धम्मो उप्पज्जति हेतुपच्चया’’तिआदिना <strong>दुकदुकपट्ठाने</strong> चाति छसु पच्चनीयपट्ठानेसु अनुलोमतिकपट्ठानादीसु छसु पट्ठानेसु वुत्तेन सब्बेन पकारेन पाळिनयो वेदितब्बो. इदञ्च कुसलादीनं, हेतुआदीनञ्च धम्मानं पच्चयुप्पन्नभावपटिक्खेपवसेन पवत्तत्ता धम्मपच्चनीयपट्ठानं नाम जातं. तत्थ हि <strong>नकुसलं धम्मं पटिच्चा</strong>ति कुसलस्स पच्चयपटिक्खेपो. <strong>नकुसलो धम्मो उप्पज्जती</strong>ति कुसलस्स पच्चयुप्पन्नभावपटिक्खेपो. तथा ‘‘अकुसलं अब्याकतं एकं खन्धं पटिच्च…पे… अकुसला, अब्याकता खन्धा चित्तसमुट्ठानञ्च रूपं उप्पज्जती’’ति एवमादिना नयेनेत्थ अत्थो वेदितब्बो. एवमेत्थ पच्चनीयपट्ठाने –</p>
+<p><span class="unit-anchor" id="deva-p2723"></span></p>
+<blockquote>
+<p>‘‘तिकञ्च पट्ठानवरं दुकुत्तमं,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2724"></span></p>
+<blockquote>
+<p>दुकतिकञ्चेव तिकदुकञ्च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2725"></span></p>
+<blockquote>
+<p>तिकतिकञ्चेव दुकदुकञ्च,</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2726"></span></p>
+<blockquote>
+<p>छ <strong>पच्चनीयम्हि</strong> नया सुगम्भीरा’’ति. –</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2727"></span>
+वुत्ता  छ नया वेदितब्बा. पच्चयवसेन पनेत्थापि एकेकस्मिं पच्चयानुलोमादीनं चतुन्नं चतुन्नं नयानं वसेन चतुवीसतिनयपटिमण्डितमिदं धम्मपच्चनीयपट्ठानन्ति वेदितब्बन्ति अयं <strong>पच्चनीयपट्ठाननयो</strong>.</p>
+<p><span class="unit-anchor" id="deva-p2728"></span>
+अनुलोमपच्चनीयपट्ठाने पन ‘‘कुसलं धम्मं पटिच्च नकुसलो धम्मो उप्पज्जति हेतुपच्चया. कुसले खन्धे पटिच्च चित्तसमुट्ठानं रूप’’न्तिआदिना <strong>तिकपट्ठाने,</strong> ‘‘हेतुं धम्मं पटिच्च नहेतु  धम्मो उप्पज्जति हेतुपच्चया’’तिआदिना <strong>दुकपट्ठाने</strong> च, ‘‘हेतुं कुसलं धम्मं पटिच्च नहेतु नकुसलो धम्मो उप्पज्जती’’तिआदिना <strong>दुकतिकपट्ठाने</strong> च, ‘‘कुसलं हेतुं धम्मं पटिच्च नकुसलो नहेतु धम्मो उप्पज्जती’’तिआदिना <strong>तिकदुकपट्ठाने</strong> च, ‘‘कुसलं सुखाय वेदनाय सम्पयुत्तं धम्मं पटिच्च नकुसलो नसुखाय वेदनाय सम्पयुत्तो धम्मो उप्पज्जती’’तिआदिना <strong>तिकतिकपट्ठाने</strong> च, ‘‘हेतुं सहेतुकं धम्मं पटिच्च नहेतु नसहेतुको धम्मो उप्पज्जती’’तिआदिना <strong>दुकदुकपट्ठाने</strong> च हेट्ठा वुत्तनयेन सब्बेन पकारेन पाळिनयो वेदितब्बो. इदं कुसलादीनं धम्मानं पच्चयत्तं अप्पटिक्खिपित्वा पच्चयुप्पन्नानं कुसलादिभावपटिक्खेपवसेन पवत्तत्ता धम्मानुलोमपच्चनीयपट्ठानं नाम जातं. तत्थ हि <strong>कुसलं धम्मं पटिच्चा</strong>ति कुसलस्स पच्चयभावविधानं. <strong>नकुसलो धम्मो उप्पज्जती</strong>ति कुसलस्स पच्चयुप्पन्नभावनिवारणं, तस्मा ‘‘कुसले खन्धे पटिच्च चित्तसमुट्ठानं रूप’’न्तिआदिना विस्सज्जनं वुत्तन्ति वेदितब्बन्ति एवमेत्थ अनुलोमपच्चनीयपट्ठाने –</p>
+<p><span class="unit-anchor" id="deva-p2729"></span></p>
+<blockquote>
+<p>‘‘तिकञ्च पट्ठानवरं दुकुत्तमं,</p>
+</blockquote>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>उपनिस्सय-पच्चय में तीन प्रकार क्रमशः दिखाये जाते हैं। आलम्बन-उपनिस्सय में दान, शील, उपोसथ और पूर्व-अभ्यास को गरु मानकर उत्पन्न चित्त आते हैं। अनन्तर-उपनिस्सय में पूर्व-पश्चात कुशल खन्धों का क्रम है। प्रकृत-उपनिस्सय में श्रद्धा के आधार पर दान, शील, झान, विपश्यना, मार्ग, अभिज्ञा और समापत्ति; शील, श्रुत, त्याग और प्रज्ञा के आधार पर साधना; पहले झान की परिकम्मा से अगले झान; आकाशानञ्चायतन से नेवसञ्ञानासञ्ञायतन; यथाकर्मोपगत-ज्ञान से अनागत-ज्ञान; पहले मार्ग की परिकम्मा से पहले मार्ग और तीसरे मार्ग से चौथे मार्ग का सम्बन्ध आता है। मार्ग शैक्षों की अर्थपटिसम्भिदा और स्थान-अस्थान-कौशल का भी उपनिस्सय है।</p>
+<p>कुशल धम्म अकुशल का आलम्बन या प्रकृत-उपनिस्सय हो सकता है—जैसे श्रद्धा के आधार पर मान, दृष्टि या राग उठना। कुशल धम्म अव्याकृत का भी आलम्बन, अनन्तर और प्रकृत-उपनिस्सय हो सकता है। अकुशल धम्म अकुशल का उपनिस्सय है—राग के आधार पर हिंसा, झूठ, चुगली या संघभेद; कुशल का उपनिस्सय भी हो सकता है—राग के आधार पर दान या मार्ग-भावना, अथवा प्राणी-वध के बाद उसके दुःख को रोकने के लिए दान।</p>
+<p>पुरेजात-पच्चय में अर्हत् का चक्षु, स्पर्श और हृदय-वस्तु देखना; चक्षु-विज्ञान के लिए रूपायतन; और चक्षु-वस्तु का विपाक-अव्याकृत के लिए आधार होना—ये उदाहरण हैं। पच्छाजात में बाद के कुशल खन्ध पहले से उपस्थित शरीर को सहारा देते हैं। आसेवन में पूर्ववर्ती समान-जाती कुशल जवन बाद के कुशल को पक्का बनाते हैं। कम्म-पच्चय में सहजात चेतना अपने संपयुत्त खन्धों और चित्तज रूप का, तथा नानाक्षणिक चेतना विपाक-खन्धों और कर्मज रूप का कारण है। विपाक-पच्चय में अव्याकृत खन्ध परस्पर सहायक हैं। आहार, इन्द्रिय और विप्पयुत्त-पच्चय में भी इसी प्रकार पच्चय और पच्चयोत्पन्न धम्म समझने चाहिए।</p>
+<p>कुशल धम्म उत्पन्न होने में पच्छाजात और विपाक को छोड़कर 22 पच्चय मिल सकते हैं; कुशल के पच्चय होने में पुरेजात, पच्छाजात, विपाक और विप्पयुत्त को छोड़कर 20 पच्चय मिलते हैं। इसलिए प्रश्नवार कुशल, अकुशल और अव्याकृत के अलग-अलग पच्चय-विभाग को स्पष्ट करता है। “शैक्ष गोत्रभू” स्रोतापन्न के लिए और “वोदाना” सकृदागामी तथा अनागामी के लिए कहा गया है। मार्ग से उठकर कोई मार्गोत्तर समीक्षा-ज्ञान नहीं होता; इसलिए “मार्ग से उठकर” का अर्थ मार्ग-वीथि से निकलना है।</p>
+<p>वेदनात्रिक आदि सभी तिकों में कुशल-तिक के समान सात महावारों, चार पच्चय-दिशाओं और एक-मूल से बहु-मूल तक की गणना लगानी चाहिए। वेदना-त्रिक में वेदना-खन्ध उपलब्ध न होने के कारण “एक खन्ध पर निर्भर होकर दो खन्ध” जैसे प्रश्न आते हैं। विशेष भेद पाली और अट्ठकथा से ही ग्रहण करना चाहिए।</p>
+<h3 id="section-2">दुक-पट्टान</h3>
+<p>दुक-पट्टान में हेतु-दुक का उदाहरण है: अलोभ पर निर्भर होकर अदोष और अमोह, अदोष-अमोह पर निर्भर होकर अलोभ, लोभ पर मोह, मोह पर लोभ, दोष पर मोह और मोह पर दोष उत्पन्न होते हैं। प्रतिसन्धि में हेतु पर निर्भर होकर अहेतु धम्म, हेतु-अहेतु दोनों और अहेतु पर निर्भर होकर अहेतु धम्म के प्रश्न आते हैं। सहेतुक-दुक में सहेतुक खन्ध, अहेतुक चित्तज रूप, प्रतिसन्धि-कर्मज रूप और बाहरी अथवा आहारज रूप की योजनाएँ हैं। केवल-किसी-से-ज्ञेय दुक को छोड़कर शेष सभी दुकों में सात महावार और चार दिशाओं की पद्धति लगती है।</p>
+<h3 id="section-3">दुकतिक-पट्टान</h3>
+<p>दुकतिक में हेतु-दुक को कुशल-तिक के साथ जोड़ा जाता है—“हेतु-कुशल धम्म पर निर्भर होकर हेतु-कुशल धम्म।” फिर अकुशल और अव्याकृत पद भी इसी प्रकार जोड़े जाते हैं। वेदना-तिक आदि सभी 22 तिकों को हेतु-दुक तथा सहेतुक-दुक आदि प्रत्येक दुक के साथ जोड़ा जाता है। 22 तिकों को 100 दुकों में रखने से दुकतिक-पट्टान बनता है।</p>
+<h3 id="section-4">तिकदुक-पट्टान</h3>
+<p>तिकदुक में कुशल-तिक के साथ हेतु-पद और नहेतु-पद जोड़े जाते हैं। वेदना आदि तिकों के साथ भी यही क्रम है। 100 दुकों को 22 तिकों में रखने से तिकदुक-पट्टान बनता है।</p>
+<h3 id="section-5">तिकतिक-पट्टान और दुकदुक-पट्टान</h3>
+<p>तिकतिक में कुशल-तिक को वेदना-तिक आदि सभी तिकों के साथ जोड़ा जाता है; प्रत्येक तिक दूसरे तिक का पच्चय और पच्चयोत्पन्न बनता है। दुकदुक में हेतु-दुक को सहेतुक-दुक आदि सभी दुकों के साथ, और फिर प्रत्येक दुक को दूसरे दुक के साथ जोड़ा जाता है। इस तरह अनुलोम-पट्टान के छह गहन नय हैं—तिक, दुक, दुकतिक, तिकदुक, तिकतिक और दुकदुक। प्रत्येक पच्चय-दिशा के चार प्रकार जोड़ने पर 24 नय बनते हैं।</p>
+<h3 id="section-6">पच्चनीक-पट्टान</h3>
+<p>पच्चनीक में “नकुशल” और “नहेतु” जैसे पदों से कुशल अथवा हेतु-पच्चय और उनके पच्चयोत्पन्न-भाव का निषेध किया जाता है। तिक, दुक, दुकतिक, तिकदुक, तिकतिक और दुकदुक—छः पच्चनीक-पट्टानों में अनुलोम-पट्टान के समान सभी संयोजन चलते हैं। “नकुशल धम्म पर निर्भर होकर नकुशल धम्म” कहना कुशल के पच्चय और कुशल पच्चयोत्पन्न दोनों का निषेध है। “अकुशल-अव्याकृत एक खन्ध पर निर्भर होकर अकुशल, अव्याकृत खन्ध और चित्तज रूप” जैसे उत्तर दिखाते हैं कि निषेध के बाद भी दूसरे धम्मों की उत्पत्ति सम्भव है।</p>
+<h3 id="section-7">अनुलोम-पच्चनीक</h3>
+<p>अनुलोम-पच्चनीक में पच्चय-धम्म का विधान रखा जाता है, पर पच्चयोत्पन्न धम्म के कुशल-अकुशल या अन्य वर्ग का निषेध किया जाता है। “कुशल धम्म पर निर्भर होकर अकुशल धम्म नहीं” में कुशल का पच्चयत्व स्वीकार है, पर उसका फल अकुशल नहीं। “कुशल खन्ध पर निर्भर होकर चित्तज रूप” इसका वास्तविक उत्तर है।</p>
+<h3 id="section-8">पच्चनीक-अनुलोम</h3>
+<p>पच्चनीक-अनुलोम में पच्चय-धम्म का निषेध और पच्चयोत्पन्न धम्म का अनुलोम स्वीकार किया जाता है—जैसे अकुशल धम्म पर निर्भर होकर कुशल धम्म, या नहेतु पर निर्भर होकर हेतु-धम्म। यह केवल शब्द-विपर्यय नहीं; हर प्रश्न में यह देखना पड़ता है कि किस पक्ष का पच्चयत्व और किस पक्ष का उत्पन्न-भाव स्वीकार या निषिद्ध है।</p>
+<h2 id="section-9">संक्षिप्त भावार्थ</h2>
+<p>पट्ठान की गहरी गणना में तिक और दुक केवल सूची नहीं, संयोजन-यंत्र हैं। 22 तिक और 100 दुक को छह प्रकार से मिलाकर, फिर चार दिशाओं—अनुलोम, पच्चनीक, अनुलोम-पच्चनीक और पच्चनीक-अनुलोम—में पढ़ा जाता है। इससे यह स्पष्ट होता है कि किसी धम्म का पच्चय होना और उसका कुशल-अकुशल फल होना अलग प्रश्न हैं।</p>
+<h2 id="section-10">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>तिक / दुक:</strong> तीन-पद और दो-पद वर्गीकरण।</li>
+<li><strong>दुकतिक / तिकदुक:</strong> दुकों को तिकों में या तिकों को दुकों में रखना।</li>
+<li><strong>अनुलोम-पच्चनीक:</strong> पच्चयत्व स्वीकार, फल-वर्ग का निषेध।</li>
+<li><strong>पच्चनीक-अनुलोम:</strong> पच्चयत्व का निषेध, फल-वर्ग का अनुलोम।</li>
+</ul>
+<h2 id="section-11">दार्शनिक टिप्पणी</h2>
+<p>पट्ठान की संख्या-व्यवस्था पाठ को कठिन बनाने के लिए नहीं, बल्कि किसी भी धम्म-संबन्ध को छूटने से रोकने के लिए है। हर “न” शब्द पूरे धम्म का निषेध नहीं करता; वह केवल प्रश्न में निर्दिष्ट पच्चयत्व या पच्चयोत्पन्न-वर्ग का निषेध करता है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammamatikapali</code>, <code>[2700,2730)</code>; मूल स्रोत: <a href="https://tipitaka.app/romn/tika-abhidhammamatikapali#p2700">तिपिटक</a>; स्रोत-पैकेट SHA-256: <code>4aeb77112c5a3b5de87f31aab08769a0508a3ecfe0462abea158310073cbc225</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="090-patthana-vibhanga-prashna-nidesha.html"><small>← पिछला पाठ</small><span>पट्ठान: विभंग में प्रश्न, प्रतिलोम और उत्तर-विधान</span></a><a class="up" href="index.html">अभिधम्ममातिकापाळि की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
