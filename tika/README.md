@@ -12,7 +12,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 86 |
-| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 27 |
+| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 28 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
 
@@ -1507,7 +1507,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammamātikāpāḷi
 
-अगला स्रोत p810; शेष अनुवाद जारी।
+अगला स्रोत p840; शेष अनुवाद जारी।
 
 1. [अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका](hindi/tika-abhidhammamatikapali/001-dhammasangani-matika-aarambha.md) — p0–p29।
 2. [क्लेश-गुच्छक से विभंग-मातिका तक](hindi/tika-abhidhammamatikapali/002-kilesa-vibhangadi-matika.md) — p30–p59।
@@ -1536,3 +1536,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 25. [चित्त-यमक — अतीत-अनागत, कालातिक्रम और धम्म-वार](hindi/tika-abhidhammamatikapali/025-citta-yamaka-atita-anagata-dhamma-vibhaga.md) — p720–p749।
 26. [चित्त-यमक — धम्म-वार का काल-विभाग](hindi/tika-abhidhammamatikapali/026-citta-yamaka-dhamma-kala-vibhaga.md) — p750–p779।
 27. [चित्त-यमक — धम्म-वार की पूर्णता और पुग्गल-धम्म-वार](hindi/tika-abhidhammamatikapali/027-citta-yamaka-puggaladhammavara.md) — p780–p809।
+28. [चित्त-यमक — पुग्गल-धम्म-वार का काल-विभाग](hindi/tika-abhidhammamatikapali/028-citta-yamaka-puggaladhammavara-kala.md) — p810–p839।
