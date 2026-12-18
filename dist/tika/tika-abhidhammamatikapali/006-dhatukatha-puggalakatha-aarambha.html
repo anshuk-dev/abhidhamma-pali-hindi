@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammamatikapali" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>धातुकथा-मातिका की पूर्णता और पुग्गलकथा का आरम्भ · धातुकथा-मातिका की पूर्णता और पुग्गलकथा का आरम्भ</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">धातुकथा-मातिका की पूर्णता और पुग्गलकथा का आरम्भ</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>धातुकथा-मातिका की पूर्णता और पुग्गलकथा का आरम्भ</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-006-dhatukatha-puggalakatha-aarambha.html">संबंधित मूल पाली</a><a href="documents/006-dhatukatha-puggalakatha-aarambha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">धातुकथा-मातिका की शेष रूपरेखा</a></li><li class="toc-h2"><a href="#section-3">4. पुग्गलपञ्ञत्ति-मातिका</a></li><li class="toc-h2"><a href="#section-4">5. कथावत्थु-मातिका</a></li><li class="toc-h3"><a href="#section-5">पुग्गलकथा — शुद्धसच्चिकट्ठ का अनुलोम-पच्चनीक</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-8">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammamatikapali#p150"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p150"></span>
+Pañcakkhandhā. Dvādasāyatanāni. Aṭṭhārasa dhātuyo. Cattāri saccāni. Bāvīsatindriyāni. Paṭiccasamuppādo. Cattāro satipaṭṭhānā. Cattāro sammappadhānā. Cattāro iddhipādā. Cattāri jhānāni. Catasso appamaññāyo. Pañcindriyāni. Pañca balāni. Satta bojjhaṅgā. Ariyo aṭṭhaṅgiko maggo. Phasso vedanā saññā cetanā cittaṃ adhimokkho manasikāro.</p>
+<p><span class="unit-anchor" id="roman-p151"></span></p>
+<h2 id="roman-section-1">Nayamukhamātikā</h2>
+<p><span class="unit-anchor" id="roman-p152"></span>
+Tīhi saṅgaho. Tīhi asaṅgaho. Catūhi sampayogo. Catūhi vippayogo.</p>
+<p><span class="unit-anchor" id="roman-p153"></span></p>
+<h2 id="roman-section-2">Lakkhaṇamātikā</h2>
+<p><span class="unit-anchor" id="roman-p154"></span>
+Sabhāgo. Visabhāgo.</p>
+<p><span class="unit-anchor" id="roman-p155"></span></p>
+<h2 id="roman-section-3">Bāhiramātikā</h2>
+<p><span class="unit-anchor" id="roman-p156"></span>
+Sabbāpi dhammasaṅgaṇī dhātukathāya mātikāti.</p>
+<p><span class="unit-anchor" id="roman-p157"></span>
+Dhātukathāmātikā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p158"></span></p>
+<h2 id="roman-section-4">4. Puggalapaññattimātikā</h2>
+<p><span class="unit-anchor" id="roman-p159"></span>
+Cha paññattiyo (pu. pa. mātikā 1) – khandhapaññatti āyatanapaññatti dhātupaññatti saccapaññatti indriyapaññatti puggalapaññattīti.</p>
+<p><span class="unit-anchor" id="roman-p160"></span>
+Puggalapaññattimātikā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p161"></span></p>
+<h2 id="roman-section-5">5. Kathāvatthumātikā</h2>
+<p><span class="unit-anchor" id="roman-p162"></span></p>
+<h2 id="roman-section-6">Puggalakathā</h2>
+<p><span class="unit-anchor" id="roman-p163"></span></p>
+<h2 id="roman-section-7">Suddhasaccikaṭṭhaanulomapaccanīkaṃ</h2>
+<p><span class="unit-anchor" id="roman-p164"></span>
+Puggalo  upalabbhati saccikaṭṭhaparamatthenāti (kathā. 1), āmantā. Yo saccikaṭṭho paramattho, tato so puggalo upalabbhati saccikaṭṭhaparamatthenāti? Na hevaṃ vattabbe.</p>
+<p><span class="unit-anchor" id="roman-p165"></span>
+Ājānāhi niggahaṃ – hañci puggalo upalabbhati saccikaṭṭhaparamatthena, tena vata re vattabbe ‘‘yo saccikaṭṭho paramattho, tato so puggalo upalabbhati saccikaṭṭhaparamatthenā’’ti. Yaṃ tattha vadesi ‘‘vattabbe kho ‘puggalo upalabbhati saccikaṭṭhaparamatthena’, no ca vattabbe ‘yo saccikaṭṭho paramattho, tato so puggalo upalabbhati saccikaṭṭhaparamatthenā’’’ti, micchā.</p>
+<p><span class="unit-anchor" id="roman-p166"></span>
+No ce pana vattabbe ‘‘yo saccikaṭṭho paramattho, tato so puggalo upalabbhati saccikaṭṭhaparamatthenā’’ti, no ca vata re vattabbe ‘‘puggalo upalabbhati saccikaṭṭhaparamatthenā’’ti. Yaṃ tattha vadesi ‘‘vattabbe kho ‘puggalo upalabbhati saccikaṭṭhaparamatthena’, no ca vattabbe ‘yo saccikaṭṭho paramattho, tato so puggalo upalabbhati saccikaṭṭhaparamatthenā’’’ti, micchā.</p>
+<p><span class="unit-anchor" id="roman-p167"></span>
+Anulomapañcakaṃ.</p>
+<p><span class="unit-anchor" id="roman-p168"></span>
+Puggalo nupalabbhati saccikaṭṭhaparamatthenāti? Āmantā. Yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenāti? Na hevaṃ vattabbe.</p>
+<p><span class="unit-anchor" id="roman-p169"></span>
+Ājānāhi  paṭikammaṃ – hañci puggalo nupalabbhati saccikaṭṭhaparamatthena, tena vata re vattabbe ‘‘yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā’’ti. Yaṃ  tattha vadesi ‘‘vattabbe kho ‘puggalo nupalabbhati saccikaṭṭhaparamatthena’, no ca vattabbe ‘yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā’’’ti, micchā.</p>
+<p><span class="unit-anchor" id="roman-p170"></span>
+No ce pana vattabbe ‘‘yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā’’ti, no ca vata re vattabbe ‘‘puggalo nupalabbhati saccikaṭṭhaparamatthenā’’ti. Yaṃ tattha vadesi ‘‘vattabbe kho ‘puggalo nupalabbhati saccikaṭṭhaparamatthena’, no ca vattabbe ‘yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā’’’ti, micchā.</p>
+<p><span class="unit-anchor" id="roman-p171"></span>
+Paṭikammacatukkaṃ.</p>
+<p><span class="unit-anchor" id="roman-p172"></span>
+Tvaṃ ce pana maññasi ‘‘vattabbe kho ‘puggalo nupalabbhati saccikaṭṭhaparamatthena’, no ca vattabbe ‘yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā’’’ti. Tena tava tattha hetāya paṭiññāya hevaṃ paṭijānantaṃ hevaṃ niggahetabbe, atha taṃ niggaṇhāma, suniggahito ca hosi –</p>
+<p><span class="unit-anchor" id="roman-p173"></span>
+Hañci puggalo nupalabbhati saccikaṭṭhaparamatthena, tena vata re vattabbe ‘‘yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā’’ti. Yaṃ tattha vadesi ‘‘vattabbe kho ‘puggalo nupalabbhati saccikaṭṭhaparamatthena’, no ca vattabbe ‘yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā’’’ti, micchā.</p>
+<p><span class="unit-anchor" id="roman-p174"></span>
+No  ce pana vattabbe ‘‘yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā’’ti, no ca vata re vattabbe ‘‘puggalo nupalabbhati saccikaṭṭhaparamatthenā’’ti. Yaṃ tattha vadesi ‘‘vattabbe kho ‘puggalo nupalabbhati saccikaṭṭhaparamatthena’, no ca vattabbe ‘yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā’’’ti, idaṃ te micchā.</p>
+<p><span class="unit-anchor" id="roman-p175"></span>
+Niggahacatukkaṃ.</p>
+<p><span class="unit-anchor" id="roman-p176"></span>
+Ese  ce dunniggahite hevamevaṃ tattha dakkha, ‘‘vattabbe kho ‘puggalo upalabbhati saccikaṭṭhaparamatthena’, no ca vattabbe ‘yo saccikaṭṭho paramattho, tato so puggalo upalabbhati saccikaṭṭhaparamatthenā’’’ti, no ca mayaṃ tayā tattha hetāya paṭiññāya hevaṃ paṭijānantā hevaṃ niggahetabbā, atha maṃ niggaṇhāsi, dunniggahitā ca homa –</p>
+<p><span class="unit-anchor" id="roman-p177"></span>
+Hañci puggalo upalabbhati saccikaṭṭhaparamatthena, tena vata re vattabbe ‘‘yo saccikaṭṭho paramattho, tato so puggalo upalabbhati saccikaṭṭhaparamatthenā’’ti. Yaṃ tattha vadesi ‘‘vattabbe kho ‘puggalo upalabbhati saccikaṭṭhaparamatthena’, no ca vattabbe ‘yo saccikaṭṭho paramattho, tato so puggalo upalabbhati saccikaṭṭhaparamatthenā’’’ti, micchā.</p>
+<p><span class="unit-anchor" id="roman-p178"></span>
+No ce pana vattabbe ‘‘yo saccikaṭṭho paramattho, tato so puggalo upalabbhati saccikaṭṭhaparamatthenā’’ti, no ca vata re vattabbe ‘‘puggalo upalabbhati saccikaṭṭhaparamatthenā’’ti, yaṃ tattha vadesi ‘‘vattabbe kho ‘puggalo upalabbhati saccikaṭṭhaparamatthena’, no ca vattabbe ‘yo saccikaṭṭho paramattho, tato so puggalo upalabbhati saccikaṭṭhaparamatthenā’’’ti, idaṃ te micchā.</p>
+<p><span class="unit-anchor" id="roman-p179"></span>
+Upanayanacatukkaṃ.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p150"></span>
+पञ्चक्खन्धा. द्वादसायतनानि. अट्ठारस धातुयो. चत्तारि सच्चानि. बावीसतिन्द्रियानि. पटिच्चसमुप्पादो. चत्तारो सतिपट्ठाना. चत्तारो सम्मप्पधाना. चत्तारो इद्धिपादा. चत्तारि झानानि. चतस्सो अप्पमञ्ञायो. पञ्चिन्द्रियानि. पञ्च बलानि. सत्त बोज्झङ्गा. अरियो अट्ठङ्गिको मग्गो. फस्सो वेदना सञ्ञा चेतना चित्तं अधिमोक्खो मनसिकारो.</p>
+<p><span class="unit-anchor" id="deva-p151"></span></p>
+<h2 id="deva-section-1">नयमुखमातिका</h2>
+<p><span class="unit-anchor" id="deva-p152"></span>
+तीहि सङ्गहो. तीहि असङ्गहो. चतूहि सम्पयोगो. चतूहि विप्पयोगो.</p>
+<p><span class="unit-anchor" id="deva-p153"></span></p>
+<h2 id="deva-section-2">लक्खणमातिका</h2>
+<p><span class="unit-anchor" id="deva-p154"></span>
+सभागो. विसभागो.</p>
+<p><span class="unit-anchor" id="deva-p155"></span></p>
+<h2 id="deva-section-3">बाहिरमातिका</h2>
+<p><span class="unit-anchor" id="deva-p156"></span>
+सब्बापि धम्मसङ्गणी धातुकथाय मातिकाति.</p>
+<p><span class="unit-anchor" id="deva-p157"></span>
+धातुकथामातिका निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p158"></span></p>
+<h2 id="deva-section-4">4. पुग्गलपञ्ञत्तिमातिका</h2>
+<p><span class="unit-anchor" id="deva-p159"></span>
+छ पञ्ञत्तियो (पु. प. मातिका 1) – खन्धपञ्ञत्ति आयतनपञ्ञत्ति धातुपञ्ञत्ति सच्चपञ्ञत्ति इन्द्रियपञ्ञत्ति पुग्गलपञ्ञत्तीति.</p>
+<p><span class="unit-anchor" id="deva-p160"></span>
+पुग्गलपञ्ञत्तिमातिका निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p161"></span></p>
+<h2 id="deva-section-5">5. कथावत्थुमातिका</h2>
+<p><span class="unit-anchor" id="deva-p162"></span></p>
+<h2 id="deva-section-6">पुग्गलकथा</h2>
+<p><span class="unit-anchor" id="deva-p163"></span></p>
+<h2 id="deva-section-7">सुद्धसच्चिकट्ठअनुलोमपच्चनीकं</h2>
+<p><span class="unit-anchor" id="deva-p164"></span>
+पुग्गलो  उपलब्भति सच्चिकट्ठपरमत्थेनाति (कथा. 1), आमन्ता. यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेनाति? न हेवं वत्तब्बे.</p>
+<p><span class="unit-anchor" id="deva-p165"></span>
+आजानाहि निग्गहं – हञ्चि पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेन, तेन वत रे वत्तब्बे ‘‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेना’’ति. यं तत्थ वदेसि ‘‘वत्तब्बे खो ‘पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेन’, नो च वत्तब्बे ‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेना’’’ति, मिच्छा.</p>
+<p><span class="unit-anchor" id="deva-p166"></span>
+नो चे पन वत्तब्बे ‘‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेना’’ति, नो च वत रे वत्तब्बे ‘‘पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेना’’ति. यं तत्थ वदेसि ‘‘वत्तब्बे खो ‘पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेन’, नो च वत्तब्बे ‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेना’’’ति, मिच्छा.</p>
+<p><span class="unit-anchor" id="deva-p167"></span>
+अनुलोमपञ्चकं.</p>
+<p><span class="unit-anchor" id="deva-p168"></span>
+पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेनाति? आमन्ता. यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेनाति? न हेवं वत्तब्बे.</p>
+<p><span class="unit-anchor" id="deva-p169"></span>
+आजानाहि  पटिकम्मं – हञ्चि पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेन, तेन वत रे वत्तब्बे ‘‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेना’’ति. यं  तत्थ वदेसि ‘‘वत्तब्बे खो ‘पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेन’, नो च वत्तब्बे ‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेना’’’ति, मिच्छा.</p>
+<p><span class="unit-anchor" id="deva-p170"></span>
+नो चे पन वत्तब्बे ‘‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेना’’ति, नो च वत रे वत्तब्बे ‘‘पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेना’’ति. यं तत्थ वदेसि ‘‘वत्तब्बे खो ‘पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेन’, नो च वत्तब्बे ‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेना’’’ति, मिच्छा.</p>
+<p><span class="unit-anchor" id="deva-p171"></span>
+पटिकम्मचतुक्कं.</p>
+<p><span class="unit-anchor" id="deva-p172"></span>
+त्वं चे पन मञ्ञसि ‘‘वत्तब्बे खो ‘पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेन’, नो च वत्तब्बे ‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेना’’’ति. तेन तव तत्थ हेताय पटिञ्ञाय हेवं पटिजानन्तं हेवं निग्गहेतब्बे, अथ तं निग्गण्हाम, सुनिग्गहितो च होसि –</p>
+<p><span class="unit-anchor" id="deva-p173"></span>
+हञ्चि पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेन, तेन वत रे वत्तब्बे ‘‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेना’’ति. यं तत्थ वदेसि ‘‘वत्तब्बे खो ‘पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेन’, नो च वत्तब्बे ‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेना’’’ति, मिच्छा.</p>
+<p><span class="unit-anchor" id="deva-p174"></span>
+नो  चे पन वत्तब्बे ‘‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेना’’ति, नो च वत रे वत्तब्बे ‘‘पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेना’’ति. यं तत्थ वदेसि ‘‘वत्तब्बे खो ‘पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेन’, नो च वत्तब्बे ‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो नुपलब्भति सच्चिकट्ठपरमत्थेना’’’ति, इदं ते मिच्छा.</p>
+<p><span class="unit-anchor" id="deva-p175"></span>
+निग्गहचतुक्कं.</p>
+<p><span class="unit-anchor" id="deva-p176"></span>
+एसे  चे दुन्निग्गहिते हेवमेवं तत्थ दक्ख, ‘‘वत्तब्बे खो ‘पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेन’, नो च वत्तब्बे ‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेना’’’ति, नो च मयं तया तत्थ हेताय पटिञ्ञाय हेवं पटिजानन्ता हेवं निग्गहेतब्बा, अथ मं निग्गण्हासि, दुन्निग्गहिता च होम –</p>
+<p><span class="unit-anchor" id="deva-p177"></span>
+हञ्चि पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेन, तेन वत रे वत्तब्बे ‘‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेना’’ति. यं तत्थ वदेसि ‘‘वत्तब्बे खो ‘पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेन’, नो च वत्तब्बे ‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेना’’’ति, मिच्छा.</p>
+<p><span class="unit-anchor" id="deva-p178"></span>
+नो चे पन वत्तब्बे ‘‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेना’’ति, नो च वत रे वत्तब्बे ‘‘पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेना’’ति, यं तत्थ वदेसि ‘‘वत्तब्बे खो ‘पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेन’, नो च वत्तब्बे ‘यो सच्चिकट्ठो परमत्थो, ततो सो पुग्गलो उपलब्भति सच्चिकट्ठपरमत्थेना’’’ति, इदं ते मिच्छा.</p>
+<p><span class="unit-anchor" id="deva-p179"></span>
+उपनयनचतुक्कं.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">धातुकथा-मातिका की शेष रूपरेखा</h3>
+<p>पाँच खन्ध, बारह आयतन, अठारह धातु, चार सत्य, बाईस इन्द्रिय, प्रतीत्यसमुत्पाद, चार स्मृत्युपस्थान, चार सम्यक्-प्रधान, चार इद्धिपाद, चार झान, चार अप्पमाण, पाँच इन्द्रिय, पाँच बल, सात बोध्यंग, आर्य अष्टांगिक मार्ग तथा स्पर्श, वेदना, संज्ञा, चेतना, चित्त, अधिमोक्ष और मनसिकार—ये धातुकथा के विषय हैं।</p>
+<p>नय-मुख-मातिका में तीन प्रकार का संग्रह, तीन प्रकार का असंग्रह, चार प्रकार का संप्रयोग और चार प्रकार का विप्रयोग है। लक्षण-मातिका में सजातीय और विजातीय का भेद है। बाह्य-मातिका में धम्मसंगणी की पूरी मातिका को धातुकथा की मातिका कहा गया है। इस प्रकार धातुकथा-मातिका समाप्त होती है।</p>
+<h2 id="section-3">4. पुग्गलपञ्ञत्ति-मातिका</h2>
+<p>छः प्रज्ञप्तियाँ हैं—खन्ध-प्रज्ञप्ति, आयतन-प्रज्ञप्ति, धातु-प्रज्ञप्ति, सत्य-प्रज्ञप्ति, इन्द्रिय-प्रज्ञप्ति और पुग्गल-प्रज्ञप्ति। पुग्गलपञ्ञत्ति-मातिका यहीं पूर्ण हुई।</p>
+<h2 id="section-4">5. कथावत्थु-मातिका</h2>
+<h3 id="section-5">पुग्गलकथा — शुद्धसच्चिकट्ठ का अनुलोम-पच्चनीक</h3>
+<p>पुग्गलवादी से पूछा जाता है: “क्या व्यक्ति वास्तविक और परमार्थिक अर्थ में उपलब्ध है?” वह उत्तर देता है: “हाँ।” फिर पूछा जाता है: “जो वास्तविक-परमार्थ तत्त्व है, क्या उसी के रूप में वह व्यक्ति उपलब्ध है?” वह कहता है: “ऐसा नहीं कहना चाहिए।”</p>
+<p>तब उसका निग्रह किया जाता है: यदि व्यक्ति वास्तविक-परमार्थ अर्थ में उपलब्ध है, तो यह भी कहना पड़ेगा कि जो वास्तविक-परमार्थ तत्त्व है, उसी रूप में वह व्यक्ति उपलब्ध है। तुम पहले कथन को स्वीकार करके दूसरे को अस्वीकार करते हो; यह गलत है। यदि दूसरा कथन नहीं कहा जा सकता, तो पहले कथन—“व्यक्ति वास्तविक-परमार्थ अर्थ में उपलब्ध है”—को भी नहीं कहा जा सकता। तुम्हारी दोनों बातों का साथ रहना असंगत है। यही अनुलोम-पञ्चक है।</p>
+<p>अब उलटे पक्ष से पूछा जाता है: “क्या व्यक्ति वास्तविक-परमार्थ अर्थ में उपलब्ध नहीं है?” उत्तर: “हाँ।” फिर पूछा जाता है: “जो वास्तविक-परमार्थ तत्त्व है, उसी के रूप में क्या व्यक्ति उपलब्ध नहीं है?” उत्तर: “ऐसा नहीं कहना चाहिए।” यह भी वही विरोध है। यदि व्यक्ति परमार्थतः अनुपलब्ध है, तो उसके संबंध में उस निषेध का तार्किक परिणाम स्वीकार करना होगा; और यदि वह परिणाम स्वीकार नहीं, तो मूल निषेध भी सुरक्षित नहीं रहता। यह पच्चनीक-चतुक्क है।</p>
+<p>पुग्गलवादी यदि कहे कि “व्यक्ति परमार्थतः उपलब्ध नहीं है, पर यह नहीं कहना चाहिए कि वास्तविक-परमार्थ तत्त्व की तरह वह अनुपलब्ध है”, तो उसी स्वीकृत आधार पर उसे फिर निगृहीत किया जाता है। उसके अपने तर्क से विपरीत निष्कर्ष निकलता है। यही निग्रह-चतुक्क है।</p>
+<p>यदि वह उसी प्रकार थेरवादी की प्रतिज्ञा को पकड़कर कहे कि “व्यक्ति परमार्थतः उपलब्ध है, पर उसे वास्तविक-परमार्थ तत्त्व की तरह उपलब्ध नहीं कहना चाहिए”, तो थेरवादी भी उसी तर्क से उत्तर देता है। जो नियम एक पक्ष पर लागू किया गया है, वह दूसरे पक्ष पर भी लागू होगा। यही उपनयन-चतुक्क है।</p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>पहले धातुकथा और पुग्गलपञ्ञत्ति की मातिकाएँ पूरी होती हैं। फिर कथावत्थु की पुग्गलकथा आरम्भ होती है, जहाँ व्यक्ति की परमार्थ-सत्ता के प्रश्न पर पच्चनीक तर्क चलाया जाता है। संवाद का उद्देश्य किसी मत को भावनात्मक रूप से खारिज करना नहीं, बल्कि यह दिखाना है कि एक ही तार्किक नियम को स्वीकार और अस्वीकार दोनों नहीं किया जा सकता।</p>
+<h2 id="section-7">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>प्रज्ञप्ति</strong> — किसी समूह, आधार या व्यक्ति को व्यवहार में निर्दिष्ट करने की संकल्पना।</li>
+<li><strong>अनुलोम-पञ्चक</strong> — मूल प्रतिज्ञा से उसके तार्किक परिणाम तक ले जाने वाले पाँच प्रश्न-चरण।</li>
+<li><strong>पच्चनीक / निग्रह</strong> — प्रतिपक्ष की प्रतिज्ञा को उसके असंगत परिणाम से परखना और पकड़ना।</li>
+</ul>
+<h2 id="section-8">दार्शनिक टिप्पणी</h2>
+<p>यहाँ “व्यक्ति उपलब्ध है” और “वास्तविक तत्त्व की तरह उपलब्ध है” दो अलग कथन रखे गए हैं। कथावत्थु की पद्धति इसी सूक्ष्म भेद को सामने लाकर प्रतिज्ञा, निषेध और उनके तार्किक परिणामों की संगति जाँचती है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammamatikapali</code>, <code>[150,180)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammamatikapali#p150<br />
+स्रोत-पैकेट SHA-256: <code>4aeb77112c5a3b5de87f31aab08769a0508a3ecfe0462abea158310073cbc225</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="005-khuddaka-dhammahadaya-dhatukatha.html"><small>← पिछला पाठ</small><span>क्षुद्रक-वस्तु, धम्महदय और धातुकथा-मातिका</span></a><a class="next" rel="next" href="007-puggalakatha-niggaha-prakarana.html"><small>अगला पाठ →</small><span>पुग्गलकथा — निग्रह और पच्चनीक के अगले प्रकरण</span></a><a class="up" href="index.html">अभिधम्ममातिकापाळि की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

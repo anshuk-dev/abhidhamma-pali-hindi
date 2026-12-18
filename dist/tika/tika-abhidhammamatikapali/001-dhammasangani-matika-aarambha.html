@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammamatikapali" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका · अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-001-dhammasangani-matika-aarambha.html">संबंधित मूल पाली</a><a href="documents/001-dhammasangani-matika-aarambha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h2"><a href="#section-2">1. धम्मसंगणी-मातिका</a></li><li class="toc-h3"><a href="#section-3">तिक-मातिका</a></li><li class="toc-h3"><a href="#section-4">दुक-मातिका</a></li><li class="toc-h2"><a href="#section-5">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-6">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-7">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammamatikapali#p0"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p0"></span>
+Namo tassa bhagavato arahato sammāsambuddhassa</p>
+<p><span class="unit-anchor" id="roman-p1"></span></p>
+<h2 id="roman-section-1">Abhidhammamātikāpāḷi</h2>
+<p><span class="unit-anchor" id="roman-p2"></span>
+Ekaṃ  samayaṃ bhagavā devesu viharati tāvatiṃsabhavane pāricchattakamūle paṇḍukambalasilāyaṃ. Tatra kho bhagavā devānaṃ tāvatiṃsānaṃ abhidhammakathaṃ kathesi.</p>
+<p><span class="unit-anchor" id="roman-p3"></span></p>
+<h2 id="roman-section-2">1. Dhammasaṅgaṇīmātikā</h2>
+<p><span class="unit-anchor" id="roman-p4"></span></p>
+<h2 id="roman-section-3">Tikamātikā</h2>
+<p><span class="unit-anchor" id="roman-p5"></span>
+Kusalā dhammā (dha. sa. tikamātikā 1-22), akusalā dhammā, abyākatā dhammā. Sukhāya vedanāya sampayuttā dhammā, dukkhāya vedanāya sampayuttā dhammā, adukkhamasukhāya vedanāya sampayuttā dhammā. Vipākā dhammā, vipākadhammadhammā, nevavipākanavipākadhammadhammā. Upādiṇṇupādāniyā  dhammā, anupādiṇṇupādāniyā dhammā, anupādiṇṇaanupādāniyā dhammā. Saṃkiliṭṭhasaṃkilesikā dhammā, asaṃkiliṭṭhasaṃkilesikā dhammā, asaṃkiliṭṭhaasaṃkilesikā dhammā. Savitakkasavicārā dhammā, avitakkavicāramattā dhammā, avitakkaavicārā dhammā. Pītisahagatā dhammā, sukhasahagatā dhammā, upekkhāsahagatā dhammā. Dassanena pahātabbā dhammā, bhāvanāya pahātabbā dhammā, neva dassanena na bhāvanāya pahātabbā dhammā. Dassanena pahātabbahetukā dhammā, bhāvanāya pahātabbahetukā dhammā, neva dassanena na bhāvanāya pahātabbahetukā dhammā. Ācayagāmino dhammā, apacayagāmino dhammā, nevācayagāmināpacayagāmino dhammā. Sekkhā dhammā, asekkhā dhammā, nevasekkhanāsekkhā dhammā. Parittā dhammā, mahaggatā dhammā, appamāṇā dhammā. Parittārammaṇā dhammā, mahaggatārammaṇā dhammā, appamāṇārammaṇā dhammā. Hīnā dhammā, majjhimā dhammā, paṇītā dhammā. Micchattaniyatā dhammā, sammattaniyatā dhammā, aniyatā dhammā. Maggārammaṇā dhammā, maggahetukā dhammā, maggādhipatino dhammā. Uppannā dhammā, anuppannā dhammā, uppādino dhammā. Atītā dhammā, anāgatā dhammā, paccuppannā dhammā. Atītārammaṇā dhammā, anāgatārammaṇā dhammā, paccuppannārammaṇā dhammā. Ajjhattā dhammā, bahiddhā dhammā, ajjhattabahiddhā dhammā. Ajjhattārammaṇā dhammā, bahiddhārammaṇā dhammā, ajjhattabahiddhārammaṇā dhammā. Sanidassanasappaṭighā dhammā, anidassanasappaṭighā dhammā, anidassanaappaṭighā dhammā (dha. sa. tikamātikā 1-22).</p>
+<p><span class="unit-anchor" id="roman-p6"></span>
+Dvāvīsatitikaṃ.</p>
+<p><span class="unit-anchor" id="roman-p7"></span></p>
+<h2 id="roman-section-4">Dukamātikā</h2>
+<p><span class="unit-anchor" id="roman-p8"></span></p>
+<h2 id="roman-section-5">Hetugocchakaṃ</h2>
+<p><span class="unit-anchor" id="roman-p9"></span>
+Hetū dhammā, na hetū dhammā. Sahetukā dhammā, ahetukā dhammā. Hetusampayuttā dhammā, hetuvippayuttā dhammā. Hetū ceva dhammā sahetukā ca, sahetukā ceva dhammā na ca hetū. Hetū ceva  dhammā hetusampayuttā ca, hetusampayuttā ceva dhammā na ca hetū. Na hetū kho pana dhammā sahetukāpi, ahetukāpi. Hetugocchakaṃ.</p>
+<p><span class="unit-anchor" id="roman-p10"></span></p>
+<h2 id="roman-section-6">Cūḷantaradukaṃ</h2>
+<p><span class="unit-anchor" id="roman-p11"></span>
+Sappaccayā dhammā, appaccayā dhammā. Saṅkhatā dhammā, asaṅkhatā dhammā. Sanidassanā dhammā, anidassanā dhammā. Sappaṭighā dhammā, appaṭighā  dhammā. Rūpino dhammā, arūpino dhammā. Lokiyā dhammā, lokuttarā dhammā. Kenaci viññeyyā dhammā, kenaci na viññeyyā dhammā. Cūḷantaradukaṃ.</p>
+<p><span class="unit-anchor" id="roman-p12"></span></p>
+<h2 id="roman-section-7">Āsavagocchakaṃ</h2>
+<p><span class="unit-anchor" id="roman-p13"></span>
+Āsavā dhammā, no āsavā dhammā. Sāsavā dhammā, anāsavā dhammā. Āsavasampayuttā dhammā, āsavavippayuttā dhammā. Āsavā ceva dhammā sāsavā ca, sāsavā ceva dhammā no ca āsavā. Āsavā ceva dhammā āsavasampayuttā ca, āsavasampayuttā ceva dhammā no ca āsavā. Āsavavippayuttā kho pana dhammā sāsavāpi, anāsavāpi. Āsavagocchakaṃ.</p>
+<p><span class="unit-anchor" id="roman-p14"></span></p>
+<h2 id="roman-section-8">Saññojanagocchakaṃ</h2>
+<p><span class="unit-anchor" id="roman-p15"></span>
+Saññojanā dhammā, no saññojanā dhammā. Saññojaniyā dhammā, asaññojaniyā dhammā. Saññojanasampayuttā dhammā, saññojanavippayuttā dhammā. Saññojanā ceva dhammā saññojaniyā ca, saññojaniyā ceva dhammā no ca saññojanā. Saññojanā ceva dhammā saññojanasampayuttā ca, saññojanasampayuttā ceva dhammā no ca saññojanā. Saññojanavippayuttā kho pana dhammā saññojaniyāpi, asaññojaniyāpi. Saññojanagocchakaṃ.</p>
+<p><span class="unit-anchor" id="roman-p16"></span></p>
+<h2 id="roman-section-9">Ganthagocchakaṃ</h2>
+<p><span class="unit-anchor" id="roman-p17"></span>
+Ganthā dhammā, no ganthā dhammā. Ganthaniyā dhammā, aganthaniyā dhammā. Ganthasampayuttā dhammā, ganthavippayuttā dhammā. Ganthā ceva dhammā ganthaniyā ca, ganthaniyā ceva dhammā no ca ganthā. Ganthā ceva dhammā ganthasampayuttā ca, ganthasampayuttā ceva dhammā no ca ganthā. Ganthavippayuttā kho pana dhammā ganthaniyāpi, aganthaniyāpi. Ganthagocchakaṃ.</p>
+<p><span class="unit-anchor" id="roman-p18"></span></p>
+<h2 id="roman-section-10">Oghagocchakaṃ</h2>
+<p><span class="unit-anchor" id="roman-p19"></span>
+Oghā  dhammā, no oghā dhammā. Oghaniyā dhammā, anoghaniyā dhammā. Oghasampayuttā dhammā, oghavippayuttā dhammā. Oghā ceva dhammā oghaniyā ca, oghaniyā ceva dhammā no ca oghā. Oghā ceva dhammā oghasampayuttā ca, oghasampayuttā ceva dhammā no ca oghā. Oghavippayuttā kho pana dhammā oghaniyāpi, anoghaniyāpi. Oghagocchakaṃ.</p>
+<p><span class="unit-anchor" id="roman-p20"></span></p>
+<h2 id="roman-section-11">Yogagocchakaṃ</h2>
+<p><span class="unit-anchor" id="roman-p21"></span>
+Yogā dhammā, no yogā dhammā. Yoganiyā dhammā, ayoganiyā dhammā. Yogasampayuttā dhammā, yogavippayuttā dhammā. Yogā ceva dhammā yoganiyā ca, yoganiyā ceva dhammā no ca yogā. Yogā ceva dhammā yogasampayuttā ca, yogasampayuttā ceva dhammā no ca yogā. Yogavippayuttā kho pana dhammā yoganiyāpi, ayoganiyāpi. Yogagocchakaṃ.</p>
+<p><span class="unit-anchor" id="roman-p22"></span></p>
+<h2 id="roman-section-12">Nīvaraṇagocchakaṃ</h2>
+<p><span class="unit-anchor" id="roman-p23"></span>
+Nīvaraṇā dhammā, no nīvaraṇā dhammā. Nīvaraṇiyā dhammā, anīvaraṇiyā dhammā. Nīvaraṇasampayuttā dhammā, nīvaraṇavippayuttā dhammā. Nīvaraṇā ceva dhammā nīvaraṇiyā ca, nīvaraṇiyā ceva dhammā no ca nīvaraṇā. Nīvaraṇā ceva dhammā nīvaraṇasampayuttā ca, nīvaraṇasampayuttā ceva dhammā no ca nīvaraṇā. Nīvaraṇavippayuttā kho pana dhammā nīvaraṇiyāpi, anīvaraṇiyāpi. Nīvaraṇagocchakaṃ.</p>
+<p><span class="unit-anchor" id="roman-p24"></span></p>
+<h2 id="roman-section-13">Parāmāsagocchakaṃ</h2>
+<p><span class="unit-anchor" id="roman-p25"></span>
+Parāmāsā dhammā, no parāmāsā dhammā. Parāmaṭṭhā dhammā, aparāmaṭṭhā dhammā. Parāmāsasampayuttā dhammā, parāmāsavippayuttā dhammā. Parāmāsā ceva dhammā  parāmaṭṭhā ca, parāmaṭṭhāceva  dhammā no ca parāmāsā. Parāmāsavippayuttā kho pana dhammā parāmaṭṭhāpi, aparāmaṭṭhāpi. Parāmāsagocchakaṃ.</p>
+<p><span class="unit-anchor" id="roman-p26"></span></p>
+<h2 id="roman-section-14">Mahantaradukaṃ</h2>
+<p><span class="unit-anchor" id="roman-p27"></span>
+Sārammaṇā dhammā, anārammaṇā dhammā. Cittā dhammā, no cittā dhammā. Cetasikā dhammā, acetasikā dhammā. Cittasampayuttā dhammā, cittavippayuttā dhammā. Cittasaṃsaṭṭhā dhammā, cittavisaṃsaṭṭhā dhammā. Cittasamuṭṭhānā dhammā, no cittasamuṭṭhānā dhammā. Cittasahabhuno dhammā, no cittasahabhuno dhammā. Cittānuparivattino dhammā, no cittānuparivattino dhammā. Cittasaṃsaṭṭhasamuṭṭhānā dhammā, no cittasaṃsaṭṭhasamuṭṭhānā dhammā. Cittasaṃsaṭṭhasamuṭṭhānasahabhuno dhammā, no cittasaṃsaṭṭhasamuṭṭhānasahabhuno dhammā. Cittasaṃsaṭṭhasamuṭṭhānānuparivattino dhammā, no cittasaṃsaṭṭhasamuṭṭhānānuparivattino dhammā. Ajjhattikā dhammā, bāhirā dhammā. Upādā dhammā, no upādā dhammā. Upādiṇṇā dhammā, anupādiṇṇā dhammā. Mahantaradukaṃ.</p>
+<p><span class="unit-anchor" id="roman-p28"></span></p>
+<h2 id="roman-section-15">Upādānagocchakaṃ</h2>
+<p><span class="unit-anchor" id="roman-p29"></span>
+Upādānā dhammā, no upādānā dhammā. Upādāniyā dhammā, anupādāniyā dhammā. Upādānasampayuttā dhammā, upādānavippayuttā dhammā. Upādānā ceva dhammā upādāniyā ca, upādāniyā ceva dhammā no ca upādānā. Upādānā ceva dhammā upādānasampayuttā ca, upādānasampayuttā ceva dhammā no ca upādānā. Upādānavippayuttā kho pana dhammā upādāniyāpi, anupādāniyāpi. Upādānagocchakaṃ.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p0"></span>
+नमो तस्स भगवतो अरहतो सम्मासम्बुद्धस्स</p>
+<p><span class="unit-anchor" id="deva-p1"></span></p>
+<h2 id="deva-section-1">अभिधम्ममातिकापाळि</h2>
+<p><span class="unit-anchor" id="deva-p2"></span>
+एकं  समयं भगवा देवेसु विहरति तावतिंसभवने पारिच्छत्तकमूले पण्डुकम्बलसिलायं. तत्र खो भगवा देवानं तावतिंसानं अभिधम्मकथं कथेसि.</p>
+<p><span class="unit-anchor" id="deva-p3"></span></p>
+<h2 id="deva-section-2">1. धम्मसङ्गणीमातिका</h2>
+<p><span class="unit-anchor" id="deva-p4"></span></p>
+<h2 id="deva-section-3">तिकमातिका</h2>
+<p><span class="unit-anchor" id="deva-p5"></span>
+कुसला धम्मा (ध. स. तिकमातिका 1-22), अकुसला धम्मा, अब्याकता धम्मा. सुखाय वेदनाय सम्पयुत्ता धम्मा, दुक्खाय वेदनाय सम्पयुत्ता धम्मा, अदुक्खमसुखाय वेदनाय सम्पयुत्ता धम्मा. विपाका धम्मा, विपाकधम्मधम्मा, नेवविपाकनविपाकधम्मधम्मा. उपादिण्णुपादानिया  धम्मा, अनुपादिण्णुपादानिया धम्मा, अनुपादिण्णअनुपादानिया धम्मा. संकिलिट्ठसंकिलेसिका धम्मा, असंकिलिट्ठसंकिलेसिका धम्मा, असंकिलिट्ठअसंकिलेसिका धम्मा. सवितक्कसविचारा धम्मा, अवितक्कविचारमत्ता धम्मा, अवितक्कअविचारा धम्मा. पीतिसहगता धम्मा, सुखसहगता धम्मा, उपेक्खासहगता धम्मा. दस्सनेन पहातब्बा धम्मा, भावनाय पहातब्बा धम्मा, नेव दस्सनेन न भावनाय पहातब्बा धम्मा. दस्सनेन पहातब्बहेतुका धम्मा, भावनाय पहातब्बहेतुका धम्मा, नेव दस्सनेन न भावनाय पहातब्बहेतुका धम्मा. आचयगामिनो धम्मा, अपचयगामिनो धम्मा, नेवाचयगामिनापचयगामिनो धम्मा. सेक्खा धम्मा, असेक्खा धम्मा, नेवसेक्खनासेक्खा धम्मा. परित्ता धम्मा, महग्गता धम्मा, अप्पमाणा धम्मा. परित्तारम्मणा धम्मा, महग्गतारम्मणा धम्मा, अप्पमाणारम्मणा धम्मा. हीना धम्मा, मज्झिमा धम्मा, पणीता धम्मा. मिच्छत्तनियता धम्मा, सम्मत्तनियता धम्मा, अनियता धम्मा. मग्गारम्मणा धम्मा, मग्गहेतुका धम्मा, मग्गाधिपतिनो धम्मा. उप्पन्ना धम्मा, अनुप्पन्ना धम्मा, उप्पादिनो धम्मा. अतीता धम्मा, अनागता धम्मा, पच्चुप्पन्ना धम्मा. अतीतारम्मणा धम्मा, अनागतारम्मणा धम्मा, पच्चुप्पन्नारम्मणा धम्मा. अज्झत्ता धम्मा, बहिद्धा धम्मा, अज्झत्तबहिद्धा धम्मा. अज्झत्तारम्मणा धम्मा, बहिद्धारम्मणा धम्मा, अज्झत्तबहिद्धारम्मणा धम्मा. सनिदस्सनसप्पटिघा धम्मा, अनिदस्सनसप्पटिघा धम्मा, अनिदस्सनअप्पटिघा धम्मा (ध. स. तिकमातिका 1-22).</p>
+<p><span class="unit-anchor" id="deva-p6"></span>
+द्वावीसतितिकं.</p>
+<p><span class="unit-anchor" id="deva-p7"></span></p>
+<h2 id="deva-section-4">दुकमातिका</h2>
+<p><span class="unit-anchor" id="deva-p8"></span></p>
+<h2 id="deva-section-5">हेतुगोच्छकं</h2>
+<p><span class="unit-anchor" id="deva-p9"></span>
+हेतू धम्मा, न हेतू धम्मा. सहेतुका धम्मा, अहेतुका धम्मा. हेतुसम्पयुत्ता धम्मा, हेतुविप्पयुत्ता धम्मा. हेतू चेव धम्मा सहेतुका च, सहेतुका चेव धम्मा न च हेतू. हेतू चेव  धम्मा हेतुसम्पयुत्ता च, हेतुसम्पयुत्ता चेव धम्मा न च हेतू. न हेतू खो पन धम्मा सहेतुकापि, अहेतुकापि. हेतुगोच्छकं.</p>
+<p><span class="unit-anchor" id="deva-p10"></span></p>
+<h2 id="deva-section-6">चूळन्तरदुकं</h2>
+<p><span class="unit-anchor" id="deva-p11"></span>
+सप्पच्चया धम्मा, अप्पच्चया धम्मा. सङ्खता धम्मा, असङ्खता धम्मा. सनिदस्सना धम्मा, अनिदस्सना धम्मा. सप्पटिघा धम्मा, अप्पटिघा  धम्मा. रूपिनो धम्मा, अरूपिनो धम्मा. लोकिया धम्मा, लोकुत्तरा धम्मा. केनचि विञ्ञेय्या धम्मा, केनचि न विञ्ञेय्या धम्मा. चूळन्तरदुकं.</p>
+<p><span class="unit-anchor" id="deva-p12"></span></p>
+<h2 id="deva-section-7">आसवगोच्छकं</h2>
+<p><span class="unit-anchor" id="deva-p13"></span>
+आसवा धम्मा, नो आसवा धम्मा. सासवा धम्मा, अनासवा धम्मा. आसवसम्पयुत्ता धम्मा, आसवविप्पयुत्ता धम्मा. आसवा चेव धम्मा सासवा च, सासवा चेव धम्मा नो च आसवा. आसवा चेव धम्मा आसवसम्पयुत्ता च, आसवसम्पयुत्ता चेव धम्मा नो च आसवा. आसवविप्पयुत्ता खो पन धम्मा सासवापि, अनासवापि. आसवगोच्छकं.</p>
+<p><span class="unit-anchor" id="deva-p14"></span></p>
+<h2 id="deva-section-8">सञ्ञोजनगोच्छकं</h2>
+<p><span class="unit-anchor" id="deva-p15"></span>
+सञ्ञोजना धम्मा, नो सञ्ञोजना धम्मा. सञ्ञोजनिया धम्मा, असञ्ञोजनिया धम्मा. सञ्ञोजनसम्पयुत्ता धम्मा, सञ्ञोजनविप्पयुत्ता धम्मा. सञ्ञोजना चेव धम्मा सञ्ञोजनिया च, सञ्ञोजनिया चेव धम्मा नो च सञ्ञोजना. सञ्ञोजना चेव धम्मा सञ्ञोजनसम्पयुत्ता च, सञ्ञोजनसम्पयुत्ता चेव धम्मा नो च सञ्ञोजना. सञ्ञोजनविप्पयुत्ता खो पन धम्मा सञ्ञोजनियापि, असञ्ञोजनियापि. सञ्ञोजनगोच्छकं.</p>
+<p><span class="unit-anchor" id="deva-p16"></span></p>
+<h2 id="deva-section-9">गन्थगोच्छकं</h2>
+<p><span class="unit-anchor" id="deva-p17"></span>
+गन्था धम्मा, नो गन्था धम्मा. गन्थनिया धम्मा, अगन्थनिया धम्मा. गन्थसम्पयुत्ता धम्मा, गन्थविप्पयुत्ता धम्मा. गन्था चेव धम्मा गन्थनिया च, गन्थनिया चेव धम्मा नो च गन्था. गन्था चेव धम्मा गन्थसम्पयुत्ता च, गन्थसम्पयुत्ता चेव धम्मा नो च गन्था. गन्थविप्पयुत्ता खो पन धम्मा गन्थनियापि, अगन्थनियापि. गन्थगोच्छकं.</p>
+<p><span class="unit-anchor" id="deva-p18"></span></p>
+<h2 id="deva-section-10">ओघगोच्छकं</h2>
+<p><span class="unit-anchor" id="deva-p19"></span>
+ओघा  धम्मा, नो ओघा धम्मा. ओघनिया धम्मा, अनोघनिया धम्मा. ओघसम्पयुत्ता धम्मा, ओघविप्पयुत्ता धम्मा. ओघा चेव धम्मा ओघनिया च, ओघनिया चेव धम्मा नो च ओघा. ओघा चेव धम्मा ओघसम्पयुत्ता च, ओघसम्पयुत्ता चेव धम्मा नो च ओघा. ओघविप्पयुत्ता खो पन धम्मा ओघनियापि, अनोघनियापि. ओघगोच्छकं.</p>
+<p><span class="unit-anchor" id="deva-p20"></span></p>
+<h2 id="deva-section-11">योगगोच्छकं</h2>
+<p><span class="unit-anchor" id="deva-p21"></span>
+योगा धम्मा, नो योगा धम्मा. योगनिया धम्मा, अयोगनिया धम्मा. योगसम्पयुत्ता धम्मा, योगविप्पयुत्ता धम्मा. योगा चेव धम्मा योगनिया च, योगनिया चेव धम्मा नो च योगा. योगा चेव धम्मा योगसम्पयुत्ता च, योगसम्पयुत्ता चेव धम्मा नो च योगा. योगविप्पयुत्ता खो पन धम्मा योगनियापि, अयोगनियापि. योगगोच्छकं.</p>
+<p><span class="unit-anchor" id="deva-p22"></span></p>
+<h2 id="deva-section-12">नीवरणगोच्छकं</h2>
+<p><span class="unit-anchor" id="deva-p23"></span>
+नीवरणा धम्मा, नो नीवरणा धम्मा. नीवरणिया धम्मा, अनीवरणिया धम्मा. नीवरणसम्पयुत्ता धम्मा, नीवरणविप्पयुत्ता धम्मा. नीवरणा चेव धम्मा नीवरणिया च, नीवरणिया चेव धम्मा नो च नीवरणा. नीवरणा चेव धम्मा नीवरणसम्पयुत्ता च, नीवरणसम्पयुत्ता चेव धम्मा नो च नीवरणा. नीवरणविप्पयुत्ता खो पन धम्मा नीवरणियापि, अनीवरणियापि. नीवरणगोच्छकं.</p>
+<p><span class="unit-anchor" id="deva-p24"></span></p>
+<h2 id="deva-section-13">परामासगोच्छकं</h2>
+<p><span class="unit-anchor" id="deva-p25"></span>
+परामासा धम्मा, नो परामासा धम्मा. परामट्ठा धम्मा, अपरामट्ठा धम्मा. परामाससम्पयुत्ता धम्मा, परामासविप्पयुत्ता धम्मा. परामासा चेव धम्मा  परामट्ठा च, परामट्ठाचेव  धम्मा नो च परामासा. परामासविप्पयुत्ता खो पन धम्मा परामट्ठापि, अपरामट्ठापि. परामासगोच्छकं.</p>
+<p><span class="unit-anchor" id="deva-p26"></span></p>
+<h2 id="deva-section-14">महन्तरदुकं</h2>
+<p><span class="unit-anchor" id="deva-p27"></span>
+सारम्मणा धम्मा, अनारम्मणा धम्मा. चित्ता धम्मा, नो चित्ता धम्मा. चेतसिका धम्मा, अचेतसिका धम्मा. चित्तसम्पयुत्ता धम्मा, चित्तविप्पयुत्ता धम्मा. चित्तसंसट्ठा धम्मा, चित्तविसंसट्ठा धम्मा. चित्तसमुट्ठाना धम्मा, नो चित्तसमुट्ठाना धम्मा. चित्तसहभुनो धम्मा, नो चित्तसहभुनो धम्मा. चित्तानुपरिवत्तिनो धम्मा, नो चित्तानुपरिवत्तिनो धम्मा. चित्तसंसट्ठसमुट्ठाना धम्मा, नो चित्तसंसट्ठसमुट्ठाना धम्मा. चित्तसंसट्ठसमुट्ठानसहभुनो धम्मा, नो चित्तसंसट्ठसमुट्ठानसहभुनो धम्मा. चित्तसंसट्ठसमुट्ठानानुपरिवत्तिनो धम्मा, नो चित्तसंसट्ठसमुट्ठानानुपरिवत्तिनो धम्मा. अज्झत्तिका धम्मा, बाहिरा धम्मा. उपादा धम्मा, नो उपादा धम्मा. उपादिण्णा धम्मा, अनुपादिण्णा धम्मा. महन्तरदुकं.</p>
+<p><span class="unit-anchor" id="deva-p28"></span></p>
+<h2 id="deva-section-15">उपादानगोच्छकं</h2>
+<p><span class="unit-anchor" id="deva-p29"></span>
+उपादाना धम्मा, नो उपादाना धम्मा. उपादानिया धम्मा, अनुपादानिया धम्मा. उपादानसम्पयुत्ता धम्मा, उपादानविप्पयुत्ता धम्मा. उपादाना चेव धम्मा उपादानिया च, उपादानिया चेव धम्मा नो च उपादाना. उपादाना चेव धम्मा उपादानसम्पयुत्ता च, उपादानसम्पयुत्ता चेव धम्मा नो च उपादाना. उपादानविप्पयुत्ता खो पन धम्मा उपादानियापि, अनुपादानियापि. उपादानगोच्छकं.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>भगवान सम्यक्सम्बुद्ध को नमस्कार।</p>
+<p>एक समय भगवान तावतिंस देवों के लोक में पारिच्छत्तक वृक्ष के नीचे पण्डुकम्बल शिला पर विराजमान थे। वहाँ उन्होंने तावतिंस देवों को अभिधम्म का उपदेश दिया।</p>
+<h2 id="section-2">1. धम्मसंगणी-मातिका</h2>
+<h3 id="section-3">तिक-मातिका</h3>
+<p>धर्म कुशल हैं, अकुशल हैं या अव्याकृत हैं। वे सुख-वेदना से संयुक्त, दुःख-वेदना से संयुक्त या न सुख न दुःख वाली वेदना से संयुक्त हैं। वे विपाकधर्म, विपाकधर्म के विषय और न विपाक न विपाकधर्म के विषय हो सकते हैं। वे उपादिन्न-उपादानीय, अनूपादिन्न-उपादानीय या अनूपादिन्न-अनुपादानीय हैं। वे संक्लिष्ट-संक्लेशिक, असंक्लिष्ट-संक्लेशिक या असंक्लिष्ट-असंक्लेशिक हैं। वे सवितर्क-सविचार, अवितर्क-विचारमात्र या अवितर्क-अविचार हैं। वे प्रीति-सहित, सुख-सहित या उपेक्षा-सहित हैं।</p>
+<p>कुछ धर्म दर्शन से प्रहातव्य, कुछ भावना से प्रहातव्य और कुछ न दर्शन से न भावना से प्रहातव्य हैं। कुछ दर्शन-प्रहातव्य हेतु वाले, कुछ भावना-प्रहातव्य हेतु वाले और कुछ दोनों से परे हेतु वाले हैं। कुछ संचय की ओर ले जाने वाले, कुछ अपचय की ओर ले जाने वाले और कुछ न संचय न अपचय की ओर ले जाने वाले हैं। कुछ शैक्ष, कुछ अशैक्ष और कुछ न शैक्ष न अशैक्ष हैं। कुछ परित्त, कुछ महग्गत और कुछ अप्पमाण हैं; उनके आलम्बन भी परित्त, महग्गत या अप्पमाण हो सकते हैं।</p>
+<p>धर्म हीन, मध्यम या प्रणीत हो सकते हैं। कुछ मिथ्यात्व में नियत, कुछ सम्यक्त्व में नियत और कुछ अनियत हैं। कुछ मार्ग को आलम्बन बनाने वाले, कुछ मार्ग को हेतु बनाने वाले और कुछ मार्ग को अधिपति बनाने वाले हैं। कुछ उत्पन्न, अनुत्पन्न या उत्पन्न होने वाले हैं। वे अतीत, अनागत या वर्तमान हैं; उनका आलम्बन भी अतीत, अनागत या वर्तमान हो सकता है। वे आन्तरिक, बाह्य या आन्तरिक-बाह्य हैं; उनका आलम्बन भी इसी प्रकार आन्तरिक, बाह्य या दोनों हो सकता है। कुछ स-निदर्शन-सप्रतिघ, कुछ अनिदर्शन-सप्रतिघ और कुछ अनिदर्शन-अप्रतिघ हैं।</p>
+<p>इस प्रकार बाईस तिक हैं।</p>
+<h3 id="section-4">दुक-मातिका</h3>
+<h4>हेतु-गुच्छक</h4>
+<p>धर्म हेतु हैं और अहेतु हैं। वे हेतु-सहित या हेतु-रहित हैं। वे हेतु-संयुक्त या हेतु-वियुक्त हैं। कुछ धर्म एक साथ हेतु भी और हेतु-सहित भी हैं; कुछ हेतु-सहित हैं पर हेतु नहीं। कुछ हेतु और हेतु-संयुक्त दोनों हैं; कुछ हेतु-संयुक्त हैं पर हेतु नहीं। हेतु-वियुक्त धर्म हेतु-सहित भी हो सकते हैं और हेतु-रहित भी। यही हेतु-गुच्छक है।</p>
+<h4>छोटा अन्तर-दुक</h4>
+<p>धर्म प्रत्यय-सहित या प्रत्यय-रहित, संस्कृत या असंस्कृत, निदर्शन-सहित या अनिदर्शन, प्रतिघ-सहित या अप्रतिघ, रूपी या अरूपी, लौकिक या लोकोत्तर हो सकते हैं। कुछ किसी के द्वारा जाने जाने योग्य हैं और कुछ किसी के द्वारा जाने जाने योग्य नहीं।</p>
+<h4>आसव-गुच्छक</h4>
+<p>धर्म आसव हैं या आसव नहीं हैं; सास्रव या अनास्रव; आसव-संयुक्त या आसव-वियुक्त। कुछ धर्म आसव भी और सास्रव भी हैं, कुछ सास्रव हैं पर आसव नहीं। कुछ आसव और आसव-संयुक्त दोनों हैं, जबकि कुछ आसव-संयुक्त हैं पर आसव नहीं। आसव-वियुक्त धर्म सास्रव भी हो सकते हैं और अनास्रव भी।</p>
+<h4>संयोजन-गुच्छक</h4>
+<p>धर्म संयोजन हैं या नहीं; संयोजनीय या असंयोजनीय; संयोजन-संयुक्त या संयोजन-वियुक्त। कुछ संयोजन और संयोजनीय दोनों हैं, कुछ संयोजनीय हैं पर संयोजन नहीं। कुछ संयोजन और संयोजन-संयुक्त दोनों हैं, कुछ संयोजन-संयुक्त हैं पर संयोजन नहीं। संयोजन-वियुक्त धर्म संयोजनीय भी हो सकते हैं और असंयोजनीय भी।</p>
+<h4>ग्रन्थ-गुच्छक</h4>
+<p>धर्म ग्रन्थ हैं या नहीं; ग्रन्थनीय या अग्रन्थनीय; ग्रन्थ-संयुक्त या ग्रन्थ-वियुक्त। इनके संयुक्त-असंयुक्त संबंध संयोजन-गुच्छक के समान समझने चाहिए।</p>
+<h4>ओघ-गुच्छक</h4>
+<p>धर्म ओघ हैं या नहीं; ओघनीय या अनोघनीय; ओघ-संयुक्त या ओघ-वियुक्त। इनके पारस्परिक वर्ग भी इसी क्रम से हैं—कुछ ओघ और ओघनीय दोनों, कुछ ओघनीय पर ओघ नहीं, कुछ ओघ और ओघ-संयुक्त दोनों, कुछ ओघ-संयुक्त पर ओघ नहीं; ओघ-वियुक्त धर्म ओघनीय भी और अनोघनीय भी हो सकते हैं।</p>
+<h4>योग-गुच्छक</h4>
+<p>धर्म योग हैं या नहीं; योगनीय या अयोगनीय; योग-संयुक्त या योग-वियुक्त। इनके छह संबंध ओघ-गुच्छक के समान हैं।</p>
+<h4>निवारण-गुच्छक</h4>
+<p>धर्म निवारण हैं या नहीं; निवारणीय या अनिवारणीय; निवारण-संयुक्त या निवारण-वियुक्त। इनके संयुक्त, असंयुक्त और निवारणीय-अनिवारणीय संबंध उसी निश्चित क्रम में समझे जाएँ।</p>
+<h4>परामर्श-गुच्छक</h4>
+<p>धर्म परामर्श हैं या नहीं; परामृष्ट या अपरामृष्ट; परामर्श-संयुक्त या परामर्श-वियुक्त। कुछ परामर्श और परामृष्ट दोनों हैं, कुछ परामृष्ट हैं पर परामर्श नहीं। परामर्श-वियुक्त धर्म परामृष्ट भी हो सकते हैं और अपरामृष्ट भी।</p>
+<h4>बड़ा अन्तर-दुक</h4>
+<p>धर्म आलम्बन-सहित या अनालम्बन हैं। वे चित्त हैं या चित्त नहीं; चैतसिक या अचैतसिक; चित्त-संयुक्त या चित्त-वियुक्त; चित्त-संसृष्ट या चित्त-विसंसृष्ट; चित्त-समुत्थान या चित्त-समुत्थान नहीं; चित्त के साथ सहभू या असहभू; चित्तानुपरिवर्ती या अननुपरिवर्ती; चित्त-संसृष्ट-समुत्थान या उसके विपरीत; और चित्त-संसृष्ट-समुत्थान-सहभू तथा चित्त-संसृष्ट-समुत्थान-अनुपरिवर्ती रूपों में वर्गीकृत हैं। वे आन्तरिक या बाह्य, उपादायक या अनुपादायक, उपादिन्न या अनूपादिन्न हैं।</p>
+<h4>उपादान-गुच्छक</h4>
+<p>धर्म उपादान हैं या नहीं; उपादानीय या अनुपादानीय; उपादान-संयुक्त या उपादान-वियुक्त। कुछ उपादान और उपादानीय दोनों हैं, कुछ उपादानीय हैं पर उपादान नहीं। कुछ उपादान और उपादान-संयुक्त दोनों हैं, कुछ उपादान-संयुक्त हैं पर उपादान नहीं। उपादान-वियुक्त धर्म उपादानीय भी हो सकते हैं और अनुपादानीय भी।</p>
+<h2 id="section-5">संक्षिप्त भावार्थ</h2>
+<p>यह अभिधम्ममातिका का आरम्भ है। पहले धम्मसंगणी के बाईस त्रिकों में धर्मों को कुशल-अकुशल, वेदना, आलम्बन, लोकिकता, काल, आन्तरिकता और प्रहाण आदि से वर्गीकृत किया गया है। फिर दुक-मातिका में हेतु, आसव, संयोजन, ग्रन्थ, ओघ, योग, निवारण, परामर्श और उपादान जैसे गुच्छकों के पारस्परिक वर्ग दिए गए हैं।</p>
+<h2 id="section-6">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>मातिका</strong> — आगे के विस्तृत विश्लेषण का संक्षिप्त वर्गीकरण-सूत्र।</li>
+<li><strong>गुच्छक</strong> — परस्पर संबंधित धम्म-युग्मों और उनके संयोजनों का समूह।</li>
+<li><strong>प्रहातव्य</strong> — दर्शन या भावना द्वारा छोड़े जाने योग्य।</li>
+<li><strong>उपादान / संयोजन / आसव</strong> — पकड़, बन्धन और प्रवाह के रूप में कार्य करने वाले क्लेश-धर्म।</li>
+</ul>
+<h2 id="section-7">दार्शनिक टिप्पणी</h2>
+<p>मातिका में एक ही धर्म को अलग-अलग दृष्टियों से बार-बार वर्गीकृत किया जाता है। ये दोहराव नहीं, बल्कि अभिधम्मीय विश्लेषण के अलग संबंध-अक्ष हैं; इसलिए “संयुक्त”, “सहित”, “वियुक्त” और “वियोजित” जैसे पदों का तकनीकी भेद सुरक्षित रखना आवश्यक है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammamatikapali</code>, <code>[0,30)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammamatikapali#p0<br />
+स्रोत-पैकेट SHA-256: <code>4aeb77112c5a3b5de87f31aab08769a0508a3ecfe0462abea158310073cbc225</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="next" rel="next" href="002-kilesa-vibhangadi-matika.html"><small>अगला पाठ →</small><span>क्लेश-गुच्छक से विभंग-मातिका तक</span></a><a class="up" href="index.html">अभिधम्ममातिकापाळि की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

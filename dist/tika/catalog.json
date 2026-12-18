@@ -12334,9 +12334,9 @@
     "original_title": "Abhidhammāvatāra-purāṇaṭīkā",
     "source_total": 2574,
     "source_sha256": "dd542463a41d1da6e8bd47ca3d49acae65adf616fa4f2f4210e0c9feb14476ff",
-    "translated_to": 2460,
-    "hindi_files": 82,
-    "complete": false,
+    "translated_to": 2574,
+    "hindi_files": 86,
+    "complete": true,
     "reader": "tika-abhidhammavatara-puranatika/index.html",
     "original": "originals/08-tika-abhidhammavatara-puranatika.md",
     "chapters": [
@@ -13077,6 +13077,42 @@
         "status": "translated",
         "reader": "082-patipada-jnana-darshana-vishuddhi.html",
         "pali_reader": "pali-082-patipada-jnana-darshana-vishuddhi.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammavatara-puranatika/083-jnana-darshana-kilesa-pahana.md",
+        "title": "ज्ञानदर्शनविशुद्धि और क्लेश-प्रहाण",
+        "source_from": 2460,
+        "source_to": 2490,
+        "status": "translated",
+        "reader": "083-jnana-darshana-kilesa-pahana.html",
+        "pali_reader": "pali-083-jnana-darshana-kilesa-pahana.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammavatara-puranatika/084-sacca-abhisamaya-paccaya-nirdesha.md",
+        "title": "सत्याभिसमय और प्रत्यय-निर्देश",
+        "source_from": 2490,
+        "source_to": 2520,
+        "status": "translated",
+        "reader": "084-sacca-abhisamaya-paccaya-nirdesha.html",
+        "pali_reader": "pali-084-sacca-abhisamaya-paccaya-nirdesha.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammavatara-puranatika/085-paccaya-nirdesha-samapti.md",
+        "title": "प्रत्यय-निर्देश की पूर्णता और निगमन",
+        "source_from": 2520,
+        "source_to": 2550,
+        "status": "translated",
+        "reader": "085-paccaya-nirdesha-samapti.html",
+        "pali_reader": "pali-085-paccaya-nirdesha-samapti.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammavatara-puranatika/086-nigamana-gatha-samapti.md",
+        "title": "निगमन-गाथा और ग्रंथ-समाप्ति",
+        "source_from": 2550,
+        "source_to": 2574,
+        "status": "translated",
+        "reader": "086-nigamana-gatha-samapti.html",
+        "pali_reader": "pali-086-nigamana-gatha-samapti.html"
       }
     ]
   },
@@ -13086,11 +13122,147 @@
     "original_title": "Abhidhammamātikāpāḷi",
     "source_total": 2807,
     "source_sha256": "4aeb77112c5a3b5de87f31aab08769a0508a3ecfe0462abea158310073cbc225",
-    "translated_to": 0,
-    "hindi_files": 0,
+    "translated_to": 450,
+    "hindi_files": 15,
     "complete": false,
     "reader": "tika-abhidhammamatikapali/index.html",
     "original": "originals/09-tika-abhidhammamatikapali.md",
-    "chapters": []
+    "chapters": [
+      {
+        "file": "hindi/tika-abhidhammamatikapali/001-dhammasangani-matika-aarambha.md",
+        "title": "अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका",
+        "source_from": 0,
+        "source_to": 30,
+        "status": "translated",
+        "reader": "001-dhammasangani-matika-aarambha.html",
+        "pali_reader": "pali-001-dhammasangani-matika-aarambha.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammamatikapali/002-kilesa-vibhangadi-matika.md",
+        "title": "क्लेश-गुच्छक से विभंग-मातिका तक",
+        "source_from": 30,
+        "source_to": 60,
+        "status": "translated",
+        "reader": "002-kilesa-vibhangadi-matika.html",
+        "pali_reader": "pali-002-kilesa-vibhangadi-matika.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammamatikapali/003-iddhipada-jnana-vibhangadi.md",
+        "title": "इद्धिपाद से ज्ञान-विभंग तक",
+        "source_from": 60,
+        "source_to": 90,
+        "status": "translated",
+        "reader": "003-iddhipada-jnana-vibhangadi.html",
+        "pali_reader": "pali-003-iddhipada-jnana-vibhangadi.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammamatikapali/004-jnana-vibhang-samapti-khuddaka.md",
+        "title": "ज्ञान-विभंग की पूर्णता और क्षुद्रक-वस्तु",
+        "source_from": 90,
+        "source_to": 120,
+        "status": "translated",
+        "reader": "004-jnana-vibhang-samapti-khuddaka.html",
+        "pali_reader": "pali-004-jnana-vibhang-samapti-khuddaka.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammamatikapali/005-khuddaka-dhammahadaya-dhatukatha.md",
+        "title": "क्षुद्रक-वस्तु, धम्महदय और धातुकथा-मातिका",
+        "source_from": 120,
+        "source_to": 150,
+        "status": "translated",
+        "reader": "005-khuddaka-dhammahadaya-dhatukatha.html",
+        "pali_reader": "pali-005-khuddaka-dhammahadaya-dhatukatha.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammamatikapali/006-dhatukatha-puggalakatha-aarambha.md",
+        "title": "धातुकथा-मातिका की पूर्णता और पुग्गलकथा का आरम्भ",
+        "source_from": 150,
+        "source_to": 180,
+        "status": "translated",
+        "reader": "006-dhatukatha-puggalakatha-aarambha.html",
+        "pali_reader": "pali-006-dhatukatha-puggalakatha-aarambha.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammamatikapali/007-puggalakatha-niggaha-prakarana.md",
+        "title": "पुग्गलकथा — निग्रह और पच्चनीक के अगले प्रकरण",
+        "source_from": 180,
+        "source_to": 210,
+        "status": "translated",
+        "reader": "007-puggalakatha-niggaha-prakarana.html",
+        "pali_reader": "pali-007-puggalakatha-niggaha-prakarana.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammamatikapali/008-kal-avayava-niggaha-yamaka-aarambha.md",
+        "title": "काल और अवयव-आधारित निग्रह; यमक-मातिका का आरम्भ",
+        "source_from": 210,
+        "source_to": 240,
+        "status": "translated",
+        "reader": "008-kal-avayava-niggaha-yamaka-aarambha.html",
+        "pali_reader": "pali-008-kal-avayava-niggaha-yamaka-aarambha.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammamatikapali/009-yamaka-kusala-akusala-avyakata.md",
+        "title": "यमक-मातिका — कुशल, अकुशल और अव्याकृत पद-नय",
+        "source_from": 240,
+        "source_to": 270,
+        "status": "translated",
+        "reader": "009-yamaka-kusala-akusala-avyakata.html",
+        "pali_reader": "pali-009-yamaka-kusala-akusala-avyakata.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammamatikapali/010-yamaka-avyakata-nama-khandha.md",
+        "title": "यमक-मातिका — अव्याकृत, नाम और खन्ध-यमक",
+        "source_from": 270,
+        "source_to": 300,
+        "status": "translated",
+        "reader": "010-yamaka-avyakata-nama-khandha.html",
+        "pali_reader": "pali-010-yamaka-avyakata-nama-khandha.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammamatikapali/011-khandha-yamaka-padasodhana.md",
+        "title": "खन्ध-यमक — पदशोधन और मूलचक्र",
+        "source_from": 300,
+        "source_to": 330,
+        "status": "translated",
+        "reader": "011-khandha-yamaka-padasodhana.html",
+        "pali_reader": "pali-011-khandha-yamaka-padasodhana.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammamatikapali/012-khandha-yamaka-paccanika-shuddha.md",
+        "title": "खन्ध-यमक — पच्चनीक और शुद्धखन्ध-वार",
+        "source_from": 330,
+        "source_to": 360,
+        "status": "translated",
+        "reader": "012-khandha-yamaka-paccanika-shuddha.html",
+        "pali_reader": "pali-012-khandha-yamaka-paccanika-shuddha.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammamatikapali/013-khandha-yamaka-shuddha-mulacakra.md",
+        "title": "खन्ध-यमक — शुद्धखन्ध-मूलचक्र",
+        "source_from": 360,
+        "source_to": 390,
+        "status": "translated",
+        "reader": "013-khandha-yamaka-shuddha-mulacakra.html",
+        "pali_reader": "pali-013-khandha-yamaka-shuddha-mulacakra.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammamatikapali/014-khandha-yamaka-samapti-ayatana.md",
+        "title": "खन्ध-यमक की पूर्णता और आयतन-यमक का आरम्भ",
+        "source_from": 390,
+        "source_to": 420,
+        "status": "translated",
+        "reader": "014-khandha-yamaka-samapti-ayatana.html",
+        "pali_reader": "pali-014-khandha-yamaka-samapti-ayatana.html"
+      },
+      {
+        "file": "hindi/tika-abhidhammamatikapali/015-ayatana-yamaka-paccanika-padasodhana.md",
+        "title": "आयतन-यमक — पच्चनीक और पदशोधन-मूलचक्र का आरम्भ",
+        "source_from": 420,
+        "source_to": 450,
+        "status": "translated",
+        "reader": "015-ayatana-yamaka-paccanika-padasodhana.html",
+        "pali_reader": "pali-015-ayatana-yamaka-paccanika-padasodhana.html"
+      }
+    ]
   }
 ]

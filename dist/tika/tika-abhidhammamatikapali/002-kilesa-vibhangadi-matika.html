@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammamatikapali" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>क्लेश-गुच्छक से विभंग-मातिका तक · क्लेश-गुच्छक से विभंग-मातिका तक</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">क्लेश-गुच्छक से विभंग-मातिका तक</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>क्लेश-गुच्छक से विभंग-मातिका तक</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-002-kilesa-vibhangadi-matika.html">संबंधित मूल पाली</a><a href="documents/002-kilesa-vibhangadi-matika.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">क्लेश-गुच्छक</a></li><li class="toc-h3"><a href="#section-3">पृष्ठ-दुक</a></li><li class="toc-h3"><a href="#section-4">सुत्तन्तिक दुक-मातिका</a></li><li class="toc-h2"><a href="#section-5">2. विभंग-मातिका</a></li><li class="toc-h3"><a href="#section-6">खन्ध-विभंग</a></li><li class="toc-h3"><a href="#section-7">आयतन-विभंग</a></li><li class="toc-h3"><a href="#section-8">धातु-विभंग</a></li><li class="toc-h3"><a href="#section-9">सत्य-विभंग</a></li><li class="toc-h3"><a href="#section-10">इन्द्रिय-विभंग</a></li><li class="toc-h3"><a href="#section-11">प्रतीत्यसमुत्पाद-विभंग</a></li><li class="toc-h3"><a href="#section-12">स्मृत्युपस्थान-विभंग</a></li><li class="toc-h3"><a href="#section-13">सम्यक्प्रधान-विभंग</a></li><li class="toc-h2"><a href="#section-14">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-15">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-16">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammamatikapali#p30"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p30"></span></p>
+<h2 id="roman-section-1">Kilesagocchakaṃ</h2>
+<p><span class="unit-anchor" id="roman-p31"></span>
+Kilesā dhammā, no kilesā dhammā. Saṃkilesikā dhammā, asaṃkilesikā dhammā. Saṃkiliṭṭhā dhammā, asaṃkiliṭṭhā dhammā. Kilesasampayuttā dhammā, kilesavippayuttā dhammā. Kilesā  ceva dhammā saṃkilesikā ca, saṃkilesikā ceva dhammā no ca kilesā. Kilesā ceva dhammā saṃkiliṭṭhā ca, saṃkiliṭṭhā ceva dhammā no ca kilesā. Kilesā ceva dhammā kilesasampayuttā  ca, kilesasampayuttā ceva dhammā no ca kilesā. Kilesavippayuttā kho pana dhammā saṃkilesikāpi, asaṃkilesikāpi. Kilesagocchakaṃ.</p>
+<p><span class="unit-anchor" id="roman-p32"></span></p>
+<h2 id="roman-section-2">Piṭṭhidukaṃ</h2>
+<p><span class="unit-anchor" id="roman-p33"></span>
+Dassanena pahātabbā dhammā, na dassanena pahātabbā dhammā. Bhāvanāya pahātabbā dhammā, na bhāvanāya pahātabbā dhammā. Dassanena pahātabbahetukā dhammā, na dassanena pahātabbahetukā dhammā. Bhāvanāya pahātabbahetukā dhammā, na bhāvanāya pahātabbahetukā dhammā. Savitakkā dhammā, avitakkā dhammā. Savicārā dhammā, avicārā dhammā. Sappītikā dhammā, appītikā dhammā. Pītisahagatā dhammā, na pītisahagatā dhammā. Sukhasahagatā dhammā, na sukhasahagatā dhammā. Upekkhāsahagatā dhammā, na upekkhāsahagatā dhammā. Kāmāvacarā dhammā, na kāmāvacarā dhammā. Rūpāvacarā dhammā, na rūpāvacarā dhammā. Arūpāvacarā dhammā, na arūpāvacarā dhammā. Pariyāpannā dhammā, apariyāpannā dhammā. Niyyānikā dhammā, aniyyānikā dhammā. Niyatā dhammā, aniyatā dhammā. Sauttarā dhammā, anuttarā dhammā. Saraṇā dhammā, araṇā dhammā. Piṭṭhidukaṃ.</p>
+<p><span class="unit-anchor" id="roman-p34"></span>
+Abhidhammadukamātikā.</p>
+<p><span class="unit-anchor" id="roman-p35"></span></p>
+<h2 id="roman-section-3">Suttantikadukamātikā</h2>
+<p><span class="unit-anchor" id="roman-p36"></span>
+Vijjābhāgino dhammā, avijjābhāgino dhammā. Vijjūpamā dhammā, vajirūpamā dhammā. Bālā dhammā, paṇḍitā dhammā. Kaṇhā dhammā, sukkā dhammā. Tapanīyā dhammā, atapanīyā dhammā. Adhivacanā dhammā, adhivacanapathā dhammā. Nirutti dhammā, niruttipathā dhammā. Paññatti dhammā, paññattipathā dhammā. Nāmañca, rūpañca. Avijjā ca, bhavataṇhā ca. Bhavadiṭṭhi ca, vibhavadiṭṭhi ca. Sassatadiṭṭhi ca, ucchedadiṭṭhi ca. Antavā diṭṭhi ca, anantavā diṭṭhi ca. Pubbantānudiṭṭhi ca, aparantānudiṭṭhi ca. Ahirikañca, anottappañca. Hirī ca, ottappañca. Dovacassatā ca, pāpamittatā ca. Sovacassatā ca, kalyāṇamittatā ca. Āpattikusalatā ca, āpattivuṭṭhānakusalatā ca. Samāpattikusalatā ca, samāpattivuṭṭhānakusalatā ca. Dhātukusalatā ca, manasikārakusalatā  ca. Āyatanakusalatā ca, paṭiccasamuppādakusalatā ca. Ṭhānakusalatā ca, aṭṭhānakusalatā ca. Ajjavo ca, maddavo ca. Khanti ca, soraccañca. Sākhalyañca, paṭisanthāro ca. Indriyesu aguttadvāratā ca, bhojane amattaññutā ca. Indriyesu guttadvāratā ca, bhojane mattaññutā ca. Muṭṭhassaccañca, asampajaññañca. Sati ca, sampajaññañca. Paṭisaṅkhānabalañca, bhāvanābalañca. Samatho ca, vipassanā ca. Samathanimittañca, paggāhanimittañca. Paggāho ca, avikkhepo ca. Sīlavipatti ca, diṭṭhivipatti ca. Sīlasampadā ca, diṭṭhisampadā ca. Sīlavisuddhi ca, diṭṭhivisuddhi ca. Diṭṭhivisuddhi kho pana, yathādiṭṭhissa ca padhānaṃ. Saṃvego ca saṃvejaniyesu ṭhānesu, saṃviggassa ca yoniso padhānaṃ. Asantuṭṭhitā ca kusalesu dhammesu, appaṭivānitā ca padhānasmiṃ. Vijjā ca, vimutti ca. Khaye ñāṇaṃ, anuppāde ñāṇanti.</p>
+<p><span class="unit-anchor" id="roman-p37"></span>
+Suttantikadukamātikā.</p>
+<p><span class="unit-anchor" id="roman-p38"></span>
+Dhammasaṅgaṇīmātikā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p39"></span></p>
+<h2 id="roman-section-4">2. Vibhaṅgamātikā</h2>
+<p><span class="unit-anchor" id="roman-p40"></span></p>
+<h2 id="roman-section-5">Khandhavibhaṅgo</h2>
+<p><span class="unit-anchor" id="roman-p41"></span>
+<strong>Pañcakkhandhā</strong>  – (vibha. 1) rūpakkhandho vedanākkhandho saññākkhandho saṅkhārakkhandho viññāṇakkhandhoti. Khandhavibhaṅgaṃ.</p>
+<p><span class="unit-anchor" id="roman-p42"></span></p>
+<h2 id="roman-section-6">Āyatanavibhaṅgo</h2>
+<p><span class="unit-anchor" id="roman-p43"></span>
+<strong>Dvādasāyatanāni</strong> (vibha. 154) – cakkhāyatanaṃ rūpāyatanaṃ sotāyatanaṃ saddāyatanaṃ ghānāyatanaṃ gandhāyatanaṃ jivhāyatanaṃ rasāyatanaṃ kāyāyatanaṃ phoṭṭhabbāyatanaṃ manāyatanaṃ dhammāyatananti. Āyatanavibhaṅgaṃ.</p>
+<p><span class="unit-anchor" id="roman-p44"></span></p>
+<h2 id="roman-section-7">Dhātuvibhaṅgo</h2>
+<p><span class="unit-anchor" id="roman-p45"></span>
+<strong>Aṭṭhārasa</strong>  <strong>dhātuyo</strong> (vibha. 183) – cakkhudhātu rūpadhātu cakkhuviññāṇadhātu, sotadhātu saddadhātu sotaviññāṇadhātu, ghānadhātu gandhadhātu ghānaviññāṇadhātu, jivhādhātu rasadhātu jivhāviññāṇadhātu, kāyadhātu phoṭṭhabbadhātu kāyaviññāṇadhātu, manodhātu dhammadhātu manoviññāṇadhātūti. Dhātuvibhaṅgaṃ.</p>
+<p><span class="unit-anchor" id="roman-p46"></span></p>
+<h2 id="roman-section-8">Saccavibhaṅgo</h2>
+<p><span class="unit-anchor" id="roman-p47"></span>
+<strong>Cattāri ariyasaccāni</strong> (vibha. 189) – dukkhaṃ ariyasaccaṃ, dukkhasamudayaṃ ariyasaccaṃ, dukkhanirodhaṃ ariyasaccaṃ, dukkhanirodhagāminī paṭipadā ariyasaccanti. Saccavibhaṅgaṃ.</p>
+<p><span class="unit-anchor" id="roman-p48"></span></p>
+<h2 id="roman-section-9">Indriyavibhaṅgo</h2>
+<p><span class="unit-anchor" id="roman-p49"></span>
+<strong>Bāvīsatindriyāni</strong> (vibha. 219) – cakkhundriyaṃ sotindriyaṃ ghānindriyaṃ jivhindriyaṃ kāyindriyaṃ manindriyaṃ itthindriyaṃ purisindriyaṃ jīvitindriyaṃ sukhindriyaṃ  dukkhindriyaṃ somanassindriyaṃ domanassindriyaṃ upekkhindriyaṃ saddhindriyaṃ vīriyindriyaṃ satindriyaṃ samādhindriyaṃ paññindriyaṃ anaññātaññassāmītindriyaṃ aññindriyaṃ aññātāvindriyanti. Indriyavibhaṅgaṃ.</p>
+<p><span class="unit-anchor" id="roman-p50"></span></p>
+<h2 id="roman-section-10">Paṭiccasamuppādavibhaṅgo</h2>
+<p><span class="unit-anchor" id="roman-p51"></span>
+Avijjāpaccayā saṅkhārā (vibha. 225), saṅkhārapaccayā viññāṇaṃ, viññāṇapaccayā nāmarūpaṃ, nāmarūpapaccayā saḷāyatanaṃ, saḷāyatanapaccayā phasso, phassapaccayā vedanā, vedanāpaccayā taṇhā, taṇhāpaccayā upādānaṃ, upādānapaccayā bhavo, bhavapaccayā jāti, jātipaccayā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā sambhavanti, evametassa kevalassa dukkhakkhandhassa samudayo hoti. Paṭiccasamuppādavibhaṅgaṃ.</p>
+<p><span class="unit-anchor" id="roman-p52"></span></p>
+<h2 id="roman-section-11">Satipaṭṭhānavibhaṅgo</h2>
+<p><span class="unit-anchor" id="roman-p53"></span>
+<strong>Cattāro</strong>  <strong>satipaṭṭhānā</strong> (vibha. 355) – idha bhikkhu ajjhattaṃ kāye kāyānupassī viharati, bahiddhā kāye kāyānupassī viharati, ajjhattabahiddhā kāye kāyānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ.</p>
+<p><span class="unit-anchor" id="roman-p54"></span>
+Ajjhattaṃ vedanāsu vedanānupassī viharati, bahiddhā vedanāsu vedanānupassī viharati, ajjhattabahiddhā vedanāsu vedanānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ.</p>
+<p><span class="unit-anchor" id="roman-p55"></span>
+Ajjhattaṃ citte cittānupassī viharati, bahiddhā citte cittānupassī viharati, ajjhattabahiddhā citte cittānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ.</p>
+<p><span class="unit-anchor" id="roman-p56"></span>
+Ajjhattaṃ  dhammesu dhammānupassī viharati, bahiddhā dhammesu dhammānupassī viharati, ajjhattabahiddhā dhammesu dhammānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ. Satipaṭṭhānavibhaṅgaṃ.</p>
+<p><span class="unit-anchor" id="roman-p57"></span></p>
+<h2 id="roman-section-12">Sammappadhānavibhaṅgo</h2>
+<p><span class="unit-anchor" id="roman-p58"></span>
+<strong> Cattāro sammappadhānā</strong> (vibha. 390) – idha bhikkhu anuppannānaṃ pāpakānaṃ akusalānaṃ dhammānaṃ anuppādāya chandaṃ janeti vāyamati vīriyaṃ ārabhati cittaṃ paggaṇhāti padahati.</p>
+<p><span class="unit-anchor" id="roman-p59"></span>
+Uppannānaṃ pāpakānaṃ akusalānaṃ dhammānaṃ pahānāya chandaṃ janeti vāyamati vīriyaṃ ārabhati cittaṃ paggaṇhāti padahati.</p>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p30"></span></p>
+<h2 id="deva-section-1">किलेसगोच्छकं</h2>
+<p><span class="unit-anchor" id="deva-p31"></span>
+किलेसा धम्मा, नो किलेसा धम्मा. संकिलेसिका धम्मा, असंकिलेसिका धम्मा. संकिलिट्ठा धम्मा, असंकिलिट्ठा धम्मा. किलेससम्पयुत्ता धम्मा, किलेसविप्पयुत्ता धम्मा. किलेसा  चेव धम्मा संकिलेसिका च, संकिलेसिका चेव धम्मा नो च किलेसा. किलेसा चेव धम्मा संकिलिट्ठा च, संकिलिट्ठा चेव धम्मा नो च किलेसा. किलेसा चेव धम्मा किलेससम्पयुत्ता  च, किलेससम्पयुत्ता चेव धम्मा नो च किलेसा. किलेसविप्पयुत्ता खो पन धम्मा संकिलेसिकापि, असंकिलेसिकापि. किलेसगोच्छकं.</p>
+<p><span class="unit-anchor" id="deva-p32"></span></p>
+<h2 id="deva-section-2">पिट्ठिदुकं</h2>
+<p><span class="unit-anchor" id="deva-p33"></span>
+दस्सनेन पहातब्बा धम्मा, न दस्सनेन पहातब्बा धम्मा. भावनाय पहातब्बा धम्मा, न भावनाय पहातब्बा धम्मा. दस्सनेन पहातब्बहेतुका धम्मा, न दस्सनेन पहातब्बहेतुका धम्मा. भावनाय पहातब्बहेतुका धम्मा, न भावनाय पहातब्बहेतुका धम्मा. सवितक्का धम्मा, अवितक्का धम्मा. सविचारा धम्मा, अविचारा धम्मा. सप्पीतिका धम्मा, अप्पीतिका धम्मा. पीतिसहगता धम्मा, न पीतिसहगता धम्मा. सुखसहगता धम्मा, न सुखसहगता धम्मा. उपेक्खासहगता धम्मा, न उपेक्खासहगता धम्मा. कामावचरा धम्मा, न कामावचरा धम्मा. रूपावचरा धम्मा, न रूपावचरा धम्मा. अरूपावचरा धम्मा, न अरूपावचरा धम्मा. परियापन्ना धम्मा, अपरियापन्ना धम्मा. निय्यानिका धम्मा, अनिय्यानिका धम्मा. नियता धम्मा, अनियता धम्मा. सउत्तरा धम्मा, अनुत्तरा धम्मा. सरणा धम्मा, अरणा धम्मा. पिट्ठिदुकं.</p>
+<p><span class="unit-anchor" id="deva-p34"></span>
+अभिधम्मदुकमातिका.</p>
+<p><span class="unit-anchor" id="deva-p35"></span></p>
+<h2 id="deva-section-3">सुत्तन्तिकदुकमातिका</h2>
+<p><span class="unit-anchor" id="deva-p36"></span>
+विज्जाभागिनो धम्मा, अविज्जाभागिनो धम्मा. विज्जूपमा धम्मा, वजिरूपमा धम्मा. बाला धम्मा, पण्डिता धम्मा. कण्हा धम्मा, सुक्का धम्मा. तपनीया धम्मा, अतपनीया धम्मा. अधिवचना धम्मा, अधिवचनपथा धम्मा. निरुत्ति धम्मा, निरुत्तिपथा धम्मा. पञ्ञत्ति धम्मा, पञ्ञत्तिपथा धम्मा. नामञ्च, रूपञ्च. अविज्जा च, भवतण्हा च. भवदिट्ठि च, विभवदिट्ठि च. सस्सतदिट्ठि च, उच्छेददिट्ठि च. अन्तवा दिट्ठि च, अनन्तवा दिट्ठि च. पुब्बन्तानुदिट्ठि च, अपरन्तानुदिट्ठि च. अहिरिकञ्च, अनोत्तप्पञ्च. हिरी च, ओत्तप्पञ्च. दोवचस्सता च, पापमित्तता च. सोवचस्सता च, कल्याणमित्तता च. आपत्तिकुसलता च, आपत्तिवुट्ठानकुसलता च. समापत्तिकुसलता च, समापत्तिवुट्ठानकुसलता च. धातुकुसलता च, मनसिकारकुसलता  च. आयतनकुसलता च, पटिच्चसमुप्पादकुसलता च. ठानकुसलता च, अट्ठानकुसलता च. अज्जवो च, मद्दवो च. खन्ति च, सोरच्चञ्च. साखल्यञ्च, पटिसन्थारो च. इन्द्रियेसु अगुत्तद्वारता च, भोजने अमत्तञ्ञुता च. इन्द्रियेसु गुत्तद्वारता च, भोजने मत्तञ्ञुता च. मुट्ठस्सच्चञ्च, असम्पजञ्ञञ्च. सति च, सम्पजञ्ञञ्च. पटिसङ्खानबलञ्च, भावनाबलञ्च. समथो च, विपस्सना च. समथनिमित्तञ्च, पग्गाहनिमित्तञ्च. पग्गाहो च, अविक्खेपो च. सीलविपत्ति च, दिट्ठिविपत्ति च. सीलसम्पदा च, दिट्ठिसम्पदा च. सीलविसुद्धि च, दिट्ठिविसुद्धि च. दिट्ठिविसुद्धि खो पन, यथादिट्ठिस्स च पधानं. संवेगो च संवेजनियेसु ठानेसु, संविग्गस्स च योनिसो पधानं. असन्तुट्ठिता च कुसलेसु धम्मेसु, अप्पटिवानिता च पधानस्मिं. विज्जा च, विमुत्ति च. खये ञाणं, अनुप्पादे ञाणन्ति.</p>
+<p><span class="unit-anchor" id="deva-p37"></span>
+सुत्तन्तिकदुकमातिका.</p>
+<p><span class="unit-anchor" id="deva-p38"></span>
+धम्मसङ्गणीमातिका निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p39"></span></p>
+<h2 id="deva-section-4">2. विभङ्गमातिका</h2>
+<p><span class="unit-anchor" id="deva-p40"></span></p>
+<h2 id="deva-section-5">खन्धविभङ्गो</h2>
+<p><span class="unit-anchor" id="deva-p41"></span>
+<strong>पञ्चक्खन्धा</strong>  – (विभ. 1) रूपक्खन्धो वेदनाक्खन्धो सञ्ञाक्खन्धो सङ्खारक्खन्धो विञ्ञाणक्खन्धोति. खन्धविभङ्गं.</p>
+<p><span class="unit-anchor" id="deva-p42"></span></p>
+<h2 id="deva-section-6">आयतनविभङ्गो</h2>
+<p><span class="unit-anchor" id="deva-p43"></span>
+<strong>द्वादसायतनानि</strong> (विभ. 154) – चक्खायतनं रूपायतनं सोतायतनं सद्दायतनं घानायतनं गन्धायतनं जिव्हायतनं रसायतनं कायायतनं फोट्ठब्बायतनं मनायतनं धम्मायतनन्ति. आयतनविभङ्गं.</p>
+<p><span class="unit-anchor" id="deva-p44"></span></p>
+<h2 id="deva-section-7">धातुविभङ्गो</h2>
+<p><span class="unit-anchor" id="deva-p45"></span>
+<strong>अट्ठारस</strong>  <strong>धातुयो</strong> (विभ. 183) – चक्खुधातु रूपधातु चक्खुविञ्ञाणधातु, सोतधातु सद्दधातु सोतविञ्ञाणधातु, घानधातु गन्धधातु घानविञ्ञाणधातु, जिव्हाधातु रसधातु जिव्हाविञ्ञाणधातु, कायधातु फोट्ठब्बधातु कायविञ्ञाणधातु, मनोधातु धम्मधातु मनोविञ्ञाणधातूति. धातुविभङ्गं.</p>
+<p><span class="unit-anchor" id="deva-p46"></span></p>
+<h2 id="deva-section-8">सच्चविभङ्गो</h2>
+<p><span class="unit-anchor" id="deva-p47"></span>
+<strong>चत्तारि अरियसच्चानि</strong> (विभ. 189) – दुक्खं अरियसच्चं, दुक्खसमुदयं अरियसच्चं, दुक्खनिरोधं अरियसच्चं, दुक्खनिरोधगामिनी पटिपदा अरियसच्चन्ति. सच्चविभङ्गं.</p>
+<p><span class="unit-anchor" id="deva-p48"></span></p>
+<h2 id="deva-section-9">इन्द्रियविभङ्गो</h2>
+<p><span class="unit-anchor" id="deva-p49"></span>
+<strong>बावीसतिन्द्रियानि</strong> (विभ. 219) – चक्खुन्द्रियं सोतिन्द्रियं घानिन्द्रियं जिव्हिन्द्रियं कायिन्द्रियं मनिन्द्रियं इत्थिन्द्रियं पुरिसिन्द्रियं जीवितिन्द्रियं सुखिन्द्रियं  दुक्खिन्द्रियं सोमनस्सिन्द्रियं दोमनस्सिन्द्रियं उपेक्खिन्द्रियं सद्धिन्द्रियं वीरियिन्द्रियं सतिन्द्रियं समाधिन्द्रियं पञ्ञिन्द्रियं अनञ्ञातञ्ञस्सामीतिन्द्रियं अञ्ञिन्द्रियं अञ्ञाताविन्द्रियन्ति. इन्द्रियविभङ्गं.</p>
+<p><span class="unit-anchor" id="deva-p50"></span></p>
+<h2 id="deva-section-10">पटिच्चसमुप्पादविभङ्गो</h2>
+<p><span class="unit-anchor" id="deva-p51"></span>
+अविज्जापच्चया सङ्खारा (विभ. 225), सङ्खारपच्चया विञ्ञाणं, विञ्ञाणपच्चया नामरूपं, नामरूपपच्चया सळायतनं, सळायतनपच्चया फस्सो, फस्सपच्चया वेदना, वेदनापच्चया तण्हा, तण्हापच्चया उपादानं, उपादानपच्चया भवो, भवपच्चया जाति, जातिपच्चया जरामरणं सोकपरिदेवदुक्खदोमनस्सुपायासा सम्भवन्ति, एवमेतस्स केवलस्स दुक्खक्खन्धस्स समुदयो होति. पटिच्चसमुप्पादविभङ्गं.</p>
+<p><span class="unit-anchor" id="deva-p52"></span></p>
+<h2 id="deva-section-11">सतिपट्ठानविभङ्गो</h2>
+<p><span class="unit-anchor" id="deva-p53"></span>
+<strong>चत्तारो</strong>  <strong>सतिपट्ठाना</strong> (विभ. 355) – इध भिक्खु अज्झत्तं काये कायानुपस्सी विहरति, बहिद्धा काये कायानुपस्सी विहरति, अज्झत्तबहिद्धा काये कायानुपस्सी विहरति आतापी सम्पजानो सतिमा विनेय्य लोके अभिज्झादोमनस्सं.</p>
+<p><span class="unit-anchor" id="deva-p54"></span>
+अज्झत्तं वेदनासु वेदनानुपस्सी विहरति, बहिद्धा वेदनासु वेदनानुपस्सी विहरति, अज्झत्तबहिद्धा वेदनासु वेदनानुपस्सी विहरति आतापी सम्पजानो सतिमा विनेय्य लोके अभिज्झादोमनस्सं.</p>
+<p><span class="unit-anchor" id="deva-p55"></span>
+अज्झत्तं चित्ते चित्तानुपस्सी विहरति, बहिद्धा चित्ते चित्तानुपस्सी विहरति, अज्झत्तबहिद्धा चित्ते चित्तानुपस्सी विहरति आतापी सम्पजानो सतिमा विनेय्य लोके अभिज्झादोमनस्सं.</p>
+<p><span class="unit-anchor" id="deva-p56"></span>
+अज्झत्तं  धम्मेसु धम्मानुपस्सी विहरति, बहिद्धा धम्मेसु धम्मानुपस्सी विहरति, अज्झत्तबहिद्धा धम्मेसु धम्मानुपस्सी विहरति आतापी सम्पजानो सतिमा विनेय्य लोके अभिज्झादोमनस्सं. सतिपट्ठानविभङ्गं.</p>
+<p><span class="unit-anchor" id="deva-p57"></span></p>
+<h2 id="deva-section-12">सम्मप्पधानविभङ्गो</h2>
+<p><span class="unit-anchor" id="deva-p58"></span>
+<strong> चत्तारो सम्मप्पधाना</strong> (विभ. 390) – इध भिक्खु अनुप्पन्नानं पापकानं अकुसलानं धम्मानं अनुप्पादाय छन्दं जनेति वायमति वीरियं आरभति चित्तं पग्गण्हाति पदहति.</p>
+<p><span class="unit-anchor" id="deva-p59"></span>
+उप्पन्नानं पापकानं अकुसलानं धम्मानं पहानाय छन्दं जनेति वायमति वीरियं आरभति चित्तं पग्गण्हाति पदहति.</p>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<h3 id="section-2">क्लेश-गुच्छक</h3>
+<p>धर्म क्लेश हैं या क्लेश नहीं हैं; संक्लेशिक या असंक्लेशिक; संक्लिष्ट या असंक्लिष्ट; क्लेश-संयुक्त या क्लेश-वियुक्त। कुछ धर्म एक साथ क्लेश और संक्लेशिक हैं, कुछ संक्लेशिक हैं पर क्लेश नहीं। कुछ क्लेश और संक्लिष्ट दोनों हैं, कुछ संक्लिष्ट हैं पर क्लेश नहीं। कुछ क्लेश और क्लेश-संयुक्त दोनों हैं, कुछ क्लेश-संयुक्त हैं पर क्लेश नहीं। क्लेश-वियुक्त धर्म संक्लेशिक भी हो सकते हैं और असंक्लेशिक भी।</p>
+<h3 id="section-3">पृष्ठ-दुक</h3>
+<p>धर्म दर्शन से प्रहातव्य या दर्शन से अप्रहातव्य; भावना से प्रहातव्य या भावना से अप्रहातव्य; दर्शन-प्रहातव्य हेतु वाले या ऐसे हेतु से रहित; भावना-प्रहातव्य हेतु वाले या ऐसे हेतु से रहित हैं। वे सवितर्क या अवितर्क, सविचार या अविचार, प्रीति-सहित या प्रीति-रहित, प्रीति-सहगत या उससे असहगत, सुख-सहगत या उससे असहगत, उपेक्षा-सहगत या उससे असहगत हैं। वे कामावचर या अ-कामावचर, रूपावचर या अ-रूपावचर, अरूपावचर या अ- अरूपावचर, पर्यापन्न या अपर्यापन्न, निय्यानिक या अनिय्यानिक, नियत या अनियत, सउत्तर या अनुत्तर, शरण-सहित या शरण-रहित हैं।</p>
+<p>इस प्रकार अभिधम्म की दुक-मातिका पूर्ण हुई।</p>
+<h3 id="section-4">सुत्तन्तिक दुक-मातिका</h3>
+<p>कुछ धर्म विद्या के पक्ष में हैं, कुछ अविद्या के पक्ष में; कुछ विद्या जैसे और कुछ वज्र जैसे हैं। कुछ बालक-सदृश और कुछ पण्डित-सदृश; कुछ कृष्ण और कुछ शुक्ल; कुछ तापनीय और कुछ अतापनीय हैं। अधिवचन और अधिवचन-पथ, निरुक्ति और निरुक्ति-पथ, प्रज्ञप्ति और प्रज्ञप्ति-पथ—ये भी युग्म हैं। नाम और रूप; अविद्या और भवतृष्णा; भव-दृष्टि और विभव-दृष्टि; शाश्वत-दृष्टि और उच्छेद-दृष्टि; अन्तवान् और अनन्तवान् दृष्टि; पूर्वान्त और अपरान्त के अनुसरण वाली दृष्टियाँ—ये सभी युग्म हैं।</p>
+<p>अह्रीकता और अनोत्ताप, ह्री और ओत्ताप; दुर्वचनता और पापमित्रता; सौवचनता और कल्याणमित्रता; आपत्ति में कुशलता और आपत्ति से निकलने में कुशलता; समापत्ति में कुशलता और समापत्ति से निकलने में कुशलता; धातुओं में कुशलता और मनसिकार में कुशलता; आयतनों में कुशलता और प्रतीत्यसमुत्पाद में कुशलता; उचित स्थान में कुशलता और अनुचित स्थान में अकुशलता—ये भी युग्म हैं।</p>
+<p>ऋजुता और मृदुता; क्षान्ति और सौरा; मधुर वाणी और सत्कार; इन्द्रियों के द्वारों की असंरक्षा और भोजन में अमात्रज्ञता; इन्द्रिय-संरक्षा और भोजन में मात्रा-ज्ञान; विस्मृति और असम्प्रज्ञान; स्मृति और सम्प्रज्ञान; प्रत्यवेक्षण-बल और भावना-बल; शमथ और विपश्यना; शमथ-निमित्त और प्रग्रह-निमित्त; प्रग्रह और अविक्षेप—ये युग्म हैं।</p>
+<p>शील-विपत्ति और दृष्टि-विपत्ति; शील-सम्पदा और दृष्टि-सम्पदा; शील-विशुद्धि और दृष्टि-विशुद्धि—ये भी युग्म हैं। दृष्टि-विशुद्धि के बाद यथादृष्टि प्रधानता आती है। संवेग और संवेग उत्पन्न करने वाले स्थान; संवेगवान के लिए योनिशः प्रधानता; कुशल धर्मों में असन्तोष और प्रधान प्रयत्न से पीछे न हटना—ये साधना के युग्म हैं। विद्या और विमुक्ति; क्षय का ज्ञान और अनुत्पाद का ज्ञान—इस मातिका में अन्तिम युग्म हैं।</p>
+<p>इस प्रकार सुत्तन्तिक दुक-मातिका और धम्मसंगणी-मातिका पूर्ण हुई।</p>
+<h2 id="section-5">2. विभंग-मातिका</h2>
+<h3 id="section-6">खन्ध-विभंग</h3>
+<p>पाँच खन्ध हैं—रूपखन्ध, वेदनाखन्ध, संज्ञाखन्ध, संस्कारखन्ध और विज्ञानखन्ध।</p>
+<h3 id="section-7">आयतन-विभंग</h3>
+<p>बारह आयतन हैं—चक्षु, रूप, श्रोत्र, शब्द, घ्राण, गन्ध, जिह्वा, रस, काय, स्पर्श, मन और धर्म-आयतन।</p>
+<h3 id="section-8">धातु-विभंग</h3>
+<p>अठारह धातुएँ हैं—चक्षुधातु, रूपधातु, चक्षुर्विज्ञानधातु; श्रोत्रधातु, शब्दधातु, श्रोत्रविज्ञानधातु; घ्राणधातु, गन्धधातु, घ्राणविज्ञानधातु; जिह्वाधातु, रसधातु, जिह्वाविज्ञानधातु; कायधातु, स्पर्शधातु, कायविज्ञानधातु; मनोधातु, धर्मधातु और मनोविज्ञानधातु।</p>
+<h3 id="section-9">सत्य-विभंग</h3>
+<p>चार आर्यसत्य हैं—दुःख आर्यसत्य, दुःखसमुदय आर्यसत्य, दुःखनिरोध आर्यसत्य और दुःखनिरोधगामिनी प्रतिपदा आर्यसत्य।</p>
+<h3 id="section-10">इन्द्रिय-विभंग</h3>
+<p>बाईस इन्द्रियाँ हैं—चक्षु, श्रोत्र, घ्राण, जिह्वा, काय, मन, स्त्री, पुरुष, जीवन, सुख, दुःख, सौमनस्य, दौर्मनस्य, उपेक्षा, श्रद्धा, वीर्य, स्मृति, समाधि, प्रज्ञा, अनञ्ञातञ्ञस्सामीति, अञ्ञ और अञ्ञातावि इन्द्रिय।</p>
+<h3 id="section-11">प्रतीत्यसमुत्पाद-विभंग</h3>
+<p>अविद्या के प्रत्यय से संस्कार, संस्कार के प्रत्यय से विज्ञान, विज्ञान के प्रत्यय से नामरूप, नामरूप के प्रत्यय से षडायतन, षडायतन के प्रत्यय से स्पर्श, स्पर्श से वेदना, वेदना से तृष्णा, तृष्णा से उपादान, उपादान से भव, भव से जाति, और जाति के प्रत्यय से जरा-मरण, शोक, परिदेव, दुःख, दौर्मनस्य और उपायास उत्पन्न होते हैं। इस प्रकार इस पूरे दुःख-समूह का उदय होता है।</p>
+<h3 id="section-12">स्मृत्युपस्थान-विभंग</h3>
+<p>चार स्मृत्युपस्थान हैं। भिक्षु शरीर में शरीर का, भीतर, बाहर तथा भीतर-बाहर—अनित्यत्व आदि को देखते हुए—आतापी, सम्प्रज्ञानी और स्मृतिमान रहता है तथा लोक की अभिध्या और दौर्मनस्य को दूर करता है। यही अभ्यास वेदनाओं में वेदना, चित्त में चित्त और धर्मों में धर्म के संबंध में भी भीतर, बाहर तथा भीतर-बाहर किया जाता है।</p>
+<h3 id="section-13">सम्यक्प्रधान-विभंग</h3>
+<p>चार सम्यक्-प्रधान हैं। भिक्षु अनुत्पन्न पापक-अकुशल धर्मों को उत्पन्न न होने देने के लिए इच्छा करता, प्रयत्न करता, वीर्य आरम्भ करता, चित्त को उठाता और परिश्रम करता है। उत्पन्न पापक-अकुशल धर्मों को छोड़ने के लिए भी वही इच्छा, प्रयत्न, वीर्य, चित्त-प्रग्रह और प्रधान प्रयास करता है।</p>
+<h2 id="section-14">संक्षिप्त भावार्थ</h2>
+<p>यह अंश क्लेशों और साधना-योग्य धर्मों के तकनीकी युग्मों को पूरा करता है, फिर विभंग-मातिका में पाँच खन्ध, बारह आयतन, अठारह धातु, चार आर्यसत्य, बाईस इन्द्रिय, प्रतीत्यसमुत्पाद, चार स्मृत्युपस्थान और सम्यक्-प्रधानों का संक्षिप्त मानचित्र देता है।</p>
+<h2 id="section-15">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>क्लेश-संयुक्त / संक्लेशिक</strong> — क्लेश से संयुक्त होना और क्लेश उत्पन्न करने की प्रवृत्ति।</li>
+<li><strong>पृष्ठ-दुक</strong> — मातिका के बाद रखे गए पूरक दुक-युग्म।</li>
+<li><strong>स्मृत्युपस्थान</strong> — शरीर, वेदना, चित्त और धर्मों का सतत् निरीक्षण।</li>
+<li><strong>सम्यक्-प्रधान</strong> — अकुशल को रोकने-छोड़ने और कुशल को बढ़ाने के चार प्रयत्न।</li>
+</ul>
+<h2 id="section-16">दार्शनिक टिप्पणी</h2>
+<p>यहाँ सूचीबद्ध युग्मों को सामान्य पर्याय न समझें। उदाहरणतः “प्रहातव्य”, “हेतु वाला”, “सहगत” और “सहित” अलग विश्लेषण-अक्ष हैं; मातिका आगे आने वाले विस्तृत विभंगों के लिए इन सूक्ष्म भेदों को सुरक्षित रखती है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammamatikapali</code>, <code>[30,60)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammamatikapali#p30<br />
+स्रोत-पैकेट SHA-256: <code>4aeb77112c5a3b5de87f31aab08769a0508a3ecfe0462abea158310073cbc225</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="001-dhammasangani-matika-aarambha.html"><small>← पिछला पाठ</small><span>अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका</span></a><a class="next" rel="next" href="003-iddhipada-jnana-vibhangadi.html"><small>अगला पाठ →</small><span>इद्धिपाद से ज्ञान-विभंग तक</span></a><a class="up" href="index.html">अभिधम्ममातिकापाळि की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>

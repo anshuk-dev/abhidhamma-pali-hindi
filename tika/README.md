@@ -11,8 +11,8 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
-| 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 82 |
-| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
+| 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 86 |
+| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 15 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
 
@@ -1416,7 +1416,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāra-purāṇaṭīkā
 
-अगला स्रोत p2460; शेष अनुवाद जारी।
+पूरा उपलब्ध पाठ अनूदित।
 
 1. [चित्त-निर्देश और कामावचर-कुशल चित्त](hindi/tika-abhidhammavatara-puranatika/001-citta-kusala-kamavacara.md) — p0–p29।
 2. [कुशल, अकुशल और रूपावचर-विपाक](hindi/tika-abhidhammavatara-puranatika/002-kusala-akusala-vipaka-rupavacara.md) — p30–p59।
@@ -1500,3 +1500,27 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 80. [कङ्खावितरणविशुद्धि: नाम-रूप के कारणों का विवेचन](hindi/tika-abhidhammavatara-puranatika/080-kankha-vitarana-vishuddhi.md) — p2370–p2399।
 81. [उदय-वयज्ञान और मार्ग-अमार्ग ज्ञानदर्शनविशुद्धि](hindi/tika-abhidhammavatara-puranatika/081-udayabbaya-maggaamaggajnana.md) — p2400–p2429।
 82. [प्रतिपदा-ज्ञानदर्शनविशुद्धि और मार्ग की ओर प्रस्थान](hindi/tika-abhidhammavatara-puranatika/082-patipada-jnana-darshana-vishuddhi.md) — p2430–p2459।
+83. [ज्ञानदर्शनविशुद्धि और क्लेश-प्रहाण](hindi/tika-abhidhammavatara-puranatika/083-jnana-darshana-kilesa-pahana.md) — p2460–p2489।
+84. [सत्याभिसमय और प्रत्यय-निर्देश](hindi/tika-abhidhammavatara-puranatika/084-sacca-abhisamaya-paccaya-nirdesha.md) — p2490–p2519।
+85. [प्रत्यय-निर्देश की पूर्णता और निगमन](hindi/tika-abhidhammavatara-puranatika/085-paccaya-nirdesha-samapti.md) — p2520–p2549।
+86. [निगमन-गाथा और ग्रंथ-समाप्ति](hindi/tika-abhidhammavatara-puranatika/086-nigamana-gatha-samapti.md) — p2550–p2573।
+
+### Abhidhammamātikāpāḷi
+
+अगला स्रोत p450; शेष अनुवाद जारी।
+
+1. [अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका](hindi/tika-abhidhammamatikapali/001-dhammasangani-matika-aarambha.md) — p0–p29।
+2. [क्लेश-गुच्छक से विभंग-मातिका तक](hindi/tika-abhidhammamatikapali/002-kilesa-vibhangadi-matika.md) — p30–p59।
+3. [इद्धिपाद से ज्ञान-विभंग तक](hindi/tika-abhidhammamatikapali/003-iddhipada-jnana-vibhangadi.md) — p60–p89।
+4. [ज्ञान-विभंग की पूर्णता और क्षुद्रक-वस्तु](hindi/tika-abhidhammamatikapali/004-jnana-vibhang-samapti-khuddaka.md) — p90–p119।
+5. [क्षुद्रक-वस्तु, धम्महदय और धातुकथा-मातिका](hindi/tika-abhidhammamatikapali/005-khuddaka-dhammahadaya-dhatukatha.md) — p120–p149।
+6. [धातुकथा-मातिका की पूर्णता और पुग्गलकथा का आरम्भ](hindi/tika-abhidhammamatikapali/006-dhatukatha-puggalakatha-aarambha.md) — p150–p179।
+7. [पुग्गलकथा — निग्रह और पच्चनीक के अगले प्रकरण](hindi/tika-abhidhammamatikapali/007-puggalakatha-niggaha-prakarana.md) — p180–p209।
+8. [काल और अवयव-आधारित निग्रह; यमक-मातिका का आरम्भ](hindi/tika-abhidhammamatikapali/008-kal-avayava-niggaha-yamaka-aarambha.md) — p210–p239।
+9. [यमक-मातिका — कुशल, अकुशल और अव्याकृत पद-नय](hindi/tika-abhidhammamatikapali/009-yamaka-kusala-akusala-avyakata.md) — p240–p269।
+10. [यमक-मातिका — अव्याकृत, नाम और खन्ध-यमक](hindi/tika-abhidhammamatikapali/010-yamaka-avyakata-nama-khandha.md) — p270–p299।
+11. [खन्ध-यमक — पदशोधन और मूलचक्र](hindi/tika-abhidhammamatikapali/011-khandha-yamaka-padasodhana.md) — p300–p329।
+12. [खन्ध-यमक — पच्चनीक और शुद्धखन्ध-वार](hindi/tika-abhidhammamatikapali/012-khandha-yamaka-paccanika-shuddha.md) — p330–p359।
+13. [खन्ध-यमक — शुद्धखन्ध-मूलचक्र](hindi/tika-abhidhammamatikapali/013-khandha-yamaka-shuddha-mulacakra.md) — p360–p389।
+14. [खन्ध-यमक की पूर्णता और आयतन-यमक का आरम्भ](hindi/tika-abhidhammamatikapali/014-khandha-yamaka-samapti-ayatana.md) — p390–p419।
+15. [आयतन-यमक — पच्चनीक और पदशोधन-मूलचक्र का आरम्भ](hindi/tika-abhidhammamatikapali/015-ayatana-yamaka-paccanika-padasodhana.md) — p420–p449।
