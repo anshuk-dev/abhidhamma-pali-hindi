@@ -1,6 +1,6 @@
-# Current checkpoint — 18 December 2026 (Abhidhammāvatāra-purāṇaṭīkā batch 049 complete)
-- `tika-abhidhammavatara-puranatika` batches `[0,1470)` are complete; batch `[1440,1470)` is in `049-bhumi-puggala-citta-utpatti.md`. Catalog: 1408 Hindi files / 20705 source positions. Next `[1470,1500)`. Abhidhammatthasaṅgaho remains complete. Build passed. Split readers default to independent left/right scrolling; the रूप-रंग checkbox can switch back to continuous page scrolling.
-- Published to private GitHub `3b417399d`; Cloudflare Worker deployment `67811eae-1cb8-4937-b76f-f3d55bf41e16` is live at `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
+# Current checkpoint — 18 December 2026 (Abhidhammāvatāra-purāṇaṭīkā batch 050 complete)
+- `tika-abhidhammavatara-puranatika` batches `[0,1500)` are complete; batch `[1470,1500)` is in `050-bhumi-puggala-samapti-arammanarambha.md`. Catalog: 1409 Hindi files / 20735 source positions. Next `[1500,1530)`. Abhidhammatthasaṅgaho remains complete. Build passed. Split readers default to independent left/right scrolling; the रूप-रंग checkbox can switch back to continuous page scrolling.
+- Published to private GitHub after this batch; Cloudflare Worker deployment will be recorded after deployment. Live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
 - Latest batch `[420,450)` is published in Cloudflare deployment `9a44186e-7231-4f9c-bea6-b307f61e4ff5`.
 - Latest batch `[480,510)` is published in Cloudflare deployment `18fcc2f8-2d5e-4514-a062-b40255701d95`.
 - Latest batch `[540,570)` is published in Cloudflare deployment `82275440-bf1a-4c2e-9c50-66f9221894b5`.
