@@ -12,7 +12,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 86 |
-| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 70 |
+| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 71 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
 
@@ -1507,7 +1507,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammamātikāpāḷi
 
-अगला स्रोत p2100; शेष अनुवाद जारी।
+अगला स्रोत p2130; शेष अनुवाद जारी।
 
 1. [अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका](hindi/tika-abhidhammamatikapali/001-dhammasangani-matika-aarambha.md) — p0–p29।
 2. [क्लेश-गुच्छक से विभंग-मातिका तक](hindi/tika-abhidhammamatikapali/002-kilesa-vibhangadi-matika.md) — p30–p59।
@@ -1579,3 +1579,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 68. [झान-विभंग: सम्पजञ्ञ, एकाग्रता और अरूप-समापत्तियाँ](hindi/tika-abhidhammamatikapali/068-jhana-vibhanga-arupa-sila-sampajañña.md) — p2010–p2039।
 69. [अप्पमञ्ञा, शिक्षापद, पटिसम्भिदा और ज्ञान-विभंग](hindi/tika-abhidhammamatikapali/069-appamanna-sikkhapada-patisambhida-jnana.md) — p2040–p2069।
 70. [ज्ञान-विभंग: विज्ञान, प्रज्ञा और ज्ञान-वस्तुओं के वर्ग](hindi/tika-abhidhammamatikapali/070-jnanavatthu-panna-vibhanga.md) — p2070–p2099।
+71. [ज्ञान-विभंग: तथागत-बल और शासन के अन्तर्धान की प्रक्रिया](hindi/tika-abhidhammamatikapali/071-jnanavatthu-tathagata-bala-sasana-antaradhana.md) — p2100–p2129।
