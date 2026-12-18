@@ -12,7 +12,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 86 |
-| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 67 |
+| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 68 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
 
@@ -1507,7 +1507,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammamātikāpāḷi
 
-अगला स्रोत p2010; शेष अनुवाद जारी।
+अगला स्रोत p2040; शेष अनुवाद जारी।
 
 1. [अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका](hindi/tika-abhidhammamatikapali/001-dhammasangani-matika-aarambha.md) — p0–p29।
 2. [क्लेश-गुच्छक से विभंग-मातिका तक](hindi/tika-abhidhammamatikapali/002-kilesa-vibhangadi-matika.md) — p30–p59।
@@ -1576,3 +1576,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 65. [पच्चयाकार-विभंग और सतिपट्ठान-विभंग की अट्ठकथा-टीका](hindi/tika-abhidhammamatikapali/065-paccayakara-satipatthana-vibhanga.md) — p1920–p1949।
 66. [सतिपट्ठान, सम्मप्पधान, इद्धिपाद और बोज्झंग-विभंग](hindi/tika-abhidhammamatikapali/066-satipatthana-sammappadhana-iddhipada-bojjhanga.md) — p1950–p1979।
 67. [बोज्झंग, मार्ग-अंग और झान-विभंग की भूमिका](hindi/tika-abhidhammamatikapali/067-bojjhanga-magga-jhana-acara-gocara.md) — p1980–p2009।
+68. [झान-विभंग: सम्पजञ्ञ, एकाग्रता और अरूप-समापत्तियाँ](hindi/tika-abhidhammamatikapali/068-jhana-vibhanga-arupa-sila-sampajañña.md) — p2010–p2039।
