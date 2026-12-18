@@ -1,5 +1,5 @@
-# Current checkpoint — 18 December 2026 (Abhidhammāvatāra-purāṇaṭīkā batch 066 complete)
-- `tika-abhidhammavatara-puranatika` batches `[0,1980)` are complete; batch `[1950,1980)` is in `066-rupavibhaga-bhava-rupa-utpatti-krama.md`. Overall Tika catalog: 1425 Hindi files / 21215 translated source positions. Next `[1980,2010)`. Build passed. Split readers default to independent left/right scrolling; रूप-रंग settings can switch to continuous page scrolling.
+# Current checkpoint — 18 December 2026 (Abhidhammāvatāra-purāṇaṭīkā batch 067 complete)
+- `tika-abhidhammavatara-puranatika` batches `[0,2010)` are complete; batch `[1980,2010)` is in `067-nibbana-nirdesha.md`. Catalog: 1426 Hindi files / 21245 source positions. Next `[2010,2040)`. Build passed. Split readers default to independent left/right scrolling; रूप-रंग settings can switch to continuous page scrolling.
 - GitHub commit: `94332fb3d`; Cloudflare deployment: `e4fea86e-0569-4817-a5db-e48da2d4f1cc`; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
 - Latest batch `[420,450)` is published in Cloudflare deployment `9a44186e-7231-4f9c-bea6-b307f61e4ff5`.
 - Latest batch `[480,510)` is published in Cloudflare deployment `18fcc2f8-2d5e-4514-a062-b40255701d95`.
