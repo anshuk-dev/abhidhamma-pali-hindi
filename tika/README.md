@@ -12,7 +12,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 86 |
-| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 17 |
+| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 18 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
 
@@ -1507,7 +1507,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammamātikāpāḷi
 
-अगला स्रोत p510; शेष अनुवाद जारी।
+अगला स्रोत p540; शेष अनुवाद जारी।
 
 1. [अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका](hindi/tika-abhidhammamatikapali/001-dhammasangani-matika-aarambha.md) — p0–p29।
 2. [क्लेश-गुच्छक से विभंग-मातिका तक](hindi/tika-abhidhammamatikapali/002-kilesa-vibhangadi-matika.md) — p30–p59।
@@ -1526,3 +1526,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 15. [आयतन-यमक — पच्चनीक और पदशोधन-मूलचक्र का आरम्भ](hindi/tika-abhidhammamatikapali/015-ayatana-yamaka-paccanika-padasodhana.md) — p420–p449।
 16. [आयतन-यमक — पदशोधन-मूलचक्र की पूर्णता और शुद्ध-आयतन-वार](hindi/tika-abhidhammamatikapali/016-ayatana-mulacakra-suddhayatana.md) — p450–p479।
 17. [शुद्ध-आयतन-वार — पच्चनीक और शुद्ध-आयतन-मूलचक्र](hindi/tika-abhidhammamatikapali/017-suddhayatana-mulacakra.md) — p480–p509।
+18. [धातु-यमक — आरम्भ, पदशोधन और मूलचक्र](hindi/tika-abhidhammamatikapali/018-dhatu-yamaka-aarambha.md) — p510–p539।
