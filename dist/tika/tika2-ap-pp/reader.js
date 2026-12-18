@@ -56,6 +56,24 @@
     const empty = document.getElementById('shelf-empty');
     if (empty) empty.hidden = matches !== 0;
   });
+  // Tipitaka-style page tree: derive Book → Chapter → Section headings from
+  // the rendered translation, so the left outline follows every reader.
+  const outline = document.getElementById('page-outline-list');
+  const outlineSource = document.querySelector('.parallel-translation .reading') || document.querySelector('.parallel-source .reading');
+  if (outline && outlineSource) {
+    const headings = [...outlineSource.querySelectorAll('h1,h2,h3,h4,h5,h6')];
+    headings.forEach((heading, index) => {
+      if (!heading.id) heading.id = `outline-${index + 1}`;
+      const li = document.createElement('li');
+      li.className = `outline-level-${heading.tagName.slice(1)}`;
+      const link = document.createElement('a');
+      link.href = `#${heading.id}`;
+      link.textContent = heading.textContent.trim();
+      link.addEventListener('click', event => { event.preventDefault(); heading.scrollIntoView({block:'start', behavior:smooth()}); history.replaceState(null, '', `#${heading.id}`); });
+      li.append(link); outline.append(li);
+    });
+    if (!headings.length) outline.closest('.page-outline')?.setAttribute('hidden', '');
+  } else outline?.closest('.page-outline')?.setAttribute('hidden', '');
 
   const widthChoice = document.getElementById('width-choice');
   const customWidth = document.getElementById('custom-width');

@@ -126,8 +126,9 @@ def page(*, book, book_title, title, body, kind='reading', heading=None, kicker=
 <a href="/books/06-yamaka/index.html" data-shelf-item="यमक">6. यमक</a>
 <a href="/books/07-patthana/index.html" data-shelf-item="पट्ठान">7. पट्ठान</a></details>
 <a href="/atthakatha/index.html" data-shelf-item="अट्ठकथा">अट्ठकथा</a>
-<a href="/tika/index.html" data-shelf-item="टीका">टीका</a>
-</nav><p id="shelf-empty" hidden>इस नाम का ग्रंथ नहीं मिला।</p></details>'''
+<a href="/tika/index.html" data-shelf-item="टीका">टीका</a></nav>
+<nav class="page-outline" aria-label="इस पाठ की hierarchy"><div class="outline-title">इस पाठ की hierarchy</div><ol id="page-outline-list"></ol></nav>
+<p id="shelf-empty" hidden>इस नाम का ग्रंथ नहीं मिला।</p></details>'''
     return f'''<!doctype html>
 <html lang="hi" data-book="{book}" data-page="{kind}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">

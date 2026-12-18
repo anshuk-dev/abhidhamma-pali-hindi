@@ -614,6 +614,15 @@ html[data-page=home] .quick-view-label, html[data-page=index] .quick-view-label,
 .shelf-nav details > summary { padding: .3rem .65rem; font-size: .94rem; font-weight: 650; }
 .shelf-nav details a { margin-left: .65rem; }
 #shelf-empty { margin: .7rem; color: var(--muted); font-size: .85rem; }
+.page-outline { margin-top: 1.4rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.outline-title { margin: 0 .65rem .5rem; color: var(--accent); font-size: .83rem; font-weight: 700; }
+.page-outline ol { display: grid; gap: .12rem; margin: 0; padding: 0; list-style: none; }
+.page-outline li a { display: block; padding: .28rem .55rem; color: var(--ink); border-radius: 6px; font-size: .82rem; line-height: 1.45; text-decoration: none; }
+.page-outline li a:hover { background: var(--accent-soft); color: var(--accent); }
+.page-outline .outline-level-1 { margin-left: 0; font-weight: 700; }
+.page-outline .outline-level-2 { margin-left: .55rem; font-weight: 650; }
+.page-outline .outline-level-3 { margin-left: 1.1rem; color: var(--muted); }
+.page-outline .outline-level-4,.page-outline .outline-level-5,.page-outline .outline-level-6 { margin-left: 1.65rem; color: var(--muted); }
 .site-layout > main { min-width: 0; width: 100%; padding: clamp(1.25rem, 3vw, 3.5rem) var(--gutter) 5rem; }
 html[data-reader-width=full] .site-layout > main { max-width: none; }
 html[data-reader-width=medium] .site-layout > main { max-width: min(100%, 85rem); }
