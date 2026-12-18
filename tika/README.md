@@ -12,7 +12,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 86 |
-| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 73 |
+| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 74 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
 
@@ -1507,7 +1507,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammamātikāpāḷi
 
-अगला स्रोत p2190; शेष अनुवाद जारी।
+अगला स्रोत p2220; शेष अनुवाद जारी।
 
 1. [अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका](hindi/tika-abhidhammamatikapali/001-dhammasangani-matika-aarambha.md) — p0–p29।
 2. [क्लेश-गुच्छक से विभंग-मातिका तक](hindi/tika-abhidhammamatikapali/002-kilesa-vibhangadi-matika.md) — p30–p59।
@@ -1582,3 +1582,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 71. [ज्ञान-विभंग: तथागत-बल और शासन के अन्तर्धान की प्रक्रिया](hindi/tika-abhidhammamatikapali/071-jnanavatthu-tathagata-bala-sasana-antaradhana.md) — p2100–p2129।
 72. [ज्ञान-विभंग: दस तथागत-बल और क्षुद्र-वस्तु-विभंग का आरम्भ](hindi/tika-abhidhammamatikapali/072-jnanabala-khuddakavatthu-arambha.md) — p2130–p2159।
 73. [क्षुद्र-वस्तु-विभंग: मद, किलेस और तृष्णा-विचार](hindi/tika-abhidhammamatikapali/073-kilesa-vatthu-vibhanga.md) — p2160–p2189।
+74. [तृष्णा-विचार और धम्महृदय-विभंग का आरम्भ](hindi/tika-abhidhammamatikapali/074-tanhavicarita-dhammahadaya.md) — p2190–p2219।
