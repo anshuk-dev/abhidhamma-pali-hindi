@@ -1,6 +1,6 @@
 # Current checkpoint — 18 December 2026 (Abhidhammāvatāra-purāṇaṭīkā batch 081 complete)
 - `tika-abhidhammavatara-puranatika` batches `[0,2430)` are complete; batch `[2400,2430)` is in `081-udayabbaya-maggaamaggajnana.md`. Catalog: 1440 Hindi files / 21665 source positions. Next `[2430,2460)`. Build passed. Split readers default to independent left/right scrolling; रूप-रंग settings can switch to continuous page scrolling.
-- GitHub commit: `3882c9694`; Cloudflare deployment: `02806316-adac-46a2-ac2b-d9ddbea21314`; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
+- GitHub commit: `c7b10c1c7`; Cloudflare deployment: `11a43aa4-18c0-470d-b829-30c89415bd9e`; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
 - Latest batch `[420,450)` is published in Cloudflare deployment `9a44186e-7231-4f9c-bea6-b307f61e4ff5`.
 - Latest batch `[480,510)` is published in Cloudflare deployment `18fcc2f8-2d5e-4514-a062-b40255701d95`.
 - Latest batch `[540,570)` is published in Cloudflare deployment `82275440-bf1a-4c2e-9c50-66f9221894b5`.
