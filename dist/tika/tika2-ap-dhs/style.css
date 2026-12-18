@@ -633,7 +633,7 @@ html[data-reading-view=hindi] .parallel-reader, html[data-reading-view=pali] .pa
 .parallel-source .reading h1 { font-size: 1.42em; }
 .parallel-source .reading h2 { background: transparent; }
 .parallel-source .reading p:has(> strong:first-child) { margin-left: .35rem; }
-.contents { border-left: 4px solid var(--accent); }
+.contents { border: 1px solid var(--accent); background: color-mix(in srgb, var(--accent-soft) 42%, var(--surface)); }
 .reading :is(h2,h3,h4) { scroll-margin-top: 6rem; }
 .unit-anchor, .reading :target { scroll-margin-top: 6rem; }
 .parallel-pane-head h2 { color: var(--accent); }
