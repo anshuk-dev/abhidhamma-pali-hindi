@@ -1,5 +1,5 @@
-# Current checkpoint — 18 December 2026 (Abhidhammamātikāpāḷi batch 087 local complete)
-- `tika-abhidhammavatara-puranatika` is complete through `[0,2574)`; final collection `tika-abhidhammamatikapali` is translated through `[0,2610)`; batch `[2580,2610)` is in `087-citta-dhamma-indriya-patthana-arambha.md`. Catalog: 1532 Hindi files / 24419 source positions. Next `[2610,2640)`. Build passed.
+# Current checkpoint — 18 December 2026 (Abhidhammamātikāpāḷi batch 088 local complete)
+- `tika-abhidhammavatara-puranatika` is complete through `[0,2640)`; batch `[2610,2640)` is in `088-patthana-paccaya-nissaya-upanissaya.md`. Catalog: 1533 Hindi files / 24449 source positions. Next `[2640,2670)`. Build passed.
 - Local canonical update is ready for private GitHub and Cloudflare publication. Live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
 - Latest batch `[420,450)` is published in Cloudflare deployment `9a44186e-7231-4f9c-bea6-b307f61e4ff5`.
 - Latest batch `[480,510)` is published in Cloudflare deployment `18fcc2f8-2d5e-4514-a062-b40255701d95`.
