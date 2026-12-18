@@ -11,7 +11,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 5 | Pañcapakaraṇa-anuṭīkā | [सहेजा गया](pali/05-tika2-ap-pp.md) | 1511 | 153 |
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
-| 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 70 |
+| 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 71 |
 | 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 0 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
@@ -1416,7 +1416,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammāvatāra-purāṇaṭīkā
 
-अगला स्रोत p2100; शेष अनुवाद जारी।
+अगला स्रोत p2130; शेष अनुवाद जारी।
 
 1. [चित्त-निर्देश और कामावचर-कुशल चित्त](hindi/tika-abhidhammavatara-puranatika/001-citta-kusala-kamavacara.md) — p0–p29।
 2. [कुशल, अकुशल और रूपावचर-विपाक](hindi/tika-abhidhammavatara-puranatika/002-kusala-akusala-vipaka-rupavacara.md) — p30–p59।
@@ -1488,3 +1488,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 68. [निर्वाण-निर्देश और प्रज्ञप्ति-निर्देश](hindi/tika-abhidhammavatara-puranatika/068-nibbana-pannatti-nirdesha.md) — p2010–p2039।
 69. [कारक-प्रतिवेध — कर्ता, भोक्ता और दो सत्य](hindi/tika-abhidhammavatara-puranatika/069-karaka-prativedha.md) — p2040–p2069।
 70. [रूपावचर-समाधि-भावना — शील, परिबोध और चरित्र](hindi/tika-abhidhammavatara-puranatika/070-rupavibhaga-bhavana-shila-paribodha-carita.md) — p2070–p2099।
+71. [भावना-चरित्र — 64 भेदों की गाथाएँ](hindi/tika-abhidhammavatara-puranatika/071-bhavana-carita-sattaka-gatha.md) — p2100–p2129।

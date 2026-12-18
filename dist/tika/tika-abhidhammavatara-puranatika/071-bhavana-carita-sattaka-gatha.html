@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammavatara-puranatika" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>भावना-चरित्र — 64 भेदों की गाथाएँ · भावना-चरित्र — 64 भेदों की गाथाएँ</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">भावना-चरित्र — 64 भेदों की गाथाएँ</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>भावना-चरित्र — 64 भेदों की गाथाएँ</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-071-bhavana-carita-sattaka-gatha.html">संबंधित मूल पाली</a><a href="documents/071-bhavana-carita-sattaka-gatha.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">राग-मूल के साथ</a></li><li class="toc-h3"><a href="#section-3">द्वेष-मूल के साथ</a></li><li class="toc-h3"><a href="#section-4">मोह-मूल के साथ</a></li><li class="toc-h3"><a href="#section-5">दो मूलों के मिश्रण</a></li><li class="toc-h2"><a href="#section-6">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-7">प्रमुख पारिभाषिक शब्द</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammavatara-puranatika#p2100"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p2100"></span></p>
+<blockquote>
+<p>Timūle sattakañcekaṃ, ñeyyaṃ taṃ sattasattakaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2101"></span></p>
+<blockquote>
+<p>‘‘Saddhiṃ  rāgena saddhā ca, saddhiṃ teneva buddhi ca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2102"></span></p>
+<blockquote>
+<p>Teneva takkanaṃ tena, saddhābuddhi ca tena ca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2103"></span></p>
+<blockquote>
+<p>‘‘Saddhāsaṅkappanaṃ tena, buddhisaṅkappanampi ca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2104"></span></p>
+<blockquote>
+<p>Vimissetvāna teneva, saddhābuddhivitakkanaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2105"></span></p>
+<blockquote>
+<p>‘‘Rāgamūlanaye ceva-mekaṃ sattakamuddise;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2106"></span></p>
+<blockquote>
+<p>Saddhiṃ dosena saddhā ca, saddhiṃ teneva buddhi ca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2107"></span></p>
+<blockquote>
+<p>‘‘Teneva takkanaṃ tena, saddhābuddhi ca tena ca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2108"></span></p>
+<blockquote>
+<p>Saddhāsaṅkappanaṃ tena, buddhisaṅkappanampi ca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2109"></span></p>
+<blockquote>
+<p>‘‘Vimissetvāna teneva, saddhābuddhivitakkanaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2110"></span></p>
+<blockquote>
+<p>Dosamūlanaye ceva-mekaṃ sattakamuddise.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2111"></span></p>
+<blockquote>
+<p>‘‘Saddhiṃ mohena saddhā ca, saddhiṃ teneva buddhi ca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2112"></span></p>
+<blockquote>
+<p>Teneva takkanaṃ tena, saddhābuddhi ca tena ca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2113"></span></p>
+<blockquote>
+<p>‘‘Saddhāsaṅkappanaṃ tena, buddhisaṅkappanampi ca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2114"></span></p>
+<blockquote>
+<p>Vimissetvāna teneva, saddhābuddhivitakkanaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2115"></span></p>
+<blockquote>
+<p>‘‘Mohamūlanaye ceva-mekaṃ sattakamuddise;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2116"></span></p>
+<blockquote>
+<p>Ekamūle naye cevaṃ, ñeyyaṃ taṃ sattakattayaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2117"></span></p>
+<blockquote>
+<p>‘‘Missetvā rāgadosehi, saddhā teheva buddhi ca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2118"></span></p>
+<blockquote>
+<p>Tehi saṅkappanaṃ tehi, saddhābuddhi ca tehi ca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2119"></span></p>
+<blockquote>
+<p>‘‘Saddhāsaṅkappanaṃ  tehi, buddhisaṅkappanampi ca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2120"></span></p>
+<blockquote>
+<p>Tehi dvīheva missetvā, saddhābuddhivitakkanaṃ.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2121"></span></p>
+<blockquote>
+<p>‘‘Rāgadosanaye ceva-mekaṃ sattakamuddise;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2122"></span></p>
+<blockquote>
+<p>Missetvā rāgamohehi, saddhā teheva buddhi ca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2123"></span></p>
+<blockquote>
+<p>‘‘Tehi  saṅkappanaṃ tehi, saddhābuddhi ca tehi ca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2124"></span></p>
+<blockquote>
+<p>Saddhāsaṅkappanaṃ tehi, buddhisaṅkappanampi ca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2125"></span></p>
+<blockquote>
+<p>‘‘Tehi dvīheva missetvā, saddhābuddhivitakkanaṃ;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2126"></span></p>
+<blockquote>
+<p>Rāgamohanaye ceva-mekaṃ sattakamuddise.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2127"></span></p>
+<blockquote>
+<p>‘‘Missetvā dosamohehi, saddhā teheva buddhi ca;</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2128"></span></p>
+<blockquote>
+<p>Tehi saṅkappanaṃ tehi, saddhābuddhi ca tehi ca.</p>
+</blockquote>
+<p><span class="unit-anchor" id="roman-p2129"></span></p>
+<blockquote>
+<p>‘‘Saddhāsaṅkappanaṃ tehi, buddhisaṅkappanampi ca;</p>
+</blockquote>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p2100"></span></p>
+<blockquote>
+<p>तिमूले सत्तकञ्चेकं, ञेय्यं तं सत्तसत्तकं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2101"></span></p>
+<blockquote>
+<p>‘‘सद्धिं  रागेन सद्धा च, सद्धिं तेनेव बुद्धि च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2102"></span></p>
+<blockquote>
+<p>तेनेव तक्कनं तेन, सद्धाबुद्धि च तेन च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2103"></span></p>
+<blockquote>
+<p>‘‘सद्धासङ्कप्पनं तेन, बुद्धिसङ्कप्पनम्पि च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2104"></span></p>
+<blockquote>
+<p>विमिस्सेत्वान तेनेव, सद्धाबुद्धिवितक्कनं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2105"></span></p>
+<blockquote>
+<p>‘‘रागमूलनये चेव-मेकं सत्तकमुद्दिसे;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2106"></span></p>
+<blockquote>
+<p>सद्धिं दोसेन सद्धा च, सद्धिं तेनेव बुद्धि च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2107"></span></p>
+<blockquote>
+<p>‘‘तेनेव तक्कनं तेन, सद्धाबुद्धि च तेन च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2108"></span></p>
+<blockquote>
+<p>सद्धासङ्कप्पनं तेन, बुद्धिसङ्कप्पनम्पि च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2109"></span></p>
+<blockquote>
+<p>‘‘विमिस्सेत्वान तेनेव, सद्धाबुद्धिवितक्कनं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2110"></span></p>
+<blockquote>
+<p>दोसमूलनये चेव-मेकं सत्तकमुद्दिसे.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2111"></span></p>
+<blockquote>
+<p>‘‘सद्धिं मोहेन सद्धा च, सद्धिं तेनेव बुद्धि च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2112"></span></p>
+<blockquote>
+<p>तेनेव तक्कनं तेन, सद्धाबुद्धि च तेन च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2113"></span></p>
+<blockquote>
+<p>‘‘सद्धासङ्कप्पनं तेन, बुद्धिसङ्कप्पनम्पि च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2114"></span></p>
+<blockquote>
+<p>विमिस्सेत्वान तेनेव, सद्धाबुद्धिवितक्कनं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2115"></span></p>
+<blockquote>
+<p>‘‘मोहमूलनये चेव-मेकं सत्तकमुद्दिसे;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2116"></span></p>
+<blockquote>
+<p>एकमूले नये चेवं, ञेय्यं तं सत्तकत्तयं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2117"></span></p>
+<blockquote>
+<p>‘‘मिस्सेत्वा रागदोसेहि, सद्धा तेहेव बुद्धि च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2118"></span></p>
+<blockquote>
+<p>तेहि सङ्कप्पनं तेहि, सद्धाबुद्धि च तेहि च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2119"></span></p>
+<blockquote>
+<p>‘‘सद्धासङ्कप्पनं  तेहि, बुद्धिसङ्कप्पनम्पि च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2120"></span></p>
+<blockquote>
+<p>तेहि द्वीहेव मिस्सेत्वा, सद्धाबुद्धिवितक्कनं.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2121"></span></p>
+<blockquote>
+<p>‘‘रागदोसनये चेव-मेकं सत्तकमुद्दिसे;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2122"></span></p>
+<blockquote>
+<p>मिस्सेत्वा रागमोहेहि, सद्धा तेहेव बुद्धि च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2123"></span></p>
+<blockquote>
+<p>‘‘तेहि  सङ्कप्पनं तेहि, सद्धाबुद्धि च तेहि च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2124"></span></p>
+<blockquote>
+<p>सद्धासङ्कप्पनं तेहि, बुद्धिसङ्कप्पनम्पि च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2125"></span></p>
+<blockquote>
+<p>‘‘तेहि द्वीहेव मिस्सेत्वा, सद्धाबुद्धिवितक्कनं;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2126"></span></p>
+<blockquote>
+<p>रागमोहनये चेव-मेकं सत्तकमुद्दिसे.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2127"></span></p>
+<blockquote>
+<p>‘‘मिस्सेत्वा दोसमोहेहि, सद्धा तेहेव बुद्धि च;</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2128"></span></p>
+<blockquote>
+<p>तेहि सङ्कप्पनं तेहि, सद्धाबुद्धि च तेहि च.</p>
+</blockquote>
+<p><span class="unit-anchor" id="deva-p2129"></span></p>
+<blockquote>
+<p>‘‘सद्धासङ्कप्पनं तेहि, बुद्धिसङ्कप्पनम्पि च;</p>
+</blockquote>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>राग, द्वेष और मोह—इन तीन मूलों में से प्रत्येक के साथ श्रद्धा, बुद्धि और तर्क के संयोग से सात-सात चरित्र-भेद समझने चाहिए। इन गाथाओं में उन्हीं मिश्रित चरित्रों का क्रम दिया गया है।</p>
+<h3 id="section-2">राग-मूल के साथ</h3>
+<p>राग के साथ श्रद्धा, राग के साथ बुद्धि और राग के साथ तर्क—ये तीन भेद हैं। राग के साथ श्रद्धा और बुद्धि, राग के साथ श्रद्धा और तर्क, तथा राग के साथ बुद्धि और तर्क—ये तीन संयुक्त भेद हैं। राग, श्रद्धा, बुद्धि और तर्क—चारों का संयुक्त भेद सातवाँ है। इस प्रकार राग-मूल के आधार पर एक सातक बनता है।</p>
+<h3 id="section-3">द्वेष-मूल के साथ</h3>
+<p>द्वेष के साथ श्रद्धा, द्वेष के साथ बुद्धि और द्वेष के साथ तर्क—ये तीन भेद हैं। द्वेष के साथ श्रद्धा और बुद्धि, द्वेष के साथ श्रद्धा और तर्क, तथा द्वेष के साथ बुद्धि और तर्क—ये तीन संयुक्त भेद हैं। द्वेष, श्रद्धा, बुद्धि और तर्क—चारों का संयोग सातवाँ भेद है। इस प्रकार द्वेष-मूल का भी एक सातक समझना चाहिए।</p>
+<h3 id="section-4">मोह-मूल के साथ</h3>
+<p>मोह के साथ श्रद्धा, मोह के साथ बुद्धि और मोह के साथ तर्क—ये तीन भेद हैं। मोह के साथ श्रद्धा और बुद्धि, मोह के साथ श्रद्धा और तर्क, तथा मोह के साथ बुद्धि और तर्क—ये तीन संयुक्त भेद हैं। मोह, श्रद्धा, बुद्धि और तर्क—चारों का संयोग सातवाँ भेद है। यह मोह-मूल का सातक है।</p>
+<p>इन तीनों मूलों के पृथक सातक मिलाकर एक-मूल के तीन सातक होते हैं।</p>
+<h3 id="section-5">दो मूलों के मिश्रण</h3>
+<p>अब दो मूलों के संयोग से बनने वाले चरित्र-भेद बताए जाते हैं। राग और द्वेष के साथ श्रद्धा, राग-द्वेष के साथ बुद्धि, राग-द्वेष के साथ तर्क, राग-द्वेष के साथ श्रद्धा और बुद्धि, राग-द्वेष के साथ श्रद्धा और तर्क, राग-द्वेष के साथ बुद्धि और तर्क, तथा राग-द्वेष के साथ श्रद्धा, बुद्धि और तर्क—ये सात भेद हैं। इस प्रकार राग-द्वेष-मूल का एक सातक है।</p>
+<p>राग और मोह के साथ श्रद्धा, राग-मोह के साथ बुद्धि, राग-मोह के साथ तर्क, राग-मोह के साथ श्रद्धा और बुद्धि, राग-मोह के साथ श्रद्धा और तर्क, राग-मोह के साथ बुद्धि और तर्क, तथा राग-मोह के साथ श्रद्धा, बुद्धि और तर्क—ये सात भेद राग-मोह-मूल के हैं।</p>
+<p>द्वेष और मोह के साथ श्रद्धा, द्वेष-मोह के साथ बुद्धि, द्वेष-मोह के साथ तर्क, द्वेष-मोह के साथ श्रद्धा और बुद्धि, द्वेष-मोह के साथ श्रद्धा और तर्क, द्वेष-मोह के साथ बुद्धि और तर्क, तथा द्वेष-मोह के साथ श्रद्धा, बुद्धि और तर्क—ये सात भेद द्वेष-मोह-मूल के हैं।</p>
+<p>इस प्रकार दो मूलों के तीन मिश्रित सातक होते हैं। एक-मूल के तीन सातक और दो-मूल के तीन सातक—कुल छह सातक—में प्रत्येक सात भेद हैं। इनके साथ मूल त्रिक के सात भेद और दृष्टि-सहित अन्य भेद मिलाकर 64 चरित्र-भेद पूरे होते हैं।</p>
+<h2 id="section-6">संक्षिप्त भावार्थ</h2>
+<p>यह अंश पिछले विवेचन में बताए 64 चरित्र-भेदों की गाथात्मक सूची है। राग, द्वेष और मोह को एक या दो मूलों के रूप में लेकर उनमें श्रद्धा, बुद्धि और तर्क के सात-सात संयोग बताए गए हैं। गाथाएँ संख्यात्मक वर्गीकरण को याद रखने योग्य क्रम में प्रस्तुत करती हैं।</p>
+<h2 id="section-7">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>मूल</strong> — चरित्र की प्रधान प्रवृत्ति: राग, द्वेष या मोह।</li>
+<li><strong>श्रद्धा, बुद्धि, तर्क</strong> — मूल-चरित्र के साथ मिश्रित होने वाली सकारात्मक या विवेचनात्मक प्रवृत्तियाँ।</li>
+<li><strong>सातक</strong> — सात संयोगों का एक व्यवस्थित समूह।</li>
+</ul>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammavatara-puranatika</code>, <code>[2100,2130)</code><br />
+मूल स्रोत: https://tipitaka.app/romn/tika-abhidhammavatara-puranatika#p2100<br />
+स्रोत-पैकेट SHA-256: <code>dd542463a41d1da6e8bd47ca3d49acae65adf616fa4f2f4210e0c9feb14476ff</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="070-rupavibhaga-bhavana-shila-paribodha-carita.html"><small>← पिछला पाठ</small><span>रूपावचर-समाधि-भावना — शील, परिबोध और चरित्र</span></a><a class="up" href="index.html">अभिधम्मावतार-पुराणटीका की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
