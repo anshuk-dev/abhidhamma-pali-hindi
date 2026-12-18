@@ -1,6 +1,6 @@
 # Current checkpoint — 18 December 2026 (Abhidhammāvatāra-purāṇaṭīkā batch 071 complete)
 - `tika-abhidhammavatara-puranatika` batches `[0,2130)` are complete; batch `[2100,2130)` is in `071-bhavana-carita-sattaka-gatha.md`. Catalog: 1430 Hindi files / 21365 source positions. Next `[2130,2160)`. Build passed. Split readers default to independent left/right scrolling; रूप-रंग settings can switch to continuous page scrolling.
-- GitHub commit: `001d9ec9b`; Cloudflare deployment: `7c229538-cd54-4973-9dd8-6de1d68720f9`; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
+- GitHub commit: `3d897aefe`; Cloudflare deployment: `306498d2-5975-4a95-a201-2f3e5a32f7ca`; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
 - Latest batch `[420,450)` is published in Cloudflare deployment `9a44186e-7231-4f9c-bea6-b307f61e4ff5`.
 - Latest batch `[480,510)` is published in Cloudflare deployment `18fcc2f8-2d5e-4514-a062-b40255701d95`.
 - Latest batch `[540,570)` is published in Cloudflare deployment `82275440-bf1a-4c2e-9c50-66f9221894b5`.
