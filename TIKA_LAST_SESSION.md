@@ -1,6 +1,6 @@
 # Current checkpoint — 18 December 2026 (Abhidhammāvatāra-purāṇaṭīkā batch 061 complete)
 - `tika-abhidhammavatara-puranatika` batches `[0,1830)` are complete; batch `[1800,1830)` is in `061-rupavibhaga-bhuta-lakkhana-cakkhu.md`. Catalog: 1420 Hindi files / 21065 source positions. Next `[1830,1860)`. Build passed. Split readers default to independent left/right scrolling; रूप-रंग settings can switch to continuous page scrolling.
-- Publication for this batch will be recorded after GitHub push and Cloudflare deployment. Live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
+- GitHub commit: `7ef9a254f`; Cloudflare deployment: `8a47ef92-7758-4ca8-9894-3314e6a633bc`; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
 - Latest batch `[420,450)` is published in Cloudflare deployment `9a44186e-7231-4f9c-bea6-b307f61e4ff5`.
 - Latest batch `[480,510)` is published in Cloudflare deployment `18fcc2f8-2d5e-4514-a062-b40255701d95`.
 - Latest batch `[540,570)` is published in Cloudflare deployment `82275440-bf1a-4c2e-9c50-66f9221894b5`.
