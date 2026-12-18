@@ -12,7 +12,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 86 |
-| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 83 |
+| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 84 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
 
@@ -1507,7 +1507,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammamātikāpāḷi
 
-अगला स्रोत p2490; शेष अनुवाद जारी।
+अगला स्रोत p2520; शेष अनुवाद जारी।
 
 1. [अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका](hindi/tika-abhidhammamatikapali/001-dhammasangani-matika-aarambha.md) — p0–p29।
 2. [क्लेश-गुच्छक से विभंग-मातिका तक](hindi/tika-abhidhammamatikapali/002-kilesa-vibhangadi-matika.md) — p30–p59।
@@ -1592,3 +1592,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 81. [कथावत्थु: आठमुखी वाद-पद्धति और पुग्गलवाद का निषेध](hindi/tika-abhidhammamatikapali/081-kathavatthu-atthamukha-puggalavada.md) — p2400–p2429।
 82. [कथावत्थु: सत्य-दृष्टि और विवादित मतों की सूची](hindi/tika-abhidhammamatikapali/082-kathavatthu-dvitiya-shataka-katha-suchi.md) — p2430–p2459।
 83. [यमक-मातिका और खन्ध-यमक का आरम्भ](hindi/tika-abhidhammamatikapali/083-yamaka-matika-khandhayamaka-arambha.md) — p2460–p2489।
+84. [यमक: प्रवत्ति–परिञ्ञा, आयतन, सत्य और संस्कार-यमक](hindi/tika-abhidhammamatikapali/084-yamaka-khanda-ayatanasacca-sankhara.md) — p2490–p2519।
