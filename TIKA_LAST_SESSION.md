@@ -1,5 +1,5 @@
-# Current checkpoint — 18 December 2026 (Abhidhammāvatāra-purāṇaṭīkā batch 072 complete)
-- `tika-abhidhammavatara-puranatika` batches `[0,2160)` are complete; batch `[2130,2160)` is in `072-bhavana-kammathana-bhumi-grahana.md`. Catalog: 1431 Hindi files / 21395 source positions. Next `[2160,2190)`. Build passed. Split readers default to independent left/right scrolling; रूप-रंग settings can switch to continuous page scrolling.
+# Current checkpoint — 18 December 2026 (Abhidhammāvatāra-purāṇaṭīkā batch 073 complete)
+- `tika-abhidhammavatara-puranatika` batches `[0,2190)` are complete; batch `[2160,2190)` is in `073-kammatthana-upakaraka-vithi.md`. Catalog: 1432 Hindi files / 21425 source positions. Next `[2190,2220)`. Build passed. Split readers default to independent left/right scrolling; रूप-रंग settings can switch to continuous page scrolling.
 - GitHub commit: `72405b96f`; Cloudflare deployment: `2741866e-329a-4326-93b8-476c5430797c`; live URL: `https://abhidhamma-hindi-library.anshu-airesearch.workers.dev/`.
 - Latest batch `[420,450)` is published in Cloudflare deployment `9a44186e-7231-4f9c-bea6-b307f61e4ff5`.
 - Latest batch `[480,510)` is published in Cloudflare deployment `18fcc2f8-2d5e-4514-a062-b40255701d95`.
