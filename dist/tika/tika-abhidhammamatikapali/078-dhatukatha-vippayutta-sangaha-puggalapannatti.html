@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="hi" data-book="tika-tika-abhidhammamatikapali" data-page="reading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>धातुकथा: वियोग–संयोग और संग्रह–असंग्रह का समापन · धातुकथा: वियोग–संयोग और संग्रह–असंग्रह का समापन</title>
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem('abhidhamma-theme')||s.getItem(d.dataset.book+'-theme'),f=s.getItem('abhidhamma-font'),a=s.getItem('abhidhamma-accent'),z=Number(s.getItem('abhidhamma-font-size'));if(["light", "sepia", "forest", "dark", "contrast", "white", "sand", "clay", "rose", "lavender", "mist", "ocean", "midnight", "graphite", "coffee"].includes(t))d.dataset.theme=t;d.dataset.colorMode=["dark", "contrast", "midnight", "graphite", "coffee"].includes(t)||(!d.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches)?'dark':'light';if(["serif", "sans", "hind", "system", "mukta", "eczar", "laila", "karma", "martel", "halant", "sahitya", "arya", "rajdhani", "tiro"].includes(f))d.dataset.font=f;if(['blue','green','ochre','plum'].includes(a))d.dataset.accent=a;if(z>=12&&z<=30)d.style.setProperty('--reading-size',z+'px')}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=471d95925012"><script src="reader.js?v=836d5725f09a" defer></script></head>
+<body><a class="skip" href="#main">पाठ पर जाएँ</a>
+<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान"><a class="crumb-library" href="../../index.html">अभिधम्म ग्रंथालय</a><span class="crumb-sep" aria-hidden="true">/</span><a href="../index.html">टीका</a><span class="crumb-sep" aria-hidden="true">/</span><a class="crumb-book" href="index.html">धातुकथा: वियोग–संयोग और संग्रह–असंग्रह का समापन</a></nav>
+<details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प"><div class="preferences-heading"><strong>अपने ढंग से पढ़ें</strong><span>रंग, अक्षर और आकार</span></div>
+<label for="theme-choice">थीम</label>
+<select id="theme-choice"><option value="system" data-mode="system">उपकरण के अनुसार</option><option value="light" data-mode="light">कागज़</option><option value="sepia" data-mode="light">सेपिया</option><option value="forest" data-mode="light">हरित</option><option value="dark" data-mode="dark">रात</option><option value="contrast" data-mode="dark">अधिक कॉन्ट्रास्ट</option><option value="white" data-mode="light">श्वेत</option><option value="sand" data-mode="light">रेत</option><option value="clay" data-mode="light">मृत्तिका</option><option value="rose" data-mode="light">गुलाब</option><option value="lavender" data-mode="light">लैवेंडर</option><option value="mist" data-mode="light">धुंध</option><option value="ocean" data-mode="light">सागर</option><option value="midnight" data-mode="dark">मध्यरात्रि</option><option value="graphite" data-mode="dark">ग्रेफाइट</option><option value="coffee" data-mode="dark">कॉफ़ी</option></select>
+<label for="font-choice">पाठ का फ़ॉन्ट</label>
+<select id="font-choice"><option value="serif">नोटो सेरिफ़ · पारंपरिक</option><option value="sans">नोटो सैंस · साफ़</option><option value="hind">हिन्द · सरल</option><option value="system">उपकरण का फ़ॉन्ट</option><option value="mukta">मुक्ता · सहज</option><option value="eczar">एक्ज़ार · पुस्तक शैली</option><option value="laila">लैला · कोमल</option><option value="karma">कर्म · संतुलित</option><option value="martel">मार्टेल · खुला</option><option value="halant">हलन्त · शास्त्रीय</option><option value="sahitya">साहित्य · साहित्यिक</option><option value="arya">आर्य · सुगठित</option><option value="rajdhani">राजधानी · संक्षिप्त</option><option value="tiro">तिरो देवनागरी · मुद्रित</option></select>
+<label for="width-choice">पढ़ने की चौड़ाई</label>
+<select id="width-choice"><option value="small">Small · सीमित</option><option value="medium">Medium · विस्तृत</option><option value="full">Full · पूरी स्क्रीन</option><option value="custom">Custom · अपनी चौड़ाई</option></select>
+<div id="custom-width-field" hidden><label for="custom-width">स्क्रीन की चौड़ाई <output id="width-value">90%</output></label><input id="custom-width" type="range" min="50" max="100" step="1" value="90"></div>
+<div class="preferences-row"><div class="preference-field"><label for="accent-choice">मुख्य रंग</label>
+<select id="accent-choice"><option value="default">थीम के अनुसार</option><option value="blue">नीला</option><option value="green">हरा</option><option value="ochre">गेरुआ</option><option value="plum">बैंगनी</option></select>
+</div><div class="preference-field"><span id="size-label">अक्षर का आकार</span><div class="size-controls" role="group" aria-labelledby="size-label"><button type="button" id="font-dec" aria-label="अक्षर छोटे करें">अ−</button><output id="font-size" aria-live="polite"></output><button type="button" id="font-inc" aria-label="अक्षर बड़े करें">अ+</button></div><small class="preferences-note">12–30 px; मोबाइल पर 16 px से भी छोटा कर सकते हैं।</small></div></div>
+<div class="preferences-row pane-colors"><div class="preference-field"><label for="source-pane-color">पाली pane</label><select id="source-pane-color"><option value="default">थीम के अनुसार</option><option value="slate">नीला-धूसर</option><option value="sand">हल्का रेत</option><option value="sage">हल्का हरा</option><option value="lavender">हल्का बैंगनी</option></select></div><div class="preference-field"><label for="translation-pane-color">हिंदी pane</label><select id="translation-pane-color"><option value="default">थीम के अनुसार</option><option value="cream">क्रीम</option><option value="blue">हल्का नीला</option><option value="peach">हल्का आड़ू</option><option value="mint">हल्का मिंट</option></select></div></div>
+<label class="reading-mode-toggle"><input type="checkbox" id="independent-pane-scroll"> Pali और Hindi panes को अलग-अलग scroll करें (continuous page scroll के लिए बंद करें)</label>
+<div class="appearance-sample"><span>पाठ का नमूना</span><p class="appearance-preview" aria-label="चुने हुए फ़ॉन्ट का नमूना">धम्म का अर्थ समझकर पढ़ें।</p></div>
+<button type="button" id="appearance-reset">मूल रूप वापस</button><p class="preferences-note">आपकी पसंद इसी ब्राउज़र में सहेजी जाएगी।</p></div></details></div></header>
+<main id="main" tabindex="-1"><div class="page-heading"><h1>धातुकथा: वियोग–संयोग और संग्रह–असंग्रह का समापन</h1></div>
+<nav class="reading-nav" aria-label="पाठ और स्रोत"><a href="index.html">पाठ-सूची</a><a href="pali-078-dhatukatha-vippayutta-sangaha-puggalapannatti.html">संबंधित मूल पाली</a><a href="documents/078-dhatukatha-vippayutta-sangaha-puggalapannatti.md" download>हिंदी Markdown</a></nav><details class="contents"><summary>इस पाठ के विषय</summary><ol><li class="toc-h2"><a href="#section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</a></li><li class="toc-h3"><a href="#section-2">वियुक्त से संयुक्त पद</a></li><li class="toc-h3"><a href="#section-3">संयुक्त से संयुक्त पद</a></li><li class="toc-h3"><a href="#section-4">वियुक्त से वियुक्त पद</a></li><li class="toc-h3"><a href="#section-5">संग्रहित से संयुक्त–वियुक्त पद</a></li><li class="toc-h3"><a href="#section-6">संयुक्त से संग्रहित–असंग्रहित पद</a></li><li class="toc-h3"><a href="#section-7">असंग्रहित से संयुक्त–वियुक्त पद</a></li><li class="toc-h3"><a href="#section-8">वियुक्त से संग्रहित–असंग्रहित पद</a></li><li class="toc-h2"><a href="#section-9">संक्षिप्त भावार्थ</a></li><li class="toc-h2"><a href="#section-10">प्रमुख पारिभाषिक शब्द</a></li><li class="toc-h2"><a href="#section-11">दार्शनिक टिप्पणी</a></li></ol></details><div class="reader-layout-tools" aria-label="पढ़ने की जगह"><span>चौड़ाई</span><div role="group" aria-label="पाठ की चौड़ाई"><button type="button" data-reader-width="small">Small</button><button type="button" data-reader-width="medium">Medium</button><button type="button" data-reader-width="full">Full</button></div><button type="button" id="reader-fullscreen">पूर्ण स्क्रीन</button></div><section class="parallel-reader" aria-label="पाली और हिंदी समानांतर पाठ"><div class="parallel-pane parallel-source"><div class="parallel-pane-head"><h2>मूल पाली</h2><div class="pali-switch" role="tablist" aria-label="पाली लिपि चुनें" data-devanagari-url="https://tipitaka.app/deva/tika-abhidhammamatikapali#p2310"><button id="pali-tab-roman" type="button" role="tab" aria-controls="pali-roman" aria-selected="false" tabindex="-1" data-pali-view="roman">Roman</button><button id="pali-tab-deva" type="button" role="tab" aria-controls="pali-deva" aria-selected="true" data-pali-view="devanagari" class="is-selected">देवनागरी</button></div></div><div id="pali-roman" role="tabpanel" aria-labelledby="pali-tab-roman" lang="pi-Latn" class="reading pali-view pali-roman" hidden><p>संबंधित टीका-अंश; रोमन पाली।</p>
+<p><span class="unit-anchor" id="roman-p2310"></span>
+Uddānagāthā vuttā. Idaṃ hettha lakkhaṇaṃ – ye dhammā paṭhamaṃ uddhaṭapadena sampayuttā, tehi ye dhammā vippayuttā, tesaṃ khandhādīhi vippayogo vuccati.</p>
+<p><span class="unit-anchor" id="roman-p2311"></span>
+Tatrāyaṃ nayo – vedanākkhandhena ye dhammā sampayuttā, tehi dhammehi ye dhammā vippayuttā, te dhammā catūhi khandhehi ekenāyatanena sattahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā. Cakkhuviññāṇadhātuyā ye dhammā sampayuttā, tehi dhammehi ye dhammā vippayuttā, te dhammā na kehici khandhāyatanehi vippayuttā, ekāya pana dhātuyā vippayuttāti evaṃ sabbattha yojanā veditabbā.</p>
+<p><span class="unit-anchor" id="roman-p2312"></span>
+Tattha <strong>te dhammā</strong>ti rūpanibbānadhammā, te vedanāya sampayuttehi vippayuttā. <strong>Ekenā</strong>ti manāyatanena. Dutiyanaye <strong>te dhammā</strong>ti sappītikā te dhammā. <strong>Na kehicī</strong>ti paṭhamaṃ uddhaṭaṃ cakkhuviññāṇadhātuṃ ṭhapetvā sesā chaviññāṇadhātū, taṃsampayuttā, rūpaṃ, nibbānañca. Tehi sabbesaṃ khandhāyatanānaṃ saṅgahitattā na kehici khandhehi, āyatanehi vā vippayuttā. Na hi sayaṃ attanā vippayujjati, sampayujjati vāti. <strong>Ekāyā</strong>ti cakkhuviññāṇadhātuyā. Sesaṃ suviññeyyameva. Ayaṃ sampayuttenavippayuttapade nayo.</p>
+<p><span class="unit-anchor" id="roman-p2313"></span></p>
+<h2 id="roman-section-1">Vippayuttenasampayuttapadatthavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p2314"></span>
+Vippayuttenasampayuttapade  pana vippayuttena sampayutto nāma dhammo natthi, desanāsampadamattāya pana moghampetaṃ padaṃ uddhaṭaṃ, teneva pāḷiyaṃ sabbavāresupi ‘‘natthi natthi’’ icceva vuttaṃ. Rūpakkhandhādianārammaṇadhammehi vippayuttā cattāro khandhā, tesañca aññehi sampayogo natthi. Vedanādīhipi rūpanibbānādīni vippayuttāni, tesañca kenaci sampayogova natthīti. Ayaṃ vippayuttenasampayuttapade nayo.</p>
+<p><span class="unit-anchor" id="roman-p2315"></span></p>
+<h2 id="roman-section-2">Sampayuttenasampayuttapadatthavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p2316"></span>
+Sampayuttenasampayuttapade pana yāni padāni rūpena asammissaṃ arūpakkhandhekadesameva dīpenti, tesameva niddeso, na rūpārūpasammissānaṃ, sabbarūpakkhandhadīpakānaṃ tesaṃ sampayuttatāyogābhāvā. Sabbārūpakkhandhenāpi hi kusalādinā añño sampayutto nāma natthi. Idaṃ hettha lakkhaṇaṃ – ye dhammā paṭhamaṃ uddhaṭā, attanā sampayuttena puna sampayuttā, tesaññeva khandhādīhi sampayogo vuccati.</p>
+<p><span class="unit-anchor" id="roman-p2317"></span>
+Tatrāyaṃ nayo – vedanākkhandhena ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā, te dhammā tīhi khandhehi ekenāyatanena sattahi dhātūhi sampayuttā, ekenāyatanena…pe… kehici sampayuttā. Samudayasaccena ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā, te dhammā tīhi khandhehi ekenāyatanena ekāya manoviññāṇadhātuyā sampayuttā, ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttāti. Sesaṃ suviññeyyameva. Ayaṃ sampayuttenasampayuttapade nayo.</p>
+<p><span class="unit-anchor" id="roman-p2318"></span></p>
+<h2 id="roman-section-3">Vippayuttenavippayuttapadatthavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p2319"></span>
+Vippayuttenavippayuttapade  pana sampayogapade vuttapadāneva niddisīyanti. Idaṃ hettha lakkhaṇaṃ – ye dhammā paṭhamaṃ uddhaṭapadena vippayuttehi puna vippayuttā, tesaṃ khandhādīhi vippayogo vuccati.</p>
+<p><span class="unit-anchor" id="roman-p2320"></span>
+Tatrāyaṃ  nayo – rūpakkhandhena ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā, te dhammā catūhi khandhehi ekenāyatanena sattahi dhātūhi vippayuttā, ekenāyatanena…pe… kehici vippayuttā. Vedanākkhandhena ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā, te dhammā ekena khandhena dasahāyatanehi dasahi dhātūhi vippayuttā, ekena…pe… kehici vippayuttāti. Sesaṃ suviññeyyameva. Ayaṃ vippayuttenavippayuttapade nayo.</p>
+<p><span class="unit-anchor" id="roman-p2321"></span></p>
+<h2 id="roman-section-4">Saṅgahitenasampayuttavippayuttapadatthavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p2322"></span>
+Saṅgahitenasampayuttavippayuttapade pana saṅgahitenasaṅgahitapade niddiṭṭhāni samudayasaccādipadāneva niddisīyanti. Idaṃ hettha lakkhaṇaṃ – ye dhammā paṭhamaṃ uddhaṭapadena khandhādīhi tīhipi saṅgahitā, tesaṃ khandhādīhi sampayogo, vippayogo ca vuccati.</p>
+<p><span class="unit-anchor" id="roman-p2323"></span>
+Tatrāyaṃ nayo – samudayasaccena ye dhammā khandhādīhi tīhipi saṅgahehi saṅgahitā, te dhammā tīhi khandhehi ekenāyatanena sattahi dhātūhi sampayuttā, ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā. Ekena khandhena dasahāyatanadhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā. Itthindriyena ye dhammā khandhādīhi tīhipi saṅgahitā, te dhammā  na kehici sampayuttā, catūhi khandhehi ekenāyatanena sattahi dhātūhi vippayuttā, ekena…pe… kehici vippayuttāti.</p>
+<p><span class="unit-anchor" id="roman-p2324"></span>
+Tattha <strong>ekenā</strong>ti manāyatanena. <strong>Ekena khandhenā</strong>ti saṅkhārakkhandhena. <strong>Kehicī</strong>ti saṅkhārakkhandhe taṇhāya dhammāyatanadhammadhātūsu taṇhāvedanāsaññāhi. Sesaṃ suviññeyyameva. Ayaṃ saṅgahitenasampayuttavippayuttapade nayo.</p>
+<p><span class="unit-anchor" id="roman-p2325"></span></p>
+<h2 id="roman-section-5">Sampayuttenasaṅgahitāsaṅgahitapadatthavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p2326"></span>
+Sampayuttenasaṅgahitāsaṅgahitapade pana sampayuttenasampayuttapade niddiṭṭhāni vedanākkhandhādipadāneva niddisīyanti. Idaṃ hettha lakkhaṇaṃ – ye dhammā paṭhamaṃ uddhaṭapadena sampayuttā, tesaṃ khandhādīhi saṅgaho, asaṅgaho ca vuccati.</p>
+<p><span class="unit-anchor" id="roman-p2327"></span>
+Tatrāyaṃ  nayo – vedanākkhandhena ye dhammā sampayuttā, te dhammā tīhi khandhehi dvīhi āyatanehi aṭṭhahi dhātūhi saṅgahitā, sesehi asaṅgahitā. Viññāṇakkhandhena ye dhammā sampayuttā, te dhammā tīhi khandhehi ekenāyatanena ekāya dhātuyā saṅgahitā, sesehi asaṅgahitāti.</p>
+<p><span class="unit-anchor" id="roman-p2328"></span>
+Tattha <strong>tīhī</strong>ti saññākkhandhādīhi tīhi. Tehi vedanāya sampayuttā. <strong>Dvīhī</strong>ti dhammāyatanamanāyatanehi. Sesaṃ suviññeyyameva. Ayaṃ sampayuttenasaṅgahitāsaṅgahitapade nayo.</p>
+<p><span class="unit-anchor" id="roman-p2329"></span></p>
+<h2 id="roman-section-6">Asaṅgahitenasampayuttavippayuttapadatthavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p2330"></span>
+Asaṅgahitenasampayuttavippayuttapade pana yāni padāni sukhumarūpaṃ aviññāṇaṃ, arūpaṃ saviññāṇaṃ vā, kevalaṃ arūpaṃ vā thūlarūpassapi kevalaṃ vā, sukhumarūpaṃ dīpenti, tesameva niddeso. Idaṃ hettha lakkhaṇaṃ – ye dhammā paṭhamaṃ uddhaṭadhammehi khandhādīhi tīhipi asaṅgahitā, tesaṃ khandhādīhi sampayogo, vippayogo ca vuccati.</p>
+<p><span class="unit-anchor" id="roman-p2331"></span>
+Tatrāyaṃ nayo – rūpakkhandhena ye dhammā khandhādīhi asaṅgahitā, te dhammā tīhi khandhehi sampayuttā, ekenāyatanena ekāya dhātuyā kehici sampayuttā, ekena khandhena dasahi āyatanadhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā. Evaṃ dhammāyatanaitthindriyādīsupi yojanā.</p>
+<p><span class="unit-anchor" id="roman-p2332"></span>
+Arūpabhavena ye dhammā khandhādīhi asaṅgahitā, te sampayuttāti natthi. Te catūhi khandhehi ekenāyatanena sattahi dhātūhi vippayuttā, ekenāyatanena ekāya dhātuyā kehici vippayuttā. Evaṃ iddhipādakusalādipadesupi yojanā.</p>
+<p><span class="unit-anchor" id="roman-p2333"></span>
+Tattha rūpakkhandhena viññāṇasseva tīhipi asaṅgahitattā tassa tīhi vedanādīhi sampayogo, itarehi ca vippayogo ñātabbo. Sesaṃ suviññeyyameva. Ayaṃ asaṅgahitenasampayuttavippayuttapade nayo.</p>
+<p><span class="unit-anchor" id="roman-p2334"></span></p>
+<h2 id="roman-section-7">Vippayuttenasaṅgahitāsaṅgahitapadatthavaṇṇanā</h2>
+<p><span class="unit-anchor" id="roman-p2335"></span>
+Vippayuttenasaṅgahitāsaṅgahitapade  pana yāni padāni kevalānaṃ sārammaṇānaṃ, anārammaṇānaṃ vā dhammānaṃ pakāsakāni ca sabhāvajātibhūmikālasantānavasena bhinnatāya kehici arūpakkhandhehi vippayuttānaṃ anārammaṇadhammamissārūpakkhandhānaṃ pakāsakāni dukkhasaccaabyākataparittaatītaajjhattādipadāni, tesameva niddeso itaresaṃ dhammāyatanajīvitindriyanāmarūpasaḷāyatanajātijarāmaraṇaajjhattabahiddhāanidassanaappaṭighanahetuādīnaṃ tesaṃ kenaci vippayogāsambhavā. Idaṃ hettha lakkhaṇaṃ – ye dhammā paṭhamaṃ uddhaṭapadena  vippayuttā, tesaṃ khandhādīhi saṅgaho, asaṅgaho ca vuccati.</p>
+<p><span class="unit-anchor" id="roman-p2336"></span>
+Tatrāyaṃ nayo – rūpakkhandhena ye dhammā vippayuttā, te dhammā catūhi khandhehi dvīhāyatanehi aṭṭhahi dhātūhi saṅgahitā, ekena khandhena dasahi āyatanadhātūhi asaṅgahitā. Dukkhasaccena ye dhammā vippayuttā, te dhammā catūhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahitā. Tattha dukkhasaccena vippayuttā nāma lokuttaracittacetasikāni, te ca dhammā vedanākkhandhādicatukkhandhehi manoviññāṇadhammadhātuvasena dvīhi dhātūhi saṅgahitāti. Sesaṃ suviññeyyameva. Ayaṃ vippayuttenasaṅgahitāsaṅgahitapade nayo. Ayamettha saṅkhepato vibhaṅganayena saddhiṃ atthanicchayo, vitthāro pana <strong>dhātukathāpāḷiaṭṭhakathāsu</strong> (dhātu. 12; dhātu. aṭṭha. 1-2) gahetabboti.</p>
+<p><span class="unit-anchor" id="roman-p2337"></span>
+Mohavicchedaniyā abhidhammamātikatthavaṇṇanāya</p>
+<p><span class="unit-anchor" id="roman-p2338"></span>
+Dhātukathāmātikatthavaṇṇanā niṭṭhitā.</p>
+<p><span class="unit-anchor" id="roman-p2339"></span></p>
+<h2 id="roman-section-8">4. Puggalapaññattimātikā</h2>
+</div><div id="pali-deva" role="tabpanel" aria-labelledby="pali-tab-deva" lang="pi-Deva" class="reading pali-view pali-devanagari"><p>संबंधित टीका-अंश; देवनागरी पाली।</p>
+<p><span class="unit-anchor" id="deva-p2310"></span>
+उद्दानगाथा वुत्ता. इदं हेत्थ लक्खणं – ये धम्मा पठमं उद्धटपदेन सम्पयुत्ता, तेहि ये धम्मा विप्पयुत्ता, तेसं खन्धादीहि विप्पयोगो वुच्चति.</p>
+<p><span class="unit-anchor" id="deva-p2311"></span>
+तत्रायं नयो – वेदनाक्खन्धेन ये धम्मा सम्पयुत्ता, तेहि धम्मेहि ये धम्मा विप्पयुत्ता, ते धम्मा चतूहि खन्धेहि एकेनायतनेन सत्तहि धातूहि विप्पयुत्ता, एकेनायतनेन एकाय धातुया केहिचि विप्पयुत्ता. चक्खुविञ्ञाणधातुया ये धम्मा सम्पयुत्ता, तेहि धम्मेहि ये धम्मा विप्पयुत्ता, ते धम्मा न केहिचि खन्धायतनेहि विप्पयुत्ता, एकाय पन धातुया विप्पयुत्ताति एवं सब्बत्थ योजना वेदितब्बा.</p>
+<p><span class="unit-anchor" id="deva-p2312"></span>
+तत्थ <strong>ते धम्मा</strong>ति रूपनिब्बानधम्मा, ते वेदनाय सम्पयुत्तेहि विप्पयुत्ता. <strong>एकेना</strong>ति मनायतनेन. दुतियनये <strong>ते धम्मा</strong>ति सप्पीतिका ते धम्मा. <strong>न केहिची</strong>ति पठमं उद्धटं चक्खुविञ्ञाणधातुं ठपेत्वा सेसा छविञ्ञाणधातू, तंसम्पयुत्ता, रूपं, निब्बानञ्च. तेहि सब्बेसं खन्धायतनानं सङ्गहितत्ता न केहिचि खन्धेहि, आयतनेहि वा विप्पयुत्ता. न हि सयं अत्तना विप्पयुज्जति, सम्पयुज्जति वाति. <strong>एकाया</strong>ति चक्खुविञ्ञाणधातुया. सेसं सुविञ्ञेय्यमेव. अयं सम्पयुत्तेनविप्पयुत्तपदे नयो.</p>
+<p><span class="unit-anchor" id="deva-p2313"></span></p>
+<h2 id="deva-section-1">विप्पयुत्तेनसम्पयुत्तपदत्थवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p2314"></span>
+विप्पयुत्तेनसम्पयुत्तपदे  पन विप्पयुत्तेन सम्पयुत्तो नाम धम्मो नत्थि, देसनासम्पदमत्ताय पन मोघम्पेतं पदं उद्धटं, तेनेव पाळियं सब्बवारेसुपि ‘‘नत्थि नत्थि’’ इच्चेव वुत्तं. रूपक्खन्धादिअनारम्मणधम्मेहि विप्पयुत्ता चत्तारो खन्धा, तेसञ्च अञ्ञेहि सम्पयोगो नत्थि. वेदनादीहिपि रूपनिब्बानादीनि विप्पयुत्तानि, तेसञ्च केनचि सम्पयोगोव नत्थीति. अयं विप्पयुत्तेनसम्पयुत्तपदे नयो.</p>
+<p><span class="unit-anchor" id="deva-p2315"></span></p>
+<h2 id="deva-section-2">सम्पयुत्तेनसम्पयुत्तपदत्थवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p2316"></span>
+सम्पयुत्तेनसम्पयुत्तपदे पन यानि पदानि रूपेन असम्मिस्सं अरूपक्खन्धेकदेसमेव दीपेन्ति, तेसमेव निद्देसो, न रूपारूपसम्मिस्सानं, सब्बरूपक्खन्धदीपकानं तेसं सम्पयुत्ततायोगाभावा. सब्बारूपक्खन्धेनापि हि कुसलादिना अञ्ञो सम्पयुत्तो नाम नत्थि. इदं हेत्थ लक्खणं – ये धम्मा पठमं उद्धटा, अत्तना सम्पयुत्तेन पुन सम्पयुत्ता, तेसञ्ञेव खन्धादीहि सम्पयोगो वुच्चति.</p>
+<p><span class="unit-anchor" id="deva-p2317"></span>
+तत्रायं नयो – वेदनाक्खन्धेन ये धम्मा सम्पयुत्ता, तेहि धम्मेहि ये धम्मा सम्पयुत्ता, ते धम्मा तीहि खन्धेहि एकेनायतनेन सत्तहि धातूहि सम्पयुत्ता, एकेनायतनेन…पे… केहिचि सम्पयुत्ता. समुदयसच्चेन ये धम्मा सम्पयुत्ता, तेहि धम्मेहि ये धम्मा सम्पयुत्ता, ते धम्मा तीहि खन्धेहि एकेनायतनेन एकाय मनोविञ्ञाणधातुया सम्पयुत्ता, एकेन खन्धेन एकेनायतनेन एकाय धातुया केहिचि सम्पयुत्ताति. सेसं सुविञ्ञेय्यमेव. अयं सम्पयुत्तेनसम्पयुत्तपदे नयो.</p>
+<p><span class="unit-anchor" id="deva-p2318"></span></p>
+<h2 id="deva-section-3">विप्पयुत्तेनविप्पयुत्तपदत्थवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p2319"></span>
+विप्पयुत्तेनविप्पयुत्तपदे  पन सम्पयोगपदे वुत्तपदानेव निद्दिसीयन्ति. इदं हेत्थ लक्खणं – ये धम्मा पठमं उद्धटपदेन विप्पयुत्तेहि पुन विप्पयुत्ता, तेसं खन्धादीहि विप्पयोगो वुच्चति.</p>
+<p><span class="unit-anchor" id="deva-p2320"></span>
+तत्रायं  नयो – रूपक्खन्धेन ये धम्मा विप्पयुत्ता, तेहि धम्मेहि ये धम्मा विप्पयुत्ता, ते धम्मा चतूहि खन्धेहि एकेनायतनेन सत्तहि धातूहि विप्पयुत्ता, एकेनायतनेन…पे… केहिचि विप्पयुत्ता. वेदनाक्खन्धेन ये धम्मा विप्पयुत्ता, तेहि धम्मेहि ये धम्मा विप्पयुत्ता, ते धम्मा एकेन खन्धेन दसहायतनेहि दसहि धातूहि विप्पयुत्ता, एकेन…पे… केहिचि विप्पयुत्ताति. सेसं सुविञ्ञेय्यमेव. अयं विप्पयुत्तेनविप्पयुत्तपदे नयो.</p>
+<p><span class="unit-anchor" id="deva-p2321"></span></p>
+<h2 id="deva-section-4">सङ्गहितेनसम्पयुत्तविप्पयुत्तपदत्थवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p2322"></span>
+सङ्गहितेनसम्पयुत्तविप्पयुत्तपदे पन सङ्गहितेनसङ्गहितपदे निद्दिट्ठानि समुदयसच्चादिपदानेव निद्दिसीयन्ति. इदं हेत्थ लक्खणं – ये धम्मा पठमं उद्धटपदेन खन्धादीहि तीहिपि सङ्गहिता, तेसं खन्धादीहि सम्पयोगो, विप्पयोगो च वुच्चति.</p>
+<p><span class="unit-anchor" id="deva-p2323"></span>
+तत्रायं नयो – समुदयसच्चेन ये धम्मा खन्धादीहि तीहिपि सङ्गहेहि सङ्गहिता, ते धम्मा तीहि खन्धेहि एकेनायतनेन सत्तहि धातूहि सम्पयुत्ता, एकेन खन्धेन एकेनायतनेन एकाय धातुया केहिचि सम्पयुत्ता. एकेन खन्धेन दसहायतनधातूहि विप्पयुत्ता, एकेनायतनेन एकाय धातुया केहिचि विप्पयुत्ता. इत्थिन्द्रियेन ये धम्मा खन्धादीहि तीहिपि सङ्गहिता, ते धम्मा  न केहिचि सम्पयुत्ता, चतूहि खन्धेहि एकेनायतनेन सत्तहि धातूहि विप्पयुत्ता, एकेन…पे… केहिचि विप्पयुत्ताति.</p>
+<p><span class="unit-anchor" id="deva-p2324"></span>
+तत्थ <strong>एकेना</strong>ति मनायतनेन. <strong>एकेन खन्धेना</strong>ति सङ्खारक्खन्धेन. <strong>केहिची</strong>ति सङ्खारक्खन्धे तण्हाय धम्मायतनधम्मधातूसु तण्हावेदनासञ्ञाहि. सेसं सुविञ्ञेय्यमेव. अयं सङ्गहितेनसम्पयुत्तविप्पयुत्तपदे नयो.</p>
+<p><span class="unit-anchor" id="deva-p2325"></span></p>
+<h2 id="deva-section-5">सम्पयुत्तेनसङ्गहितासङ्गहितपदत्थवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p2326"></span>
+सम्पयुत्तेनसङ्गहितासङ्गहितपदे पन सम्पयुत्तेनसम्पयुत्तपदे निद्दिट्ठानि वेदनाक्खन्धादिपदानेव निद्दिसीयन्ति. इदं हेत्थ लक्खणं – ये धम्मा पठमं उद्धटपदेन सम्पयुत्ता, तेसं खन्धादीहि सङ्गहो, असङ्गहो च वुच्चति.</p>
+<p><span class="unit-anchor" id="deva-p2327"></span>
+तत्रायं  नयो – वेदनाक्खन्धेन ये धम्मा सम्पयुत्ता, ते धम्मा तीहि खन्धेहि द्वीहि आयतनेहि अट्ठहि धातूहि सङ्गहिता, सेसेहि असङ्गहिता. विञ्ञाणक्खन्धेन ये धम्मा सम्पयुत्ता, ते धम्मा तीहि खन्धेहि एकेनायतनेन एकाय धातुया सङ्गहिता, सेसेहि असङ्गहिताति.</p>
+<p><span class="unit-anchor" id="deva-p2328"></span>
+तत्थ <strong>तीही</strong>ति सञ्ञाक्खन्धादीहि तीहि. तेहि वेदनाय सम्पयुत्ता. <strong>द्वीही</strong>ति धम्मायतनमनायतनेहि. सेसं सुविञ्ञेय्यमेव. अयं सम्पयुत्तेनसङ्गहितासङ्गहितपदे नयो.</p>
+<p><span class="unit-anchor" id="deva-p2329"></span></p>
+<h2 id="deva-section-6">असङ्गहितेनसम्पयुत्तविप्पयुत्तपदत्थवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p2330"></span>
+असङ्गहितेनसम्पयुत्तविप्पयुत्तपदे पन यानि पदानि सुखुमरूपं अविञ्ञाणं, अरूपं सविञ्ञाणं वा, केवलं अरूपं वा थूलरूपस्सपि केवलं वा, सुखुमरूपं दीपेन्ति, तेसमेव निद्देसो. इदं हेत्थ लक्खणं – ये धम्मा पठमं उद्धटधम्मेहि खन्धादीहि तीहिपि असङ्गहिता, तेसं खन्धादीहि सम्पयोगो, विप्पयोगो च वुच्चति.</p>
+<p><span class="unit-anchor" id="deva-p2331"></span>
+तत्रायं नयो – रूपक्खन्धेन ये धम्मा खन्धादीहि असङ्गहिता, ते धम्मा तीहि खन्धेहि सम्पयुत्ता, एकेनायतनेन एकाय धातुया केहिचि सम्पयुत्ता, एकेन खन्धेन दसहि आयतनधातूहि विप्पयुत्ता, एकेनायतनेन एकाय धातुया केहिचि विप्पयुत्ता. एवं धम्मायतनइत्थिन्द्रियादीसुपि योजना.</p>
+<p><span class="unit-anchor" id="deva-p2332"></span>
+अरूपभवेन ये धम्मा खन्धादीहि असङ्गहिता, ते सम्पयुत्ताति नत्थि. ते चतूहि खन्धेहि एकेनायतनेन सत्तहि धातूहि विप्पयुत्ता, एकेनायतनेन एकाय धातुया केहिचि विप्पयुत्ता. एवं इद्धिपादकुसलादिपदेसुपि योजना.</p>
+<p><span class="unit-anchor" id="deva-p2333"></span>
+तत्थ रूपक्खन्धेन विञ्ञाणस्सेव तीहिपि असङ्गहितत्ता तस्स तीहि वेदनादीहि सम्पयोगो, इतरेहि च विप्पयोगो ञातब्बो. सेसं सुविञ्ञेय्यमेव. अयं असङ्गहितेनसम्पयुत्तविप्पयुत्तपदे नयो.</p>
+<p><span class="unit-anchor" id="deva-p2334"></span></p>
+<h2 id="deva-section-7">विप्पयुत्तेनसङ्गहितासङ्गहितपदत्थवण्णना</h2>
+<p><span class="unit-anchor" id="deva-p2335"></span>
+विप्पयुत्तेनसङ्गहितासङ्गहितपदे  पन यानि पदानि केवलानं सारम्मणानं, अनारम्मणानं वा धम्मानं पकासकानि च सभावजातिभूमिकालसन्तानवसेन भिन्नताय केहिचि अरूपक्खन्धेहि विप्पयुत्तानं अनारम्मणधम्ममिस्सारूपक्खन्धानं पकासकानि दुक्खसच्चअब्याकतपरित्तअतीतअज्झत्तादिपदानि, तेसमेव निद्देसो इतरेसं धम्मायतनजीवितिन्द्रियनामरूपसळायतनजातिजरामरणअज्झत्तबहिद्धाअनिदस्सनअप्पटिघनहेतुआदीनं तेसं केनचि विप्पयोगासम्भवा. इदं हेत्थ लक्खणं – ये धम्मा पठमं उद्धटपदेन  विप्पयुत्ता, तेसं खन्धादीहि सङ्गहो, असङ्गहो च वुच्चति.</p>
+<p><span class="unit-anchor" id="deva-p2336"></span>
+तत्रायं नयो – रूपक्खन्धेन ये धम्मा विप्पयुत्ता, ते धम्मा चतूहि खन्धेहि द्वीहायतनेहि अट्ठहि धातूहि सङ्गहिता, एकेन खन्धेन दसहि आयतनधातूहि असङ्गहिता. दुक्खसच्चेन ये धम्मा विप्पयुत्ता, ते धम्मा चतूहि खन्धेहि द्वीहायतनेहि द्वीहि धातूहि सङ्गहिता. तत्थ दुक्खसच्चेन विप्पयुत्ता नाम लोकुत्तरचित्तचेतसिकानि, ते च धम्मा वेदनाक्खन्धादिचतुक्खन्धेहि मनोविञ्ञाणधम्मधातुवसेन द्वीहि धातूहि सङ्गहिताति. सेसं सुविञ्ञेय्यमेव. अयं विप्पयुत्तेनसङ्गहितासङ्गहितपदे नयो. अयमेत्थ सङ्खेपतो विभङ्गनयेन सद्धिं अत्थनिच्छयो, वित्थारो पन <strong>धातुकथापाळिअट्ठकथासु</strong> (धातु. 12; धातु. अट्ठ. 1-2) गहेतब्बोति.</p>
+<p><span class="unit-anchor" id="deva-p2337"></span>
+मोहविच्छेदनिया अभिधम्ममातिकत्थवण्णनाय</p>
+<p><span class="unit-anchor" id="deva-p2338"></span>
+धातुकथामातिकत्थवण्णना निट्ठिता.</p>
+<p><span class="unit-anchor" id="deva-p2339"></span></p>
+<h2 id="deva-section-8">4. पुग्गलपञ्ञत्तिमातिका</h2>
+</div></div><div class="parallel-pane parallel-translation"><div class="parallel-pane-head"><h2>हिंदी अनुवाद</h2></div><article class="reading"><h2 id="section-1">सहज एवं अर्थनिष्ठ हिंदी अनुवाद</h2>
+<p>उद्दान-गाथा पहले कही जा चुकी है। उसका आशय यह है: जिन धम्मों का सम्बन्ध आरम्भ में उठाए गए पद से है, उनसे जो धम्म अलग हैं, उनके खन्ध आदि के साथ वियोग बताया जाता है।</p>
+<p>वेदना-खन्ध से जुड़े धम्मों से जो धम्म अलग हैं, वे चार खन्ध, एक आयतन और सात धातुओं से अलग माने जाते हैं; एक आयतन और एक धातु से कुछ-कुछ अलग माने जाते हैं। चक्षु-विज्ञान-धातु से जुड़े धम्मों से जो धम्म अलग हैं, वे किसी खन्ध या आयतन से अलग नहीं, केवल एक धातु से अलग हैं। यही योजना सभी उदाहरणों में समझनी चाहिए। यहाँ “वे धम्म” रूप और निर्वाण हैं, जो वेदना से जुड़े धम्मों से अलग हैं; “एक” का अर्थ मन-आयतन है। दूसरे उदाहरण में पहले उठाई गई चक्षु-विज्ञान-धातु को छोड़कर शेष छह विज्ञान-धातु, उनसे जुड़े धम्म, रूप और निर्वाण लिये जाते हैं। वे सभी खन्धों और आयतनों में समाहित हैं, इसलिए किसी खन्ध या आयतन से अलग नहीं कहे जाते; कोई धम्म अपने ही साथ न तो अलग होता है, न जुड़ता है। “एक” से यहाँ चक्षु-विज्ञान-धातु अभिप्रेत है। यही संयुक्त से वियुक्त पद की पद्धति है।</p>
+<h3 id="section-2">वियुक्त से संयुक्त पद</h3>
+<p>“वियुक्त से संयुक्त” वास्तव में कोई धम्म-पद नहीं है। केवल उपदेश की पूर्णता के लिए यह पद रखा गया है; इसलिए पाली के प्रत्येक प्रश्न में उत्तर “नहीं, नहीं” ही दिया गया है। रूप-खन्ध आदि अनारम्मण धम्मों से अलग चार नाम-खन्ध किसी दूसरे धम्म से संयुक्त नहीं होते। इसी प्रकार वेदना आदि से अलग रूप और निर्वाण भी किसी के साथ संयुक्त नहीं होते। यही इस पद का निर्णय है।</p>
+<h3 id="section-3">संयुक्त से संयुक्त पद</h3>
+<p>इस पद में केवल वे निर्देश लिये जाते हैं जो रूप से मिले बिना अरूप-खन्ध के किसी एक अंश को प्रकट करते हैं; रूप और अरूप दोनों को मिलाकर बताने वाले पद नहीं लिये जाते, क्योंकि पूरे रूप-खन्ध का संयुक्त होना सम्भव नहीं। कुशल आदि किसी भी अरूप-खन्ध के साथ कोई दूसरा धम्म संयुक्त नहीं होता। नियम यह है कि आरम्भ में उठाए गए पद से जो धम्म संयुक्त हैं, उन्हीं का अपने साथ संयुक्त धम्मों द्वारा फिर खन्ध आदि से संयुक्त होना बताया जाता है।</p>
+<p>वेदना-खन्ध से संयुक्त धम्मों में जो धम्म फिर संयुक्त हैं, वे तीन खन्ध, एक आयतन और सात धातुओं से संयुक्त हैं; एक आयतन से और एक धातु से कुछ धम्म संयुक्त हैं। समुतय-सत्य से संयुक्त धम्मों में फिर संयुक्त धम्म तीन खन्ध, एक आयतन और एक मनोविज्ञान-धातु से संयुक्त हैं; एक खन्ध, एक आयतन और एक धातु से कुछ धम्म संयुक्त हैं। शेष बातें इसी प्रकार समझनी चाहिए।</p>
+<h3 id="section-4">वियुक्त से वियुक्त पद</h3>
+<p>इस पद में वही पद लिये जाते हैं जिनका निर्देश संयुक्त पद में किया गया था। नियम यह है कि आरम्भ में उठाए गए पद से जो धम्म वियुक्त हैं, उन्हीं से फिर वियुक्त धम्मों का खन्ध आदि से वियोग बताया जाता है। रूप-खन्ध से वियुक्त धम्म चार खन्ध, एक आयतन और सात धातुओं से वियुक्त हैं; एक आयतन और एक धातु से कुछ धम्म वियुक्त हैं। वेदना-खन्ध से वियुक्त धम्म एक खन्ध, दस आयतन और दस धातुओं से वियुक्त हैं; एक खन्ध से कुछ धम्म वियुक्त हैं। शेष इसी नियम से समझना चाहिए।</p>
+<h3 id="section-5">संग्रहित से संयुक्त–वियुक्त पद</h3>
+<p>इस पद में वही पद लिये जाते हैं जो संग्रहित से संग्रहित पद में बताये गये हैं—जैसे समुतय-सत्य। नियम यह है कि आरम्भ में उठाए गए पद से खन्ध, आयतन और धातु—तीनों प्रकार से संगृहीत धम्मों का उन्हीं वर्गों से संयुक्त होना और वियुक्त होना बताया जाता है।</p>
+<p>समुतय-सत्य से तीनों संग्रहों में संगृहीत धम्म तीन खन्ध, एक आयतन और सात धातुओं से संयुक्त हैं; एक खन्ध, एक आयतन और एक धातु से कुछ धम्म संयुक्त हैं। वही धम्म एक खन्ध, दस आयतन और दस धातुओं से वियुक्त हैं; एक आयतन और एक धातु से कुछ धम्म वियुक्त हैं। “एक” का अर्थ मन-आयतन है; “एक खन्ध” का अर्थ संस्कार-खन्ध है। “कुछ” से संस्कार-खन्ध में स्थित तृष्णा तथा धम्म-आयतन और धम्म-धातु में स्थित तृष्णा से वेदना और संज्ञा अभिप्रेत हैं। इन्द्रिय-पद से तीनों प्रकार से संगृहीत धम्म किसी से संयुक्त नहीं, पर चार खन्ध, एक आयतन और सात धातुओं से वियुक्त हैं। यही इस पद की पद्धति है।</p>
+<h3 id="section-6">संयुक्त से संग्रहित–असंग्रहित पद</h3>
+<p>इस पद में वही वेदना-खन्ध आदि पद लिये जाते हैं जो संयुक्त से संयुक्त पद में बताये गये हैं। नियम यह है कि आरम्भ में उठाए गए पद से संयुक्त धम्मों का खन्ध, आयतन और धातु के अनुसार संग्रह और असंग्रह बताया जाता है। वेदना-खन्ध से संयुक्त धम्म तीन खन्ध, दो आयतन और आठ धातुओं में संगृहीत हैं; शेष में असंगृहीत हैं। विज्ञान-खन्ध से संयुक्त धम्म तीन खन्ध, एक आयतन और एक धातु में संगृहीत हैं; शेष में असंगृहीत हैं। यहाँ “तीन” से संज्ञा आदि तीन खन्ध और “दो” से धम्म-आयतन तथा मन-आयतन समझने चाहिए। यही इस पद का निर्णय है।</p>
+<h3 id="section-7">असंग्रहित से संयुक्त–वियुक्त पद</h3>
+<p>इस पद में वे ही शब्द लिये जाते हैं जो सूक्ष्म रूप, अविज्ञप्ति-रहित रूप, अरूप, अथवा केवल स्थूल रूप का निर्देश करते हैं। नियम यह है कि पहले उठाए गए धम्मों से खन्ध, आयतन और धातु—तीनों में असंगृहीत धम्मों का संयुक्त और वियुक्त होना बताया जाता है।</p>
+<p>रूप-खन्ध से तीनों संग्रहों में असंगृहीत धम्म तीन खन्धों से संयुक्त, एक आयतन और एक धातु से कुछ संयुक्त, तथा एक खन्ध और दस आयतन-धातुओं से वियुक्त हैं; एक आयतन और एक धातु से कुछ वियुक्त हैं। यही योजना धम्म-आयतन, इन्द्रिय आदि पदों में भी लागू होती है। अरूप-भव से असंगृहीत धम्मों का किसी से संयुक्त होना नहीं है; वे चार खन्ध, एक आयतन और सात धातुओं से वियुक्त हैं, तथा एक आयतन और एक धातु से कुछ वियुक्त हैं। इद्धिपाद, कुशल आदि पदों में भी यही क्रम है। रूप-खन्ध से विज्ञान ही तीनों संग्रहों में असंगृहीत है; इसलिए उसका वेदना आदि तीन खन्धों से संयोग और अन्य धम्मों से वियोग समझना चाहिए।</p>
+<h3 id="section-8">वियुक्त से संग्रहित–असंग्रहित पद</h3>
+<p>इस पद में केवल वे पद लिये जाते हैं जो अकेले आलम्बनयुक्त या अनालम्बनयुक्त धम्मों को, अथवा स्वभाव, जाति, भूमि और काल-सन्तान के भेद से अलग हुए अरूप-खन्धों से वियुक्त अनालम्बन-रूप-मिश्रित धम्मों को प्रकट करते हैं। दुःखसत्य, अव्याकृत, परित्त, अतीत, आन्तरिक आदि पद इसी क्षेत्र में आते हैं। धम्म-आयतन, जीवन-इन्द्रिय, नाम-रूप, छह आयतन, जाति, जरा-मरण, आन्तरिक-बाह्य, अनिदर्शन, अप्रतिघ और हेतु आदि पदों में किसी से वियोग सम्भव नहीं, इसलिए उन्हें यहाँ नहीं लिया जाता। नियम यह है कि पहले उठाए गए पद से वियुक्त धम्मों का खन्ध, आयतन और धातु के अनुसार संग्रह और असंग्रह बताया जाए।</p>
+<p>रूप-खन्ध से वियुक्त धम्म चार खन्ध, दो आयतन और आठ धातुओं में संगृहीत हैं; एक खन्ध और दस आयतन-धातुओं में असंगृहीत हैं। दुःखसत्य से वियुक्त धम्म चार खन्ध, दो आयतन और दो धातुओं में संगृहीत हैं। यहाँ दुःखसत्य से वियुक्त लोकुत्तर चित्त और चेतसिक धम्म अभिप्रेत हैं; वे वेदना आदि चार खन्धों तथा मनोविज्ञान, धम्म-आयतन और धम्म-धातु—इन दो धातुओं में संगृहीत होते हैं। यही इस पद का संक्षिप्त निर्णय है। इसका विस्तृत विवेचन धातुकथा-पाळि और उसकी अट्ठकथा में देखना चाहिए।</p>
+<p>धातुकथा-मातिका के अर्थ का यह विवेचन समाप्त हुआ। अब “पुग्गलपञ्ञत्ति-मातिका” आरम्भ होती है।</p>
+<h2 id="section-9">संक्षिप्त भावार्थ</h2>
+<p>इन अंतिम पदों में धम्मों को चार दृष्टियों से परखा गया है—वे पहले पद से जुड़े हैं या अलग, फिर दूसरे वर्ग में भी जुड़े हैं या अलग, और अंततः खन्ध, आयतन तथा धातु में उनका संग्रह कहाँ है। एक ही धम्म का उत्तर प्रश्न के आधार पर बदल सकता है; इसलिए “संगृहीत” या “वियुक्त” को निरपेक्ष गुण न समझकर निर्दिष्ट वर्ग-संबन्ध का निर्णय समझना चाहिए। धातुकथा का यह भाग समाप्त करके ग्रन्थ अब व्यक्तियों के वर्गीकरण—पुग्गलपञ्ञत्ति—की ओर बढ़ता है।</p>
+<h2 id="section-10">प्रमुख पारिभाषिक शब्द</h2>
+<ul>
+<li><strong>संग्रहित / असंग्रहित:</strong> किसी निर्दिष्ट खन्ध, आयतन या धातु-वर्ग में अन्तर्भूत / उससे बाहर।</li>
+<li><strong>संयुक्त / वियुक्त:</strong> सहजात और सम्बन्धित / उस सम्बन्ध से पृथक।</li>
+<li><strong>समुतय-सत्य:</strong> दुःख के उदय का सत्य, यहाँ मुख्यतः तृष्णा-संबन्धी धम्मों का निर्देश।</li>
+<li><strong>लोकुत्तर:</strong> लौकिक क्षेत्र से परे, मार्ग और फल आदि से सम्बन्धित।</li>
+</ul>
+<h2 id="section-11">दार्शनिक टिप्पणी</h2>
+<p>यहाँ “संयोग” सामान्य निकटता नहीं, बल्कि अभिधम्म में निर्दिष्ट सहजात सम्बन्ध है। इसी तरह किसी धम्म का एक वर्ग से असंग्रहित होना दूसरे वर्ग से भी असंग्रहित होना आवश्यक नहीं है—निर्वाण इसका स्पष्ट उदाहरण है। अन्तिम अनुच्छेद स्वयं संकेत करता है कि संक्षिप्त निर्णय के पीछे विस्तृत पाली और अट्ठकथा-विवेचन उपलब्ध है।</p>
+</article></div></section><details class="source-details"><summary>स्रोत और अनुवाद की सीमा</summary><p>स्रोत: <code>tika-abhidhammamatikapali</code>, <code>[2310,2340)</code>; मूल स्रोत: <a href="https://tipitaka.app/romn/tika-abhidhammamatikapali#p2310">तिपिटक</a>; स्रोत-पैकेट SHA-256: <code>4aeb77112c5a3b5de87f31aab08769a0508a3ecfe0462abea158310073cbc225</code></p>
+</details><nav class="chapter-nav" aria-label="पाठों के बीच जाएँ"><a class="prev" rel="prev" href="077-dhatukatha-sangahita-vippayoga.html"><small>← पिछला पाठ</small><span>धातुकथा: संग्रहित–असंग्रहित और संयोग–वियोग के सूक्ष्म भेद</span></a><a class="up" href="index.html">अभिधम्ममातिकापाळि की पाठ-सूची</a></nav>
+</main>
+<footer class="site-footer"><div class="bar"><span>टीका का अर्थनिष्ठ हिंदी अनुवाद · भावार्थ और टिप्पणी अलग</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
