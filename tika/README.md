@@ -12,7 +12,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 | 6 | Abhidhammāvatāro-nāmarūpaparicchedo | [सहेजा गया](pali/06-tika-abhidhammavataro-namarupaparicchedo.md) | 10693 | 601 |
 | 7 | Abhidhammatthasaṅgaho | [सहेजा गया](pali/07-tika-abhidhammatthasangaho.md) | 1838 | 62 |
 | 8 | Abhidhammāvatāra-purāṇaṭīkā | [सहेजा गया](pali/08-tika-abhidhammavatara-puranatika.md) | 2574 | 86 |
-| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 22 |
+| 9 | Abhidhammamātikāpāḷi | [सहेजा गया](pali/09-tika-abhidhammamatikapali.md) | 2807 | 23 |
 
 मूल संग्रह: 9/9; कुल 24576 स्रोत-स्थान। शीर्षक और गाथा-पंक्तियाँ भी गणना में हैं; यह शब्द-संख्या अथवा हिंदी की पूर्णता नहीं है।
 
@@ -1507,7 +1507,7 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 
 ### Abhidhammamātikāpāḷi
 
-अगला स्रोत p660; शेष अनुवाद जारी।
+अगला स्रोत p690; शेष अनुवाद जारी।
 
 1. [अभिधम्ममातिका — आरम्भ और धम्मसंगणी-मातिका](hindi/tika-abhidhammamatikapali/001-dhammasangani-matika-aarambha.md) — p0–p29।
 2. [क्लेश-गुच्छक से विभंग-मातिका तक](hindi/tika-abhidhammamatikapali/002-kilesa-vibhangadi-matika.md) — p30–p59।
@@ -1531,3 +1531,4 @@ Tipitaka.app के अभिधम्म-टीका विभाग के �
 20. [सत्य-यमक — पदशोधन और मूलचक्र का आरम्भ](hindi/tika-abhidhammamatikapali/020-sacca-yamaka-padasodhana.md) — p570–p599।
 21. [सत्य-यमक — मूलचक्र की पूर्णता और शुद्ध-सत्य-वार](hindi/tika-abhidhammamatikapali/021-sacca-yamaka-shuddha-sacca.md) — p600–p629।
 22. [सत्य-यमक की पूर्णता और संस्कार-यमक का आरम्भ](hindi/tika-abhidhammamatikapali/022-sacca-sankhara-yamaka-aarambha.md) — p630–p659।
+23. [संस्कार-यमक की पूर्णता, अनुसय-यमक और चित्त-यमक का आरम्भ](hindi/tika-abhidhammamatikapali/023-sankhara-anusaya-citta-yamaka-aarambha.md) — p660–p689।
