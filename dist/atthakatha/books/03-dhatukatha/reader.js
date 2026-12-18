@@ -23,7 +23,9 @@
     root.dataset.paneScroll = enabled ? 'independent' : 'page';
     if (independentScroll) independentScroll.checked = enabled;
   };
-  applyScrollMode(read('abhidhamma-pane-scroll') || 'page');
+  // Split readers default to independent pane scrolling; ordinary single-column
+  // readers continue to use the page as the scroll container.
+  applyScrollMode(read('abhidhamma-pane-scroll') || (parallel ? 'independent' : 'page'));
   independentScroll?.addEventListener('change', () => { const value = independentScroll.checked ? 'independent' : 'page'; save('abhidhamma-pane-scroll', value); applyScrollMode(value); });
   const applyWidth = value => {
     const width = ['small', 'medium', 'full', 'custom'].includes(value) ? value : (parallel ? 'full' : 'small');
