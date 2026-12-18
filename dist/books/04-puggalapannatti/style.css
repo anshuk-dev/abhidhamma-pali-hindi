@@ -588,3 +588,49 @@ td:last-child, th:last-child { font-variant-numeric: tabular-nums; }
   .table-scroll { overflow: visible; border: 0; }
   a { color: inherit; }
 }
+
+/* Shared reading room, aligned with the Sutta Codex navigation and page rhythm. */
+.site-header { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter: blur(14px); }
+.site-header .bar { max-width: 1760px; min-height: 4.75rem; gap: 1.25rem; }
+.site-brand { flex: none; color: var(--ink); font-family: var(--font-text); font-size: 1.34rem; font-weight: 650; text-decoration: none; white-space: nowrap; }
+.site-brand:hover { color: var(--accent); }
+.site-header .crumbs { margin-right: auto; font-size: .9rem; }
+.site-layout { display: grid; grid-template-columns: minmax(230px, 19rem) minmax(0, 1fr); max-width: 1760px; margin: auto; }
+.site-shelf { min-width: 0; padding: 1.4rem 1rem; border-right: 1px solid var(--line); position: sticky; top: 4.75rem; height: calc(100dvh - 4.75rem); overflow-y: auto; }
+.library-shelf > summary { font-weight: 650; font-size: 1.02rem; padding: .45rem .55rem; }
+.shelf-search { display: grid; gap: .4rem; margin: 1rem .45rem; font-size: .82rem; color: var(--muted); }
+.shelf-search input { min-width: 0; width: 100%; padding: .55rem .7rem; background: var(--surface); }
+.shelf-nav { display: grid; gap: .18rem; }
+.shelf-nav a { display: block; padding: .43rem .65rem; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: .92rem; }
+.shelf-nav a:hover, .shelf-nav a[aria-current=location] { background: var(--accent-soft); color: var(--accent); }
+.shelf-nav a[aria-current=location] { font-weight: 700; }
+.shelf-nav details { padding: .35rem 0 .5rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.shelf-nav details > summary { padding: .3rem .65rem; font-size: .94rem; font-weight: 650; }
+.shelf-nav details a { margin-left: .65rem; }
+#shelf-empty { margin: .7rem; color: var(--muted); font-size: .85rem; }
+.site-layout > main { min-width: 0; width: 100%; padding: clamp(1.25rem, 3vw, 3.5rem) var(--gutter) 5rem; }
+html[data-reader-width=full] .site-layout > main { max-width: none; }
+html[data-reader-width=medium] .site-layout > main { max-width: min(100%, 85rem); }
+.site-layout .page-heading { margin-bottom: 1.7rem; }
+.site-layout .page-heading h1 { font-size: clamp(2rem, 3.6vw, 3.25rem); line-height: 1.28; letter-spacing: -.025em; }
+.parallel-reader { overflow: hidden; border-radius: 14px; box-shadow: 0 16px 42px rgb(20 32 40 / .08); }
+.parallel-source { background: var(--source-surface, var(--sunken)); }
+.parallel-translation { background: var(--translation-surface, var(--surface)); }
+.parallel-pane-head h2 { color: var(--accent); }
+html[data-pane-scroll=independent] .parallel-pane { max-height: calc(100dvh - 9rem); }
+.chapter-row > a:hover { border-radius: 8px; }
+@media (max-width: 1000px) {
+  .site-header { position: static; }
+  .site-header .crumbs { display: none; }
+  .site-layout { display: block; }
+  .site-shelf { position: static; height: auto; max-height: 44dvh; border-right: 0; border-bottom: 1px solid var(--line); padding: .55rem 1rem; }
+  .library-shelf:not([open]) > summary { margin: 0; }
+  .site-layout > main { padding-top: 1.5rem; }
+}
+@media (max-width: 600px) {
+  .site-header .bar { min-height: 3.75rem; }
+  .site-brand { font-size: 1.15rem; }
+  .parallel-reader { border-radius: 9px; }
+  html[data-pane-scroll=independent] .parallel-pane { max-height: 68dvh; }
+}
+@media print { .site-shelf { display: none; } .site-layout { display: block; } }

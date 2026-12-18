@@ -140,7 +140,7 @@ def generate(out):
   f'<p>{commentary_status}</p>'
   '<div class="start-reading"><a class="primary-link" href="atthakatha/index.html">अट्ठकथाएँ खोलें</a></div></section>'
   '<section class="introduction" id="tika" aria-label="टीका"><h2>टीका</h2>'
-  '<p>सभी नौ मूल स्रोत-संग्रह सुरक्षित हैं। मूलटीका और अनुटीका का सहज हिंदी अनुवाद क्रमशः जारी है।</p>'
+  '<p>सभी 9 टीका-संग्रहों के पूरे उपलब्ध स्रोत का हिंदी अनुवाद और मूल पाली पाठ साथ पढ़ें।</p>'
   f'<p>{theme.devanagari(sum(b["hindi_files"] for b in tika))} हिंदी पाठ उपलब्ध हैं।</p>'
   '<div class="start-reading"><a class="primary-link" href="tika/index.html">टीकाएँ खोलें</a></div></section>'
   f'<p class="help">{HELP}</p>')
@@ -151,7 +151,7 @@ def generate(out):
  # All static href/src paths, including Pali and MD downloads, must resolve.
  for page in out.rglob('*.html'):
   content=page.read_text()
-  normalized=visible_numbers(theme.organize_catalogs(content))
+  normalized=visible_numbers(theme.organize_catalogs(content)).replace('__SITE_ROOT__',os.path.relpath(out,page.parent))
   if content!=normalized:page.write_text(normalized)
  for metadata in out.rglob('*.json'):
   content=metadata.read_text()

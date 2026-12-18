@@ -113,6 +113,21 @@ def page(*, book, book_title, title, body, kind='reading', heading=None, kicker=
     meta = f'<meta name="description" content="{esc(description)}">\n' if description else ''
     top = f'<p class="page-meta">{esc(kicker)}</p>' if kicker else ''
     sub = f'<p class="subtitle">{esc(subtitle)}</p>' if subtitle else ''
+    shelf = '''<details class="library-shelf" open><summary>अभिधम्म की अनुक्रमणिका</summary>
+<label class="shelf-search">ग्रंथ खोजें<input id="shelf-search" type="search" placeholder="ग्रंथ या विभाग" autocomplete="off"></label>
+<nav class="shelf-nav" aria-label="ग्रंथ और विभाग">
+<a href="/index.html" data-shelf-item="ग्रंथालय">ग्रंथालय</a>
+<details open><summary>मूल ग्रंथ</summary>
+<a href="/books/01-dhammasangani/index.html" data-shelf-item="धम्मसंगणी">1. धम्मसंगणी</a>
+<a href="/books/02-vibhanga/index.html" data-shelf-item="विभंग">2. विभंग</a>
+<a href="/books/03-dhatukatha/index.html" data-shelf-item="धातुकथा">3. धातुकथा</a>
+<a href="/books/04-puggalapannatti/index.html" data-shelf-item="पुग्गलपञ्ञत्ति">4. पुग्गलपञ्ञत्ति</a>
+<a href="/books/05-kathavatthu/index.html" data-shelf-item="कथावत्थु">5. कथावत्थु</a>
+<a href="/books/06-yamaka/index.html" data-shelf-item="यमक">6. यमक</a>
+<a href="/books/07-patthana/index.html" data-shelf-item="पट्ठान">7. पट्ठान</a></details>
+<a href="/atthakatha/index.html" data-shelf-item="अट्ठकथा">अट्ठकथा</a>
+<a href="/tika/index.html" data-shelf-item="टीका">टीका</a>
+</nav><p id="shelf-empty" hidden>इस नाम का ग्रंथ नहीं मिला।</p></details>'''
     return f'''<!doctype html>
 <html lang="hi" data-book="{book}" data-page="{kind}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -120,13 +135,13 @@ def page(*, book, book_title, title, body, kind='reading', heading=None, kicker=
 {THEME_INIT}
 <link rel="stylesheet" href="{prefix}style.css?v={version('style.css')}"><script src="{prefix}reader.js?v={version('reader.js')}" defer></script></head>
 <body><a class="skip" href="#main">{esc(skip)}</a>
-<header class="site-header"><div class="bar"><nav class="crumbs" aria-label="ग्रंथालय में स्थान">{crumbs}</nav>
+<header class="site-header"><div class="bar"><a class="site-brand" href="/index.html">अभिधम्म ग्रंथालय</a><nav class="crumbs" aria-label="ग्रंथालय में स्थान">{crumbs}</nav>
 <details class="preferences"><summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5" fill="var(--paper)"/><circle cx="15" cy="17" r="2.5" fill="var(--paper)"/></svg>रूप-रंग</summary><div class="preferences-panel" role="group" aria-label="पढ़ने के रूप-रंग के विकल्प">{preferences}</div></details></div></header>
-<main id="main" tabindex="-1"><div class="page-heading"><h1>{heading or esc(title)}</h1>{top}{sub}</div>
+<div class="site-layout"><aside class="site-shelf" aria-label="ग्रंथालय की अनुक्रमणिका">{shelf}</aside><main id="main" tabindex="-1"><div class="page-heading"><h1>{heading or esc(title)}</h1>{top}{sub}</div>
 {body}
-</main>
+</main></div>
 <footer class="site-footer"><div class="bar"><span>{esc(note)}</span><a href="#main">ऊपर जाएँ</a></div></footer></body></html>
-'''
+'''.replace('href="/', 'href="__SITE_ROOT__/')
 
 
 def row(href, number, title, meta='', end='', description=''):

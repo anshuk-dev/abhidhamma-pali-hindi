@@ -12,6 +12,28 @@
   const devanagari = value => digits(String(value));
   const smooth = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
   const page = location.pathname.split('/').pop();
+  const shelf = document.querySelector('.library-shelf');
+  if (shelf && matchMedia('(max-width: 1000px)').matches) shelf.open = false;
+  const shelfLinks = [...document.querySelectorAll('[data-shelf-item]')];
+  const shelfPath = location.pathname.replace(/index\.html$/, '').replace(/\/$/, '') || '/';
+  const activeShelf = shelfLinks.filter(link => {
+    const path = new URL(link.href).pathname.replace(/index\.html$/, '').replace(/\/$/, '') || '/';
+    return path === '/' ? shelfPath === '/' : shelfPath === path || shelfPath.startsWith(path + '/');
+  }).sort((a, b) => b.pathname.length - a.pathname.length)[0];
+  activeShelf?.setAttribute('aria-current', 'location');
+  const shelfSearch = document.getElementById('shelf-search');
+  shelfSearch?.addEventListener('input', () => {
+    const query = shelfSearch.value.trim().toLocaleLowerCase();
+    let matches = 0;
+    shelfLinks.forEach(link => {
+      link.hidden = !link.dataset.shelfItem.toLocaleLowerCase().includes(query);
+      if (!link.hidden) matches++;
+    });
+    const group = document.querySelector('.shelf-nav details');
+    if (group && query) group.open = true;
+    const empty = document.getElementById('shelf-empty');
+    if (empty) empty.hidden = matches !== 0;
+  });
 
   const widthChoice = document.getElementById('width-choice');
   const customWidth = document.getElementById('custom-width');
