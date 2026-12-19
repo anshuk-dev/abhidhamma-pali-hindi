@@ -36,49 +36,173 @@
   }
   const shelf = document.querySelector('.library-shelf');
   if (shelf && matchMedia('(max-width: 1000px)').matches) shelf.open = false;
-  // Tipitaka.app-style contents tree for the seven mula books. Data mirrors
-  // dist/books/*/catalog.json (Dhammasangani matika anchors included); the
-  // static shelf links stay as the no-JS fallback and are replaced here.
-  const contentsTree = [{"name": "धम्मसङ्गणीपाळि", "href": "books/01-dhammasangani/index.html", "children": [{"name": "मातिका", "href": "books/01-dhammasangani/02-Mātikā.html", "children": [{"name": "1. तिकमातिका", "href": "books/01-dhammasangani/02-Mātikā.html#section-3"}, {"name": "2. दुकमातिका", "href": "books/01-dhammasangani/02-Mātikā.html#section-4", "children": [{"name": "हेतुगोच्छक", "href": "books/01-dhammasangani/02-Mātikā.html#section-5"}, {"name": "चूळन्तरदुक", "href": "books/01-dhammasangani/02-Mātikā.html#section-6"}, {"name": "आसवगोच्छक", "href": "books/01-dhammasangani/02-Mātikā.html#section-7"}, {"name": "संयोजनगोच्छक", "href": "books/01-dhammasangani/02-Mātikā.html#section-8"}, {"name": "गन्थगोच्छक", "href": "books/01-dhammasangani/02-Mātikā.html#section-9"}, {"name": "ओघगोच्छक", "href": "books/01-dhammasangani/02-Mātikā.html#section-10"}, {"name": "योगगोच्छक", "href": "books/01-dhammasangani/02-Mātikā.html#section-11"}, {"name": "नीवरणगोच्छक", "href": "books/01-dhammasangani/02-Mātikā.html#section-12"}, {"name": "परामासगोच्छक", "href": "books/01-dhammasangani/02-Mātikā.html#section-13"}, {"name": "महन्तरदुक", "href": "books/01-dhammasangani/02-Mātikā.html#section-14"}, {"name": "उपादानगोच्छक", "href": "books/01-dhammasangani/02-Mātikā.html#section-15"}, {"name": "किलेसगोच्छक", "href": "books/01-dhammasangani/02-Mātikā.html#section-16"}, {"name": "पिट्ठिदुक", "href": "books/01-dhammasangani/02-Mātikā.html#section-17"}]}, {"name": "3. सुत्तन्तिक दुकमातिका", "href": "books/01-dhammasangani/02-Mātikā.html#section-18"}]}, {"name": "1. चित्तुप्पादकण्ड", "href": "books/01-dhammasangani/01-Cittuppādakaṇḍaṃ.html"}, {"name": "2. रूपकण्ड", "href": "books/01-dhammasangani/02-Rūpakaṇḍaṃ.html"}, {"name": "3. निक्खेपकण्ड", "href": "books/01-dhammasangani/03-Nikkhepakaṇḍaṃ.html"}, {"name": "4. अट्ठकथाकण्ड", "href": "books/01-dhammasangani/04-Aṭṭhakathākaṇḍaṃ.html"}]}, {"name": "विभङ्गपाळि", "href": "books/02-vibhanga/index.html", "children": [{"name": "1. खन्धविभङ्गो", "href": "books/02-vibhanga/01-Khandhavibhaṅgo.html"}, {"name": "2. आयतनविभङ्गो", "href": "books/02-vibhanga/02-Āyatanavibhaṅgo.html"}, {"name": "3. धातुविभङ्गो", "href": "books/02-vibhanga/03-Dhātuvibhaṅgo.html"}, {"name": "4. सच्चविभङ्गो", "href": "books/02-vibhanga/04-Saccavibhaṅgo.html"}, {"name": "5. इन्द्रियविभङ्गो", "href": "books/02-vibhanga/05-Indriyavibhaṅgo.html"}, {"name": "6. पटिच्चसमुप्पादविभङ्गो", "href": "books/02-vibhanga/06-Paṭiccasamuppādavibhaṅgo.html"}, {"name": "7. सतिपट्ठानविभङ्गो", "href": "books/02-vibhanga/07-Satipaṭṭhānavibhaṅgo.html"}, {"name": "8. सम्मप्पधानविभङ्गो", "href": "books/02-vibhanga/08-Sammappadhānavibhaṅgo.html"}, {"name": "9. इद्धिपादविभङ्गो", "href": "books/02-vibhanga/09-Iddhipādavibhaṅgo.html"}, {"name": "10. बोज्झङ्गविभङ्गो", "href": "books/02-vibhanga/10-Bojjhaṅgavibhaṅgo.html"}, {"name": "11. मग्गङ्गविभङ्गो", "href": "books/02-vibhanga/11-Maggaṅgavibhaṅgo.html"}, {"name": "12. झानविभङ्गो", "href": "books/02-vibhanga/12-Jhānavibhaṅgo.html"}, {"name": "13. अप्पमञ्ञाविभङ्गो", "href": "books/02-vibhanga/13-Appamaññāvibhaṅgo.html"}, {"name": "14. सिक्खापदविभङ्गो", "href": "books/02-vibhanga/14-Sikkhāpadavibhaṅgo.html"}, {"name": "15. पटिसम्भिदाविभङ्गो", "href": "books/02-vibhanga/15-Paṭisambhidāvibhaṅgo.html"}, {"name": "16. ञाणविभङ्गो", "href": "books/02-vibhanga/16-Ñāṇavibhaṅgo.html"}, {"name": "17. खुद्दकवत्थुविभङ्गो", "href": "books/02-vibhanga/17-Khuddakavatthuvibhaṅgo.html"}, {"name": "18. धम्महदयविभङ्गो", "href": "books/02-vibhanga/18-Dhammahadayavibhaṅgo.html"}]}, {"name": "धातुकथापाळि", "href": "books/03-dhatukatha/index.html", "children": [{"name": "उद्देस", "href": "books/03-dhatukatha/01-Uddeso.html"}, {"name": "1. पठमनय", "href": "books/03-dhatukatha/01-Paṭhamanayo.html"}, {"name": "2. दुतियनय", "href": "books/03-dhatukatha/02-Dutiyanayo.html"}, {"name": "3. ततियनय", "href": "books/03-dhatukatha/03-Tatiyanayo.html"}, {"name": "4. चतुत्थनय", "href": "books/03-dhatukatha/04-Catutthanayo.html"}, {"name": "5. पञ्चमनय", "href": "books/03-dhatukatha/05-Pañcamanayo.html"}, {"name": "6. छट्ठनय", "href": "books/03-dhatukatha/06-Chaṭṭhanayo.html"}, {"name": "7. सत्तमनय", "href": "books/03-dhatukatha/07-Sattamanayo.html"}, {"name": "8. अट्ठमनय", "href": "books/03-dhatukatha/08-Aṭṭhamanayo.html"}, {"name": "9. नवमनय", "href": "books/03-dhatukatha/09-Navamanayo.html"}, {"name": "10. दसमनय", "href": "books/03-dhatukatha/10-Dasamanayo.html"}, {"name": "11. एकादसमनय", "href": "books/03-dhatukatha/11-Ekādasamanayo.html"}, {"name": "12. द्वादसमनय", "href": "books/03-dhatukatha/12-Dvādasamanayo.html"}, {"name": "13. तेरसमनय", "href": "books/03-dhatukatha/13-Terasamanayo.html"}, {"name": "14. चुद्दसमनय", "href": "books/03-dhatukatha/14-Cuddasamanayo.html"}]}, {"name": "पुग्गलपञ्ञत्तिपाळि", "href": "books/04-puggalapannatti/index.html", "children": [{"name": "मातिका", "href": "books/04-puggalapannatti/01-Mātikā.html"}, {"name": "निर्देश", "href": "books/04-puggalapannatti/02-Niddeso.html"}]}, {"name": "कथावत्थुपाळि", "href": "books/05-kathavatthu/index.html", "children": [{"name": "1. पुग्गलकथा", "href": "books/05-kathavatthu/01-Puggalakathā.html"}, {"name": "2. परिहानिकथा", "href": "books/05-kathavatthu/02-Parihānikathā.html"}, {"name": "3. ब्रह्मचरियकथा", "href": "books/05-kathavatthu/03-Brahmacariyakathā.html"}, {"name": "4. जहतिकथा", "href": "books/05-kathavatthu/04-Jahatikathā.html"}, {"name": "5. सब्बमत्थीतिकथा", "href": "books/05-kathavatthu/05-Sabbamatthītikathā.html"}, {"name": "6. अतीतक्खन्धादिकथा", "href": "books/05-kathavatthu/06-Atītakkhandhādikathā.html"}, {"name": "7. एकच्चं अत्थीतिकथा", "href": "books/05-kathavatthu/07-Ekaccaṃ atthītikathā.html"}, {"name": "8. सतिपट्ठानकथा", "href": "books/05-kathavatthu/08-Satipaṭṭhānakathā.html"}, {"name": "9. हेवत्थिकथा", "href": "books/05-kathavatthu/09-Hevatthikathā.html"}, {"name": "2. दुतियवग्गो", "href": "books/05-kathavatthu/02-Dutiyavaggo.html"}, {"name": "3. ततियवग्गो", "href": "books/05-kathavatthu/03-Tatiyavaggo.html"}, {"name": "4. चतुत्थवग्गो", "href": "books/05-kathavatthu/04-Catutthavaggo.html"}, {"name": "5. पञ्चमवग्गो", "href": "books/05-kathavatthu/05-Pañcamavaggo.html"}, {"name": "6. छट्ठवग्गो", "href": "books/05-kathavatthu/06-Chaṭṭhavaggo.html"}, {"name": "7. सत्तमवग्गो", "href": "books/05-kathavatthu/07-Sattamavaggo.html"}, {"name": "8. अट्ठमवग्गो", "href": "books/05-kathavatthu/08-Aṭṭhamavaggo.html"}, {"name": "9. नवमवग्गो", "href": "books/05-kathavatthu/09-Navamavaggo.html"}, {"name": "10. दसमवग्गो", "href": "books/05-kathavatthu/10-Dasamavaggo.html"}, {"name": "11. एकादसमवग्गो", "href": "books/05-kathavatthu/11-Ekādasamavaggo.html"}, {"name": "12. द्वादसमवग्गो", "href": "books/05-kathavatthu/12-Dvādasamavaggo.html"}, {"name": "13. तेरसमवग्गो", "href": "books/05-kathavatthu/13-Terasamavaggo.html"}, {"name": "14. चुद्दसमवग्गो", "href": "books/05-kathavatthu/14-Cuddasamavaggo.html"}, {"name": "15. पन्नरसमवग्गो", "href": "books/05-kathavatthu/15-Pannarasamavaggo.html"}, {"name": "16. सोळसमवग्गो", "href": "books/05-kathavatthu/16-Soḷasamavaggo.html"}, {"name": "17. सत्तरसमवग्गो", "href": "books/05-kathavatthu/17-Sattarasamavaggo.html"}, {"name": "18. अट्ठारसमवग्गो", "href": "books/05-kathavatthu/18-Aṭṭhārasamavaggo.html"}, {"name": "19. एकूनवीसतिमवग्गो", "href": "books/05-kathavatthu/19-Ekūnavīsatimavaggo.html"}, {"name": "20. वीसतिमवग्गो", "href": "books/05-kathavatthu/20-Vīsatimavaggo.html"}, {"name": "21. एकवीसतिमवग्गो", "href": "books/05-kathavatthu/21-Ekavīsatimavaggo.html"}, {"name": "22. बावीसतिमवग्गो", "href": "books/05-kathavatthu/22-Bāvīsatimavaggo.html"}, {"name": "23. तेवीसतिमवग्गो", "href": "books/05-kathavatthu/23-Tevīsatimavaggo.html"}]}, {"name": "यमकपाळि", "href": "books/06-yamaka/index.html", "children": [{"name": "1. मूलयमक", "href": "books/06-yamaka/01-Mūlayamakaṃ.html"}, {"name": "2. खन्धयमक", "href": "books/06-yamaka/02-Khandhayamakaṃ.html"}, {"name": "3. आयतनयमक", "href": "books/06-yamaka/03-Āyatanayamakaṃ.html"}, {"name": "4. धातुयमक", "href": "books/06-yamaka/04-Dhātuyamakaṃ.html"}, {"name": "5. सच्चयमक", "href": "books/06-yamaka/05-Saccayamakaṃ.html"}, {"name": "6. सङ्खारयमक", "href": "books/06-yamaka/06-Saṅkhārayamakaṃ.html"}, {"name": "7. अनुसययमक", "href": "books/06-yamaka/07-Anusayayamakaṃ.html"}, {"name": "8. चित्तयमक", "href": "books/06-yamaka/08-Cittayamakaṃ.html"}, {"name": "9. धम्मयमक", "href": "books/06-yamaka/09-Dhammayamakaṃ.html"}, {"name": "10. इन्द्रिययमक", "href": "books/06-yamaka/10-Indriyayamakaṃ.html"}]}, {"name": "पट्ठानपाळि", "href": "books/07-patthana/index.html", "children": [{"name": "प्रत्ययों की सूची", "href": "books/07-patthana/01-(1) paccayuddeso.html"}, {"name": "प्रत्ययों का निर्देश", "href": "books/07-patthana/02-(2) paccayaniddeso.html"}, {"name": "प्रश्न-वार", "href": "books/07-patthana/03-Pucchāvāro.html"}, {"name": "कुशल-तिक", "href": "books/07-patthana/01-Kusalattikaṃ.html"}, {"name": "वेदना-तिक", "href": "books/07-patthana/02-Vedanāttikaṃ.html"}, {"name": "कर्मफल-तिक", "href": "books/07-patthana/03-Vipākattikaṃ.html"}, {"name": "कर्म से ग्रहण किए धर्मों का तिक", "href": "books/07-patthana/04-Upādinnattikaṃ.html"}, {"name": "संक्लिष्ट-तिक", "href": "books/07-patthana/05-Saṃkiliṭṭhattikaṃ.html"}, {"name": "वितर्क-तिक", "href": "books/07-patthana/06-Vitakkattikaṃ.html"}, {"name": "प्रीति-तिक", "href": "books/07-patthana/07-Pītittikaṃ.html"}, {"name": "दर्शन से त्याज्य धर्मों का तिक", "href": "books/07-patthana/08-Dassanenapahātabbattikaṃ.html"}, {"name": "त्याज्य मूलों का तिक", "href": "books/07-patthana/09-Dassanenapahātabbahetukattikaṃ.html"}, {"name": "संचयगामी तिक", "href": "books/07-patthana/10-Ācayagāmittikaṃ.html"}, {"name": "शैक्ष-तिक", "href": "books/07-patthana/11-Sekkhattikaṃ.html"}, {"name": "परित्त-तिक", "href": "books/07-patthana/12-Parittattikaṃ.html"}, {"name": "परित्त-आलम्बन-तिक", "href": "books/07-patthana/13-Parittārammaṇattikaṃ.html"}, {"name": "हीन-तिक", "href": "books/07-patthana/14-Hīnattikaṃ.html"}, {"name": "मिथ्यात्व-नियत-तिक", "href": "books/07-patthana/15-Micchattaniyatattikaṃ.html"}, {"name": "मार्ग-आलम्बन-तिक", "href": "books/07-patthana/16-Maggārammaṇattikaṃ.html"}, {"name": "उत्पन्न-तिक", "href": "books/07-patthana/17-Uppannattikaṃ.html"}, {"name": "अतीत-तिक", "href": "books/07-patthana/18-Atītattikaṃ.html"}, {"name": "अतीत-आलम्बन-तिक", "href": "books/07-patthana/19-Atītārammaṇattikaṃ.html"}, {"name": "आन्तरिक-बाहरी धर्मों का तिक", "href": "books/07-patthana/20-Ajjhattattikaṃ.html"}, {"name": "आन्तरिक-बाहरी आलम्बनों का तिक", "href": "books/07-patthana/21-Ajjhattārammaṇattikaṃ.html"}, {"name": "दृश्यता और प्रतिघात का तिक", "href": "books/07-patthana/22-Sanidassanasappaṭighattikaṃ.html"}, {"name": "मानसिक मूलों का समूह", "href": "books/07-patthana/01-Hetugocchakaṃ.html"}, {"name": "चूलान्तर-द्विक", "href": "books/07-patthana/02-Cūḷantaradukaṃ.html"}, {"name": "आसव-समूह", "href": "books/07-patthana/03-Āsavagocchakaṃ.html"}, {"name": "संयोजन-समूह", "href": "books/07-patthana/04-Saññojanagocchakaṃ.html"}, {"name": "ग्रन्थ-समूह", "href": "books/07-patthana/05-Ganthagocchakaṃ.html"}, {"name": "ओघ और योग के समूह", "href": "books/07-patthana/31-Oghayogagocchakaṃ.html"}, {"name": "नीवरण-समूह", "href": "books/07-patthana/08-Nīvaraṇagocchakaṃ.html"}, {"name": "परामास-समूह", "href": "books/07-patthana/09-Parāmāsagocchakaṃ.html"}, {"name": "महान्तर-द्विक", "href": "books/07-patthana/10-Mahantaradukaṃ.html"}, {"name": "उपादान-समूह", "href": "books/07-patthana/11-Upādānagocchakaṃ.html"}, {"name": "क्लेश-समूह", "href": "books/07-patthana/12-Kilesagocchakaṃ.html"}, {"name": "मानसिक मूलों के द्विक के साथ त्रिकों के संयुक्त संबंध", "href": "books/07-patthana/37-1-1 hetuduka-kusalattikaṃ.html"}, {"name": "मानसिक मूलों से संयुक्त धर्मों के द्विक और कुशल त्रिक", "href": "books/07-patthana/38-Sahetukaduka-kusalattikaṃ.html"}, {"name": "शर्तों से उत्पन्न धर्म आदि के द्विक और कुशल त्रिक", "href": "books/07-patthana/39-Sappaccayaduka-kusalattikaṃ.html"}, {"name": "आसव-संबंधी द्विक और कुशल त्रिक", "href": "books/07-patthana/40-Āsavaduka-kusalattikaṃ.html"}, {"name": "संयोजन-संबंधी द्विक और कुशल त्रिक", "href": "books/07-patthana/41-Saññojanaduka-kusalattikaṃ.html"}, {"name": "ग्रन्थि-संबंधी द्विक और कुशल त्रिक", "href": "books/07-patthana/42-Ganthaduka-kusalattikaṃ.html"}, {"name": "नीवरण-संबंधी द्विक और कुशल त्रिक", "href": "books/07-patthana/43-Nīvaraṇaduka-kusalattikaṃ.html"}, {"name": "मिथ्यादृष्टि की पकड़ से संबंधित द्विक और कुशल त्रिक", "href": "books/07-patthana/44-Parāmāsaduka-kusalattikaṃ.html"}, {"name": "आलम्बन, चित्त और रूप संबंधी द्विक और कुशल त्रिक", "href": "books/07-patthana/45-Sārammaṇaduka-kusalattikaṃ.html"}, {"name": "उपादान-संबंधी द्विक और कुशल त्रिक", "href": "books/07-patthana/46-Upādānaduka-kusalattikaṃ.html"}, {"name": "क्लेश-संबंधी द्विक और कुशल त्रिक", "href": "books/07-patthana/47-Kilesaduka-kusalattikaṃ.html"}, {"name": "मार्ग, मानसिक अंग और भूमियों के द्विक तथा कुशल त्रिक", "href": "books/07-patthana/48-Dassanenapahātabbaduka-kusalattikaṃ.html"}, {"name": "क्लेशजनित संघर्ष का द्विक और वेदना आदि त्रिक", "href": "books/07-patthana/49-Saraṇaduka-vedanāttikaṃ.html"}, {"name": "कुशल आदि त्रिक और हेतु-समूह के द्विक", "href": "books/07-patthana/50-Kusalattika-hetudukaṃ.html"}, {"name": "कुशल-तिक तथा चूलान्तर-द्विक", "href": "books/07-patthana/51-Kusalattika-sappaccayadukaṃ.html"}, {"name": "कुशल-तिक तथा आसव-समूह", "href": "books/07-patthana/52-Kusalattika-āsavadukaṃ.html"}, {"name": "कुशल-तिक तथा महान्तर-द्विक", "href": "books/07-patthana/53-Kusalattika-sārammaṇadukaṃ.html"}, {"name": "कुशल-तिक तथा क्लेश-समूह", "href": "books/07-patthana/54-Kusalattika-kilesadukaṃ.html"}, {"name": "कुशल-तिक तथा त्याज्य धर्म आदि द्विक", "href": "books/07-patthana/55-Kusalattika-dassanenapahātabbadukaṃ.html"}, {"name": "कुशल आदि त्रिक और लौकिक–लोकुत्तर आदि द्विक", "href": "books/07-patthana/56-Kusalattika-sauttaradukaṃ.html"}, {"name": "धर्मों के अनुलोम क्रम में त्रिक–त्रिक पट्ठान", "href": "books/07-patthana/57-Dhammānulome tikatikapaṭṭhānaṃ.html"}, {"name": "धर्मों के अनुलोम क्रम में द्विक–द्विक पट्ठान", "href": "books/07-patthana/58-Dhammānulome dukadukapaṭṭhānaṃ.html"}, {"name": "धर्मों के प्रतिलोम क्रम में त्रिक पट्ठान", "href": "books/07-patthana/59-Dhammapaccanīye tikapaṭṭhānaṃ.html"}, {"name": "धर्मों के प्रतिलोम क्रम में द्विक पट्ठान", "href": "books/07-patthana/60-Dhammapaccanīye dukapaṭṭhānaṃ.html"}, {"name": "धर्मों के प्रतिलोम क्रम में द्विक–त्रिक पट्ठान", "href": "books/07-patthana/61-Dhammapaccanīye dukatikapaṭṭhānaṃ.html"}, {"name": "धर्मों के प्रतिलोम क्रम में त्रिक–द्विक पट्ठान", "href": "books/07-patthana/62-Dhammapaccanīye tikadukapaṭṭhānaṃ.html"}, {"name": "धर्मों के प्रतिलोम क्रम में त्रिक–त्रिक पट्ठान", "href": "books/07-patthana/63-Dhammapaccanīye tikatikapaṭṭhānaṃ.html"}, {"name": "धर्मों के प्रतिलोम क्रम में द्विक–द्विक पट्ठान", "href": "books/07-patthana/64-Dhammapaccanīye dukadukapaṭṭhānaṃ.html"}, {"name": "धर्मों के अनुलोम–प्रतिलोम क्रम में त्रिक पट्ठान", "href": "books/07-patthana/65-Dhammānulomapaccanīye tikapaṭṭhānaṃ.html"}, {"name": "धर्मों के अनुलोम–निषेध में द्विक-पट्ठान", "href": "books/07-patthana/66-Dhammānulomapaccanīye dukapaṭṭhānaṃ.html"}, {"name": "धर्मों के अनुलोम–निषेध में द्विक–तिक-पट्ठान", "href": "books/07-patthana/67-Dhammānulomapaccanīye dukatikapaṭṭhānaṃ.html"}, {"name": "धर्मों के अनुलोम–निषेध में तिक–द्विक-पट्ठान", "href": "books/07-patthana/68-Dhammānulomapaccanīye tikadukapaṭṭhānaṃ.html"}, {"name": "धर्मों के अनुलोम–निषेध में तिक–तिक-पट्ठान", "href": "books/07-patthana/69-Dhammānulomapaccanīye tikatikapaṭṭhānaṃ.html"}, {"name": "धर्मों के अनुलोम–निषेध में द्विक–द्विक-पट्ठान", "href": "books/07-patthana/70-Dhammānulomapaccanīye dukadukapaṭṭhānaṃ.html"}, {"name": "धर्मों के निषेध–अनुलोम में तिक-पट्ठान", "href": "books/07-patthana/71-Dhammapaccanīyānulome tikapaṭṭhānaṃ.html"}, {"name": "धर्मों के निषेध–अनुलोम में द्विक-पट्ठान", "href": "books/07-patthana/72-Dhammapaccanīyānulome dukapaṭṭhānaṃ.html"}, {"name": "धर्मों के निषेध–अनुलोम में द्विक–तिक-पट्ठान", "href": "books/07-patthana/73-Dhammapaccanīyānulome dukatikapaṭṭhānaṃ.html"}, {"name": "धर्मों के निषेध–अनुलोम में तिक–द्विक-पट्ठान", "href": "books/07-patthana/74-Dhammapaccanīyānulome tikadukapaṭṭhānaṃ.html"}, {"name": "धर्मों के निषेध–अनुलोम में तिक–तिक-पट्ठान", "href": "books/07-patthana/75-Dhammapaccanīyānulome tikatikapaṭṭhānaṃ.html"}, {"name": "धर्मों के निषेध–अनुलोम में द्विक–द्विक-पट्ठान", "href": "books/07-patthana/76-Dhammapaccanīyānulome dukadukapaṭṭhānaṃ.html"}]}];
+  // Deep contents tree (Tipitaka.app-style layered hierarchy) for the mula
+  // books, atthakatha and tika. Per-book JSON under tree/ is generated at
+  // build time from the real pages/headings and lazy-loaded on first
+  // expand (or first shelf search); the static shelf links stay as the
+  // no-JS / fetch-failure fallback.
+  const treeCollections = [
+    { name: 'अभिधम्मपिटक', href: 'index.html', books: [
+      ['mula-01-dhammasangani', 'धम्मसङ्गणीपाळि', 'books/01-dhammasangani/index.html'],
+      ['mula-02-vibhanga', 'विभङ्गपाळि', 'books/02-vibhanga/index.html'],
+      ['mula-03-dhatukatha', 'धातुकथापाळि', 'books/03-dhatukatha/index.html'],
+      ['mula-04-puggalapannatti', 'पुग्गलपञ्ञत्तिपाळि', 'books/04-puggalapannatti/index.html'],
+      ['mula-05-kathavatthu', 'कथावत्थुपाळि', 'books/05-kathavatthu/index.html'],
+      ['mula-06-yamaka', 'यमकपाळि', 'books/06-yamaka/index.html'],
+      ['mula-07-patthana', 'पट्ठानपाळि', 'books/07-patthana/index.html']] },
+    { name: 'अट्ठकथा', href: 'atthakatha/index.html', books: [
+      ['atthakatha-01-atthasalini', 'अट्ठसालिनी', 'atthakatha/01-atthasalini/index.html'],
+      ['atthakatha-02-sammohavinodani', 'सम्मोहविनोदनी', 'atthakatha/02-sammohavinodani/index.html'],
+      ['atthakatha-03-pancappakarana', 'पञ्चप्रकरण-अट्ठकथा', 'atthakatha/03-pancappakarana/index.html']] },
+    { name: 'टीका', href: 'tika/index.html', books: [
+      ['tika-tika-ap-dhs', 'धम्मसंगणी-मूलटीका', 'tika/tika-ap-dhs/index.html'],
+      ['tika-tika-ap-vbh', 'विभंग-मूलटीका एवं अनुटीका', 'tika/tika-ap-vbh/index.html'],
+      ['tika-tika-ap-pp', 'पञ्चप्रकरण-मूलटीका', 'tika/tika-ap-pp/index.html'],
+      ['tika-tika2-ap-dhs', 'धम्मसंगणी-अनुटीका', 'tika/tika2-ap-dhs/index.html'],
+      ['tika-tika2-ap-pp', 'पञ्चप्रकरण-अनुटीका', 'tika/tika2-ap-pp/index.html'],
+      ['tika-tika-abhidhammavataro-namarupaparicchedo', 'अभिधम्मावतारो–नामरूपपरिच्छेदो', 'tika/tika-abhidhammavataro-namarupaparicchedo/index.html'],
+      ['tika-tika-abhidhammatthasangaho', 'अभिधम्मत्थसंगहो', 'tika/tika-abhidhammatthasangaho/index.html'],
+      ['tika-tika-abhidhammavatara-puranatika', 'अभिधम्मावतार-पुराणटीका', 'tika/tika-abhidhammavatara-puranatika/index.html'],
+      ['tika-tika-abhidhammamatikapali', 'अभिधम्ममातिकापाळि', 'tika/tika-abhidhammamatikapali/index.html']] },
+  ];
   const shelfNav = document.querySelector('.shelf-nav');
+  const treeCache = new Map();
+  let refreshShelfFilter = () => {};
+  let shelfSearch = null;
   if (shelfNav) {
     const homeLink = shelfNav.querySelector('a[href$="index.html"]');
     const rootPrefix = homeLink ? new URL(homeLink.href).pathname.replace(/index\.html$/, '') : '/';
     const here = decodeURIComponent(location.pathname);
-    const makeItem = (node, depth) => {
-      const href = rootPrefix + node.href.split('/').map(encodeURIComponent).join('/').replace('%23', '#');
-      const path = decodeURIComponent(new URL(href, location.href).pathname);
-      const isCurrent = here === path;
-      const inBranch = here.startsWith(path.replace(/index\.html$/, ''));
-      if (!node.children?.length) {
-        const a = document.createElement('a');
-        a.href = href; a.textContent = node.name;
-        a.dataset.shelfItem = node.name; a.className = 'tree-leaf';
-        if (isCurrent) a.setAttribute('aria-current', 'page');
+    const encodeHref = href => rootPrefix + href.split('/').map(encodeURIComponent).join('/').replace('%23', '#');
+    const pathOf = href => decodeURIComponent(new URL(encodeHref(href), location.href).pathname);
+    const makeLink = node => {
+      const a = document.createElement('a');
+      a.href = encodeHref(node.h);
+      a.textContent = node.n;
+      a.dataset.shelfItem = node.n;
+      if (here === pathOf(node.h) && (!node.h.includes('#') || location.hash === '#' + node.h.split('#')[1])) {
+        a.setAttribute('aria-current', 'page');
+      }
+      return a;
+    };
+    const makeItem = node => {
+      if (!node.c?.length) {
+        const a = makeLink(node);
+        a.className = 'tree-leaf';
         return a;
       }
       const details = document.createElement('details');
       details.className = 'tree-node';
-      if (inBranch) details.open = true;
       const summary = document.createElement('summary');
-      const link = document.createElement('a');
-      link.href = href; link.textContent = node.name; link.dataset.shelfItem = node.name;
-      if (isCurrent) link.setAttribute('aria-current', 'page');
+      const link = makeLink(node);
       link.addEventListener('click', event => event.stopPropagation());
       summary.append(link);
       const kids = document.createElement('div');
       kids.className = 'tree-children';
-      node.children.forEach(child => kids.append(makeItem(child, depth + 1)));
+      node.c.forEach(child => kids.append(makeItem(child)));
       details.append(summary, kids);
       return details;
     };
-    const group = shelfNav.querySelector('details');
-    if (group) {
-      const summary = group.querySelector('summary');
-      if (summary) summary.textContent = 'अभिधम्मपिटक';
-      group.replaceChildren(summary, ...contentsTree.map(book => makeItem(book, 1)));
-      group.classList.add('tree-root');
-    }
+    const expandCurrent = scope => {
+      const current = scope.querySelector('a[aria-current="page"]');
+      if (!current) return;
+      let el = current.parentElement;
+      while (el && el !== shelfNav) {
+        if (el.tagName === 'DETAILS') el.open = true;
+        el = el.parentElement;
+      }
+      current.scrollIntoView({ block: 'nearest' });
+    };
+    const loadBook = details => {
+      const key = details.dataset.treeKey;
+      if (!treeCache.has(key)) {
+        treeCache.set(key, fetch(encodeHref(`tree/${key}.json`))
+          .then(response => { if (!response.ok) throw new Error(response.status); return response.json(); })
+          .then(book => {
+            const kids = details.querySelector('.tree-children');
+            kids.replaceChildren(...(book.c || []).map(makeItem));
+            details.dataset.treeLoaded = 'true';
+            expandCurrent(details);
+            refreshShelfFilter();
+          })
+          .catch(() => {
+            // Fetch failed: keep the book link, drop the placeholder.
+            details.querySelector('.tree-children')?.replaceChildren();
+            details.dataset.treeLoaded = 'failed';
+          }));
+      }
+      return treeCache.get(key);
+    };
+    try {
+      const collections = treeCollections.map(collection => {
+        const root = document.createElement('details');
+        root.className = 'tree-node tree-root';
+        const summary = document.createElement('summary');
+        const link = makeLink({ n: collection.name, h: collection.href });
+        link.addEventListener('click', event => event.stopPropagation());
+        summary.append(link);
+        const kids = document.createElement('div');
+        kids.className = 'tree-children';
+        collection.books.forEach(([key, name, href]) => {
+          const details = document.createElement('details');
+          details.className = 'tree-node tree-book';
+          details.dataset.treeKey = key;
+          const bookSummary = document.createElement('summary');
+          const bookLink = makeLink({ n: name, h: href });
+          bookLink.addEventListener('click', event => event.stopPropagation());
+          bookSummary.append(bookLink);
+          const bookKids = document.createElement('div');
+          bookKids.className = 'tree-children';
+          const loading = document.createElement('p');
+          loading.className = 'tree-loading';
+          loading.textContent = 'लोड हो रहा है…';
+          bookKids.append(loading);
+          details.append(bookSummary, bookKids);
+          details.addEventListener('toggle', () => { if (details.open) loadBook(details); });
+          const bookDir = pathOf(href).replace(/index\.html$/, '');
+          if (here.startsWith(bookDir) && bookDir !== '/') {
+            root.open = true;
+            details.open = true;
+            loadBook(details);
+          }
+          kids.append(details);
+        });
+        root.append(summary, kids);
+        return root;
+      });
+      shelfNav.replaceChildren(homeLink, ...collections);
+    } catch { /* Static shelf links remain as fallback. */ }
+    // Shelf search: first keystroke loads every book index, then filters
+    // the whole deep tree and opens ancestors of matches.
+    shelfSearch = document.getElementById('shelf-search');
+    let searchLoaded = false;
+    refreshShelfFilter = () => {
+      if (!shelfSearch) return;
+      const query = shelfSearch.value.trim().toLocaleLowerCase();
+      const links = [...shelfNav.querySelectorAll('[data-shelf-item]')];
+      let matches = 0;
+      links.forEach(link => {
+        link.hidden = !!query && !link.dataset.shelfItem.toLocaleLowerCase().includes(query);
+        if (!link.hidden) matches++;
+      });
+      // Hide branch nodes whose whole subtree is filtered out.
+      [...shelfNav.querySelectorAll('details.tree-node')].reverse().forEach(details => {
+        const own = details.querySelector(':scope > summary > a');
+        const anyVisible = [...details.querySelectorAll('[data-shelf-item]')].some(link => !link.hidden);
+        details.hidden = !!query && !anyVisible;
+        if (query && anyVisible && own?.hidden) details.open = true;
+      });
+      const empty = document.getElementById('shelf-empty');
+      if (empty) empty.hidden = matches !== 0;
+    };
+    shelfSearch?.addEventListener('input', () => {
+      if (shelfSearch.value.trim() && !searchLoaded) {
+        searchLoaded = true;
+        Promise.all([...shelfNav.querySelectorAll('details.tree-book')].map(loadBook))
+          .then(refreshShelfFilter);
+      }
+      refreshShelfFilter();
+    });
   }
   const shelfLinks = [...document.querySelectorAll('[data-shelf-item]')];
   // Highlight the closest shelf entry for this page. This must run after the
@@ -90,20 +214,6 @@
     return path === '/' ? shelfPath === '/' : shelfPath === path || shelfPath.startsWith(path + '/');
   }).sort((a, b) => b.pathname.length - a.pathname.length)[0];
   if (activeShelf && !activeShelf.hasAttribute('aria-current')) activeShelf.setAttribute('aria-current', 'location');
-  const shelfSearch = document.getElementById('shelf-search');
-  shelfSearch?.addEventListener('input', () => {
-    const query = shelfSearch.value.trim().toLocaleLowerCase();
-    let matches = 0;
-    shelfLinks.forEach(link => {
-      link.hidden = !link.dataset.shelfItem.toLocaleLowerCase().includes(query);
-      if (!link.hidden) matches++;
-    });
-    if (query) shelfLinks.forEach(link => {
-      if (!link.hidden) { let el = link.parentElement; while (el) { if (el.tagName === 'DETAILS') el.open = true; el = el.parentElement; } }
-    });
-    const empty = document.getElementById('shelf-empty');
-    if (empty) empty.hidden = matches !== 0;
-  });
   // Tipitaka-style page tree: derive Book → Chapter → Section headings from
   // the rendered translation, so the left outline follows every reader.
   const outline = document.getElementById('page-outline-list');
