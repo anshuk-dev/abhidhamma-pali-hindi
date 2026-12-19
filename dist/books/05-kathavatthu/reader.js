@@ -36,12 +36,6 @@
   }
   const shelf = document.querySelector('.library-shelf');
   if (shelf && matchMedia('(max-width: 1000px)').matches) shelf.open = false;
-  const shelfPath = location.pathname.replace(/index\.html$/, '').replace(/\/$/, '') || '/';
-  const activeShelf = shelfLinks.filter(link => {
-    const path = new URL(link.href).pathname.replace(/index\.html$/, '').replace(/\/$/, '') || '/';
-    return path === '/' ? shelfPath === '/' : shelfPath === path || shelfPath.startsWith(path + '/');
-  }).sort((a, b) => b.pathname.length - a.pathname.length)[0];
-  activeShelf?.setAttribute('aria-current', 'location');
   // Tipitaka.app-style contents tree for the seven mula books. Data mirrors
   // dist/books/*/catalog.json (Dhammasangani matika anchors included); the
   // static shelf links stay as the no-JS fallback and are replaced here.
@@ -87,6 +81,15 @@
     }
   }
   const shelfLinks = [...document.querySelectorAll('[data-shelf-item]')];
+  // Highlight the closest shelf entry for this page. This must run after the
+  // tree is injected above so shelfLinks includes the tree links; an exact
+  // tree match already carries aria-current="page" and keeps it.
+  const shelfPath = location.pathname.replace(/index\.html$/, '').replace(/\/$/, '') || '/';
+  const activeShelf = shelfLinks.filter(link => {
+    const path = new URL(link.href).pathname.replace(/index\.html$/, '').replace(/\/$/, '') || '/';
+    return path === '/' ? shelfPath === '/' : shelfPath === path || shelfPath.startsWith(path + '/');
+  }).sort((a, b) => b.pathname.length - a.pathname.length)[0];
+  if (activeShelf && !activeShelf.hasAttribute('aria-current')) activeShelf.setAttribute('aria-current', 'location');
   const shelfSearch = document.getElementById('shelf-search');
   shelfSearch?.addEventListener('input', () => {
     const query = shelfSearch.value.trim().toLocaleLowerCase();
