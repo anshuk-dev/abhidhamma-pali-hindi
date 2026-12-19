@@ -12,11 +12,83 @@
   const devanagari = value => digits(String(value));
   const smooth = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
   const page = location.pathname.split('/').pop();
+  const quickTheme = document.getElementById('quick-theme');
+  const quickView = document.getElementById('quick-view');
+  const syncQuickTheme = () => {
+    const dark = root.dataset.colorMode === 'dark';
+    if (quickTheme) { quickTheme.textContent = dark ? 'उजला' : 'रात'; quickTheme.setAttribute('aria-pressed', String(dark)); quickTheme.setAttribute('aria-label', dark ? 'उजली थीम चालू करें' : 'रात की थीम चालू करें'); }
+  };
+  quickTheme?.addEventListener('click', () => {
+    const next = root.dataset.colorMode === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    save('abhidhamma-theme', next);
+    document.getElementById('theme-choice').value = next;
+    document.getElementById('theme-choice').dispatchEvent(new Event('change'));
+    syncQuickTheme();
+  });
+  document.getElementById('quick-dec')?.addEventListener('click', () => document.getElementById('font-dec')?.click());
+  document.getElementById('quick-inc')?.addEventListener('click', () => document.getElementById('font-inc')?.click());
+  if (quickView) {
+    const storedView = read('abhidhamma-reading-view');
+    quickView.value = ['both','hindi','pali'].includes(storedView) ? storedView : 'both';
+    root.dataset.readingView = quickView.value;
+    quickView.addEventListener('change', () => { root.dataset.readingView = quickView.value; save('abhidhamma-reading-view', quickView.value); });
+  }
+  const shelf = document.querySelector('.library-shelf');
+  if (shelf && matchMedia('(max-width: 1000px)').matches) shelf.open = false;
+  const shelfLinks = [...document.querySelectorAll('[data-shelf-item]')];
+  const shelfPath = location.pathname.replace(/index\.html$/, '').replace(/\/$/, '') || '/';
+  const activeShelf = shelfLinks.filter(link => {
+    const path = new URL(link.href).pathname.replace(/index\.html$/, '').replace(/\/$/, '') || '/';
+    return path === '/' ? shelfPath === '/' : shelfPath === path || shelfPath.startsWith(path + '/');
+  }).sort((a, b) => b.pathname.length - a.pathname.length)[0];
+  activeShelf?.setAttribute('aria-current', 'location');
+  const shelfSearch = document.getElementById('shelf-search');
+  shelfSearch?.addEventListener('input', () => {
+    const query = shelfSearch.value.trim().toLocaleLowerCase();
+    let matches = 0;
+    shelfLinks.forEach(link => {
+      link.hidden = !link.dataset.shelfItem.toLocaleLowerCase().includes(query);
+      if (!link.hidden) matches++;
+    });
+    const group = document.querySelector('.shelf-nav details');
+    if (group && query) group.open = true;
+    const empty = document.getElementById('shelf-empty');
+    if (empty) empty.hidden = matches !== 0;
+  });
+  // Tipitaka-style page tree: derive Book → Chapter → Section headings from
+  // the rendered translation, so the left outline follows every reader.
+  const outline = document.getElementById('page-outline-list');
+  const outlineSource = document.querySelector('.parallel-translation .reading') || document.querySelector('.parallel-source .reading');
+  if (outline && outlineSource) {
+    const headings = [...outlineSource.querySelectorAll('h1,h2,h3,h4,h5,h6')];
+    headings.forEach((heading, index) => {
+      if (!heading.id) heading.id = `outline-${index + 1}`;
+      const li = document.createElement('li');
+      li.className = `outline-level-${heading.tagName.slice(1)}`;
+      const link = document.createElement('a');
+      link.href = `#${heading.id}`;
+      link.textContent = heading.textContent.trim();
+      link.addEventListener('click', event => { event.preventDefault(); heading.scrollIntoView({block:'start', behavior:smooth()}); history.replaceState(null, '', `#${heading.id}`); });
+      li.append(link); outline.append(li);
+    });
+    if (!headings.length) outline.closest('.page-outline')?.setAttribute('hidden', '');
+  } else outline?.closest('.page-outline')?.setAttribute('hidden', '');
 
   const widthChoice = document.getElementById('width-choice');
   const customWidth = document.getElementById('custom-width');
   const widthButtons = [...document.querySelectorAll('[data-reader-width]')];
   const parallel = document.querySelector('.parallel-reader');
+  const independentScroll = document.getElementById('independent-pane-scroll');
+  const applyScrollMode = value => {
+    const enabled = value === 'independent';
+    root.dataset.paneScroll = enabled ? 'independent' : 'page';
+    if (independentScroll) independentScroll.checked = enabled;
+  };
+  // Split readers default to independent pane scrolling; ordinary single-column
+  // readers continue to use the page as the scroll container.
+  applyScrollMode(read('abhidhamma-pane-scroll') || (parallel ? 'independent' : 'page'));
+  independentScroll?.addEventListener('change', () => { const value = independentScroll.checked ? 'independent' : 'page'; save('abhidhamma-pane-scroll', value); applyScrollMode(value); });
   const applyWidth = value => {
     const width = ['small', 'medium', 'full', 'custom'].includes(value) ? value : (parallel ? 'full' : 'small');
     root.dataset.readerWidth = width;
@@ -87,6 +159,7 @@
     if (accentChoice) accentChoice.value = root.dataset.accent || 'default';
   };
   syncAppearance();
+  syncQuickTheme();
   systemDark.addEventListener?.('change', syncAppearance);
   for (const [select, attribute, key, fallback] of [
     [themeChoice, 'theme', 'abhidhamma-theme', 'system'],
@@ -97,6 +170,7 @@
     else root.dataset[attribute] = select.value;
     save(key, select.value);
     syncAppearance();
+    syncQuickTheme();
   });
   const paneColors = {
     source: { default: '', slate: '#eef3f6', sand: '#f5efe2', sage: '#edf4ef', lavender: '#f1eff8' },
@@ -145,11 +219,14 @@
     save('abhidhamma-accent', 'default');
     save('abhidhamma-source-pane-color', 'default');
     save('abhidhamma-translation-pane-color', 'default');
+    save('abhidhamma-pane-scroll', 'page');
+    applyScrollMode('page');
     applyPaneColor('source', 'default');
     applyPaneColor('translation', 'default');
     if (sourcePaneChoice) sourcePaneChoice.value = 'default';
     if (translationPaneChoice) translationPaneChoice.value = 'default';
     save('abhidhamma-font-size', '0');
+    applyLeading('1.9');
     size = null;
     setSize();
     syncAppearance();
@@ -210,6 +287,83 @@
     if (count) count.textContent = query ? `${arabic ? visible : devanagari(visible)} ${count.dataset.noun || 'पाठ'} मिले` : initialCount;
     const empty = document.getElementById('search-empty');
     if (empty) empty.hidden = visible !== 0;
+  });
+
+  // Line spacing: shared across books, applied before first paint by THEME_INIT.
+  const leadingChoice = document.getElementById('leading-choice');
+  const applyLeading = value => {
+    const leading = ['1.6', '1.9', '2.2'].includes(value) ? value : '1.9';
+    root.style.setProperty('--reading-leading', leading);
+    if (leadingChoice) leadingChoice.value = leading;
+    save('abhidhamma-line-spacing', leading);
+  };
+  applyLeading(read('abhidhamma-line-spacing'));
+  leadingChoice?.addEventListener('change', () => applyLeading(leadingChoice.value));
+
+  // Reading progress: a quiet hairline under the header.
+  const progressBar = document.getElementById('reading-progress-bar');
+  if (progressBar) {
+    let ticking = false;
+    const updateProgress = () => {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      progressBar.style.transform = `scaleX(${max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0})`;
+      ticking = false;
+    };
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(updateProgress); } }, { passive: true });
+    addEventListener('resize', updateProgress);
+    updateProgress();
+  }
+
+  // Bookmarks and recent history, kept only in this browser (no account).
+  const parseList = key => { try { const value = JSON.parse(read(key) || '[]'); return Array.isArray(value) ? value : []; } catch { return []; } };
+  const pageTitle = (document.querySelector('.page-heading h1')?.textContent || document.title).trim();
+  const here = location.pathname + location.hash;
+  const renderPersonal = (listId, emptyId, items) => {
+    const list = document.getElementById(listId);
+    const empty = document.getElementById(emptyId);
+    if (!list) return;
+    list.replaceChildren(...items.map(item => {
+      const li = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = item.url;
+      link.textContent = item.title;
+      li.append(link);
+      return li;
+    }));
+    if (empty) empty.hidden = items.length > 0;
+  };
+  let bookmarks = parseList('abhidhamma-bookmarks');
+  const bookmarkToggle = document.getElementById('bookmark-toggle');
+  const syncBookmark = () => {
+    const saved = bookmarks.some(item => item.url === here);
+    if (bookmarkToggle) {
+      bookmarkToggle.setAttribute('aria-pressed', String(saved));
+      bookmarkToggle.textContent = saved ? 'बुकमार्क हटाएँ' : 'बुकमार्क';
+    }
+    renderPersonal('bookmark-list', 'bookmark-empty', bookmarks);
+  };
+  const toggleBookmark = () => {
+    bookmarks = bookmarks.some(item => item.url === here)
+      ? bookmarks.filter(item => item.url !== here)
+      : [{ title: pageTitle, url: here }, ...bookmarks].slice(0, 50);
+    save('abhidhamma-bookmarks', JSON.stringify(bookmarks));
+    syncBookmark();
+  };
+  bookmarkToggle?.addEventListener('click', toggleBookmark);
+  syncBookmark();
+  if (kind === 'reading') {
+    const historyItems = [{ title: pageTitle, url: location.pathname },
+      ...parseList('abhidhamma-history').filter(item => item.url !== location.pathname)].slice(0, 8);
+    save('abhidhamma-history', JSON.stringify(historyItems));
+    renderPersonal('history-list', 'history-empty', historyItems);
+  } else renderPersonal('history-list', 'history-empty', parseList('abhidhamma-history'));
+
+  // Quiet keyboard shortcuts: / searches the shelf, B toggles the bookmark.
+  document.addEventListener('keydown', event => {
+    const target = event.target;
+    if (event.metaKey || event.ctrlKey || event.altKey || target.matches('input, select, textarea, [contenteditable]')) return;
+    if (event.key === '/' && shelfSearch) { event.preventDefault(); if (shelf) shelf.open = true; shelfSearch.focus(); }
+    if ((event.key === 'b' || event.key === 'B') && bookmarkToggle) toggleBookmark();
   });
 
   // Resume reading inside this book.

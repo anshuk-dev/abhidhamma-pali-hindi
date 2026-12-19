@@ -69,7 +69,7 @@ def main():
         doc=docs[p]
         for href in doc.links:
             u=urlsplit(href)
-            if u.scheme or u.netloc:continue
+            if u.scheme or u.netloc or href.startswith('__SITE_ROOT__/'):continue  # resolved by build_library.py
             target=(p.parent/unquote(u.path)).resolve() if u.path else p.resolve()
             assert target.is_relative_to(OUT.resolve()),(p,href,'link escapes the offline reader')
             assert target.is_file(),(p,href,'missing file')

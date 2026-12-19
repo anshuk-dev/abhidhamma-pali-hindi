@@ -143,8 +143,8 @@ def generate(output):
         assert len(anchors) == len(set(anchors)), f'Duplicate anchors: {p}'
         for href in re.findall(r'(?:href|src)="([^"]+)"', content):
             parts = urlsplit(href)
-            if parts.scheme or parts.netloc:
-                continue
+            if parts.scheme or parts.netloc or href.startswith('__SITE_ROOT__/'):
+                continue  # build_library.py resolves site-root links in the shared library
             target = p.parent / unquote(parts.path) if parts.path else p
             assert target.is_file(), (p, href)
             if parts.fragment and target.suffix == '.html':

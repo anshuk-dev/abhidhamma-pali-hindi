@@ -226,6 +226,7 @@
     if (sourcePaneChoice) sourcePaneChoice.value = 'default';
     if (translationPaneChoice) translationPaneChoice.value = 'default';
     save('abhidhamma-font-size', '0');
+    applyLeading('1.9');
     size = null;
     setSize();
     syncAppearance();
@@ -286,6 +287,83 @@
     if (count) count.textContent = query ? `${arabic ? visible : devanagari(visible)} ${count.dataset.noun || 'पाठ'} मिले` : initialCount;
     const empty = document.getElementById('search-empty');
     if (empty) empty.hidden = visible !== 0;
+  });
+
+  // Line spacing: shared across books, applied before first paint by THEME_INIT.
+  const leadingChoice = document.getElementById('leading-choice');
+  const applyLeading = value => {
+    const leading = ['1.6', '1.9', '2.2'].includes(value) ? value : '1.9';
+    root.style.setProperty('--reading-leading', leading);
+    if (leadingChoice) leadingChoice.value = leading;
+    save('abhidhamma-line-spacing', leading);
+  };
+  applyLeading(read('abhidhamma-line-spacing'));
+  leadingChoice?.addEventListener('change', () => applyLeading(leadingChoice.value));
+
+  // Reading progress: a quiet hairline under the header.
+  const progressBar = document.getElementById('reading-progress-bar');
+  if (progressBar) {
+    let ticking = false;
+    const updateProgress = () => {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      progressBar.style.transform = `scaleX(${max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0})`;
+      ticking = false;
+    };
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(updateProgress); } }, { passive: true });
+    addEventListener('resize', updateProgress);
+    updateProgress();
+  }
+
+  // Bookmarks and recent history, kept only in this browser (no account).
+  const parseList = key => { try { const value = JSON.parse(read(key) || '[]'); return Array.isArray(value) ? value : []; } catch { return []; } };
+  const pageTitle = (document.querySelector('.page-heading h1')?.textContent || document.title).trim();
+  const here = location.pathname + location.hash;
+  const renderPersonal = (listId, emptyId, items) => {
+    const list = document.getElementById(listId);
+    const empty = document.getElementById(emptyId);
+    if (!list) return;
+    list.replaceChildren(...items.map(item => {
+      const li = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = item.url;
+      link.textContent = item.title;
+      li.append(link);
+      return li;
+    }));
+    if (empty) empty.hidden = items.length > 0;
+  };
+  let bookmarks = parseList('abhidhamma-bookmarks');
+  const bookmarkToggle = document.getElementById('bookmark-toggle');
+  const syncBookmark = () => {
+    const saved = bookmarks.some(item => item.url === here);
+    if (bookmarkToggle) {
+      bookmarkToggle.setAttribute('aria-pressed', String(saved));
+      bookmarkToggle.textContent = saved ? 'बुकमार्क हटाएँ' : 'बुकमार्क';
+    }
+    renderPersonal('bookmark-list', 'bookmark-empty', bookmarks);
+  };
+  const toggleBookmark = () => {
+    bookmarks = bookmarks.some(item => item.url === here)
+      ? bookmarks.filter(item => item.url !== here)
+      : [{ title: pageTitle, url: here }, ...bookmarks].slice(0, 50);
+    save('abhidhamma-bookmarks', JSON.stringify(bookmarks));
+    syncBookmark();
+  };
+  bookmarkToggle?.addEventListener('click', toggleBookmark);
+  syncBookmark();
+  if (kind === 'reading') {
+    const historyItems = [{ title: pageTitle, url: location.pathname },
+      ...parseList('abhidhamma-history').filter(item => item.url !== location.pathname)].slice(0, 8);
+    save('abhidhamma-history', JSON.stringify(historyItems));
+    renderPersonal('history-list', 'history-empty', historyItems);
+  } else renderPersonal('history-list', 'history-empty', parseList('abhidhamma-history'));
+
+  // Quiet keyboard shortcuts: / searches the shelf, B toggles the bookmark.
+  document.addEventListener('keydown', event => {
+    const target = event.target;
+    if (event.metaKey || event.ctrlKey || event.altKey || target.matches('input, select, textarea, [contenteditable]')) return;
+    if (event.key === '/' && shelfSearch) { event.preventDefault(); if (shelf) shelf.open = true; shelfSearch.focus(); }
+    if ((event.key === 'b' || event.key === 'B') && bookmarkToggle) toggleBookmark();
   });
 
   // Resume reading inside this book.
