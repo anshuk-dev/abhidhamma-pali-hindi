@@ -694,3 +694,12 @@ html[data-pane-scroll=independent] .parallel-pane { max-height: calc(100dvh - 9r
 @media (max-width: 1000px) { .reading-progress { top: 0; } }
 @media (prefers-reduced-motion: reduce) { .shelf-nav a, .chapter-row > a { transition: none; } }
 @media print { .reading-progress, .shelf-personal, #bookmark-toggle { display: none; } }
+/* Tipitaka.app-style contents tree in the shelf. */
+.shelf-nav .tree-root > summary { font-weight: 700; }
+.shelf-nav .tree-node { border: 0; padding: 0; }
+.shelf-nav .tree-node > summary { padding: .18rem .4rem; font-size: .92rem; font-weight: 600; cursor: pointer; }
+.shelf-nav .tree-node > summary > a { display: inline; padding: .1rem .25rem; margin: 0; }
+.shelf-nav .tree-children { margin-left: .8rem; padding-left: .55rem; border-left: 1px solid var(--line); display: grid; gap: .05rem; }
+.shelf-nav .tree-leaf { margin-left: 0; padding: .28rem .55rem; font-size: .88rem; }
+.shelf-nav a[aria-current=page] { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+@media (prefers-reduced-motion: reduce) { .shelf-nav .tree-node > summary { transition: none; } }
