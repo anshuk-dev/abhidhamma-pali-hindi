@@ -16,7 +16,7 @@ from urllib.parse import quote, unquote, urlsplit
 from markdown_it import MarkdownIt
 from mdit_py_plugins.footnote import footnote_plugin
 import site_theme as theme
-from pali_script import devanagari, source_markup
+from pali_script import devanagari, devanagari_markup, source_markup
 
 DIG = str.maketrans('०१२३४५६७८९', '0123456789')
 MD = MarkdownIt('commonmark', {'html': True}).enable('table').use(footnote_plugin)
@@ -152,7 +152,7 @@ def build(out, book):
                        f'<a download href="documents/pali/{quote(fname(p))}">मूल Markdown</a></p></details>')
             roman_article = render(book, source_markup(f['root']), True)
             # Preserve HTML markup while converting only the visible Pāli.
-            deva_markup = re.sub(r'>([^<>]+)<', lambda m: '>' + devanagari(m.group(1)) + '<', source_markup(f['root']))
+            deva_markup = devanagari_markup(source_markup(f['root']))
             deva_article = render(book, deva_markup, True)
             roman_article = re.sub(r'id="(unit|section)-', r'id="source-\1-', roman_article)
             deva_article = re.sub(r'id="(unit|section)-', r'id="deva-\1-', deva_article)
