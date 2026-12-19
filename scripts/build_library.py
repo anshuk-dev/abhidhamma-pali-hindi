@@ -4,7 +4,7 @@ from urllib.parse import quote, unquote, urlsplit
 import argparse, hashlib, html, json, os, re, shutil, tempfile
 import site_theme as theme
 from number_style import visible_numbers, english_numbers
-from pali_script import devanagari, source_markup
+from pali_script import devanagari, devanagari_markup, source_markup
 from build_vibhanga_reader import build_vibhanga
 from build_dhatukatha_reader import build_dhatukatha
 from build_puggalapannatti_reader import build_puggalapannatti
@@ -46,26 +46,7 @@ def legacy_root(out):
 def add_static_parallel_readers(out):
  """Upgrade the completed static Mūla readers using their sibling Pāḷi pages."""
  article_re = re.compile(r'<article class="reading[^\"]*"[^>]*>.*?</article>', re.S)
- def dev_text(html_text):
-  # Convert only visible source text.  Running the Pāli converter over the
-  # complete HTML string turns tags/attributes (for example ``<span
-  # class="unit-anchor">``) into visible Devanagari text in the reader.
-  def convert(m):
-   text = m.group(1)
-   # Markdown/code sections may contain escaped HTML (for example
-   # ``&lt;span class=&quot;unit-anchor&quot;...``).  Keep those entities
-   # byte-for-byte intact; converting their tag names makes them appear as
-   # broken Devanagari markup in the reader.
-   entities = []
-   def hold(e):
-    entities.append(e.group(0))
-    return f'\x00E{len(entities)-1}\x00'
-   safe = re.sub(r'&(?:lt|gt|amp|quot|apos);', hold, text)
-   out = devanagari(safe)
-   for i, value in enumerate(entities):
-    out = out.replace(f'\x00E{i}\x00', value)
-   return '>' + out + '<'
-  return re.sub(r'>([^<>]+)<', convert, html_text)
+ dev_text = devanagari_markup  # visible text only; tags/entities/code intact
  for book in COMPLETE:
   folder = out / 'books' / book
   if not folder.is_dir():

@@ -43,6 +43,34 @@ def devanagari(text):
     return ''.join(output)
 
 
+def devanagari_markup(text):
+    """Convert visible Pāli text to Devanagari, keeping markup intact.
+
+    Works on Markdown or HTML: HTML tags/attributes, entities and code spans
+    are preserved byte-for-byte; every other text run is converted, including
+    a trailing paragraph with no following tag. (The previous ``>([^<>]+)<``
+    pattern silently left that final run in Roman script.)
+    """
+    text = text.replace('Footnotes — mūla', 'पादटिप्पणी — मूल')
+    text = text.replace('Source file:', 'स्रोत फ़ाइल:')
+    parts = re.split(r'(<[^>]+>)', text)
+    for i, part in enumerate(parts):
+        if part.startswith('<'):
+            continue
+        held = []
+
+        def hold(m):
+            held.append(m.group(0))
+            return f'\x00{len(held) - 1}\x00'
+
+        safe = re.sub(r'&(?:lt|gt|amp|quot|apos);|`[^`]*`', hold, part)
+        out = devanagari(safe)
+        for j, value in enumerate(held):
+            out = out.replace(f'\x00{j}\x00', value)
+        parts[i] = out
+    return ''.join(parts)
+
+
 def source_markup(text):
     # Source **bold** can touch suffixes/quotes; CommonMark's delimiter rules
     # intentionally reject some of these. Render the source convention explicitly.
