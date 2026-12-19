@@ -11,6 +11,7 @@ from build_puggalapannatti_reader import build_puggalapannatti
 from build_yamaka_reader import build_yamaka
 from build_atthakatha_reader import build_atthakatha
 from build_tika_reader import build_tika
+from tree_index import generate_tree
 ROOT=Path(__file__).resolve().parents[1]
 BOOKS=[
  ('01-dhammasangani','धम्मसंगणी','धर्म-वर्गीकरण और चित्त का विश्लेषण','मातिका और मूल १–१६१६ उपलब्ध','01-Dhammasaṅgaṇīpāḷi'),
@@ -138,6 +139,7 @@ def generate(out):
   content=metadata.read_text()
   normalized=english_numbers(content)
   if content!=normalized:metadata.write_text(normalized)
+ generate_tree(out)
  checked=0
  for p in out.rglob('*.html'):
   content=p.read_text()
